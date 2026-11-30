@@ -1662,8 +1662,8 @@ Regenerate Tech Tree - Visible		;Regenerar Árvore Tecnológica - Visível
 Regenerate Tech Tree - Blind		;Regenerar Árvore Tecnológica - Às Cegas
 
 Home Base		;Base Natal
-ACTION TARGET, then targets RANGE		;{0} {1}, depois mira em {2}
-ACTION targets RANGE		;{0} mira em {1}
+ACTION TARGET, then targets RANGE		;{0} {1}; depois, alvos {2}
+ACTION targets RANGE		;{0} alvos {1}
 ENGAGEMENT when attacked		;quando atacado
 ENGAGEMENT nearby		;próximo (alcance de 5000 unidades)
 ENGAGEMENT nearby X		;próximo a {0} (alcance de 5000 unidades)
