@@ -1,3 +1,4 @@
+# ONE-TIME: text\Tour.json is ours now (reviewed by hand after 2026-11-30). Running this again overwrites the review.
 # Builds text\Tour.json (tour title + step index -> English and Portuguese StepTitle / MarkupText) from the upstream
 # translation's TourItems XMLs. Only text: the tour structure and control names stay the game's.
 # Steps whose English changed in the game since the upstream translation are left out and listed.
