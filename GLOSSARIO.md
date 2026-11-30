@@ -57,7 +57,8 @@ Os termos foram levantados no texto de isyuricunha (2026-11-30) e decididos com 
 | Armor / Shields | Blindagem / Escudos | Armadura (em naves) |
 | Point Defense [PD] | Defesa de Ponto [DP] | |
 | Component sizes [S]/[M]/[L]/[X]/[Ftr] | [P]/[M]/[G]/[X]/[Caça] | [Cça], [Cç] |
-| Scrap | Desmontar | Descartar, Sucatear |
+| Scrap (missão no porto) | Desmontar | Descartar, Sucatear |
+| Scuttle (destruir a própria nave) | Autodestruir | Desmantelar, Destruir |
 | Idle | Ocioso / Ociosa | Inativo (para naves e frotas) |
 | Crash Research | Pesquisa Acelerada | Pesquisa de Naufrágio |
 | War Weariness | Fadiga de Guerra | Desgaste de Guerra |

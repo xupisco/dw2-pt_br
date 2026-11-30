@@ -398,8 +398,8 @@ GameTaskType EndWarWithAlliance		;{0} propõe encerrar a guerra com {1}
 GameTaskType DisbandFleet		;Dissolver frota ({0})
 GameTaskType DisbandTroop		;Dissolver unidade de tropas ({0})
 GameTaskType DisbandTroop Multiple		;Dissolver tropas
-GameTaskType ScrapShip		;Desmantelar {0}
-GameTaskType ScrapShips		;Desmantelar naves
+GameTaskType ScrapShip		;Autodestruir {0}
+GameTaskType ScrapShips		;Autodestruir Naves
 GameTaskType FighterBuildFighter		;Construir {0} ({1})
 GameTaskType FighterLaunchFighters		;Lançar todos os caças ({0}) de {1}
 GameTaskType FighterRetrieveFighters		;Recuperar todos os caças ({0}) para {1}
@@ -565,8 +565,8 @@ GameTaskType Short EndWarWithAlliance		;Encerrar Guerra com a Aliança
 GameTaskType Short DisbandFleet		;Dissolver Frota
 GameTaskType Short DisbandTroop		;Dispensar Tropa
 GameTaskType Short DisbandTroop Multiple		;Dispensar Tropas
-GameTaskType Short ScrapShip		;Desmantelar Nave
-GameTaskType Short ScrapShips		;Desmantelar Naves
+GameTaskType Short ScrapShip		;Autodestruir Nave
+GameTaskType Short ScrapShips		;Autodestruir Naves
 GameTaskType Short FighterBuildFighter		;Construir Caça
 GameTaskType Short FighterLaunchFighters		;Lançar Todos os Caças
 GameTaskType Short FighterRetrieveFighters		;Recolher Todos os Caças
@@ -4852,14 +4852,14 @@ Time to reenable		;Tempo para reativar
 Assign Fleet Investigate Dangerous Location		;Designar {0} para investigar ameaças reportadas em {1} (sistema {2})
 No ships available to form Fleet based on this template (FLEETTEMPLATE)		;Nenhuma nave disponível para formar Frota com base neste modelo ({0})
 No designs available to build Fleet based on this template (FLEETTEMPLATE)		;Nenhum projeto disponível para construir Frota com base neste modelo ({0})
-Scuttle Ship		;Destruir Nave
-Scuttle Base		;Destruir Base
-SHIP will be permanently scuttled		;{0} será destruída permanentemente
-Are you sure you want to scuttle SHIP		;Tem certeza de que deseja destruir {0}
+Scuttle Ship		;Autodestruir Nave
+Scuttle Base		;Autodestruir Base
+SHIP will be permanently scuttled		;{0} deixará de existir permanentemente
+Are you sure you want to scuttle SHIP		;Tem certeza de que deseja autodestruir {0}
 
-Scuttle Ships		;Destruir Naves
-Multiple ships will be permanently scuttled		;Várias naves serão destruídas permanentemente
-Are you sure you want to scuttle COUNT ships		;Tem certeza de que deseja destruir {0} naves?
+Scuttle Ships		;Autodestruir Naves
+Multiple ships will be permanently scuttled		;Várias naves deixarão de existir permanentemente
+Are you sure you want to scuttle COUNT ships		;Tem certeza de que deseja autodestruir {0} naves?
 
 Cannot move		;Não é possível mover
 Project is already at top of queue		;O projeto já está no topo da fila
