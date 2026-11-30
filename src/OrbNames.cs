@@ -43,9 +43,74 @@ internal static class OrbNames
     public static string Lookup(string category, int typeId) =>
         table.TryGetValue((category, typeId), out string text) ? text : null;
 
-    public static void Install(Harmony harmony) =>
+    public static void Install(Harmony harmony)
+    {
         harmony.Patch(AccessTools.Method(typeof(TextHelper), nameof(TextHelper.ResolveOrbTypeDescription), new[] { typeof(Orb) }),
             postfix: new HarmonyMethod(typeof(OrbNames), nameof(Postfix)));
+        // Some panels build "<type> <Planet>" inline while drawing (the colony panel, in DrawPostScene): fixed as
+        // the text is drawn, by DrawingHelper's string methods.
+        int patched = 0;
+        foreach (var m in AccessTools.GetDeclaredMethods(typeof(DrawingHelper)))
+        {
+            if (m.IsStatic && m.GetParameters().Any(p => p.Name == "text" && p.ParameterType == typeof(string)))
+            {
+                harmony.Patch(m, prefix: new HarmonyMethod(typeof(OrbNames), nameof(DrawTextPrefix)));
+                patched++;
+            }
+        }
+        Log.Info($"Orb type texts: {patched} drawing methods watched");
+    }
+
+    private static string planetNoun, moonNoun;
+    private static Dictionary<string, int> typeByName;
+    private static int typeCount = -1;
+
+    private static void DrawTextPrefix(ref string text)
+    {
+        if (text == null || text.Length > 60 || text.Length < 4)
+        {
+            return;
+        }
+        try
+        {
+            planetNoun ??= TextResolver.GetText("Planet");
+            moonNoun ??= TextResolver.GetText("Moon");
+            string category = text.EndsWith(" " + planetNoun, StringComparison.Ordinal) ? "Planet"
+                : text.EndsWith(" " + moonNoun, StringComparison.Ordinal) ? "Moon" : null;
+            if (category == null)
+            {
+                return;
+            }
+            var types = Galaxy.OrbTypesStatic;
+            if (types == null)
+            {
+                return;
+            }
+            if (typeByName == null || types.Count != typeCount)
+            {
+                var map = new Dictionary<string, int>();
+                foreach (var t in types)
+                {
+                    if (t?.Name != null)
+                    {
+                        map.TryAdd(t.Name, t.OrbTypeId);
+                    }
+                }
+                typeByName = map;
+                typeCount = types.Count;
+            }
+            string noun = category == "Planet" ? planetNoun : moonNoun;
+            string typeName = text.Substring(0, text.Length - noun.Length - 1);
+            if (typeByName.TryGetValue(typeName, out int id) && table.TryGetValue((category, id), out string full))
+            {
+                Note($"drawn [{text}] -> [{full}]");
+                text = full;
+            }
+        }
+        catch
+        {
+        }
+    }
 
     private static void Postfix(Orb orb, ref string __result)
     {
