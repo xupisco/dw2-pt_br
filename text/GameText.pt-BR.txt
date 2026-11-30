@@ -974,7 +974,7 @@ ScannerTraceRange		;Alcance de Varredura de Rastro
 ShieldPenetrationChance		;Chance de Penetração de Escudo
 ShieldPenetrationRatio		;Taxa de Penetração de Escudo
 ShieldRechargeRate		;Taxa de Recarga de Escudo
-ShieldRechargeEnergyUsage		;Consumo de Energia na Recarga de Escudo
+ShieldRechargeEnergyUsage		;Energia da Recarga de Escudo
 ShieldResistance		;Resistência do Escudo
 ShieldStrength		;Força do Escudo
 StaticEnergyUsed		;Energia Estática Consumida
