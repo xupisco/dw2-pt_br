@@ -110,6 +110,13 @@ com crédito no README e na Workshop.
   tamanho concordando; eram 177 variações); "Planeta Continental" também onde o jogo monta a frase ao desenhar
   (prefixo nos 38 métodos de texto do `DrawingHelper`) **confirmado**; Paisagem (Scenery), Autodestruir (Scuttle),
   Obras (`Building`, só usado pelo `DrawPostScene`) **confirmado**, Escassez, "se oferece para nos vender"/"pede".
+  - Depois (2026-11-30): Estoque (On Hand), Ocultar Não Usados; dica de corrupção com um item por linha (a altura
+    da dica não conta as quebras automáticas: item que quebra empurra o último para fora); missão de frota
+    "{0} alvos {1}".
+  - Deixados como estão: cabeçalhos da tabela do tooltip de frota ("Encouraçado" corta, "Nave-Tanque" encosta no
+    TOTAL; o jogo não tem nomes curtos de função); nomes de bases já construídas ("Ylisea Research Center",
+    gravados no save). A conferir: se bases novas nascem com sufixo em inglês ("Research Center" não está no
+    GameText).
 - [ ] Revisar eventos das DLCs e o tour (ficaram para depois, por prioridade).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
