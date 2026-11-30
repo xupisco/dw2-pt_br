@@ -241,7 +241,7 @@ Range		;Alcance
 Avg DPS		;DPS Médio
 Min DPS		;DPS Mín.
 Fighters		;Caças
-Building		;Construção
+Building		;Obras
 waiting		;aguardando
 Docked		;Atracados
 Awaiting Construction		;Aguardando Construção
