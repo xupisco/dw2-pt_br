@@ -28,6 +28,9 @@ internal static class Core
     /// <summary>Development only (ptbr.json "mark"): prefix translated text with ^ and English fallbacks with ~.</summary>
     public static bool Mark { get; private set; }
 
+    /// <summary>Development only (ptbr.json "watch": ["Return", ...]): log which game code asks for these keys.</summary>
+    public static HashSet<string> Watch { get; } = new();
+
     public static string Version => typeof(Core).Assembly.GetName().Version?.ToString(3) ?? "?";
 
     public static void Init(string via)
@@ -60,6 +63,16 @@ internal static class Core
         }
         try
         {
+            OrbNames.Load(Path.Combine(ModDir, "text", "OrbTypeDescription.json"));
+            OrbNames.Install(new Harmony("dw2ptbr.orbnames"));
+            Log.Info("Installed: orb type texts");
+        }
+        catch (Exception e)
+        {
+            Log.Error("Orb type texts failed to install: " + e);
+        }
+        try
+        {
             Data.Load(Path.Combine(ModDir, "text", "data"));
             Data.Install(new Harmony("dw2ptbr.data"));
             Log.Info("Installed: data");
@@ -86,7 +99,17 @@ internal static class Core
             {
                 Mark = true;
             }
-            Log.Info($"ptbr.json: mark {Mark}");
+            if (doc.RootElement.TryGetProperty("watch", out var watch) && watch.ValueKind == JsonValueKind.Array)
+            {
+                foreach (var key in watch.EnumerateArray())
+                {
+                    if (key.ValueKind == JsonValueKind.String)
+                    {
+                        Watch.Add(key.GetString());
+                    }
+                }
+            }
+            Log.Info($"ptbr.json: mark {Mark}, watch [{string.Join(", ", Watch)}]");
         }
         catch (Exception e)
         {

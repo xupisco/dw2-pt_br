@@ -75,7 +75,21 @@ com crédito no README e na Workshop.
     exército (por id, nada os referencia pelo nome).
   - Chaves novas do jogo: políticas (raças secundárias, estratégia padrão), Modo Cabine, bandeiras de território,
     relações com piratas solitários. *Overlay* = "Sobreposição", como no texto dele.
-- [ ] Ordem "Continental Planeta" (tipo + "Planeta" montado no código).
+- [x] 0.0.5 (2026-11-30): revisão completa do texto.
+  - `GLOSSARIO.md` (termos e estilo decididos com o Leandro); `tools\check-text.ps1` (verificador mecânico);
+    o arquivo de ajustes foi incorporado ao texto principal (`tools\merge-overrides.ps1`); o original dele fica em
+    `reference\upstream\GameText.pt-BR.txt`.
+  - Revisão de leitura das 6.906 linhas em 8 lotes paralelos: ~590 correções (termos, sentido invertido,
+    parágrafos que faltavam, tags e placeholders perdidos, concordância, pontuação). Das linhas já aprovadas
+    pelo Leandro, só entrou o que segue o glossário; "Atualização" (cabeçalho) ficou.
+  - As 550 chaves sem tradução (conteúdo novo: Pirata Solitário, ShadowNet, contratos...) traduzidas.
+  - Termos unificados depois: Raid = Incursão, Privateering = Pirataria / Contrato de Pirataria, Scanner,
+    Core = Núcleo (também nos dados, por regra no gerador). Verificador: 0 sem tradução, só abreviações e
+    falsos positivos.
+  - Ordem "Planeta Gigante Gasoso" / "Lua Gelada": postfix em `TextHelper.ResolveOrbTypeDescription` com tabela
+    `text\OrbTypeDescription.json` (concordância de Lua). Falta confirmar no jogo que é esse o método.
+  - `Return` = Devolver (prisioneiro); `ptbr.json` `"watch": ["Return"]` registra no log quem mais usa a chave.
+  - Dados: `\n` real da tradução dele trocado pelo `\n` literal do jogo.
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
 - [ ] Completar as ~600 chaves restantes (o modo Pirata Solitário inteiro é novo e está em inglês) e revisar as que

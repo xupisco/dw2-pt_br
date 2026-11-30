@@ -47,6 +47,8 @@ $fixes = [ordered]@{
     'Petroleiro Pequeno' = 'Nave-Tanque Pequena'
     'Petroleiro Grande'  = 'Nave-Tanque Grande'
     'Petroleiro'         = 'Nave-Tanque'
+    'Escâneres' = 'Scanners'; '(?-i)escâneres' = 'scanners'; 'Escâner' = 'Scanner'; '(?-i)escâner' = 'scanner'
+    'acordos de corso' = 'Contratos de Pirataria'; 'Chefe Saqueador' = 'Chefe Incursor'; 'Saqueadores' = 'Incursores'; 'saqueiam colônias' = 'fazem incursões em colônias'   # Raid = Incursão
 }
 function Fix([string]$s) { foreach ($k in $fixes.Keys) { $s = $s -creplace $k, $fixes[$k] }; $s }
 function N([string]$s) { if ($null -eq $s) { $s } else { $s.Replace("`r`n", "`n").Replace("`r", "`n") } }
@@ -100,6 +102,8 @@ foreach ($en in Get-ChildItem (Join-Path $Upstream 'en') -Filter *.xml) {
             $ne = Child $ie[$i] $f; $np = Child $ip[$i] $f
             if (-not $ne -or -not $np) { continue }
             $e = N $ne.InnerText; $p = Fix (N $np.InnerText)
+            # The game writes line breaks as a literal \n; the upstream Portuguese sometimes has real ones instead.
+            if ($e.Contains('\n') -and $p.Contains("`n")) { $p = $p.Replace("`n", '\n') }
             if ([string]::IsNullOrWhiteSpace($e) -or $e -ceq $p) { continue }
             if (-not $seen.Add("$type|$id|$f|$e")) { continue }   # same item repeated in another file
             $key = "$type|$id|$f"

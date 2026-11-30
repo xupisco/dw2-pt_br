@@ -27,6 +27,10 @@ internal static class Text
                 Log.Warn("Translation file not found: " + path);
                 continue;
             }
+            if (new FileInfo(path).Length == 0)
+            {
+                continue;
+            }
             var parsed = Parse(path);
             int replaced = parsed.Keys.Count(merged.ContainsKey);
             foreach (var pair in parsed)
@@ -85,6 +89,10 @@ internal static class Text
         {
             return;
         }
+        if (Core.Watch.Count > 0 && Core.Watch.Contains(tag))
+        {
+            LogCaller(tag);
+        }
         if (translation.TryGetValue(tag, out string pt))
         {
             __result = Core.Mark ? "^" + pt : pt;
@@ -97,6 +105,29 @@ internal static class Text
         if (Core.Mark && __result != null)
         {
             __result = "~" + __result;
+        }
+    }
+
+    private static readonly HashSet<string> callers = new();
+
+    /// <summary>Logs, once per distinct caller, which game methods asked for a watched key.</summary>
+    private static void LogCaller(string tag)
+    {
+        var frames = new System.Diagnostics.StackTrace(2, false).GetFrames()
+            .Select(f => f.GetMethod())
+            .Where(m => m?.DeclaringType != null
+                && !m.DeclaringType.FullName.StartsWith("DW2PtBr", StringComparison.Ordinal)
+                && !m.DeclaringType.FullName.StartsWith("HarmonyLib", StringComparison.Ordinal)
+                && m.Name != nameof(TextResolver.GetText))
+            .Take(4)
+            .Select(m => $"{m.DeclaringType.Name}.{m.Name}");
+        string chain = string.Join(" < ", frames);
+        lock (callers)
+        {
+            if (callers.Count < 200 && callers.Add(tag + "|" + chain))
+            {
+                Log.Info($"WATCH [{tag}] asked by {chain}");
+            }
         }
     }
 

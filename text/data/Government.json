@@ -223,11 +223,11 @@
       ],
       "Description": [
         "Balanced Pirates are not strongly focussed in any one area. They are versatile and can try a bit of everything.\\n\\nThey attempt to control colonies, gain income from protection arrangements with other empires, and capture enemy ships and bases.",
-        "Piratas equilibrados não têm forte foco em nenhuma área específica. São versáteis e podem tentar um pouco de tudo.\n\nEles tentam controlar colônias, obter renda por meio de acordos de proteção com outros impérios e capturar naves e bases inimigas."
+        "Piratas equilibrados não têm forte foco em nenhuma área específica. São versáteis e podem tentar um pouco de tudo.\\n\\nEles tentam controlar colônias, obter renda por meio de acordos de proteção com outros impérios e capturar naves e bases inimigas."
       ],
       "LeaderTitle": [
         "Chief Raider",
-        "Chefe Saqueador"
+        "Chefe Incursor"
       ]
     },
     {
@@ -238,7 +238,7 @@
       ],
       "Description": [
         "Smugglers are focussed on trading resources to other factions.\\n\\nThey typically also build a network of mining stations to supply key resources that they can then sell to others.\\n\\nSmugglers value stability and peaceful coexistence with other factions instead of open conflict. They also make good use of spies to influence events in their favor.",
-        "Contrabandistas focam no comércio de recursos com outras facções.\n\nNormalmente, também constroem uma rede de estações de mineração para suprir recursos-chave que podem vender a outros.\n\nContrabandistas valorizam a estabilidade e a coexistência pacífica com outras facções, em vez de conflitos abertos. Eles também fazem bom uso de espiões para influenciar eventos a seu favor."
+        "Contrabandistas focam no comércio de recursos com outras facções.\\n\\nNormalmente, também constroem uma rede de estações de mineração para suprir recursos-chave que podem vender a outros.\\n\\nContrabandistas valorizam a estabilidade e a coexistência pacífica com outras facções, em vez de conflitos abertos. Eles também fazem bom uso de espiões para influenciar eventos a seu favor."
       ],
       "LeaderTitle": [
         "Chief Trader",
@@ -249,15 +249,15 @@
       "id": 32752,
       "Name": [
         "Raiders",
-        "Saqueadores"
+        "Incursores"
       ],
       "Description": [
         "Raiders attempt to control colonies, both independent and those owned by standard empires. They grow rich by siphoning off the wealth from these controlled colonies.\\n\\nTo cement their control they fight off competing rival pirates and attempt to build pirate bases and fortresses at their colonies.",
-        "Saqueadores tentam controlar colônias, tanto independentes quanto aquelas pertencentes a impérios padrão. Eles enriquecem desviando a riqueza dessas colônias controladas.\n\nPara consolidar seu domínio, combatem piratas rivais concorrentes e tentam construir bases e fortalezas piratas em suas colônias."
+        "Incursores tentam controlar colônias, tanto independentes quanto aquelas pertencentes a impérios padrão. Eles enriquecem desviando a riqueza dessas colônias controladas.\\n\\nPara consolidar seu domínio, combatem piratas rivais concorrentes e tentam construir bases e fortalezas piratas em suas colônias."
       ],
       "LeaderTitle": [
         "Chief Raider",
-        "Chefe Saqueador"
+        "Chefe Incursor"
       ]
     },
     {
@@ -268,7 +268,7 @@
       ],
       "Description": [
         "Mercenaries are guns for hire who seek out attack and defense contracts offered by other empires.\\n\\nWhen not carrying out contracts, they build up their fleets by boarding and capturing ships from enemy empires. Mercenaries also raid colonies and bases for loot.\\n\\nThey may also undertake Privateering agreements for other empires.",
-        "Mercenários são armas de aluguel que buscam contratos de ataque e defesa oferecidos por outros impérios.\n\nQuando não estão cumprindo contratos, fortalecem suas frotas abordando e capturando naves de impérios inimigos. Mercenários também saqueiam colônias e bases em busca de espólios.\n\nEles podem ainda firmar acordos de corso para outros impérios."
+        "Mercenários são armas de aluguel que buscam contratos de ataque e defesa oferecidos por outros impérios.\\n\\nQuando não estão cumprindo contratos, fortalecem suas frotas abordando e capturando naves de impérios inimigos. Mercenários também fazem incursões em colônias e bases em busca de espólios.\\n\\nEles podem ainda firmar Contratos de Pirataria para outros impérios."
       ],
       "LeaderTitle": [
         "Bounty Hunter",
