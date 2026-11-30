@@ -63,6 +63,17 @@ internal static class Core
         }
         try
         {
+            Extras.Load(Path.Combine(ModDir, "text"));
+            Extras.Install(new Harmony("dw2ptbr.extras"));
+            Log.Info("Installed: hints, dialog, Galactopedia, tours");
+            Extras.TranslateHints();
+        }
+        catch (Exception e)
+        {
+            Log.Error("Extras failed to install: " + e);
+        }
+        try
+        {
             OrbNames.Load(Path.Combine(ModDir, "text", "OrbTypeDescription.json"));
             OrbNames.Install(new Harmony("dw2ptbr.orbnames"));
             Log.Info("Installed: orb type texts");

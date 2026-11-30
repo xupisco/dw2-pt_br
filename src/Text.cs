@@ -45,7 +45,7 @@ internal static class Text
     }
 
     /// <summary>With the game's own parser (same escapes and line breaks as GameText.txt), else ours.</summary>
-    private static Dictionary<string, string> Parse(string path)
+    internal static Dictionary<string, string> Parse(string path)
     {
         var parsed = new Dictionary<string, string>();
         try

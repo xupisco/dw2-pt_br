@@ -1,2 +1,0 @@
-EmpireMessageCategory Undefined		;Mensagens
-Return		;Devolver

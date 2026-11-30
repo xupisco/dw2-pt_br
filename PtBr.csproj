@@ -18,6 +18,7 @@
     <Reference Include="0Harmony" HintPath="$(GameDir)\0Harmony.dll" Private="false" />
     <Reference Include="DistantWorlds2" HintPath="$(GameDir)\DistantWorlds2.dll" Private="false" />
     <Reference Include="DistantWorlds.Types" HintPath="$(GameDir)\DistantWorlds.Types.dll" Private="false" />
+    <Reference Include="DistantWorlds.UI" HintPath="$(GameDir)\DistantWorlds.UI.dll" Private="false" />
     <Reference Include="Stride.Engine" HintPath="$(GameDir)\Stride.Engine.dll" Private="false" />
     <Reference Include="Stride.Games" HintPath="$(GameDir)\Stride.Games.dll" Private="false" />
     <Reference Include="Stride.Core" HintPath="$(GameDir)\Stride.Core.dll" Private="false" />

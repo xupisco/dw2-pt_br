@@ -2045,7 +2045,7 @@ New Construction Yard Locations		;Novos Locais para Estaleiros
 Construction Ships		;Naves de Construção
 Build Order		;Ordem de Construção
 Construction Wait Time		;Tempo de Espera para Construção
-BASENAME already built here		;{0} já construído(a) aqui
+BASENAME already built here		;{0} já existe aqui
 SHIPROLE already under construction here		;{0} já em construção aqui
 Ship Designs		;Projetos de Naves
 Unbuilt		;Não Construídas
@@ -2568,12 +2568,12 @@ No Buildable Designs Explanation		;Primeiro, você deve pesquisar um Casco de Na
 
 Cannot cancel crash programs		;Não é possível cancelar pesquisas aceleradas
 Under Attack		;Sob Ataque
-X is under attack from ATTACKER		;[LOCATION]{0}[/LOCATION] está sob ataque de um(a) {1}!
-X Y is under attack from ATTACKER		;[LOCATION]{0} {1}[/LOCATION] está sob ataque de um(a) {2}!
+X is under attack from ATTACKER		;[LOCATION]{0}[/LOCATION] está sob ataque de {1}!
+X Y is under attack from ATTACKER		;[LOCATION]{0} {1}[/LOCATION] está sob ataque de {2}!
 X is under attack from ATTACKER EMPIRE LOCATION SYSTEM		;[LOCATION]{0}[/LOCATION] está sob ataque de {1} da [FACTION]{2}[/FACTION] em {3}, no sistema {4}!
 X Y is under attack from ATTACKER EMPIRE LOCATION SYSTEM		;[LOCATION]{0} {1}[/LOCATION] está sob ataque de {2} da [FACTION]{3}[/FACTION] em {4}, no sistema {5}!
-X is under attack from CREATURE LOCATION SYSTEM		;[LOCATION]{0}[/LOCATION] está sob ataque de um(a) {1} em {2}, no sistema {3}!
-X Y is under attack from CREATURE LOCATION SYSTEM		;[LOCATION]{0} {1}[/LOCATION] está sob ataque de um(a) {2} em {3}, no sistema {4}!
+X is under attack from CREATURE LOCATION SYSTEM		;[LOCATION]{0}[/LOCATION] está sob ataque de uma criatura ({1}) em {2}, no sistema {3}!
+X Y is under attack from CREATURE LOCATION SYSTEM		;[LOCATION]{0} {1}[/LOCATION] está sob ataque de uma criatura ({2}) em {3}, no sistema {4}!
 Colony Bombardment		;Bombardeio Orbital em {0}
 Colony Bombardment Description		;Esses malditos {0} da [FACTION]{1}[/FACTION] estão bombardeando nossa colônia [LOCATION]{2}[/LOCATION], massacrando nossos cidadãos! Eles pagarão por essa atrocidade!
 Colony Invasion		;Invasão da Colônia em {0}
@@ -2621,7 +2621,7 @@ CharacterRole Spy		;Espião
 CharacterRole Scientist		;Cientista
 CharacterRole Pirate		;Líder Pirata
 
-Advisor Suggestion		;Sugestão do Conselheiro
+Advisor Suggestion		;Conselheiro
 Message		;Mensagem
 GalaxyNews		;Notícias da Galáxia
 UnderAttack		;Sob Ataque!
@@ -2696,36 +2696,36 @@ Colony Raid Partially Successful		;Incursão Fracassada Rende Saque
 Base Raid Partially Successful		;Incursão Fracassada Rende Saque
 
 
-Facility Destroyed during Invasion		;{0} Destruído(a) Durante Invasão
-Facility Destroyed during Invasion Description		;O(a) [FACILITY]{0}[/FACILITY] em nossa colônia [LOCATION]{1}[/LOCATION] foi alvo e destruído(a) por forças inimigas durante uma batalha terrestre.
-Character Killed during Invasion		;{0} Morto(a) Durante Invasão
-Character Killed during Invasion Description		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) por forças inimigas durante uma batalha terrestre em [LOCATION]{2}[/LOCATION].
-New Ship Completed		;Novo(a) {0} Concluído(a)
-New Ship Completed Description		;A construção de um(a) novo(a) {0} foi concluída em [LOCATION]{1}[/LOCATION].
+Facility Destroyed during Invasion		;Instalação Destruída Durante Invasão: {0}
+Facility Destroyed during Invasion Description		;A instalação [FACILITY]{0}[/FACILITY] em nossa colônia [LOCATION]{1}[/LOCATION] foi atacada e destruída por forças inimigas durante uma batalha terrestre.
+Character Killed during Invasion		;{0} Morre Durante Invasão
+Character Killed during Invasion Description		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto por forças inimigas durante uma batalha terrestre em [LOCATION]{2}[/LOCATION].
+New Ship Completed		;Construção Concluída: {0}
+New Ship Completed Description		;A construção de uma nova nave ({0}) foi concluída em [LOCATION]{1}[/LOCATION].
 Retrofit Ship Completed		;Modernização de {0} Concluída
-Retrofit Ship Completed Description		;A modernização de um(a) {0} foi concluída em [LOCATION]{1}[/LOCATION].
+Retrofit Ship Completed Description		;A modernização de uma nave ({0}) foi concluída em [LOCATION]{1}[/LOCATION].
 Tech Bonus From Scrapping Ship		;Avanço Tecnológico ao Desmontar {0}
-Tech Bonus From Scrapping Ship Description		;Fizemos um avanço em pesquisa em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante a desmontagem do(a) [LOCATION]{1} {2}[/LOCATION]
+Tech Bonus From Scrapping Ship Description		;Fizemos um avanço em pesquisa em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante a desmontagem de [LOCATION]{1} {2}[/LOCATION]
 Tech Bonus From Repairing Ship		;Avanço Tecnológico ao Reparar {0}
-Tech Bonus From Repairing Ship Description		;Fizemos um avanço em pesquisa em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante o reparo do(a) [LOCATION]{1} {2}[/LOCATION]
+Tech Bonus From Repairing Ship Description		;Fizemos um avanço em pesquisa em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante o reparo de [LOCATION]{1} {2}[/LOCATION]
 X Research Completed		;Pesquisa de {0} Concluída
 X Research Completed Description		;Concluímos a pesquisa em [RESEARCH]{0}[/RESEARCH].\n\nEste projeto oferece os seguintes avanços:\n[RESEARCH]{1}[/RESEARCH]
 Planets		;Planetas
-Character Killed by Bombardment		;{0} Morto(a) por Bombardeio
-Character Killed by Bombardment Description		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) pelo bombardeio da colônia [LOCATION]{2}[/LOCATION].
-Facility Destroyed by Bombardment		;{0} Destruído(a) por Bombardeio
-Facility Destroyed by Bombardment Description		;O(a) [FACILITY]{0}[/FACILITY] em nossa colônia [LOCATION]{1}[/LOCATION] foi destruído(a) por forças inimigas durante bombardeio orbital.
-Artifact Destroyed by Bombardment		;{0} Destruído(a) por Bombardeio
-Artifact Destroyed by Bombardment Description		;O(a) [ARTIFACT]{0}[/ARTIFACT] em nossa colônia [LOCATION]{1}[/LOCATION] foi destruído(a) por forças inimigas durante bombardeio orbital.
+Character Killed by Bombardment		;{0} Morre em Bombardeio
+Character Killed by Bombardment Description		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto pelo bombardeio da colônia [LOCATION]{2}[/LOCATION].
+Facility Destroyed by Bombardment		;Instalação Destruída por Bombardeio: {0}
+Facility Destroyed by Bombardment Description		;A instalação [FACILITY]{0}[/FACILITY] em nossa colônia [LOCATION]{1}[/LOCATION] foi destruída por forças inimigas durante bombardeio orbital.
+Artifact Destroyed by Bombardment		;Artefato Destruído por Bombardeio: {0}
+Artifact Destroyed by Bombardment Description		;O artefato [ARTIFACT]{0}[/ARTIFACT] em nossa colônia [LOCATION]{1}[/LOCATION] foi destruído por forças inimigas durante bombardeio orbital.
 
-SHIP Boarded and Captured		;{0} Abordado(a) e Capturado(a)!
-SHIP Taken Over		;{0} Tomado(a)!
+SHIP Boarded and Captured		;Nave Abordada e Capturada: {0}!
+SHIP Taken Over		;Nave Tomada: {0}!
 Captured Base Destroy		;Base Capturada Saqueada e Destruída
 Captured Base Looted and Destroyed		;Base Saqueada e Destruída
 Boarded Base Self Destructs Capture Loot		;Nós saqueamos {0} de [LOCATION]{1}[/LOCATION] e depois destruímos a base porque ela estava em uma colônia inimiga
-Boarded Base Self Destructs Loss		;O(a) [FACTION]{0}[/FACTION] saqueou {1} de [LOCATION]{2}[/LOCATION] e depois destruiu nossa base porque ela estava em nossa colônia
+Boarded Base Self Destructs Loss		;A facção [FACTION]{0}[/FACTION] saqueou {1} de [LOCATION]{2}[/LOCATION] e depois destruiu nossa base porque ela estava em nossa colônia
 Discovery at X		;Descoberta em {0}
-We have discovered ancient ruins from a lost civilization		;Descobrimos as [DISCOVERY]{0}[/DISCOVERY], ruínas antigas de uma civilização perdida, no(a) {1} [LOCATION]{2}[/LOCATION] no sistema {3}.
+We have discovered ancient ruins from a lost civilization		;Descobrimos [DISCOVERY]{0}[/DISCOVERY], ruínas antigas de uma civilização perdida, em [LOCATION]{2}[/LOCATION] ({1}), no sistema {3}.
 Should we investigate the ruins?		;Devemos investigar as ruínas?
 We have discovered hidden items		;Descobrimos itens ocultos em [LOCATION]{0}[/LOCATION] no sistema {1}.
 We have discovered new resources		;Descobrimos novos recursos em [LOCATION]{0}[/LOCATION] no sistema {1}.
@@ -2829,15 +2829,15 @@ Ship		;Nave
 Base		;Base
 Abandoned Ship Acquired		;Nave Abandonada Adquirida
 Abandoned Base Acquired		;Base Abandonada Adquirida
-Abandoned Ship Acquire		;Investigamos um(a) [DISCOVERY]{0} abandonado(a)[/DISCOVERY] ({1}) em {2}. Parece estar em boas condições de funcionamento. Nós o(a) abordamos e assumimos o controle.
-Abandoned Ship Tech		;Desmontar a tecnologia avançada desta nave em um de nossos portos espaciais renderia bônus de pesquisa.\n\nAlternativamente, talvez devêssemos manter esta poderosa nave e usá-la para defender nosso império.
+Abandoned Ship Acquire		;Investigamos uma [DISCOVERY]nave abandonada do tipo {0}[/DISCOVERY] ({1}) em {2}. Parece estar em boas condições de funcionamento. Nós a abordamos e assumimos o controle.
+Abandoned Ship Tech		;Desmontar a tecnologia avançada desta nave em um de nossos portos espaciais renderia bônus de pesquisa.\n\nComo alternativa, talvez devêssemos manter esta poderosa nave e usá-la para defender nosso império.
 Abandoned Ship Colony		;Dentro da nave colonial há milhões de {0}s dormindo em hibernação em estase.
 
 Abandoned Ship Damaged Title		;Nave Abandonada Encontrada
 Abandoned Base Damaged Title		;Base Abandonada Encontrada
-Abandoned Ship Damaged		;Investigamos um(a) [DISCOVERY]{0} abandonado(a)[/DISCOVERY] ({1}) em {2}.\n\nO(a) {0} está levemente danificado(a) e atualmente inoperante. No entanto, poderíamos adquiri-lo(a) enviando uma nave de construção para repará-lo(a).
-Abandoned Ship Damaged Medium		;Investigamos um(a) [DISCOVERY]{0} abandonado(a)[/DISCOVERY] ({1}) em {2}.\n\nO(a) {0} está danificado(a) e atualmente inoperante. No entanto, poderíamos adquiri-lo(a) enviando uma nave de construção para repará-lo(a).
-Abandoned Ship Damaged Heavy		;Investigamos um(a) [DISCOVERY]{0} abandonado(a)[/DISCOVERY] ({1}) em {2}.\n\nO(a) {0} está gravemente danificado(a) e atualmente inoperante. No entanto, poderíamos adquiri-lo(a) enviando uma nave de construção para repará-lo(a).
+Abandoned Ship Damaged		;Investigamos uma [DISCOVERY]nave abandonada do tipo {0}[/DISCOVERY] ({1}) em {2}.\n\nA nave {0} está levemente danificada e atualmente inoperante. No entanto, poderíamos adquiri-la enviando uma nave de construção para repará-la.
+Abandoned Ship Damaged Medium		;Investigamos uma [DISCOVERY]nave abandonada do tipo {0}[/DISCOVERY] ({1}) em {2}.\n\nA nave {0} está danificada e atualmente inoperante. No entanto, poderíamos adquiri-la enviando uma nave de construção para repará-la.
+Abandoned Ship Damaged Heavy		;Investigamos uma [DISCOVERY]nave abandonada do tipo {0}[/DISCOVERY] ({1}) em {2}.\n\nA nave {0} está gravemente danificada e atualmente inoperante. No entanto, poderíamos adquiri-la enviando uma nave de construção para repará-la.
 
 These ruins provide the following empire-wide bonuses		;Estas ruínas fornecem os seguintes bônus para todo o império
 These ruins provide the following colony bonuses		;Estas ruínas fornecem os seguintes bônus para a colônia
@@ -2888,16 +2888,16 @@ DateReached Event		;Fizemos uma descoberta curiosa:
 Destroy Event StellarObject		;Com a destruição de {0}, fizemos uma descoberta curiosa:
 Destroy Event Ruins		;Com a destruição de {1} em {0}, fizemos uma descoberta curiosa:
 
-Build Event Facility		;A construção do(a) {0} em {1} levou a uma descoberta curiosa:
-Build Event Base		;A construção do(a) {0} em {1} levou a uma descoberta curiosa:
+Build Event Facility		;Construir {0} em {1} levou a uma descoberta curiosa:
+Build Event Base		;Construir {0} em {1} levou a uma descoberta curiosa:
 
-EmpireBuildShipRole Event		;A construção de um(a) novo(a) {0} levou a uma descoberta curiosa:
+EmpireBuildShipRole Event		;A construção de uma nova nave ({0}) levou a uma descoberta curiosa:
 DeliverResources Event		;O envio de recursos para {0} levou a uma descoberta curiosa:
 DestroyAllHostileCreaturesAtLocation Event		;A destruição de todas as criaturas hostis em {0} levou a uma descoberta curiosa:
 TroopGarrisonStrengthAtColony Event		;O destacamento de tropas em {0} levou a uma descoberta curiosa:
 
-EmpireRelationChange Event FirstContact		;Nosso primeiro contato com os(as) {0} levou a uma descoberta curiosa:
-EmpireRelationChange Event		;Nosso(a) recém-iniciado(a) {0} com os(as) {1} levou a uma descoberta curiosa:
+EmpireRelationChange Event FirstContact		;Nosso primeiro contato com a facção {0} levou a uma descoberta curiosa:
+EmpireRelationChange Event		;Nossa relação recém-iniciada ({0}) com a facção {1} levou a uma descoberta curiosa:
 
 ResearchBreakthrough Event		;Nosso avanço em pesquisa em {0} levou a uma descoberta curiosa:
 ResearchBreakthrough Event No Project		;Nosso avanço em pesquisa levou a uma descoberta curiosa:
@@ -3032,7 +3032,7 @@ CreatureMissionType Hyper		;Em Hipersalto
 Colony Attack		;Ataque a Colônia
 Bonuses from Native Location		;Bônus de Local Nativo
 
-Victory Condition BuildFacility		;Construir o(a) {0} em uma colônia
+Victory Condition BuildFacility		;Construir {0} em uma colônia
 Victory Condition LoseFewestColonies		;Perder o menor número de colônias
 Victory Condition ConquerMostEnemyColonies		;Conquistar o maior número de colônias inimigas
 Victory Condition DestroyMostEnemyColonies		;Destruir o maior número de colônias inimigas
@@ -3137,7 +3137,7 @@ Victory Condition Detail LoseFewestColonies		;{0} colônias perdidas
 Victory Condition Detail ConquerMostEnemyColonies		;{0} colônias inimigas conquistadas
 Victory Condition Detail DestroyMostEnemyColonies		;{0} colônias inimigas destruídas
 Victory Condition Detail ControlMostRuins		;{0} ruínas controladas
-Victory Condition Detail DestroyMostCreaturesByType		;{0} destruído(a)
+Victory Condition Detail DestroyMostCreaturesByType		;Criaturas destruídas: {0}
 Victory Condition Detail DestroyMostShipsBySize		;Destruído {0} de tamanho de naves inimigas
 Victory Condition Detail DestroyMostShips		;Destruídas {0} naves e bases inimigas
 Victory Condition Detail DestroyMostTroops		;Destruídas {0} tropas inimigas
@@ -3283,9 +3283,9 @@ Enables other events in the game		;Habilita outros eventos da história no jogo
 Allow Tech Trading		;Permitir Troca de Tecnologia
 Allow Tech Trading Explanation		;Habilita a troca de tecnologia com outros impérios.\n\nAtivar isso permite que impérios obtenham novas tecnologias por meio de trocas na tela de diplomacia.\n\nDesativar isso significa que todos os impérios devem obter suas próprias tecnologias por meio de pesquisa, descoberta ou espionagem.
 Auto-Generate Starting Empires		;Gerar Impérios Iniciais Automaticamente
-Auto-Generate Starting Empires Explanation		;Quando ativado, o número especificado de impérios é gerado automaticamente no início do jogo.\n\nAs características do império e da raça são atribuídas aleatoriamente, no entanto, a configuração de Expansão da Galáxia influencia o tamanho desses impérios.\n\nAlternativamente, você pode especificar cada império inicial na lista 'Impérios Iniciais' abaixo, desativando a opção Gerar Automaticamente.
+Auto-Generate Starting Empires Explanation		;Quando ativado, o número especificado de impérios é gerado automaticamente no início do jogo.\n\nAs características do império e da raça são atribuídas aleatoriamente, no entanto, a configuração de Expansão da Galáxia influencia o tamanho desses impérios.\n\nComo alternativa, você pode especificar cada império inicial na lista 'Impérios Iniciais' abaixo, desativando a opção Gerar Automaticamente.
 Starting Empires		;Impérios Iniciais
-Starting Empires Explanation		;Adicione impérios iniciais à lista abaixo. Para cada império, você pode especificar detalhes como sua raça, tamanho, nível tecnológico e proximidade com você.\n\nAlternativamente, você pode gerar todos os impérios iniciais automaticamente ativando 'Gerar Impérios Iniciais Automaticamente' acima.
+Starting Empires Explanation		;Adicione impérios iniciais à lista abaixo. Para cada império, você pode especificar detalhes como sua raça, tamanho, nível tecnológico e proximidade com você.\n\nComo alternativa, você pode gerar todos os impérios iniciais automaticamente ativando 'Gerar Impérios Iniciais Automaticamente' acima.
 Independent Colonies Can Become Empires		;Colônias Independentes Podem se Tornar Impérios
 Independent Colonies Can Become Empires Explanation		;Permite que colônias alienígenas independentes iniciem novos impérios durante o jogo quando atingirem tamanho suficiente
 
@@ -4027,19 +4027,19 @@ Colony Leaves Empire		;Os habitantes de [LOCATION]{0}[/LOCATION] se cansaram de 
 Colony Leaves Empire Joins Us		;Os habitantes oprimidos de [LOCATION]{0}[/LOCATION] mudaram de lealdade e se juntaram a nós!
 Colony Leaves Empire Independent		;Os habitantes de [LOCATION]{0}[/LOCATION] se cansaram de nosso governo opressor e proclamaram independência!
 
-Character Death Description Generic		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] morreu em [LOCATION]{2}[/LOCATION]!
-Character Death Description Dismissed		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi dispensado(a) em [LOCATION]{2}[/LOCATION]!
-Character Death Description Assassinated		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi assassinado(a) por um agente de inteligência estrangeiro em [LOCATION]{2}[/LOCATION]!
-Character Death Description Bombardment		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) no bombardeio orbital de [LOCATION]{2}[/LOCATION]!
-Character Death Description ColonyDisaster		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) em um desastre natural em [LOCATION]{2}[/LOCATION]!
-Character Death Description GroundBattle		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) em uma batalha terrestre em [LOCATION]{2}[/LOCATION]!
-Character Death Description OldAge		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] morreu de velhice em [LOCATION]{2}[/LOCATION]!
-Character Death Description Plague		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) pela peste em [LOCATION]{2}[/LOCATION]!
-Character Death Description BaseDestroyed		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] morreu quando [LOCATION]{2}[/LOCATION] foi destruído(a)!
-Character Death Description ShipDestroyed		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] morreu quando sua nave [LOCATION]{2}[/LOCATION] foi destruída em batalha perto de {3}!
-Character Death Description Revolution		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) durante os distúrbios de uma revolução em [LOCATION]{2}[/LOCATION]!
-Character Death Description ShipCapture		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi morto(a) durante um assalto de abordagem em [LOCATION]{2}[/LOCATION]!
-Character Death Description AgentExecuted		;Nosso(a) [CHARACTER]{0} {1}[/CHARACTER] foi capturado(a) e executado(a) após uma missão fracassada contra os [FACTION]{2}[/FACTION]!
+Character Death Description Generic		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] morreu em [LOCATION]{2}[/LOCATION]!
+Character Death Description Dismissed		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi dispensado em [LOCATION]{2}[/LOCATION]!
+Character Death Description Assassinated		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi assassinado por um agente de inteligência estrangeiro em [LOCATION]{2}[/LOCATION]!
+Character Death Description Bombardment		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto no bombardeio orbital de [LOCATION]{2}[/LOCATION]!
+Character Death Description ColonyDisaster		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto em um desastre natural em [LOCATION]{2}[/LOCATION]!
+Character Death Description GroundBattle		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto em uma batalha terrestre em [LOCATION]{2}[/LOCATION]!
+Character Death Description OldAge		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] morreu de velhice em [LOCATION]{2}[/LOCATION]!
+Character Death Description Plague		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto pela peste em [LOCATION]{2}[/LOCATION]!
+Character Death Description BaseDestroyed		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] morreu na destruição de [LOCATION]{2}[/LOCATION]!
+Character Death Description ShipDestroyed		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] morreu quando sua nave [LOCATION]{2}[/LOCATION] foi destruída em batalha perto de {3}!
+Character Death Description Revolution		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto durante os distúrbios de uma revolução em [LOCATION]{2}[/LOCATION]!
+Character Death Description ShipCapture		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto durante um assalto de abordagem em [LOCATION]{2}[/LOCATION]!
+Character Death Description AgentExecuted		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi capturado e executado após uma missão fracassada contra a facção [FACTION]{2}[/FACTION]!
 
 Leader Other Death Description Generic		;[CHARACTER]{0}[/CHARACTER], líder da [FACTION]{1}[/FACTION], faleceu em [LOCATION]{2}[/LOCATION]!
 Leader Other Death Description Dismissed		;[CHARACTER]{0}[/CHARACTER], líder da [FACTION]{1}[/FACTION], foi destituído em [LOCATION]{2}[/LOCATION]!
@@ -4114,9 +4114,9 @@ Character Mission Description CreateFalseIncident		;Criar um incidente negativo 
 Character Mission Description ControlFactionLeader		;Controlar mentalmente o líder de {0}, tornando-o um vassalo
 Character Mission Description CaptureCharacter		;Capturar e aprisionar {0} {1}
 Character Mission Description RescueCharacter		;Resgatar {0} {1} de uma prisão estrangeira
-Character Mission Description StealArtifact		;Roubar o(a) {0}
+Character Mission Description StealArtifact		;Roubar o artefato {0}
 
-Character Mission Description AssassinateCharacter Us		;Assassinar nosso(a) {0} {1}
+Character Mission Description AssassinateCharacter Us		;Assassinar nosso personagem {0} {1}
 Character Mission Description DeepCover Us		;Infiltrar nossas operações
 Character Mission Description DestroyFacility Us		;Destruir {0} em {1}
 Character Mission Description DestroyBase Us		;Destruir {0}
@@ -4366,9 +4366,9 @@ EMPIRE has downgraded TRADE TREATY with us		;{0} rebaixou nossas relações come
 PIRATE offers us Protection		;{0} nos oferece Proteção
 
 End of War with EMPIRE		;Fim da Guerra com {0}
-We have ended the war with the EMPIRE		;Encerramos a guerra com o(a) [FACTION]{0}[/FACTION]
-TREATY signed with EMPIRE		;{0} assinado(a) com {1}
-We have signed a TREATY with the EMPIRE		;Assinamos um(a) {0} com o(a) [FACTION]{1}[/FACTION]
+We have ended the war with the EMPIRE		;Encerramos a guerra com a facção [FACTION]{0}[/FACTION]
+TREATY signed with EMPIRE		;Tratado assinado com {1}: {0}
+We have signed a TREATY with the EMPIRE		;Assinamos um tratado ({0}) com a facção [FACTION]{1}[/FACTION]
 Gift from EMPIRE		;Presente de {0}
 We have accepted the following gift from EMPIRE		;Aceitamos o seguinte presente de [FACTION]{0}[/FACTION]
 Trade Deal with EMPIRE		;Acordo Comercial com {0}
@@ -4398,15 +4398,15 @@ Trade Offer		;Oferta Comercial
 Peace Offer		;Oferta de Paz
 Treaty Offer		;Oferta de Tratado
 
-We have established a new colony at the TYPE CATEGORY NAME in the SYSTEM system		;Estabelecemos uma nova colônia no(a) {0} {1} [LOCATION]{2}[/LOCATION] no sistema {3}
+We have established a new colony at the TYPE CATEGORY NAME in the SYSTEM system		;Estabelecemos uma nova colônia em [LOCATION]{2}[/LOCATION] ({0} {1}), no sistema {3}
 New Colony Founded		;Nova Colônia Fundada
-We have established a new outpost at the TYPE CATEGORY NAME in the SYSTEM system		;Estabelecemos um novo posto avançado no(a) {0} {1} [LOCATION]{2}[/LOCATION] no sistema {3}
+We have established a new outpost at the TYPE CATEGORY NAME in the SYSTEM system		;Estabelecemos um novo posto avançado em [LOCATION]{2}[/LOCATION] ({0} {1}), no sistema {3}
 New Outpost Established		;Novo Posto Avançado Estabelecido
 Independent Colony Resists Colonization		;Colônia Independente Resiste à Colonização
-The independent population of RACE have resisted our attempt to colonize the TYPE CATEGORY NAME in the SYSTEM system		;A população independente de {0} resistiu à nossa tentativa de colonizar o(a) {1} {2} [LOCATION]{3}[/LOCATION] no sistema {4}.\n\nNossa tentativa de colonização os deixou irritados, prejudicando nossas relações com eles.
+The independent population of RACE have resisted our attempt to colonize the TYPE CATEGORY NAME in the SYSTEM system		;A população independente de {0} resistiu à nossa tentativa de colonizar [LOCATION]{3}[/LOCATION] ({1} {2}), no sistema {4}.\n\nNossa tentativa de colonização os deixou irritados, prejudicando nossas relações com eles.
 Colonization Success Chance		;Chance de Sucesso na Colonização
 Colonized Independent World		;Mundo Independente Colonizado
-We have successfully colonized the independent world NAME a TYPE CATEGORY in the SYSTEM system RACE		;Colonizamos com sucesso o mundo independente [LOCATION]{0}[/LOCATION], um(a) {1} {2} no sistema {3}.\n\nEste mundo é habitado pelos {4}. Eles se juntam felizes ao nosso império!
+We have successfully colonized the independent world NAME a TYPE CATEGORY in the SYSTEM system RACE		;Colonizamos com sucesso o mundo independente [LOCATION]{0}[/LOCATION] ({1} {2}), no sistema {3}.\n\nEste mundo é habitado pelos {4}. Eles se juntam felizes ao nosso império!
 
 Empire Bonuses from all sources		;Bônus do Império de Todas as Fontes
 This design cannot be changed because it is in use		;Este projeto não pode ser alterado porque está em uso
@@ -4416,10 +4416,10 @@ Sound		;Som
 Music Volume		;Volume da Música
 Effects Volume		;Volume dos Efeitos Gerais
 
-EMPIRE Eliminated		;{0} Eliminado(a)
-EMPIRE Eliminated by OTHER		;{0} Eliminado(a) por {1}
-EMPIRE Eliminated Explanation		;O(a) [FACTION]{0}[/FACTION] foi completamente destruído(a)
-EMPIRE Eliminated by OTHER Explanation		;O(a) [FACTION]{1}[/FACTION] destruiu completamente o(a) [FACTION]{0}[/FACTION]
+EMPIRE Eliminated		;Facção Eliminada: {0}
+EMPIRE Eliminated by OTHER		;{1} Elimina {0}
+EMPIRE Eliminated Explanation		;A facção [FACTION]{0}[/FACTION] foi completamente destruída
+EMPIRE Eliminated by OTHER Explanation		;A facção [FACTION]{1}[/FACTION] destruiu completamente a facção [FACTION]{0}[/FACTION]
 EMPIRE Eliminated by US Explanation		;Nós destruímos completamente o [FACTION]{0}[/FACTION]
 
 EMPIRE Integrated		;{0} Integrado
@@ -4484,14 +4484,14 @@ This pirate faction is predominantly composed of SAME RACE		;Esta facção pirat
 They would likely be favourable towards a treaty with us		;Eles provavelmente seriam favoráveis a um tratado conosco em algum momento no futuro
 This empire is predominantly composed of RACE		;Este império é composto predominantemente por {0}.
 This pirate faction is predominantly composed of RACE		;Esta facção pirata é composta predominantemente por {0}.
-EMPIRE encountered		;{0} encontrado(a)
+EMPIRE encountered		;Facção encontrada: {0}
 Independent Colony of RACE encountered		;Colônia Independente de {0} encontrada
 They could prove useful allies if handled properly		;Embora sejam piratas, podem se tornar aliados úteis se forem bem administrados
 They are unlikely to be useful allies		;É improvável que sejam aliados úteis
 Research projects are available on our tech tree that can improve our understanding of the RACE		;Há projetos de pesquisa disponíveis em nossa árvore tecnológica que podem aumentar nosso entendimento sobre os {0}. Devemos pesquisar esses projetos para melhorar as relações com os {0}.
-Independent Colony Friendly		;Essa colônia pode, eventualmente, nos permitir colonizá-los ou até mesmo se juntar a nós, se administrada corretamente.
+Independent Colony Friendly		;Com o tempo, essa colônia pode nos permitir colonizá-los ou até mesmo se juntar a nós, se administrada corretamente.
 Independent Colony Hostile		;Podemos invadir e tomar a colônia desembarcando tropas. Ou poderíamos tentar colonizá-los enviando uma Nave Colonial, embora seja improvável que tenha sucesso devido à visão negativa que têm de nós.
-Independent Colony Neutral		;Podemos tentar colonizá-los enviando uma Nave Colonial. Alternativamente, podemos invadir e tomar a colônia desembarcando tropas.
+Independent Colony Neutral		;Podemos tentar colonizá-los enviando uma Nave Colonial. Como alternativa, podemos invadir e tomar a colônia desembarcando tropas.
 The colony has unique features that provide bonuses		;A colônia possui características únicas que fornecem bônus
 The RACE possess powerful artifacts		;Os {0} possuem artefatos poderosos
 
@@ -4615,9 +4615,9 @@ Crash Program		;Programa Acelerado
 
 Pirate ship joins us		;Nave pirata se junta a nós
 Foreign ship joins us		;Nave estrangeira se junta a nós
-After eliminating EMPIRE one of their ships NAME has decided to join us		;Após eliminar o(a) [FACTION]{0}[/FACTION], uma de suas naves ({1}) decidiu se juntar ao nosso império
+After eliminating EMPIRE one of their ships NAME has decided to join us		;Após eliminar a facção [FACTION]{0}[/FACTION], uma de suas naves ({1}) decidiu se juntar ao nosso império
 Foreign ships join us		;Naves estrangeiras se juntam a nós
-After eliminating EMPIRE COUNT of their ships have decided to join us		;Após eliminar o(a) [FACTION]{0}[/FACTION], algumas de suas naves decidiram se juntar ao nosso império ({1} naves)
+After eliminating EMPIRE COUNT of their ships have decided to join us		;Após eliminar a facção [FACTION]{0}[/FACTION], algumas de suas naves decidiram se juntar ao nosso império ({1} naves)
 
 Their feeling toward us		;Sentimento deles em relação a nós
 Our feeling toward them		;Nosso sentimento em relação a eles
@@ -4814,15 +4814,15 @@ Discovery during Salvage		;Descoberta durante Recuperação
 BASE gifted to us		;{0} nos foi presenteado
 EMPIRE has given us BASE in SYSTEM - our territory		;O [FACTION]{0}[/FACTION] nos deu [LOCATION]{1}[/LOCATION] no sistema {2}.\n\nEsta base estava em nosso território, então essa ação removeu uma fonte de tensão e melhorou as relações diplomáticas entre nós.
 
-Send ROLE SHIP to MISSION of the EMPIRE at LOCATION		;Enviar {0} {1} para {2} do(a) {3} em {4}
-Send ROLE SHIP to MISSION of the EMPIRE near LOCATION		;Enviar {0} {1} para {2} do(a) {3} próximo(a) a {4}
-Send FLEET (SHIPS) to MISSION of the EMPIRE at LOCATION		;Enviar {0} ({1}) para {2} do(a) {3} em {4}
-Send FLEET (SHIPS) to MISSION of the EMPIRE near LOCATION		;Enviar {0} ({1}) para {2} do(a) {3} próximo(a) a {4}
+Send ROLE SHIP to MISSION of the EMPIRE at LOCATION		;Enviar {0} {1} para {2} da facção {3} em {4}
+Send ROLE SHIP to MISSION of the EMPIRE near LOCATION		;Enviar {0} {1} para {2} da facção {3} perto de {4}
+Send FLEET (SHIPS) to MISSION of the EMPIRE at LOCATION		;Enviar {0} ({1}) para {2} da facção {3} em {4}
+Send FLEET (SHIPS) to MISSION of the EMPIRE near LOCATION		;Enviar {0} ({1}) para {2} da facção {3} perto de {4}
 
 Send ROLE SHIP to MISSION at LOCATION		;Enviar {0} {1} para {2} em {3}
-Send ROLE SHIP to MISSION near LOCATION		;Enviar {0} {1} para {2} próximo(a) a {3}
+Send ROLE SHIP to MISSION near LOCATION		;Enviar {0} {1} para {2} perto de {3}
 Send FLEET (SHIPS) to MISSION at LOCATION		;Enviar {0} ({1}) para {2} em {3}
-Send FLEET (SHIPS) to MISSION near LOCATION		;Enviar {0} ({1}) para {2} próximo(a) a {3}
+Send FLEET (SHIPS) to MISSION near LOCATION		;Enviar {0} ({1}) para {2} perto de {3}
 
 Our last sighting of this location showed dangerous threats that must first be cleared before civilian ships will travel here		;Nossa última observação deste local indicou ameaças perigosas que devem ser eliminadas antes que naves civis viajem para cá
 
@@ -4878,17 +4878,17 @@ RACE population		;População de {0}
 Already being mined by a nearby mining station or colony		;Já está sendo minerado por uma estação de mineração ou colônia próxima
 
 New Tech Unlocked by ARTIFACT		;Nova Tecnologia Desbloqueada por {0}
-Our recent acquisition of the ARTIFACT has unlocked the following research projects PROJECTS		;Nossa recente aquisição do(a) [ARTIFACT]{0}[/ARTIFACT] desbloqueou o seguinte projeto de pesquisa: [RESEARCH]{1}[/RESEARCH].\n\nAgora podemos colocar este projeto na fila de pesquisa na tela de Pesquisa
+Our recent acquisition of the ARTIFACT has unlocked the following research projects PROJECTS		;Nossa recente aquisição do artefato [ARTIFACT]{0}[/ARTIFACT] desbloqueou o seguinte projeto de pesquisa: [RESEARCH]{1}[/RESEARCH].\n\nAgora podemos colocar este projeto na fila de pesquisa na tela de Pesquisa
 New Tech Completed by ARTIFACT		;Nova Tecnologia Concluída por {0}
-Our recent acquisition of the ARTIFACT has completed the following research projects PROJECTS		;Nossa recente aquisição do(a) [ARTIFACT]{0}[/ARTIFACT] concluiu o seguinte projeto de pesquisa: [RESEARCH]{1}[/RESEARCH]
+Our recent acquisition of the ARTIFACT has completed the following research projects PROJECTS		;Nossa recente aquisição do artefato [ARTIFACT]{0}[/ARTIFACT] concluiu o seguinte projeto de pesquisa: [RESEARCH]{1}[/RESEARCH]
 New Government acquired by ARTIFACT		;Novo Governo Adquirido por {0}
-Our recent acquisition of the ARTIFACT has enabled the following new government type GOVERNMENT		;Nossa recente aquisição do(a) [ARTIFACT]{0}[/ARTIFACT] possibilitou o seguinte novo tipo de governo: {1}.\n\nPodemos mudar para este tipo de governo na tela de Governo
+Our recent acquisition of the ARTIFACT has enabled the following new government type GOVERNMENT		;Nossa recente aquisição do artefato [ARTIFACT]{0}[/ARTIFACT] possibilitou o seguinte novo tipo de governo: {1}.\n\nPodemos mudar para este tipo de governo na tela de Governo
 
 Paid		;Pago
 Our ambassador at their capital CAPITAL		;Nosso embaixador na capital deles {0}
 From EMPIRE at our capital CAPITAL		;De {0} em nossa capital {1}
 
-SHIP will be permanently given to EMPIRE		;{0} será permanentemente cedido(a) a {1}
+SHIP will be permanently given to EMPIRE		;{0} passará permanentemente para {1}
 Are you sure you want to gift SHIP		;Tem certeza de que deseja presentear {0}
 Give Ship		;Dar Nave
 Give Base		;Dar Base
@@ -4910,8 +4910,8 @@ Bonuses To Owner		;Bônus para o Proprietário
 Artifact must be at a colony for bonuses to apply		;O artefato deve estar em uma colônia para que os bônus sejam aplicados
 Artifact must be at your empire's capital for bonuses to apply		;O artefato deve estar na capital do seu império para que os bônus sejam aplicados
 
-Artifact Transfer Explanation		;Para mover um artefato para uma nave, base ou colônia próxima do seu império: primeiro selecione a localização atual, depois Ctrl+Clique-direito no destino para mostrar um menu pop-up com a opção 'Mover imediatamente'.\n\nAlternativamente, você pode transferir para qualquer colônia, nave ou base do seu império pressionando Ctrl+Clique-direito no destino distante para mostrar um menu pop-up com a opção 'Transferir'.
-Equipment Transfer Explanation		;Para mover equipamento para uma nave, base ou colônia próxima do seu império: primeiro selecione a localização atual, depois Ctrl+Clique-direito no destino para mostrar um menu pop-up com a opção 'Mover imediatamente'.\n\nAlternativamente, você pode transferir para qualquer colônia, nave ou base do seu império pressionando Ctrl+Clique-direito no destino distante para mostrar um menu pop-up com a opção 'Transferir'.
+Artifact Transfer Explanation		;Para mover um artefato para uma nave, base ou colônia próxima do seu império: primeiro selecione a localização atual, depois Ctrl+Clique-direito no destino para mostrar um menu pop-up com a opção 'Mover imediatamente'.\n\nComo alternativa, você pode transferir para qualquer colônia, nave ou base do seu império pressionando Ctrl+Clique-direito no destino distante para mostrar um menu pop-up com a opção 'Transferir'.
+Equipment Transfer Explanation		;Para mover equipamento para uma nave, base ou colônia próxima do seu império: primeiro selecione a localização atual, depois Ctrl+Clique-direito no destino para mostrar um menu pop-up com a opção 'Mover imediatamente'.\n\nComo alternativa, você pode transferir para qualquer colônia, nave ou base do seu império pressionando Ctrl+Clique-direito no destino distante para mostrar um menu pop-up com a opção 'Transferir'.
 Auto-Enabled		;Ativado Automaticamente
 Add Player Exploration Ship		;Adicionar Nave de Exploração do Jogador
 
@@ -5323,13 +5323,13 @@ Berserk AI		;IA Destruidora de Planetas Mortalen Ancestral
 Berserk AI Leader Title		;Lógica Central
 Shard		;Fragmento
 
-ROLE NAME has been dismissed due to poor skills and general incompetence		;[CHARACTER]{0} {1}[/CHARACTER] foi demitido(a) por habilidades insuficientes e incompetência geral
+ROLE NAME has been dismissed due to poor skills and general incompetence		;[CHARACTER]{0} {1}[/CHARACTER] perdeu o cargo por habilidades insuficientes e incompetência geral
 Shield Recharge		;Recarga de Escudo
 Shield Recharge Energy Usage		;Consumo de Energia para Recarga de Escudo
 
 Getting Started		;Primeiros Passos
 
-Return		;Retornar
+Return		;Devolver
 Recruit		;Recrutar
 Execute		;Executar
 Execute Character Explanation		;Executar {0}\nIsso enfurecerá {1}
@@ -5619,18 +5619,18 @@ Continue Game		;Continuar Jogo
 No saved games are available to continue		;Não há jogos salvos disponíveis para continuar
 Continuing GAME		;Continuar jogo salvo '{0}'
 
-EMPIRE honors their Defense Treaty with you: we declare WAR against AGGRESSOR		;O(a) [FACTION]{0}[/FACTION] honra seu Tratado de Defesa com você: declaramos GUERRA contra o(a) [FACTION]{1}[/FACTION] em resposta à agressão deles contra você
+EMPIRE honors their Defense Treaty with you: we declare WAR against AGGRESSOR		;A facção [FACTION]{0}[/FACTION] honra seu Tratado de Defesa com você: declaramos GUERRA contra a facção [FACTION]{1}[/FACTION] em resposta à agressão deles contra você
 We honor our Defense Treaty with you		;Honramos nosso Tratado de Defesa com você
 Honor Defense Treaty and Declare War on AGGRESSOR		;Honrar Tratado de Defesa e Declarar Guerra a {0}
-EMPIRE has been attacked by AGGRESSOR and calls on us to honor our Defense Treaty with them		;O(a) [FACTION]{1}[/FACTION] foi atacado(a) pelo(a) [FACTION]{0}[/FACTION] e nos pede para honrar nosso Tratado de Defesa com eles.\n\nHonrar nosso Tratado de Defesa melhorará muito nossas relações com o(a) [FACTION]{1}[/FACTION] e aumentará nossa reputação.\n\nDeixar de honrar nosso tratado impactará muito negativamente nossas relações com o(a) [FACTION]{1}[/FACTION] e prejudicará nossa reputação.\n\nDevemos declarar guerra ao(à) [FACTION]{0}[/FACTION]?
+EMPIRE has been attacked by AGGRESSOR and calls on us to honor our Defense Treaty with them		;A facção [FACTION]{1}[/FACTION] foi atacada pela facção [FACTION]{0}[/FACTION] e nos pede para honrar nosso Tratado de Defesa com eles.\n\nHonrar nosso Tratado de Defesa melhorará muito nossas relações com a facção [FACTION]{1}[/FACTION] e aumentará nossa reputação.\n\nDeixar de honrar nosso tratado impactará muito negativamente nossas relações com a facção [FACTION]{1}[/FACTION] e prejudicará nossa reputação.\n\nDevemos declarar guerra à facção [FACTION]{0}[/FACTION]?
 
 As loyal Vassals we have Honored our Defense Treaty and Declared War on AGGRESSOR		;Como vassalos leais, honramos nosso Tratado de Defesa e declaramos Guerra a {0}
-EMPIRE has been attacked by AGGRESSOR and calls on us to honor our Defense Treaty with them Vassal		;O(a) [FACTION]{1}[/FACTION] foi atacado(a) pelo(a) [FACTION]{0}[/FACTION] e nos pede para honrar nosso Tratado de Defesa com eles.\n\nComo vassalos leais de {1}, declaramos guerra a {0}.
+EMPIRE has been attacked by AGGRESSOR and calls on us to honor our Defense Treaty with them Vassal		;A facção [FACTION]{1}[/FACTION] foi atacada pela facção [FACTION]{0}[/FACTION] e nos pede para honrar nosso Tratado de Defesa com eles.\n\nComo vassalos leais de {1}, declaramos guerra a {0}.
 
 Honor Defense Treaty and Declare War		;Honrar Tratado de Defesa e Declarar Guerra
 Leave me out of this...		;Deixe-me fora disso...
 
-EMPIRE honors their Defense Treaty with TARGET and declares war on us		;O(a) [FACTION]{0}[/FACTION] honra seu Tratado de Defesa com o(a) [FACTION]{1}[/FACTION] e declara Guerra contra nós!
+EMPIRE honors their Defense Treaty with TARGET and declares war on us		;A facção [FACTION]{0}[/FACTION] honra seu Tratado de Defesa com a facção [FACTION]{1}[/FACTION] e declara Guerra contra nós!
 
 All Resources - No Asteroids		;Todos os Recursos - Sem Asteroides
 
@@ -5665,11 +5665,11 @@ Must first research SINGLE PROJECT		;É necessário pesquisar primeiro {0}
 X required		;{0} necessário
 
 EMPIRE becomes Vassal of OTHER		;{0} se torna vassalo de {1}
-EMPIRE becomes Vassal of OTHER Explanation		;[FACTION]{0}[/FACTION] se tornou um estado vassalo de [FACTION]{1}[/FACTION].\n\nComo resultado, todos os tratados com o(a) {0} foram cancelados. A partir de agora, todas as suas relações exteriores serão administradas pelo(a) {1}.
+EMPIRE becomes Vassal of OTHER Explanation		;[FACTION]{0}[/FACTION] se tornou um estado vassalo de [FACTION]{1}[/FACTION].\n\nComo resultado, todos os tratados com a facção {0} foram cancelados. A partir de agora, todas as suas relações exteriores serão administradas pela facção {1}.
 EMPIRE becomes Vassal of OTHER After War		;Guerra termina com {0} se tornando vassalo de {1}
-EMPIRE becomes Vassal of OTHER After War Explanation		;A guerra entre [FACTION]{0}[/FACTION] e [FACTION]{1}[/FACTION] terminou com {0} concordando em se tornar um estado vassalo de {1}.\n\nComo resultado, todos os tratados com o(a) {0} foram cancelados. A partir de agora, todas as suas relações exteriores serão administradas pelo(a) {1}.
+EMPIRE becomes Vassal of OTHER After War Explanation		;A guerra entre [FACTION]{0}[/FACTION] e [FACTION]{1}[/FACTION] terminou com {0} concordando em se tornar um estado vassalo de {1}.\n\nComo resultado, todos os tratados com a facção {0} foram cancelados. A partir de agora, todas as suas relações exteriores serão administradas pela facção {1}.
 Vassal EMPIRE Rebels Against OTHER		;Vassalo {0} se rebela contra {1}
-Vassal EMPIRE Rebels Against OTHER Explanation		;O(a) [FACTION]{0}[/FACTION] se rebelou contra seus governantes, o(a) [FACTION]{1}[/FACTION].\n\nEles se recusam a pagar tributos e romperam com o(a) {1}, seguindo seu próprio caminho independente.\n\nComo resultado, agora existe um estado de guerra entre o(a) {0} e o(a) {1}.
+Vassal EMPIRE Rebels Against OTHER Explanation		;A facção [FACTION]{0}[/FACTION] se rebelou contra seus governantes, a facção [FACTION]{1}[/FACTION].\n\nEles se recusam a pagar tributos e romperam com a facção {1}, seguindo seu próprio caminho independente.\n\nComo resultado, agora existe um estado de guerra entre as facções {0} e {1}.
 Your empire is a vassal of EMPIRE explanation		;Seu império é um vassalo de {0} e, portanto, não pode interagir com outras facções
 Parent empire EMPIRE is pursuing strategy STRATEGY		;O império superior {0} está seguindo a estratégia '{1}' para esta facção
 We pay monthly tribute of X to EMPIRE		;Pagamos um tributo mensal de {0} créditos a {1} como seu vassalo
@@ -5761,16 +5761,16 @@ We have been influenced to like you less		;Fomos influenciados a gostar menos de
 Leader Change Disruption Colony Rebel		;A instabilidade causada pela nossa recente mudança de liderança levou a uma rebelião em nossa colônia {0}
 Leader Change Coup Title		;Golpe de Estado substitui Líder!
 Leader Change Coup		;Nosso líder {0} foi deposto em um golpe de Estado!\n\n{1} assumiu o controle como o novo líder, e seus aliados estão agindo rapidamente para consolidar seu poder.\n\nEspere um período de agitação e instabilidade enquanto nosso império se ajusta a este novo regime...
-Leader Change Coup From Existing		;Nosso líder {0} foi deposto em um golpe de Estado!\n\n{1}, um(a) {2} existente, assumiu o controle como o novo líder, e seus aliados estão agindo rapidamente para consolidar seu poder.\n\nEspere um período de agitação e instabilidade enquanto nosso império se ajusta a este novo regime...
+Leader Change Coup From Existing		;Nosso líder {0} foi deposto em um golpe de Estado!\n\n{1}, que já era {2}, assumiu o controle como o novo líder, e seus aliados estão agindo rapidamente para consolidar seu poder.\n\nEspere um período de agitação e instabilidade enquanto nosso império se ajusta a este novo regime...
 Leader Change Replaced Title		;Líder Substituído
-Leader Change Replaced		;Nosso líder {0} foi destituído por incompetência!\n\n{1} foi nomeado(a) como o(a) novo(a) líder e assumiu o controle imediatamente.\n\nNo entanto, essa mudança não virá sem agitação — espere um período de instabilidade enquanto nosso império se ajusta a esta nova liderança...
-Leader Change Replaced From Existing		;Nosso líder {0} foi destituído por incompetência!\n\n{1}, um(a) {2} existente, foi nomeado(a) como o(a) novo(a) líder e assumiu o controle imediatamente.\n\nNo entanto, essa mudança não virá sem agitação — espere um período de instabilidade enquanto nosso império se ajusta a esta nova liderança...
+Leader Change Replaced		;Nosso líder {0} foi destituído por incompetência!\n\n{1} recebeu a nomeação como novo líder e assumiu o controle imediatamente.\n\nNo entanto, essa mudança não virá sem agitação — espere um período de instabilidade enquanto nosso império se ajusta a esta nova liderança...
+Leader Change Replaced From Existing		;Nosso líder {0} foi destituído por incompetência!\n\n{1}, que já era {2}, recebeu a nomeação como novo líder e assumiu o controle imediatamente.\n\nNo entanto, essa mudança não virá sem agitação — espere um período de instabilidade enquanto nosso império se ajusta a esta nova liderança...
 Leader Change Election Title		;Novo Líder Eleito
-Leader Change Election		;Nosso líder {0} foi substituído em uma eleição em todo o império.\n\n{1} foi eleito(a) como o(a) novo(a) líder.\n\nEsta nova liderança trouxe uma onda de entusiasmo por todo o nosso império, melhorando a felicidade e reduzindo a fadiga de guerra em todas as nossas colônias
-Leader Change Election From Existing		;Nosso líder {0} foi substituído em uma eleição em todo o império.\n\n{1}, um(a) {2} existente, foi eleito(a) como o(a) novo(a) líder.\n\nEsta nova liderança trouxe uma onda de entusiasmo por todo o nosso império, melhorando a felicidade e reduzindo a fadiga de guerra em todas as nossas colônias
+Leader Change Election		;Nosso líder {0} foi substituído em uma eleição em todo o império.\n\n{1} venceu a eleição e é o novo líder.\n\nEsta nova liderança trouxe uma onda de entusiasmo por todo o nosso império, melhorando a felicidade e reduzindo a fadiga de guerra em todas as nossas colônias
+Leader Change Election From Existing		;Nosso líder {0} foi substituído em uma eleição em todo o império.\n\n{1}, que já era {2}, venceu a eleição e é o novo líder.\n\nEsta nova liderança trouxe uma onda de entusiasmo por todo o nosso império, melhorando a felicidade e reduzindo a fadiga de guerra em todas as nossas colônias
 Leader New Title		;Novo Líder Assume o Poder
-Leader New		;{0} assumiu o poder como nosso(a) novo(a) líder e tomou o controle imediatamente
-Leader New From Existing		;{0}, um(a) {1} existente, assumiu o poder como nosso(a) novo(a) líder e tomou o controle imediatamente
+Leader New		;{0} assumiu o poder como nosso novo líder e tomou o controle imediatamente
+Leader New From Existing		;{0}, que já era {1}, assumiu o poder como nosso novo líder e tomou o controle imediatamente
 Leader Change Colony Boost		;Nosso novo líder imperial {0} está aumentando a felicidade
 Leader Change Colony Disrupt		;A mudança disruptiva na liderança do nosso império ({0}) está reduzindo a felicidade
 Rebellion at COLONY		;Rebelião em {0}
@@ -6005,10 +6005,10 @@ Improved Values		;Valores Melhorados
 Final Values		;Valores Finais
 
 Tech Bonus From Scrapping Ship RetireAdvancedTechBoostFactor		;Nada é Desperdiçado
-Tech Bonus From Scrapping Ship RetireAdvancedTechBoostFactor Description		;Não desperdiçamos nada, nem mesmo ao desmontar naves e bases antigas.\n\nAssim, alcançamos um avanço tecnológico em [RESEARCH]{0}[/RESEARCH] ao examinar minuciosamente a tecnologia avançada durante a desmontagem do(a) [LOCATION]{1} {2}[/LOCATION]
+Tech Bonus From Scrapping Ship RetireAdvancedTechBoostFactor Description		;Não desperdiçamos nada, nem mesmo ao desmontar naves e bases antigas.\n\nAssim, alcançamos um avanço tecnológico em [RESEARCH]{0}[/RESEARCH] ao examinar minuciosamente a tecnologia avançada durante a desmontagem de [LOCATION]{1} {2}[/LOCATION]
 
 Tech Bonus From Repairing Ship SalvageAdvancedTechBoostFactor		;Nada é Desperdiçado
-Tech Bonus From Repairing Ship SalvageAdvancedTechBoostFactor Description		;Não desperdiçamos nada, nem mesmo ao recuperar naves e bases antigas.\n\nAssim, alcançamos um avanço tecnológico em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante o reparo do(a) [LOCATION]{1} {2}[/LOCATION]
+Tech Bonus From Repairing Ship SalvageAdvancedTechBoostFactor Description		;Não desperdiçamos nada, nem mesmo ao recuperar naves e bases antigas.\n\nAssim, alcançamos um avanço tecnológico em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante o reparo de [LOCATION]{1} {2}[/LOCATION]
 
 Breeding World		;Mundo de Reprodução
 ColonyEvent BreedingWorld Title		;Mundo de Reprodução
@@ -6395,18 +6395,18 @@ MEMBER rejects ending war with ALLIANCE		;{1} rejeita fim da guerra com {0}
 MEMBER rejects ending war with ALLIANCE description		;Rejeitamos sua oferta de encerrar nossa guerra com a {0}
 
 ALLIANCE agrees to End War		;{0} aceita proposta de Paz
-ALLIANCE agrees to End War description		;O(a) {0} concorda em encerrar a guerra conosco. Todos os membros do(a) {0} cessaram as hostilidades contra nós e fizeram as pazes.
+ALLIANCE agrees to End War description		;A aliança {0} concorda em encerrar a guerra conosco. Todos os membros da aliança {0} cessaram as hostilidades contra nós e fizeram as pazes.
 
 ALLIANCE agrees to End War Alliance		;{0} aceita nossa proposta de Paz na Aliança
-ALLIANCE agrees to End War Alliance description		;O(a) {0} concorda em encerrar a guerra com nossa aliança ({1}). Todos os membros do(a) {0} cessaram as hostilidades contra todos os membros do(a) {1}.
+ALLIANCE agrees to End War Alliance description		;A aliança {0} concorda em encerrar a guerra com nossa aliança ({1}). Todos os membros da aliança {0} cessaram as hostilidades contra todos os membros de {1}.
 
 ALLIANCE expels you		;{0} expulsa você
-You have been expelled from the ALLIANCE		;Você foi expulso(a) do(a) {0}
+You have been expelled from the ALLIANCE		;A aliança {0} expulsou você
 ALLIANCE welcomes you		;{0} dá as boas-vindas a você
-You have joined the ALLIANCE		;Você ingressou no(a) {0}
+You have joined the ALLIANCE		;Você ingressou na aliança {0}
 
 ALLIANCE voting to ACTION		;{0} votando para {1}
-The ALLIANCE requires your vote for proposal to ACTION EMPIRE		;O(a) {0} requer seu voto para a proposta de {1} {2}
+The ALLIANCE requires your vote for proposal to ACTION EMPIRE		;A aliança {0} requer seu voto para a proposta de {1} {2}
 
 You cannot unilaterally declare or end wars when part of an alliance that includes a Defense treaty ALLIANCE		;Você não pode declarar ou encerrar guerras unilateralmente quando faz parte de uma aliança que inclui um Tratado de Defesa ({0})
 EMPIRE cannot unilaterally declare or end wars because they are part of an alliance that includes a Defense treaty ALLIANCE		;{1} não pode declarar ou encerrar guerras unilateralmente porque faz parte de uma aliança que inclui um Tratado de Defesa ({0})
@@ -6805,7 +6805,7 @@ Your fleet is comprised of the following ships		;Sua frota é composta pelas seg
 StartNewGame_YourStartingSituationRefugeeFleet		;Situação Inicial da Frota de Refugiados
 Your Empire Tech Level		;Nível Tecnológico do Seu Império
 
-Refugee Fleet Situation Introduction		;[BAD]Cruéis invasores alienígenas forçaram você a fugir de seu mundo natal, e você está em fuga![/BAD]\n\nVocê não possui colônias. Em vez disso, começa com uma pequena frota de naves, incluindo algumas naves militares, algumas naves-tanque, algumas naves de exploração e sua única Nave Colonial. Seu objetivo é estabelecer um novo mundo natal, depois escolher um novo governo e fazer a transição para o jogo normal.\n\n[B]Mas para onde iremos?[/B]\n\nMitos antigos registram uma época no passado distante em que um grupo do nosso povo foi exilado, deixando nosso mundo natal para trás e viajando longe através das estrelas para estabelecer seu próprio novo mundo. Com o tempo, o contato com eles foi perdido. [HL]Será que podemos encontrá-los novamente e unir forças?[/HL]\n\n[B]Temos várias pistas sobre sua localização na galáxia. Devemos viajar para essas coordenadas (marcadas em nosso mapa) e investigar.[/B] Talvez acabemos encontrando nossos irmãos há muito perdidos e nos reunindo a eles novamente.\n\nAlternativamente, se não conseguirmos encontrá-los, também podemos estabelecer uma nova colônia por conta própria. Temos uma enorme Nave Colonial contendo toda a população restante de nossa facção. Podemos usá-la para estabelecer nosso novo mundo natal. Devemos procurar cuidadosamente por um planeta adequado para nossa raça. É essencial proteger nossa Nave Colonial. Se a perdermos, perdemos tudo.\n\nUma vez que estabelecermos nosso novo mundo natal, selecionaremos um novo governo e faremos a transição para um império normal, com todos os recursos habituais: pesquisa, construção, mineração e mais colonização. Se não selecionarmos manualmente um novo governo em 2-3 meses, um governo padrão será automaticamente escolhido para nós
+Refugee Fleet Situation Introduction		;[BAD]Cruéis invasores alienígenas forçaram você a fugir de seu mundo natal, e você está em fuga![/BAD]\n\nVocê não possui colônias. Em vez disso, começa com uma pequena frota de naves, incluindo algumas naves militares, algumas naves-tanque, algumas naves de exploração e sua única Nave Colonial. Seu objetivo é estabelecer um novo mundo natal, depois escolher um novo governo e fazer a transição para o jogo normal.\n\n[B]Mas para onde iremos?[/B]\n\nMitos antigos registram uma época no passado distante em que um grupo do nosso povo foi exilado, deixando nosso mundo natal para trás e viajando longe através das estrelas para estabelecer seu próprio novo mundo. Com o tempo, o contato com eles foi perdido. [HL]Será que podemos encontrá-los novamente e unir forças?[/HL]\n\n[B]Temos várias pistas sobre sua localização na galáxia. Devemos viajar para essas coordenadas (marcadas em nosso mapa) e investigar.[/B] Talvez acabemos encontrando nossos irmãos há muito perdidos e nos reunindo a eles novamente.\n\nOu então, se não conseguirmos encontrá-los, também podemos estabelecer uma nova colônia por conta própria. Temos uma enorme Nave Colonial contendo toda a população restante de nossa facção. Podemos usá-la para estabelecer nosso novo mundo natal. Devemos procurar cuidadosamente por um planeta adequado para nossa raça. É essencial proteger nossa Nave Colonial. Se a perdermos, perdemos tudo.\n\nUma vez que estabelecermos nosso novo mundo natal, selecionaremos um novo governo e faremos a transição para um império normal, com todos os recursos habituais: pesquisa, construção, mineração e mais colonização. Se não selecionarmos manualmente um novo governo em 2-3 meses, um governo padrão será automaticamente escolhido para nós
 
 Cannot change government away from Refugee Fleet until establish first colony		;Não é possível mudar o governo da Frota de Refugiados até estabelecer a primeira colônia
 
@@ -6925,7 +6925,7 @@ EmpireMessageCategory Full Combat		;Mensagens de Combate
 EmpireMessageCategory Full AdvisorSuggestions		;Mensagens dos Conselheiros
 EmpireMessageCategory Full GalaxyNews		;Notícias da Galáxia
 
-EmpireMessageCategory Undefined		;Todas as Mensagens
+EmpireMessageCategory Undefined		;Mensagens
 EmpireMessageCategory General		;Geral
 EmpireMessageCategory Combat		;Combate
 EmpireMessageCategory AdvisorSuggestions		;Conselheiros
@@ -7210,13 +7210,13 @@ Independent colony NAME		;Colônia independente {0}
 Our colony NAME		;Nossa colônia {0}
 Pirate faction NAME		;Facção pirata {0}
 A faction within our empire		;Uma facção dentro do nosso império
-NAME, a CATEGORY in the SYSTEM system		;{0}, um(a) {1} no sistema {2}
+NAME, a CATEGORY in the SYSTEM system		;{0} ({1}), no sistema {2}
 NAME in the SYSTEM system		;{0} no sistema {1}
 ROLE NAME		;{0} {1}
-SHIP was last seen in the SYSTEM system		;{0} foi visto(a) pela última vez no sistema {1}
+SHIP was last seen in the SYSTEM system		;O último avistamento de {0} foi no sistema {1}
 
-a NAME		;um(a) {0}
-an NAME		;um(a) {0}
+a NAME		;{0}
+an NAME		;{0}
 
 Quest General Title New Mining Station		;Construir Nova Estação de Mineração
 Quest General Title New Spaceport		;Construir Novo Porto Espacial
@@ -7513,9 +7513,9 @@ Bonus Income Explanation Pirate		;Renda bônus deste ano de fontes não regulare
 Cash Explanation Detailed Pirate		;Dinheiro em caixa. Pode ser gasto em novas unidades, construção de instalações piratas, compra de recursos ou muitas outras coisas. O dinheiro aumenta garantindo que o fluxo de caixa seja maior que zero, ou seja, assegurando que suas despesas sejam menores que sua renda.
 
 Pirate factions cannot change their government		;Facções piratas não podem mudar seu governo
-Pirate factions cannot change their government Details		;Facções piratas não podem mudar seu governo até construírem uma Maravilha de Rede Criminal em uma das colônias que influenciam. Depois de construírem uma Rede Criminal, a opção de mudar o governo é ativada aqui.\n\nQuando facções piratas mudam de governo, elas fazem uma transição permanente para um império padrão, renunciando aos seus modos piratas e abandonando as mecânicas e o estilo de jogo pirata.\n\nAlternativamente, elas podem evitar mudar de governo e continuar como piratas.
+Pirate factions cannot change their government Details		;Facções piratas não podem mudar seu governo até construírem uma Maravilha de Rede Criminal em uma das colônias que influenciam. Depois de construírem uma Rede Criminal, a opção de mudar o governo é ativada aqui.\n\nQuando facções piratas mudam de governo, elas fazem uma transição permanente para um império padrão, renunciando aos seus modos piratas e abandonando as mecânicas e o estilo de jogo pirata.\n\nOu então, elas podem evitar mudar de governo e continuar como piratas.
 Pirate Change Government Warning Title		;Aviso: Abandonando Permanentemente o Estilo de Jogo Pirata
-Pirate Change Government Warning		;Quando facções piratas mudam de governo, elas [WARN]fazem uma transição permanente para um império padrão[/WARN], renunciando aos seus modos piratas e abandonando as mecânicas e o estilo de jogo pirata.\n\nAlternativamente, elas podem evitar mudar de governo e continuar como piratas.
+Pirate Change Government Warning		;Quando facções piratas mudam de governo, elas [WARN]fazem uma transição permanente para um império padrão[/WARN], renunciando aos seus modos piratas e abandonando as mecânicas e o estilo de jogo pirata.\n\nOu então, elas podem evitar mudar de governo e continuar como piratas.
 
 Cannot build facilities at foreign colonies		;Não é possível construir instalações em colônias estrangeiras
 
@@ -7790,7 +7790,7 @@ Exploit Trade Initiator Title		;Exploramos Brechas Comerciais!
 Exploit Trade Initiator Description		;Exploramos as letras miúdas do nosso tratado comercial com os [FACTION]{0}[/FACTION] para [GOOD]extrair {1} créditos deles![/GOOD]\n\nOs {0} estão bastante irritados com isso, mas deveriam ler seus acordos comerciais com mais atenção.\n\nBrechas são coisas úteis!
 Exploit Trade Initiator Description Independent		;Exploramos as letras miúdas do nosso tratado comercial com [FACTION]{0}[/FACTION] para [GOOD]extrair {1} créditos deles![/GOOD]\n\n{0} estão bastante irritados com isso, mas deveriam ler seus acordos comerciais com mais atenção.\n\nBrechas são coisas úteis!
 
-AUTOMATION CATEGORY is LEVEL		;{0} está definido como {1}
+AUTOMATION CATEGORY is LEVEL		;{0}: {1}
 Click to cycle to the next setting		;Clique para alternar para a próxima configuração
 View all Automation settings in the Policy screen		;Ver todas as configurações de Automação na tela de Políticas
 
@@ -8248,7 +8248,7 @@ Resources Traded		;Recursos Comercializados
 X units		;{0} unidades
 Ship Tech Rating		;Nível Tecnológico da Nave
 Ship Equipment Value		;Valor do Equipamento da Nave
-Lone Pirates Victory Conditions Explanation		;[HL]Piratas Solitários não têm condições de vitória que possam encerrar o jogo[/HL]. Em vez disso, o objetivo deles é crescer o bastante para [B]construir uma base pirata e se tornar uma facção pirata[/B]. Alternativamente, eles podem ficar fortes o bastante para se tornar um [B]Pirata Solitário Lendário[/B].\n\nNo entanto, os gráficos abaixo comparam o progresso relativo de todos os Piratas Solitários conhecidos em várias áreas.
+Lone Pirates Victory Conditions Explanation		;[HL]Piratas Solitários não têm condições de vitória que possam encerrar o jogo[/HL]. Em vez disso, o objetivo deles é crescer o bastante para [B]construir uma base pirata e se tornar uma facção pirata[/B]. Ou então, eles podem ficar fortes o bastante para se tornar um [B]Pirata Solitário Lendário[/B].\n\nNo entanto, os gráficos abaixo comparam o progresso relativo de todos os Piratas Solitários conhecidos em várias áreas.
 Pirates Victory Conditions Explanation		;No fim, os piratas podem escolher entre dois caminhos:[OLI]Fazer a transição para um império planetário padrão após construir a instalação [HL]Rede Criminal[/HL][/OLI][OLI]Atualizar uma Rede Criminal para uma [HL]maravilha pirata Anarchopolis[/HL] e dominar a galáxia como facção pirata (requer 1 bilhão de habitantes na colônia)[/OLI]
 Ransom Character Explanation		;Devolver {0} a {1} mediante resgate de {2} créditos
 Ransom ROLE		;Cobrar Resgate por {0}

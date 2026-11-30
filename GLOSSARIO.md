@@ -19,6 +19,11 @@ Os termos foram levantados no texto de isyuricunha (2026-11-30) e decididos com 
 - **Contagens sem plural no jogo:** "Rótulo: {0}" ("Frotas ociosas: {0}") em vez de "{0} frotas ociosas".
 - **Espaço:** quando não cabe, abreviar com ponto, sempre do mesmo jeito (tabela abaixo); nunca cortar palavras
   de outro jeito.
+- **Gênero desconhecido** (`{0}` pode ser "destroyer" ou "fragata", nome de facção, personagem): nunca "um(a)",
+  "o(a)", "abandonado(a)". Reescrever com um substantivo que fixe o gênero ("uma nave abandonada ({0})",
+  "a facção {0}", "o personagem {0}") ou com construção neutra ("{0}: abandonada" não; "Nave Abandonada: {0}" sim).
+- **Conectivos:** "Alternatively" → "Como alternativa," / "Ou então,"; "Eventually" → "Com o tempo" (nunca
+  "Alternativamente", "Eventualmente").
 - **Gênero:** nave, estação, base, frota são femininos; cargueiro, porto, transporte, destroyer, encouraçado são
   masculinos. Ao trocar um termo, ajustar artigos e adjetivos ("Nenhuma Nave-Tanque está disponível").
 
