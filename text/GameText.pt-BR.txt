@@ -5736,9 +5736,9 @@ Currently researching		;Em pesquisa atualmente
 Retrofit Path		;Caminho de Modernização
 Latest Design for Hull		;Projeto Mais Recente para o Casco
 Latest Design for Largest Hull for Role		;Projeto Mais Recente para o Maior Casco da Função
-View		;Visualizar
-Other Designs That Upgrade To This Design		;Outros Projetos que Atualizam para Este Projeto
-Upgrades To		;Este Projeto é Atualizado Para
+View		;Ver
+Other Designs That Upgrade To This Design		;Projetos Anteriores
+Upgrades To		;Moderniza Para
 Upgrades to DESIGN because latest for hull		;Atualiza para '{0}' por ser o mais recente para o casco
 Upgrades to DESIGN because latest for role		;Atualiza para '{0}' por ser o mais recente para a função
 Upgrades to DESIGN because latest for largest hull for role		;Atualiza para '{0}' por ser o mais recente para o maior casco da função
