@@ -92,3 +92,5 @@ Nomes de raça (Human, Teekan…) ficam em inglês: o jogo usa o nome para achar
 | Interceptação | Interc. | Cadência de Interc. |
 | Automática | Auto. | Atualização Auto. de Casco |
 | Desenvolvimento | Desenvolv. | |
+| Transferência | Transf. | Taxa de Transf. de Combustível |
+| Combustível | Combust. | Alcance de Transf. de Combust. |

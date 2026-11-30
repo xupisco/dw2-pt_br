@@ -928,9 +928,9 @@ EngineMainMaximumThrustEnergyUsage		;Consumo Máximo de Energia
 EngineVectoringEnergyUsage		;Consumo de Energia para Vetoração
 EngineVectoringThrust		;Impulso de Vetoração
 ExtractionRate		;Taxa de Mineração
-ExtractionRangeAsteroid		;Alcance de Mineração para Asteroides
-RemoteFuelTransferRate		;Taxa de Transferência de Combustível
-RemoteFuelTransferRange		;Alcance de Transferência de Combustível
+ExtractionRangeAsteroid		;Alcance Minerador (Asteroides)
+RemoteFuelTransferRate		;Taxa de Transf. de Combustível
+RemoteFuelTransferRange		;Alcance de Transf. de Combust.
 FighterBayBuildRate		;Taxa de Construção de Caças
 FighterBayCapacity		;Capacidade de Caças
 FighterBayRepairRate		;Taxa de Reparo de Caças
