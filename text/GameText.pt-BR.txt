@@ -1719,7 +1719,7 @@ Reserved		;Reservado
 Other Empires		;Outros Impérios
 Reserved Abbreviation		;Resv.
 Other		;Outros
-On Hand		;Disponível
+On Hand		;Estoque
 Maintain		;Manter
 Construction		;Construção
 Sources		;Fontes
@@ -1735,7 +1735,7 @@ Construction Resources		;Recursos de Construção
 Luxury Resources		;Recursos de Luxo
 Resources & Stock Levels		;Recursos e Níveis de Estoque
 Show All Resources		;Mostrar Todos os Recursos
-Hide Unused Resources		;Ocultar Recursos Não Utilizados
+Hide Unused Resources		;Ocultar Não Usados
 Amount Below Stock Level		;Quantidade Abaixo do Nível de Estoque
 Amount Below Stock Level Explanation		;A quantidade disponível deste recurso está atualmente abaixo do nível de estoque
 Mined Here		;Minerado Aqui
