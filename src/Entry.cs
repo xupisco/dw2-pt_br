@@ -1,0 +1,96 @@
+using System.Text.Json;
+using DistantWorlds2;
+using HarmonyLib;
+
+namespace DW2PtBr;
+
+/// <summary>Entry point for the game's own mod loader (mod.json mainClass).</summary>
+public class Mod
+{
+    public Mod(DWGame game) => Core.Init("game mod loader");
+}
+
+/// <summary>Entry point for the DW2 Mod Launcher.</summary>
+public static class Entry
+{
+    public static void InitWithOptions(string json) => Core.Init("mod launcher");
+
+    public static void Init() => Core.Init("mod launcher");
+}
+
+internal static class Core
+{
+    private static bool initialized;
+
+    public static string ModDir { get; private set; }
+    public static string OutDir { get; private set; }
+
+    /// <summary>Development only (ptbr.json "mark"): prefix translated text with ^ and English fallbacks with ~.</summary>
+    public static bool Mark { get; private set; }
+
+    public static string Version => typeof(Core).Assembly.GetName().Version?.ToString(3) ?? "?";
+
+    public static void Init(string via)
+    {
+        if (initialized)
+        {
+            return;
+        }
+        initialized = true;
+
+        string gameDir = Path.GetDirectoryName(typeof(DWGame).Assembly.Location) ?? AppContext.BaseDirectory;
+        string location = typeof(Core).Assembly.Location;
+        ModDir = string.IsNullOrEmpty(location) ? Path.Combine(gameDir, "mods", "DW2PtBr") : Path.GetDirectoryName(location);
+        OutDir = Path.Combine(gameDir, "data", "Logs", "DW2PtBr");
+        Directory.CreateDirectory(OutDir);
+        Log.Start(Path.Combine(OutDir, "DW2PtBr.log"));
+        Log.Info($"DW2 PtBr {Version} starting (via {via}). Mod folder: {ModDir}");
+
+        LoadConfig();
+        try
+        {
+            Text.Load(Path.Combine(ModDir, "text", "GameText.pt-BR.txt"), Path.Combine(ModDir, "text", "GameText.pt-BR.overrides.txt"));
+            var harmony = new Harmony("dw2ptbr.text");
+            Text.Install(harmony);
+            Log.Info("Installed: text");
+        }
+        catch (Exception e)
+        {
+            Log.Error("Text failed to install: " + e);
+        }
+        try
+        {
+            Data.Load(Path.Combine(ModDir, "text", "data"));
+            Data.Install(new Harmony("dw2ptbr.data"));
+            Log.Info("Installed: data");
+            Data.ApplyNow();
+        }
+        catch (Exception e)
+        {
+            Log.Error("Data failed to install: " + e);
+        }
+    }
+
+    /// <summary>ptbr.json next to the log (never in the mod folder, which is published whole).</summary>
+    private static void LoadConfig()
+    {
+        string path = Path.Combine(OutDir, "ptbr.json");
+        if (!File.Exists(path))
+        {
+            return;
+        }
+        try
+        {
+            using var doc = JsonDocument.Parse(File.ReadAllText(path), new JsonDocumentOptions { CommentHandling = JsonCommentHandling.Skip, AllowTrailingCommas = true });
+            if (doc.RootElement.TryGetProperty("mark", out var mark) && mark.ValueKind == JsonValueKind.True)
+            {
+                Mark = true;
+            }
+            Log.Info($"ptbr.json: mark {Mark}");
+        }
+        catch (Exception e)
+        {
+            Log.Error("ptbr.json could not be read: " + e.Message);
+        }
+    }
+}

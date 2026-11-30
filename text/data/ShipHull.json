@@ -1,0 +1,11163 @@
+{
+  "type": "ShipHull",
+  "idMember": "ShipHullId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Small Freighter",
+        "Pequeno Cargueiro"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave Mineradora"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação Mineradora"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Tanque de Combustível"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave Mineradora Média"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Large Mining Ship",
+        "Grande Nave de Mineração"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Large Mining Ship",
+        "Grande Nave de Mineração"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Esquadra"
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonial Média"
+      ]
+    },
+    {
+      "id": 81,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 86,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 87,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 88,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 90,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 91,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 92,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 93,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 94,
+      "Name": [
+        "Skip Fighter",
+        "Caça de Salto"
+      ]
+    },
+    {
+      "id": 95,
+      "Name": [
+        "ZimZip Attack Shuttle",
+        "Lançadeira de Ataque ZimZip"
+      ]
+    },
+    {
+      "id": 96,
+      "Name": [
+        "Wave Bomber",
+        "Bombardeiro de Onda"
+      ]
+    },
+    {
+      "id": 97,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 98,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 99,
+      "Name": [
+        "Large Troop Transport",
+        "Grande Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 100,
+      "Name": [
+        "Large Troop Transport",
+        "Grande Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 101,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 101,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 103,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 103,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 104,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 104,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 105,
+      "Name": [
+        "Large Construction Ship",
+        "Grande Nave de Construção"
+      ]
+    },
+    {
+      "id": 106,
+      "Name": [
+        "Large Construction Ship",
+        "Grande Nave de Construção"
+      ]
+    },
+    {
+      "id": 107,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 108,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 109,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave Colonial"
+      ]
+    },
+    {
+      "id": 110,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave Colonial"
+      ]
+    },
+    {
+      "id": 111,
+      "Name": [
+        "Gyrfalcon Interceptor",
+        "Interceptador Gyrfalcon"
+      ]
+    },
+    {
+      "id": 112,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 113,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 114,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 115,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 116,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 117,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 118,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 119,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 120,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 121,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 122,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 123,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 124,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 125,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 126,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 127,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 127,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 128,
+      "Name": [
+        "Small Colony Ship",
+        "Nave Pequena de Colonização"
+      ]
+    },
+    {
+      "id": 129,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave Média de Mineração"
+      ]
+    },
+    {
+      "id": 130,
+      "Name": [
+        "Small Passenger Ship",
+        "Nave Pequena de Passageiros"
+      ]
+    },
+    {
+      "id": 131,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Tanque de Combustível"
+      ]
+    },
+    {
+      "id": 132,
+      "Name": [
+        "Large Mining Station",
+        "Estação Grande de Mineração"
+      ]
+    },
+    {
+      "id": 133,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 134,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 135,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 136,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 138,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte Médio de Tropas"
+      ]
+    },
+    {
+      "id": 139,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 139,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 140,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave Média de Construção"
+      ]
+    },
+    {
+      "id": 141,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave Média de Exploração"
+      ]
+    },
+    {
+      "id": 142,
+      "Name": [
+        "Large Mining Ship",
+        "Nave Grande de Mineração"
+      ]
+    },
+    {
+      "id": 143,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 144,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 145,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 146,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 147,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 148,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 149,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 150,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonial Média"
+      ]
+    },
+    {
+      "id": 151,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 152,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 153,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 154,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 155,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 156,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 156,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 157,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 157,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 158,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 159,
+      "Name": [
+        "Large Exploration Ship",
+        "Nave de Exploração Grande"
+      ]
+    },
+    {
+      "id": 160,
+      "Name": [
+        "Large Colony Ship",
+        "Nave de Colonização Grande"
+      ]
+    },
+    {
+      "id": 161,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 162,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 163,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 164,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 165,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 166,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 167,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 168,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 169,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 170,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 171,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 172,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 173,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 174,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 175,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 176,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 177,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 178,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 179,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 180,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 181,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 182,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 182,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 183,
+      "Name": [
+        "Small Colony Ship",
+        "Nave Pequena de Colonização"
+      ]
+    },
+    {
+      "id": 184,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave Média de Mineração"
+      ]
+    },
+    {
+      "id": 185,
+      "Name": [
+        "Small Passenger Ship",
+        "Nave Pequena de Passageiros"
+      ]
+    },
+    {
+      "id": 186,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Petroleiro"
+      ]
+    },
+    {
+      "id": 187,
+      "Name": [
+        "Large Mining Station",
+        "Estação Grande de Mineração"
+      ]
+    },
+    {
+      "id": 188,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 189,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 190,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 191,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Esquadra"
+      ]
+    },
+    {
+      "id": 193,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte Médio de Tropas"
+      ]
+    },
+    {
+      "id": 194,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 194,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 195,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave Média de Construção"
+      ]
+    },
+    {
+      "id": 196,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave Média de Exploração"
+      ]
+    },
+    {
+      "id": 197,
+      "Name": [
+        "Large Mining Ship",
+        "Nave Grande de Mineração"
+      ]
+    },
+    {
+      "id": 198,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 199,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 200,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 201,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 202,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 203,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 204,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 205,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 206,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 207,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 208,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 209,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 210,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 211,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 211,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 212,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 212,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 213,
+      "Name": [
+        "Large Construction Ship",
+        "Navio de Construção Grande"
+      ]
+    },
+    {
+      "id": 214,
+      "Name": [
+        "Large Exploration Ship",
+        "Navio de Exploração Grande"
+      ]
+    },
+    {
+      "id": 215,
+      "Name": [
+        "Large Colony Ship",
+        "Navio-Colônia Grande"
+      ]
+    },
+    {
+      "id": 216,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 217,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 218,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 219,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 220,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 221,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 222,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 223,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 224,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 225,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 226,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 227,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 228,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 229,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 230,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 231,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 232,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 233,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 234,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 235,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 236,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 237,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 237,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 238,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonial"
+      ]
+    },
+    {
+      "id": 239,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave Média de Mineração"
+      ]
+    },
+    {
+      "id": 240,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 241,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 242,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 243,
+      "Name": [
+        "Resort Station",
+        "Estação Resort"
+      ]
+    },
+    {
+      "id": 244,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 245,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 246,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 248,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte Médio de Tropas"
+      ]
+    },
+    {
+      "id": 249,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 249,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 250,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave Média de Construção"
+      ]
+    },
+    {
+      "id": 251,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave Média de Exploração"
+      ]
+    },
+    {
+      "id": 252,
+      "Name": [
+        "Large Mining Ship",
+        "Navio de Mineração Grande"
+      ]
+    },
+    {
+      "id": 253,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 254,
+      "Name": [
+        "Medium Passenger Ship",
+        "Navio de Passageiros Médio"
+      ]
+    },
+    {
+      "id": 255,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 256,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 257,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 258,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 259,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 260,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave de Colonização Média"
+      ]
+    },
+    {
+      "id": 261,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 262,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 263,
+      "Name": [
+        "Large Passenger Ship",
+        "Navio de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 264,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 265,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 266,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 266,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 267,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 267,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 268,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 269,
+      "Name": [
+        "Large Exploration Ship",
+        "Nave de Exploração Grande"
+      ]
+    },
+    {
+      "id": 270,
+      "Name": [
+        "Large Colony Ship",
+        "Nave de Colonização Grande"
+      ]
+    },
+    {
+      "id": 271,
+      "Name": [
+        "Battlecruiser",
+        "Cruzador de Batalha"
+      ]
+    },
+    {
+      "id": 272,
+      "Name": [
+        "Light Carrier",
+        "Porta-Aviões Leve"
+      ]
+    },
+    {
+      "id": 273,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 274,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 275,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 276,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 277,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 278,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 279,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 280,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 281,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 282,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 283,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 284,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 285,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 286,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Massiva"
+      ]
+    },
+    {
+      "id": 287,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 288,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 289,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 290,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 291,
+      "Name": [
+        "Dreadnought",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 292,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves da Frota"
+      ]
+    },
+    {
+      "id": 293,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 294,
+      "Name": [
+        "Battlecruiser",
+        "Cruzador de Batalha"
+      ]
+    },
+    {
+      "id": 295,
+      "Name": [
+        "Light Carrier",
+        "Porta-Aviões Leve"
+      ]
+    },
+    {
+      "id": 296,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 297,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 298,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 299,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 300,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 301,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 302,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 303,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 304,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 305,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 306,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 307,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 308,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 309,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Massiva"
+      ]
+    },
+    {
+      "id": 310,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 311,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 312,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 313,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 314,
+      "Name": [
+        "Dreadnought",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 315,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves da Frota"
+      ]
+    },
+    {
+      "id": 316,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 317,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ],
+      "Description": [
+        "Weapon 9 and 10 not present in hull",
+        "Armas 9 e 10 não presentes no casco"
+      ]
+    },
+    {
+      "id": 318,
+      "Name": [
+        "Light Carrier",
+        "Porta-Aviões Leve"
+      ]
+    },
+    {
+      "id": 319,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 320,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 321,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 322,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 323,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Pesado"
+      ]
+    },
+    {
+      "id": 324,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ],
+      "Description": [
+        "Weapon 9 and 10 not present in hull",
+        "Armas 9 e 10 não presentes no casco"
+      ]
+    },
+    {
+      "id": 325,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 326,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 327,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 328,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 329,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 330,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 331,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 332,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Pesada"
+      ]
+    },
+    {
+      "id": 333,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ],
+      "Description": [
+        "Weapon 9 and 10 not present in hull",
+        "Armas 9 e 10 não presentes no casco"
+      ]
+    },
+    {
+      "id": 334,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 335,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 336,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 337,
+      "Name": [
+        "Dreadnought",
+        "Encouraçado"
+      ],
+      "Description": [
+        "Weapon 9 and 10 not present in hull",
+        "Armas 9 e 10 não presentes no casco"
+      ]
+    },
+    {
+      "id": 338,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 339,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 340,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 341,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 342,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 343,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 344,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 345,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 346,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Pesado"
+      ]
+    },
+    {
+      "id": 347,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 348,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 349,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 350,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 351,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 352,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 353,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 354,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 355,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave Colonial Pesada"
+      ]
+    },
+    {
+      "id": 356,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 357,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 358,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 359,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 360,
+      "Name": [
+        "Dreadnought",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 361,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves da Frota"
+      ]
+    },
+    {
+      "id": 362,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 363,
+      "Name": [
+        "Battlecruiser",
+        "Cruzador de Batalha"
+      ]
+    },
+    {
+      "id": 364,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 365,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 366,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 367,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 368,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 369,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 370,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 371,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 372,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 373,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 374,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 375,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 376,
+      "Name": [
+        "Expedition Transport",
+        "Transportador de Expedição"
+      ]
+    },
+    {
+      "id": 377,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 378,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 379,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 380,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Aviões Pesado"
+      ]
+    },
+    {
+      "id": 381,
+      "Name": [
+        "Army Transport",
+        "Transportador de Exército"
+      ]
+    },
+    {
+      "id": 382,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 383,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 384,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Aviões da Frota"
+      ]
+    },
+    {
+      "id": 385,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 386,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 387,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 388,
+      "Name": [
+        "Gyrfalcon Interceptor",
+        "Interceptador Gyrfalcon"
+      ]
+    },
+    {
+      "id": 389,
+      "Name": [
+        "Gyrfalcon Interceptor",
+        "Interceptador Gyrfalcon"
+      ]
+    },
+    {
+      "id": 390,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 391,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 391,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 392,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 393,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 394,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 395,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 396,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 397,
+      "Name": [
+        "ZimZip Attack Shuttle v2",
+        "Lançadeira de Ataque ZimZip v2"
+      ]
+    },
+    {
+      "id": 397,
+      "Name": [
+        "ZimZip Attack Shuttle",
+        "Lançadeira de Ataque ZimZip"
+      ]
+    },
+    {
+      "id": 398,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 399,
+      "Name": [
+        "ZimZip Attack Shuttle",
+        "Lançadeira de Ataque ZimZip"
+      ]
+    },
+    {
+      "id": 399,
+      "Name": [
+        "ZimZip Attack Shuttle v3",
+        "Lançadeira de Ataque ZimZip v3"
+      ]
+    },
+    {
+      "id": 400,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 400,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 401,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 402,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 403,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 404,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 405,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 406,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 407,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 407,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 408,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 409,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 410,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 411,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 412,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 413,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 414,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 414,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 415,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 416,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 417,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 418,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 419,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 420,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 421,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 422,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 423,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 424,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 425,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 426,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 426,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 427,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 428,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 429,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 430,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 431,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 432,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 433,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 434,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 435,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 436,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 437,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 438,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 439,
+      "Name": [
+        "Heavy Destroyer",
+        "Contratorpedeiro Pesado"
+      ]
+    },
+    {
+      "id": 440,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 440,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 441,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 442,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 443,
+      "Name": [
+        "Fast Destroyer",
+        "Contratorpedeiro Rápido"
+      ]
+    },
+    {
+      "id": 444,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 444,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 445,
+      "Name": [
+        "Fleet Destroyer",
+        "Contratorpedeiro de Frota"
+      ]
+    },
+    {
+      "id": 446,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 447,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 447,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 448,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 449,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 450,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 451,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 452,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 453,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 454,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 455,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque Preciso"
+      ]
+    },
+    {
+      "id": 456,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 457,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 457,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 458,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 459,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 460,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 461,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque Preciso"
+      ]
+    },
+    {
+      "id": 462,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 463,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 464,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 465,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 466,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 467,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 468,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 469,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 470,
+      "Name": [
+        "Heavy Destroyer",
+        "Contratorpedeiro Pesado"
+      ]
+    },
+    {
+      "id": 471,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 471,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 472,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 473,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 474,
+      "Name": [
+        "Fast Destroyer",
+        "Contratorpedeiro Rápido"
+      ]
+    },
+    {
+      "id": 475,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 475,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 476,
+      "Name": [
+        "Fleet Destroyer",
+        "Contratorpedeiro de Esquadra"
+      ]
+    },
+    {
+      "id": 477,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 478,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 478,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 479,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 480,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 481,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 482,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 483,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 484,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 485,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 486,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 487,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 488,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 488,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 489,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 490,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 491,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 492,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 493,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 494,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 495,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 496,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 497,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 498,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 499,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 500,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 501,
+      "Name": [
+        "Heavy Destroyer",
+        "Contratorpedeiro Pesado"
+      ]
+    },
+    {
+      "id": 502,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 502,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 503,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 504,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 505,
+      "Name": [
+        "Fast Destroyer",
+        "Contratorpedeiro Rápido"
+      ]
+    },
+    {
+      "id": 506,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 506,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 507,
+      "Name": [
+        "Fleet Destroyer",
+        "Contratorpedeiro de Frota"
+      ]
+    },
+    {
+      "id": 508,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 509,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 509,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 510,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Esquadra"
+      ]
+    },
+    {
+      "id": 511,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 512,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 513,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 514,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 515,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 516,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 517,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 518,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 519,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 519,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 520,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 521,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 522,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 523,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 524,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 525,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 526,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 527,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 528,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 529,
+      "Name": [
+        "Small Space Port",
+        "Pequena Estação Espacial"
+      ]
+    },
+    {
+      "id": 530,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 531,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 532,
+      "Name": [
+        "Heavy Destroyer",
+        "Contratorpedeiro Pesado"
+      ]
+    },
+    {
+      "id": 533,
+      "Name": [
+        "Small Space Port v2",
+        "Pequena Estação Espacial v2"
+      ]
+    },
+    {
+      "id": 533,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 534,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 535,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 536,
+      "Name": [
+        "Fast Destroyer",
+        "Contratorpedeiro Rápido"
+      ]
+    },
+    {
+      "id": 537,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 537,
+      "Name": [
+        "Small Space Port v3",
+        "Pequena Estação Espacial v3"
+      ]
+    },
+    {
+      "id": 538,
+      "Name": [
+        "Fleet Destroyer",
+        "Contratorpedeiro de Frota"
+      ]
+    },
+    {
+      "id": 539,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 540,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 540,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 541,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 542,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 543,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 544,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 545,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 546,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 547,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 548,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 549,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 550,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 550,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 551,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 552,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 553,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 554,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 555,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 556,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 557,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 557,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 558,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 558,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 559,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 559,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 560,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 560,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 561,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 561,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 562,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 562,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave Mineradora"
+      ]
+    },
+    {
+      "id": 563,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 563,
+      "Name": [
+        "Small Freighter",
+        "Pequeno Cargueiro"
+      ]
+    },
+    {
+      "id": 564,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 564,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação Mineradora"
+      ]
+    },
+    {
+      "id": 565,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 565,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 566,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 566,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 567,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 567,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 568,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 568,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 569,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 569,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 570,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 570,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 571,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 571,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 572,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 572,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 573,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 573,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 574,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 574,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 575,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 575,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 576,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 576,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 577,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 577,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 578,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 578,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 579,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 579,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 580,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 581,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 581,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 582,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 582,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 583,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 583,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 584,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 584,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 585,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 585,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 586,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 586,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonial"
+      ]
+    },
+    {
+      "id": 587,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 587,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 588,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 588,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 589,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 589,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 590,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 590,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 591,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 591,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 592,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 592,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 593,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 593,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 594,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 594,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 595,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 596,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 596,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 597,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": 597,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 598,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 598,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 599,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 599,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 600,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 600,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 601,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 601,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 602,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 602,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 603,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave de Colonização"
+      ]
+    },
+    {
+      "id": 603,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 604,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 604,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 605,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 605,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 606,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 606,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 607,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 607,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 608,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 608,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 609,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 609,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 610,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 610,
+      "Name": [
+        "Massive Troop Transport",
+        "Enorme Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 611,
+      "Name": [
+        "Large Passenger Ship",
+        "Grande Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 611,
+      "Name": [
+        "Battleship",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 612,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 612,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 613,
+      "Name": [
+        "Large Troop Transport",
+        "Grande Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 613,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 614,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 614,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 615,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 615,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 616,
+      "Name": [
+        "Large Construction Ship",
+        "Grande Nave de Construção"
+      ]
+    },
+    {
+      "id": 616,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 617,
+      "Name": [
+        "Expedition Transport",
+        "Transportador de Expedição"
+      ]
+    },
+    {
+      "id": 617,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 618,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 618,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 619,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 619,
+      "Name": [
+        "Battlecruiser",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 620,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 620,
+      "Name": [
+        "Light Carrier",
+        "Porta-Aviões Leve"
+      ]
+    },
+    {
+      "id": 621,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 621,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 622,
+      "Name": [
+        "Army Transport",
+        "Transportador de Exército"
+      ]
+    },
+    {
+      "id": 622,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 623,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 623,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 624,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 624,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 625,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 625,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 626,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 626,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 627,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 627,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 628,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 628,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 629,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 629,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 630,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 630,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 631,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 631,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 632,
+      "Name": [
+        "Expedition Transport",
+        "Transportador de Expedição"
+      ]
+    },
+    {
+      "id": 632,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 633,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 633,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 634,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Massiva"
+      ]
+    },
+    {
+      "id": 634,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 635,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 635,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 636,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 636,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 637,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 637,
+      "Name": [
+        "Army Transport",
+        "Transportador de Exército"
+      ]
+    },
+    {
+      "id": 638,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 638,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 639,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 639,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 640,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 640,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 641,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 641,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 642,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 642,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 643,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 643,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 644,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 644,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 645,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 645,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 646,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 646,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 647,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 647,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 648,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 648,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 649,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 649,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 650,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 650,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 651,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 651,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 652,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 652,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 653,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 653,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 654,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 654,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 655,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 655,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 656,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 656,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 657,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 657,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 658,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 658,
+      "Name": [
+        "Small Passenger Ship",
+        "Nave de Passageiros Pequena"
+      ]
+    },
+    {
+      "id": 659,
+      "Name": [
+        "Small Fuel Tanker",
+        "Petroleiro Pequeno"
+      ]
+    },
+    {
+      "id": 659,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 660,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 660,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 661,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 661,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 662,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 662,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 663,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 663,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 664,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 664,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 665,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 666,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 666,
+      "Name": [
+        "Medium Troop Transport",
+        "Transportador de Tropas Médio"
+      ]
+    },
+    {
+      "id": 667,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 667,
+      "Name": [
+        "Small Space Port v3",
+        "Porto Espacial Pequeno v3"
+      ]
+    },
+    {
+      "id": 668,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 668,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 669,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 669,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 670,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 670,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 671,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 671,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonial"
+      ]
+    },
+    {
+      "id": 672,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 672,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 673,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 673,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 674,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 674,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Petroleiro"
+      ]
+    },
+    {
+      "id": 675,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 675,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 676,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 676,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 677,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 677,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 678,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 678,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 679,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 679,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Esquadra"
+      ]
+    },
+    {
+      "id": 680,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 681,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 681,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 682,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 682,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 683,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 683,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 684,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 684,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 685,
+      "Name": [
+        "Large Mining Ship",
+        "Grande Nave de Mineração"
+      ]
+    },
+    {
+      "id": 685,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 686,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 686,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 687,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 687,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 688,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 688,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave Colonial"
+      ]
+    },
+    {
+      "id": 689,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 689,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 690,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Esquadra"
+      ]
+    },
+    {
+      "id": 690,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 691,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 691,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 692,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 692,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 693,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 693,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 694,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 694,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 695,
+      "Name": [
+        "Massive Troop Transport",
+        "Enorme Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 695,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 696,
+      "Name": [
+        "Battleship",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 696,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 697,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 697,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 698,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 698,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 699,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 699,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 700,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 700,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 701,
+      "Name": [
+        "Large Construction Ship",
+        "Navio de Construção Grande"
+      ]
+    },
+    {
+      "id": 701,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 702,
+      "Name": [
+        "Large Exploration Ship",
+        "Navio de Exploração Grande"
+      ]
+    },
+    {
+      "id": 702,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 703,
+      "Name": [
+        "Large Colony Ship",
+        "Nave Colonial Grande"
+      ]
+    },
+    {
+      "id": 703,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 704,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 704,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 705,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 705,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 706,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 706,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 707,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 707,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 708,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 708,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 709,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 709,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 710,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 710,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 711,
+      "Name": [
+        "Battleship",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 711,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 712,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 712,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 713,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 713,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 714,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 714,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 715,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 715,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 716,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 716,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 717,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 717,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 718,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 718,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 719,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 719,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Gigante"
+      ]
+    },
+    {
+      "id": 720,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 720,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 721,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 721,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 722,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 722,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 723,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 723,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 724,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 724,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 725,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 725,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 726,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 726,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 727,
+      "Name": [
+        "Small Freighter",
+        "Cargueiro Pequeno"
+      ]
+    },
+    {
+      "id": 728,
+      "Name": [
+        "Small Freighter",
+        "Cargueiro Pequeno"
+      ]
+    },
+    {
+      "id": 729,
+      "Name": [
+        "Small Freighter",
+        "Cargueiro Pequeno"
+      ]
+    },
+    {
+      "id": 730,
+      "Name": [
+        "Small Freighter",
+        "Cargueiro Pequeno"
+      ]
+    },
+    {
+      "id": 731,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 732,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 733,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 734,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 735,
+      "Name": [
+        "Colony Ship",
+        "Nave Colonial"
+      ]
+    },
+    {
+      "id": 736,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 737,
+      "Name": [
+        "Hive Menace",
+        "Ameaça da Colmeia"
+      ]
+    },
+    {
+      "id": 737,
+      "Name": [
+        "Hive Carrier",
+        "Nave-Mãe da Colmeia"
+      ]
+    },
+    {
+      "id": 738,
+      "Name": [
+        "Drone Bomber",
+        "Bombardeiro Drone"
+      ]
+    },
+    {
+      "id": 739,
+      "Name": [
+        "Drone Fighter",
+        "Caça Drone"
+      ]
+    },
+    {
+      "id": 740,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 741,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 742,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 743,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 744,
+      "Name": [
+        "Destroyer",
+        "Contratorpedeiro"
+      ]
+    },
+    {
+      "id": 745,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 746,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 747,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 748,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 749,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 750,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 751,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 752,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 753,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 754,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 755,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 756,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 757,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 758,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 759,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 760,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 761,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Navio-Tanque Médio"
+      ]
+    },
+    {
+      "id": 762,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Cargueiro de Combustível Médio"
+      ]
+    },
+    {
+      "id": 763,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Cargueiro de Combustível Médio"
+      ]
+    },
+    {
+      "id": 764,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 765,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 766,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 767,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 768,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 769,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 770,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 771,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 772,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 773,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 774,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 775,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 776,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 777,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 778,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 779,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 780,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 781,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 782,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 783,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 784,
+      "Name": [
+        "Small Passenger Ship",
+        "Nave de Passageiros Pequena"
+      ]
+    },
+    {
+      "id": 785,
+      "Name": [
+        "Small Fuel Tanker",
+        "Navio-Tanque Pequeno"
+      ]
+    },
+    {
+      "id": 786,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 787,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 788,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 789,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 790,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 792,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 793,
+      "Name": [
+        "Small Space Port v3",
+        "Porto Espacial Pequeno v3"
+      ]
+    },
+    {
+      "id": 794,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 795,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 796,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 797,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 798,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 799,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 800,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 801,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Esquadra"
+      ]
+    },
+    {
+      "id": 802,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 803,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 804,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonial Média"
+      ]
+    },
+    {
+      "id": 805,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 806,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 807,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 808,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 809,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 810,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 811,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 812,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 813,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 814,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave de Colonização"
+      ]
+    },
+    {
+      "id": 815,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 816,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 817,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 818,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 819,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 820,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 821,
+      "Name": [
+        "Massive Troop Transport",
+        "Enorme Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 822,
+      "Name": [
+        "Battleship",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 823,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 824,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 825,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 826,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 827,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 828,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 829,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 830,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 831,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 832,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 833,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 834,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 835,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 836,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 837,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 838,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 839,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 840,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 841,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 842,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 843,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 844,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 845,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 846,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 847,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 848,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 849,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 850,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 851,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 852,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 853,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 854,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 855,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 856,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 857,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 858,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 859,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 860,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 861,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 862,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 863,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 864,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 865,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 866,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 867,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 868,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 869,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 870,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 871,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 872,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 873,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 874,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 875,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Esquadra"
+      ]
+    },
+    {
+      "id": 877,
+      "Name": [
+        "Medium Troop Transport",
+        "Transportador de Tropas Médio"
+      ]
+    },
+    {
+      "id": 878,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 879,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 880,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 881,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 882,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 883,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 884,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 885,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 886,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 887,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 888,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 889,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 890,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 891,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 892,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 893,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 894,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 895,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 896,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 897,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 898,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 899,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave Colonial"
+      ]
+    },
+    {
+      "id": 900,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 901,
+      "Name": [
+        "Light Carrier",
+        "Porta-Aeronaves Leve"
+      ]
+    },
+    {
+      "id": 902,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 903,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 904,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 905,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 906,
+      "Name": [
+        "Massive Troop Transport",
+        "Enorme Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 907,
+      "Name": [
+        "Battleship",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 908,
+      "Name": [
+        "Carrier",
+        "Porta-Aeronaves"
+      ]
+    },
+    {
+      "id": 909,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 910,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 911,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 912,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 913,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 914,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 915,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 916,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 917,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 918,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 919,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 920,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 921,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves da Frota"
+      ]
+    },
+    {
+      "id": 922,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 923,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 924,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 925,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 926,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 927,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 928,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 929,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 930,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 931,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 932,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 933,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 934,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 935,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 936,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 937,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 938,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Rebastecedor Médio"
+      ]
+    },
+    {
+      "id": 939,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 940,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 941,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 942,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 943,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 944,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 945,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 946,
+      "Name": [
+        "Small Freighter",
+        "Pequeno Cargueiro"
+      ]
+    },
+    {
+      "id": 947,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 948,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 949,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 950,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 951,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 952,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 953,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 954,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 955,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 956,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 957,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Tanque de Combustível"
+      ]
+    },
+    {
+      "id": 958,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 959,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 960,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 961,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 962,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Esquadra"
+      ]
+    },
+    {
+      "id": 964,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 965,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 966,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 967,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 968,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 969,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 970,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 971,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 972,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 973,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 974,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 975,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 976,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 977,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 978,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 979,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 980,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 981,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 982,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 983,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 984,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 985,
+      "Name": [
+        "Large Exploration Ship",
+        "Grande Nave de Exploração"
+      ]
+    },
+    {
+      "id": 986,
+      "Name": [
+        "Large Colony Ship",
+        "Grande Nave de Colonização"
+      ]
+    },
+    {
+      "id": 987,
+      "Name": [
+        "Battlecruiser",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 988,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 989,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 990,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 991,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 992,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 993,
+      "Name": [
+        "Massive Troop Transport",
+        "Enorme Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 994,
+      "Name": [
+        "Battleship",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 995,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 996,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 997,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 998,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 999,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 1000,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 1001,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 1002,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 1003,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 1004,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 1005,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 1006,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 1007,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 1008,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 1009,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 1010,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 1011,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 1012,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 1013,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 1014,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 1015,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 1016,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 1017,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1018,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 1019,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 1020,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1021,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 1022,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 1023,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 1024,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 1025,
+      "Name": [
+        "Large Fuel Tanker",
+        "Navio-Tanque Grande"
+      ]
+    },
+    {
+      "id": 1026,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 1027,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 1028,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 1029,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 1030,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 1031,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 1032,
+      "Name": [
+        "Small Freighter",
+        "Pequeno Cargueiro"
+      ]
+    },
+    {
+      "id": 1033,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 1034,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 1035,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 1036,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 1037,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 1038,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 1039,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 1040,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 1041,
+      "Name": [
+        "Medium Mining Ship",
+        "Navio de Mineração Médio"
+      ]
+    },
+    {
+      "id": 1042,
+      "Name": [
+        "Small Passenger Ship",
+        "Navio de Passageiros Pequeno"
+      ]
+    },
+    {
+      "id": 1043,
+      "Name": [
+        "Small Fuel Tanker",
+        "Navio-Tanque de Combustível Pequeno"
+      ]
+    },
+    {
+      "id": 1044,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 1045,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 1046,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 1047,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 1048,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 1050,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 1051,
+      "Name": [
+        "Small Space Port v3",
+        "Porto Espacial Pequeno v3"
+      ]
+    },
+    {
+      "id": 1052,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Navio-Tanque de Combustível Médio"
+      ]
+    },
+    {
+      "id": 1053,
+      "Name": [
+        "Medium Construction Ship",
+        "Navio de Construção Médio"
+      ]
+    },
+    {
+      "id": 1054,
+      "Name": [
+        "Medium Exploration Ship",
+        "Navio de Exploração Médio"
+      ]
+    },
+    {
+      "id": 1055,
+      "Name": [
+        "Large Mining Ship",
+        "Navio de Mineração Grande"
+      ]
+    },
+    {
+      "id": 1056,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 1057,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 1058,
+      "Name": [
+        "Heavy Destroyer",
+        "Contratorpedeiro Pesado"
+      ]
+    },
+    {
+      "id": 1059,
+      "Name": [
+        "Fast Destroyer",
+        "Contratorpedeiro Rápido"
+      ]
+    },
+    {
+      "id": 1060,
+      "Name": [
+        "Fleet Destroyer",
+        "Contratorpedeiro de Esquadra"
+      ]
+    },
+    {
+      "id": 1061,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 1062,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 1063,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 1064,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 1065,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 1066,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 1067,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 1068,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 1069,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 1070,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 1071,
+      "Name": [
+        "Large Construction Ship",
+        "Navio de Construção Grande"
+      ]
+    },
+    {
+      "id": 1072,
+      "Name": [
+        "Large Exploration Ship",
+        "Navio de Exploração Grande"
+      ]
+    },
+    {
+      "id": 1073,
+      "Name": [
+        "Large Colony Ship",
+        "Navio-Colônia Grande"
+      ]
+    },
+    {
+      "id": 1074,
+      "Name": [
+        "Battlecruiser",
+        "Cruzador de Batalha"
+      ]
+    },
+    {
+      "id": 1075,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 1076,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 1077,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 1078,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 1079,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1080,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 1081,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 1082,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 1083,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 1084,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 1085,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 1086,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 1087,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 1088,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 1089,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 1090,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 1091,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 1092,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 1093,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 1094,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 1095,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 1096,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 1097,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 1098,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 1099,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 1100,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 1101,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 1102,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 1103,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 1104,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1105,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 1106,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 1107,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque Pesado"
+      ]
+    },
+    {
+      "id": 1108,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 1109,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 1110,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 1111,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 1112,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 1113,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 1114,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 1115,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 1116,
+      "Name": [
+        "Hive Frigate",
+        "Fragata da Colmeia"
+      ]
+    },
+    {
+      "id": 1117,
+      "Name": [
+        "Hive Destroyer",
+        "Destróier da Colmeia"
+      ]
+    },
+    {
+      "id": 1123,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 1124,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 1125,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 1126,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonial"
+      ]
+    },
+    {
+      "id": 1127,
+      "Name": [
+        "Medium Mining Ship",
+        "Média Nave de Mineração"
+      ]
+    },
+    {
+      "id": 1128,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 1129,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 1130,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 1131,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 1132,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 1133,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 1134,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Esquadra"
+      ]
+    },
+    {
+      "id": 1136,
+      "Name": [
+        "Medium Troop Transport",
+        "Transportador de Tropas Médio"
+      ]
+    },
+    {
+      "id": 1137,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 1138,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Navio-Tanque Médio"
+      ]
+    },
+    {
+      "id": 1139,
+      "Name": [
+        "Medium Construction Ship",
+        "Navio de Construção Médio"
+      ]
+    },
+    {
+      "id": 1140,
+      "Name": [
+        "Medium Exploration Ship",
+        "Navio de Exploração Médio"
+      ]
+    },
+    {
+      "id": 1141,
+      "Name": [
+        "Large Mining Ship",
+        "Navio de Mineração Grande"
+      ]
+    },
+    {
+      "id": 1142,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 1143,
+      "Name": [
+        "Medium Passenger Ship",
+        "Navio de Passageiros Médio"
+      ]
+    },
+    {
+      "id": 1144,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 1145,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 1146,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Esquadra"
+      ]
+    },
+    {
+      "id": 1147,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 1148,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 1149,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonial Média"
+      ]
+    },
+    {
+      "id": 1150,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 1151,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 1152,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 1153,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 1154,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 1155,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 1156,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 1157,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": 1158,
+      "Name": [
+        "Large Exploration Ship",
+        "Nave de Exploração Grande"
+      ]
+    },
+    {
+      "id": 1159,
+      "Name": [
+        "Large Colony Ship",
+        "Nave Colonial Grande"
+      ]
+    },
+    {
+      "id": 1160,
+      "Name": [
+        "Battlecruiser",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 1161,
+      "Name": [
+        "Light Carrier",
+        "Porta-Aviões Leve"
+      ]
+    },
+    {
+      "id": 1162,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 1163,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 1164,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 1165,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1166,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Pesado"
+      ]
+    },
+    {
+      "id": 1167,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 1168,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 1169,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 1170,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 1171,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": 1172,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 1173,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 1174,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 1175,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave Colonial Pesada"
+      ]
+    },
+    {
+      "id": 1176,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 1177,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 1178,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 1179,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 1180,
+      "Name": [
+        "Dreadnought",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 1181,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 1182,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 1183,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 1184,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 1185,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 1186,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 1187,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 1188,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 1189,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 1190,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1191,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 1192,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 1193,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1194,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 1195,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 1196,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 1197,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 1198,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ],
+      "Description": [
+        "DO NOT ADD TO TECH TREE",
+        "NÃO ADICIONAR À ÁRVORE DE TECNOLOGIA"
+      ]
+    },
+    {
+      "id": 1199,
+      "Name": [
+        "Shakturi Planet Destroyer",
+        "Destruidor de Planetas Shakturi"
+      ]
+    },
+    {
+      "id": 1200,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 1201,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 1202,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 1203,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 1204,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 1205,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1206,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1207,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1208,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1209,
+      "Name": [
+        "Gyrfalcon Interceptor",
+        "Interceptador Gyrfalcon"
+      ]
+    },
+    {
+      "id": 1210,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 1211,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 1212,
+      "Name": [
+        "Small Freighter",
+        "Pequeno Cargueiro"
+      ]
+    },
+    {
+      "id": 1213,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 1214,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 1215,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 1216,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 1217,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 1218,
+      "Name": [
+        "Small Freighter",
+        "Pequeno Cargueiro"
+      ]
+    },
+    {
+      "id": 1219,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 1220,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 1221,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 1222,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 1223,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 1224,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 1225,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 1226,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 1227,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 1228,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 1229,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 1230,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": 1231,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 1232,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 1233,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 1234,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 1236,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": 1237,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 1238,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Cargueiro de Combustível Médio"
+      ]
+    },
+    {
+      "id": 1239,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 1240,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 1241,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 1242,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 1243,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 1244,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 1245,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 1246,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 1247,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 1248,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 1249,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 1250,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 1251,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 1252,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 1253,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 1254,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 1255,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 1256,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 1257,
+      "Name": [
+        "Large Construction Ship",
+        "Navio de Construção Grande"
+      ]
+    },
+    {
+      "id": 1258,
+      "Name": [
+        "Large Exploration Ship",
+        "Navio de Exploração Grande"
+      ]
+    },
+    {
+      "id": 1259,
+      "Name": [
+        "Large Colony Ship",
+        "Navio-Colônia Grande"
+      ]
+    },
+    {
+      "id": 1260,
+      "Name": [
+        "Battlecruiser",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 1261,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 1262,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 1263,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 1264,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 1265,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1266,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 1267,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 1268,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 1269,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 1270,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 1271,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 1272,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 1273,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 1274,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 1275,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 1276,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 1277,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 1278,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 1279,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 1280,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 1281,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves da Frota"
+      ]
+    },
+    {
+      "id": 1282,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 1283,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 1284,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 1285,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 1286,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 1287,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 1288,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 1289,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 1290,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1291,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 1292,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 1293,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1294,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 1295,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 1296,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 1297,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 1298,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": 1299,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": 1300,
+      "Name": [
+        "Small Space Port",
+        "Pequeno Porto Espacial"
+      ]
+    },
+    {
+      "id": 1301,
+      "Name": [
+        "Small Construction Ship",
+        "Pequena Nave de Construção"
+      ]
+    },
+    {
+      "id": 1302,
+      "Name": [
+        "Small Exploration Ship",
+        "Pequena Nave de Exploração"
+      ]
+    },
+    {
+      "id": 1303,
+      "Name": [
+        "Small Mining Ship",
+        "Pequena Nave de Mineração"
+      ]
+    },
+    {
+      "id": 1304,
+      "Name": [
+        "Small Freighter",
+        "Pequena Cargueira"
+      ]
+    },
+    {
+      "id": 1305,
+      "Name": [
+        "Small Mining Station",
+        "Pequena Estação de Mineração"
+      ]
+    },
+    {
+      "id": 1306,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": 1307,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": 1308,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": 1309,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": 1310,
+      "Name": [
+        "Small Troop Transport",
+        "Pequeno Transporte de Tropas"
+      ]
+    },
+    {
+      "id": 1311,
+      "Name": [
+        "Small Space Port v2",
+        "Pequeno Porto Espacial v2"
+      ]
+    },
+    {
+      "id": 1312,
+      "Name": [
+        "Small Colony Ship",
+        "Pequena Nave Colonizadora"
+      ]
+    },
+    {
+      "id": 1313,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave de Mineração Média"
+      ]
+    },
+    {
+      "id": 1314,
+      "Name": [
+        "Small Passenger Ship",
+        "Pequena Nave de Passageiros"
+      ]
+    },
+    {
+      "id": 1315,
+      "Name": [
+        "Small Fuel Tanker",
+        "Pequeno Cargueiro de Combustível"
+      ]
+    },
+    {
+      "id": 1316,
+      "Name": [
+        "Large Mining Station",
+        "Grande Estação de Mineração"
+      ]
+    },
+    {
+      "id": 1317,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": 1318,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": 1319,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": 1320,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": 1322,
+      "Name": [
+        "Medium Troop Transport",
+        "Transportador de Tropas Médio"
+      ]
+    },
+    {
+      "id": 1323,
+      "Name": [
+        "Small Space Port v3",
+        "Pequeno Porto Espacial v3"
+      ]
+    },
+    {
+      "id": 1324,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Cargueiro de Combustível Médio"
+      ]
+    },
+    {
+      "id": 1325,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": 1326,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": 1327,
+      "Name": [
+        "Large Mining Ship",
+        "Nave de Mineração Grande"
+      ]
+    },
+    {
+      "id": 1328,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": 1329,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": 1330,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": 1331,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": 1332,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": 1333,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": 1334,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": 1335,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonizadora Média"
+      ]
+    },
+    {
+      "id": 1336,
+      "Name": [
+        "Large Fuel Tanker",
+        "Petroleiro Grande"
+      ]
+    },
+    {
+      "id": 1337,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": 1338,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": 1339,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": 1340,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": 1341,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": 1342,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": 1343,
+      "Name": [
+        "Large Construction Ship",
+        "Navio de Construção Grande"
+      ]
+    },
+    {
+      "id": 1344,
+      "Name": [
+        "Large Exploration Ship",
+        "Navio de Exploração Grande"
+      ]
+    },
+    {
+      "id": 1345,
+      "Name": [
+        "Large Colony Ship",
+        "Navio-Colônia Grande"
+      ]
+    },
+    {
+      "id": 1346,
+      "Name": [
+        "Battlecruiser",
+        "Cruzador de Batalha"
+      ]
+    },
+    {
+      "id": 1347,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": 1348,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": 1349,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": 1350,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": 1351,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": 1352,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Massivo"
+      ]
+    },
+    {
+      "id": 1353,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": 1354,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": 1355,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": 1356,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": 1357,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando da Frota"
+      ]
+    },
+    {
+      "id": 1358,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": 1359,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": 1360,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": 1361,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave-Colônia Enorme"
+      ]
+    },
+    {
+      "id": 1362,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": 1363,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": 1364,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": 1365,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": 1366,
+      "Name": [
+        "Dreadnought",
+        "Couraçado"
+      ]
+    },
+    {
+      "id": 1367,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 1368,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": 1369,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": 1370,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": 1371,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": 1372,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": 1373,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": 1374,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": 1375,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": 1376,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1377,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": 1378,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Ataque"
+      ]
+    },
+    {
+      "id": 1379,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": 1380,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 1381,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": 1382,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": 1383,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 1384,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1385,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1386,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1387,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1388,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1389,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1390,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1391,
+      "Name": [
+        "Teekan Salvage Platform",
+        "Plataforma de Salvamento Teekan"
+      ]
+    },
+    {
+      "id": 1392,
+      "Name": [
+        "Quameno Droid Factory",
+        "Fábrica de Droids Quameno"
+      ]
+    },
+    {
+      "id": 1393,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1394,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1395,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1396,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 1402,
+      "Name": [
+        "Small Freighter",
+        "Cargueiro Pequeno"
+      ]
+    }
+  ]
+}

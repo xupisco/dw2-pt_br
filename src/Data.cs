@@ -1,0 +1,279 @@
+using System.Collections;
+using System.Reflection;
+using System.Text.Json;
+using DistantWorlds.Types;
+using DistantWorlds2;
+using HarmonyLib;
+
+namespace DW2PtBr;
+
+/// <summary>
+/// Names and descriptions of the game's data (components, research, hulls, resources...), from text\data\*.json.
+/// Each entry is type + id + field + the English it replaces. A value is only changed when the game's current
+/// English matches, so DLC entries simply find nothing without the DLC, and entries whose English changed in a
+/// game update are left alone (logged). The game keeps a static copy of the data and a copy in each galaxy,
+/// which travels with the save: before a save the English goes back, so saves never carry our text.
+/// </summary>
+internal static class Data
+{
+    private sealed class Kind
+    {
+        public string Type;
+        public string IdMember;
+        /// <summary>id -> field -> English -> Portuguese</summary>
+        public readonly Dictionary<int, Dictionary<string, Dictionary<string, string>>> Forward = new();
+        /// <summary>id -> field -> Portuguese -> English</summary>
+        public readonly Dictionary<int, Dictionary<string, Dictionary<string, string>>> Back = new();
+    }
+
+    private static readonly Dictionary<string, Kind> kinds = new();
+    private static readonly Dictionary<(Type, string), Func<object, object>> getters = new();
+    private static readonly Dictionary<(Type, string), Action<object, object>> setters = new();
+    private static readonly HashSet<string> loggedMismatch = new();
+    private static readonly object gate = new();
+
+    public static void Load(string folder)
+    {
+        if (!Directory.Exists(folder))
+        {
+            Log.Error("Data folder not found: " + folder);
+            return;
+        }
+        foreach (string path in Directory.GetFiles(folder, "*.json"))
+        {
+            try
+            {
+                using var doc = JsonDocument.Parse(File.ReadAllText(path));
+                var root = doc.RootElement;
+                var kind = new Kind { Type = root.GetProperty("type").GetString(), IdMember = root.GetProperty("idMember").GetString() };
+                int entries = 0;
+                foreach (var item in root.GetProperty("items").EnumerateArray())
+                {
+                    int id = item.GetProperty("id").GetInt32();
+                    foreach (var p in item.EnumerateObject())
+                    {
+                        if (p.Name == "id" || p.Value.ValueKind != JsonValueKind.Array || p.Value.GetArrayLength() != 2)
+                        {
+                            continue;
+                        }
+                        string en = p.Value[0].GetString();
+                        string pt = p.Value[1].GetString();
+                        if (Core.Mark)
+                        {
+                            pt = "^" + pt;
+                        }
+                        Add(kind.Forward, id, p.Name, en, pt);
+                        Add(kind.Back, id, p.Name, pt, en);
+                        entries++;
+                    }
+                }
+                kinds[kind.Type] = kind;
+                Log.Info($"Data {kind.Type}: {entries} texts");
+            }
+            catch (Exception e)
+            {
+                Log.Error($"Data file {Path.GetFileName(path)} could not be read: {e.Message}");
+            }
+        }
+    }
+
+    public static void Install(Harmony harmony)
+    {
+        var g = typeof(Galaxy);
+        harmony.Patch(AccessTools.Method(g, nameof(Galaxy.LoadStaticBaseData)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterLoadStatic)));
+        harmony.Patch(AccessTools.Method(g, nameof(Galaxy.CopyStaticBaseDataToGalaxyInstance)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterCopyToGalaxy)));
+        harmony.Patch(AccessTools.Method(g, nameof(Galaxy.CopyGalaxyInstanceToStaticBaseData)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterCopyToStatic)));
+        harmony.Patch(AccessTools.Method(g, nameof(Galaxy.LoadApplyStaticBaseDataVariable)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterLoadApplyVariable)));
+
+        var d = typeof(DWGame);
+        harmony.Patch(AccessTools.Method(d, nameof(DWGame.SaveGame)),
+            prefix: new HarmonyMethod(typeof(Data), nameof(BeforeSave)), postfix: new HarmonyMethod(typeof(Data), nameof(AfterSaveGame)));
+        harmony.Patch(AccessTools.Method(d, nameof(DWGame.BeginSaveGame)),
+            prefix: new HarmonyMethod(typeof(Data), nameof(BeforeBeginSave)));
+        harmony.Patch(AccessTools.Method(d, nameof(DWGame.EndSaveGame)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterEndSave)));
+        harmony.Patch(AccessTools.Method(d, nameof(DWGame.EndLoadGame)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterEndLoad)));
+    }
+
+    /// <summary>In case the game loaded its data before the mod started.</summary>
+    public static void ApplyNow() => Apply(null, "at start", forward: true);
+
+    private static void AfterLoadStatic() => Apply(null, "after LoadStaticBaseData", forward: true);
+
+    private static void AfterCopyToGalaxy(Galaxy galaxy) => Apply(galaxy, "after CopyStaticBaseDataToGalaxyInstance", forward: true);
+
+    private static void AfterCopyToStatic(Galaxy galaxy) => Apply(galaxy, "after CopyGalaxyInstanceToStaticBaseData", forward: true);
+
+    private static void AfterLoadApplyVariable(Galaxy galaxy) => Apply(galaxy, "after LoadApplyStaticBaseDataVariable", forward: true);
+
+    private static void BeforeSave(DWGame __instance, string filePath) => Apply(__instance.Galaxy, $"before SaveGame {Path.GetFileName(filePath)} (thread {Environment.CurrentManagedThreadId})", forward: false);
+
+    private static void AfterSaveGame() => Log.Info($"SaveGame returned (thread {Environment.CurrentManagedThreadId})");
+
+    private static void BeforeBeginSave(DWGame __instance, string filePath) => Apply(__instance.Galaxy, $"before BeginSaveGame {Path.GetFileName(filePath)} (thread {Environment.CurrentManagedThreadId})", forward: false);
+
+    private static void AfterEndSave(DWGame __instance) => Apply(__instance.Galaxy, $"after EndSaveGame (thread {Environment.CurrentManagedThreadId})", forward: true);
+
+    private static void AfterEndLoad(DWGame __instance) => Apply(__instance.Galaxy, "after EndLoadGame", forward: true);
+
+    /// <summary>Translates (forward) or puts the English back, in the static data and, when given, in the galaxy's copies.</summary>
+    private static void Apply(Galaxy galaxy, string when, bool forward)
+    {
+        if (kinds.Count == 0)
+        {
+            return;
+        }
+        lock (gate)
+        {
+            try
+            {
+                int changed = 0, already = 0, other = 0;
+                foreach (var field in typeof(Galaxy).GetFields(BindingFlags.Public | BindingFlags.Static | BindingFlags.Instance))
+                {
+                    if (!field.IsStatic && galaxy == null)
+                    {
+                        continue;
+                    }
+                    var itemType = ItemType(field.FieldType);
+                    if (itemType == null || !kinds.TryGetValue(itemType.Name, out var kind))
+                    {
+                        continue;
+                    }
+                    if (field.GetValue(field.IsStatic ? null : galaxy) is not IEnumerable list)
+                    {
+                        continue;
+                    }
+                    foreach (object item in list)
+                    {
+                        if (item != null)
+                        {
+                            ApplyItem(kind, item, forward, ref changed, ref already, ref other);
+                        }
+                    }
+                }
+                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text");
+            }
+            catch (Exception e)
+            {
+                Log.Error($"Data {when} failed: {e}");
+            }
+        }
+    }
+
+    private static void ApplyItem(Kind kind, object item, bool forward, ref int changed, ref int already, ref int other)
+    {
+        var type = item.GetType();
+        if (Getter(type, kind.IdMember)?.Invoke(item) is not { } idValue)
+        {
+            return;
+        }
+        int id = Convert.ToInt32(idValue);
+        var map = forward ? kind.Forward : kind.Back;
+        var reverse = forward ? kind.Back : kind.Forward;
+        if (!map.TryGetValue(id, out var fields))
+        {
+            return;
+        }
+        foreach (var (fieldName, values) in fields)
+        {
+            var get = Getter(type, fieldName);
+            var set = Setter(type, fieldName);
+            if (get == null || set == null)
+            {
+                continue;
+            }
+            string current = Normalize(get(item) as string);
+            if (current == null)
+            {
+                continue;
+            }
+            if (values.TryGetValue(current, out string replacement))
+            {
+                set(item, replacement);
+                changed++;
+            }
+            else if (reverse.TryGetValue(id, out var rf) && rf.TryGetValue(fieldName, out var rv) && rv.ContainsKey(current))
+            {
+                already++;
+            }
+            else
+            {
+                other++;
+                string key = $"{kind.Type} {id} {fieldName}";
+                if (forward && loggedMismatch.Add(key) && loggedMismatch.Count <= 200)
+                {
+                    Log.Info($"  other text: {key} = [{Short(current)}]");
+                }
+            }
+        }
+    }
+
+    /// <summary>The item type of a list field: ComponentDefinitionList -> ComponentDefinition.</summary>
+    private static Type ItemType(Type listType)
+    {
+        if (listType == typeof(string) || !typeof(IEnumerable).IsAssignableFrom(listType))
+        {
+            return null;
+        }
+        foreach (var i in listType.GetInterfaces().Append(listType))
+        {
+            if (i.IsGenericType && i.GetGenericTypeDefinition() == typeof(IEnumerable<>))
+            {
+                return i.GetGenericArguments()[0];
+            }
+        }
+        return null;
+    }
+
+    private static Func<object, object> Getter(Type type, string name)
+    {
+        if (getters.TryGetValue((type, name), out var g))
+        {
+            return g;
+        }
+        var prop = AccessTools.Property(type, name);
+        var field = prop == null ? AccessTools.Field(type, name) : null;
+        g = prop?.GetMethod != null ? prop.GetValue : field != null ? field.GetValue : null;
+        getters[(type, name)] = g;
+        return g;
+    }
+
+    private static Action<object, object> Setter(Type type, string name)
+    {
+        if (setters.TryGetValue((type, name), out var s))
+        {
+            return s;
+        }
+        var prop = AccessTools.Property(type, name);
+        var field = prop == null ? AccessTools.Field(type, name) : null;
+        s = prop?.SetMethod != null ? prop.SetValue : field != null && !field.IsInitOnly ? field.SetValue : null;
+        if (s == null)
+        {
+            Log.Warn($"{type.Name}.{name} cannot be written");
+        }
+        setters[(type, name)] = s;
+        return s;
+    }
+
+    private static void Add(Dictionary<int, Dictionary<string, Dictionary<string, string>>> map, int id, string field, string from, string to)
+    {
+        if (!map.TryGetValue(id, out var fields))
+        {
+            map[id] = fields = new();
+        }
+        if (!fields.TryGetValue(field, out var values))
+        {
+            fields[field] = values = new();
+        }
+        values[from] = to;
+    }
+
+    private static string Normalize(string s) => s?.Replace("\r\n", "\n").Replace('\r', '\n');
+
+    private static string Short(string s) => s.Length <= 80 ? s.Replace("\n", "\\n") : s.Substring(0, 80).Replace("\n", "\\n") + "...";
+}

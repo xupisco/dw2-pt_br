@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>DW2PtBr</AssemblyName>
+    <RootNamespace>DW2PtBr</RootNamespace>
+    <Version>0.0.3</Version>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <!-- Override with: dotnet build -p:GameDir="..." -->
+    <GameDir Condition="'$(GameDir)' == ''">D:\games\steam\steamapps\common\Distant Worlds 2</GameDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony" HintPath="$(GameDir)\0Harmony.dll" Private="false" />
+    <Reference Include="DistantWorlds2" HintPath="$(GameDir)\DistantWorlds2.dll" Private="false" />
+    <Reference Include="DistantWorlds.Types" HintPath="$(GameDir)\DistantWorlds.Types.dll" Private="false" />
+    <Reference Include="Stride.Engine" HintPath="$(GameDir)\Stride.Engine.dll" Private="false" />
+    <Reference Include="Stride.Games" HintPath="$(GameDir)\Stride.Games.dll" Private="false" />
+    <Reference Include="Stride.Core" HintPath="$(GameDir)\Stride.Core.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="mod.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="text\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

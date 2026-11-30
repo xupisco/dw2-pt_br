@@ -1,0 +1,461 @@
+{
+  "type": "SpaceItemDefinition",
+  "idMember": "SpaceItemDefinitionId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Power Conduit",
+        "Condutor de Energia"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Structural Reinforcement",
+        "Reforço Estrutural"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Hull Plating",
+        "Blindagem do Casco"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Hull Section",
+        "Seção do Casco"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Radome Fragment",
+        "Fragmento de Radome"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Structural Girder",
+        "Viga Estrutural"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Reinforced Strut",
+        "Escora Reforçada"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Bulkhead Section",
+        "Seção de Antepara"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Super Capacitor",
+        "Supercapacitor"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Reactor Core",
+        "Núcleo do Reator"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Power Shunt Scrap",
+        "Sucata de Desvio de Energia"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Hull Section",
+        "Seção de Casco"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Hull Section",
+        "Seção de Casco"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Bulkhead Section",
+        "Seção de Antepara"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Power Relay",
+        "Relé de Energia"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Gantry",
+        "Plataforma de Montagem"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Power Conduit",
+        "Condutor de Energia"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Structural Isogrid",
+        "Isogrelha Estrutural"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Hull Reinforcement",
+        "Reforço de Casco"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Hull Section",
+        "Seção de Casco"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Hull Bracing",
+        "Reforço de Casco"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Engine Superstructure",
+        "Superestrutura de Motor"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Hull Section",
+        "Seção de Casco"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Hull Superstructure",
+        "Superestrutura de Casco"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Computer Core",
+        "Núcleo de Computador"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Escape Pod",
+        "Cápsula de Escape"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Cargo Container",
+        "Contêiner de Carga"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Pressurized Storage",
+        "Armazenamento Pressurizado"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Volatile Storage",
+        "Armazenamento Volátil"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Cargo Container",
+        "Contêiner de Carga"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Cargo Container",
+        "Contêiner de Carga"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Gravillex Remains",
+        "Restos de Gravillex"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Gravillex Remains",
+        "Restos de Gravillex"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Gravillex Remains",
+        "Restos de Gravillex"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Gravillex Carcass",
+        "Carcaça de Gravillex"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Ardilus Remains",
+        "Restos de Ardilus"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Ardilus Carcass",
+        "Carcaça de Ardilus"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Vordikar Carcass",
+        "Carcaça de Vordikar"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Vordikar Remains",
+        "Restos de Vordikar"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Vordikar Remains",
+        "Restos de Vordikar"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "Vordikar Remains",
+        "Restos de Vordikar"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Vordikar Remains",
+        "Restos de Vordikar"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Vordikar Remains",
+        "Restos de Vordikar"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Vordikar Remains",
+        "Restos de Vordikar"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Hive Hulk",
+        "Nave-Colmeia Abandonada"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Rift Strider Remains",
+        "Restos de Andarilho do Vazio"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Rift Strider Remains",
+        "Restos de Andarilho do Vazio"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Rift Strider Remains",
+        "Restos de Andarilho do Vazio"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Rift Strider Remains",
+        "Restos de Andarilho do Vazio"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Rift Strider Remains",
+        "Restos de Andarilho do Vazio"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Rift Strider Remains",
+        "Restos de Andarilho do Vazio"
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Rift Strider Carcass",
+        "Carcaça de Andarilho do Vazio"
+      ]
+    }
+  ]
+}

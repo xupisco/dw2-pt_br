@@ -1,0 +1,936 @@
+{
+  "type": "Artifact",
+  "idMember": "ArtifactId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Stele of Takdun",
+        "Estela de Takdun"
+      ],
+      "Description": [
+        "The Stele of Takdun is a 3-meter tall pillar of Hapek Obsidian marked with indecipherable inscriptions thought to contain important details of ancient galactic history. The Quameno deeply revere the stele and have an overwhelming, almost irrational commitment to protect it.",
+        "A Estela de Takdun é um pilar de 3 metros de altura feito de obsidiana Hapek, marcado com inscrições indecifráveis que se acredita conterem detalhes importantes da história galáctica antiga. Os Quameno reverenciam profundamente a estela e têm um compromisso avassalador, quase irracional, de protegê-la."
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Scroll of Generations",
+        "Pergaminho das Gerações"
+      ],
+      "Description": [
+        "The Scroll of Generations is a lengthy parchment scroll covered in dense writing. The ancient scroll is unusual in that Atuuks have only recently acquired written language, and their modern script bears no resemblance to the writing on the scroll. Thus the Atuuks cannot read the scroll, but they presume it outlines their extensive tribal genealogies from times past.",
+        "O Pergaminho das Gerações é um longo rolo de pergaminho coberto por escrita densa. O pergaminho antigo é incomum, pois os Atuuks só recentemente adquiriram linguagem escrita, e sua escrita moderna não guarda semelhança com a do pergaminho. Assim, os Atuuks não conseguem lê-lo, mas presumem que ele descreve suas extensas genealogias tribais de tempos passados."
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Rekarrun Crystal",
+        "Cristal Rekarrun"
+      ],
+      "Description": [
+        "The Rekarrun Crystal is a very large ancient green gemstone. The crystal has been very precisely cut to the atomic level and appears able to focus large amounts of energy. It has a constant faint glow and also emits pulses when bright light is shone on it. It's origins are lost in the mists of time - the Wekkarus do not know who made it, but assume that it is extra-terrestrial in nature.",
+        "O Cristal Rekarrun é uma enorme e antiga pedra preciosa verde. O cristal foi cortado com extrema precisão em nível atômico e parece capaz de focar grandes quantidades de energia. Ele possui um brilho constante e fraco e também emite pulsos quando exposto a luz intensa. Suas origens se perderam no tempo — os Wekkarus não sabem quem o criou, mas supõem que seja de natureza extraterrestre."
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Tablet of Aksorra",
+        "Tábua de Aksorra"
+      ],
+      "Description": [
+        "The Tablet of Aksorra is a 40cm tablet of Yotapian Onyx covered in complex angular markings. No one knows the meaning of the strange markings, but the amazing detail and precision of the stonework indicate that the information it contains is very important. Studying the markings on the tablet provides an inexplicable increase to the student's intelligence, even though the meaning of the tablet is not understood.",
+        "A Tábua de Aksorra é uma placa de ônix Yotapiano de 40 cm coberta por marcações angulares complexas. Ninguém conhece o significado das estranhas marcações, mas o incrível detalhe e precisão do trabalho em pedra indicam que a informação contida nela é muito importante. Estudar as marcações na tábua proporciona um aumento inexplicável à inteligência do estudante, mesmo que o significado da tábua não seja compreendido."
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Harp of Karidas",
+        "Harpa de Karidas"
+      ],
+      "Description": [
+        "The Harp of Karidas is an enormous stringed musical instrument made from the finest Suculos Wood. The notes played on the harp cover a greater freqency range than most sentient species can hear. The notes also have an amazing and unique resonance that can only be fully appreciated in a live performance.",
+        "A Harpa de Karidas é um enorme instrumento musical de cordas feito da mais fina madeira Suculos. As notas tocadas na harpa abrangem uma faixa de frequência maior do que a maioria das espécies sencientes consegue ouvir. As notas também possuem uma ressonância incrível e única, que só pode ser plenamente apreciada em uma apresentação ao vivo."
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Final Orders for 8th Fleet",
+        "Ordens Finais para a 8ª Frota"
+      ],
+      "Description": [
+        "A damaged partial recording of the final orders issued to the 8th Fleet of the human Solar Republic, which was engaged with enemy forces allied to something called the \"Shaktur Axis\".  The importance of 8th Fleet's area to the overall war effort is emphasized.    The gist of the surviving excerpt is that no further reinforcements can be expected due to a massive and hopefully decisive combined operation which is about to begin against the main Shakturi center of gravity.  Until this operation is completed, 8th Fleet is ordered to delay enemy allied operations and prevent bombardment or assault of key colonies within its area of operations, at all costs.  The Gizurean Hive is mentioned as one of the enemies facing 8th Fleet.",
+        "Uma gravação parcial danificada das ordens finais emitidas para a 8ª Frota da República Solar humana, que estava engajada com forças inimigas aliadas a algo chamado \"Eixo Shaktur\". A importância da área da 8ª Frota para o esforço de guerra geral é enfatizada. O cerne do trecho sobrevivente é que não se pode esperar mais reforços devido a uma operação combinada massiva e, esperançosamente, decisiva que está prestes a começar contra o principal centro de gravidade Shakturi. Até que essa operação seja concluída, a 8ª Frota recebe ordens de atrasar as operações inimigas aliadas e impedir bombardeios ou ataques a colônias-chave dentro de sua área de operações, a qualquer custo. A Colmeia Gizureana é mencionada como um dos inimigos enfrentados pela 8ª Frota."
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "\"The Frontier\"",
+        "\"A Fronteira\""
+      ],
+      "Description": [
+        "An ancient headset which includes a recording of a virtual reality masterpiece, telling the tale of Etan Wardo, veteran of a failed colonial rebellion on the frontier of the human Solar Republic.  His family is later murdered by marauding bands of rebels who have become bandits and he ends up working together with his former enemies, the Rangers of Terra, to save some of his surviving relatives.  A fascinating insight into ancient human culture, customs and the cruel nature of frontier justice.",
+        "Um antigo fone de ouvido que inclui a gravação de uma obra-prima de realidade virtual, contando a história de Etan Wardo, veterano de uma rebelião colonial fracassada na fronteira da República Solar humana. Sua família é posteriormente assassinada por bandos de rebeldes que se tornaram bandidos, e ele acaba trabalhando junto com seus antigos inimigos, os Rangers de Terra, para salvar alguns de seus parentes sobreviventes. Uma visão fascinante da cultura, costumes e da natureza cruel da justiça na fronteira humana antiga."
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Constitution Crystal (Solar Republic)",
+        "Cristal da Constituição (República Solar)"
+      ],
+      "Description": [
+        "A crystalline storage device containing possibly the only surviving original copy of the Constitution of the ancient Freedom Alliance.  As the first charter to fully unite mulitple alien species under one government, it is a unique and priceless part of the history of the galaxy.  This copy was said to be stored on the ancient Human homeworld of Terra.",
+        "Um dispositivo de armazenamento cristalino contendo possivelmente a única cópia original sobrevivente da Constituição da antiga Aliança da Liberdade. Como o primeiro estatuto a unir plenamente múltiplas espécies alienígenas sob um único governo, é uma parte única e inestimável da história da galáxia. Diz-se que esta cópia estava armazenada no antigo mundo natal dos Humanos, Terra."
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "\"Eternity and the Art of Maintenance\"",
+        "\"Eternidade e a Arte da Manutenção\""
+      ],
+      "Description": [
+        "An ancient Ackdarian holo-scroll with an unusually philosophical bent, focused on the beauty of properly maintained technology.  Filled with a great deal of lost practical knowledge, it also attempts to instill a reverence in the reader for keeping things working and even improving them, rather than discarding or replacing them.",
+        "Um antigo rolo holográfico Ackdariano com uma inclinação filosófica incomum, focado na beleza da tecnologia devidamente mantida. Repleto de um grande volume de conhecimento prático perdido, também tenta incutir no leitor uma reverência por manter as coisas funcionando e até mesmo melhorá-las, em vez de descartá-las ou substituí-las."
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "The Pearl of the Deep",
+        "A Pérola das Profundezas"
+      ],
+      "Description": [
+        "An ancient Ucantium Pearl of perfect quality and extraordinary size.  A rare treasure of the ancient Ackdarians, it is said to somehow elevate the bearer to their full potential.",
+        "Uma antiga Pérola Ucântium de qualidade perfeita e tamanho extraordinário. Um tesouro raro dos antigos Ackdarianos, diz-se que ela de alguma forma eleva o portador ao seu pleno potencial."
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Constitution Crystal (Ackdara)",
+        "Cristal da Constituição (Ackdara)"
+      ],
+      "Description": [
+        "A crystalline storage device containing possibly the only surviving original copy of the Constitution of the ancient Freedom Alliance.  As the first charter to fully unite mulitple alien species under one government, it is a unique and priceless part of the history of the galaxy.  This copy was said to be stored on the ancient Ackdarian homeworld of Ackdara.",
+        "Um dispositivo de armazenamento cristalino contendo possivelmente a única cópia original sobrevivente da Constituição da antiga Aliança da Liberdade. Como o primeiro estatuto a unir plenamente múltiplas espécies alienígenas sob um único governo, é uma parte única e inestimável da história da galáxia. Diz-se que esta cópia estava armazenada no antigo mundo natal dos Ackdarianos, Ackdara."
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Experimental Flux Drive",
+        "Motor de Fluxo Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental engine which the ancient Ackdarians appear to have been working on.  It looks like it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de um motor experimental no qual os antigos Ackdarianos pareciam estar trabalhando. Parece que estava quase concluído antes de suas pesquisas e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "The Spear of the First King",
+        "A Lança do Primeiro Rei"
+      ],
+      "Description": [
+        "An ancient powered pole-arm of remarkable size and sharpness, made from unusually strong alloys and still in nearly perfect condition.  According to its inscriptions, this was wielded by the first Monarch of the Mortalen and was passed down through the line of Mortalen Kings until the ancient cataclysm interrupted that chain.  Also inscribed on its shaft is the ancient Mortalen Code, uncorrupted by the passage of time.",
+        "Uma antiga arma de haste energizada de tamanho e afiação notáveis, feita de ligas excepcionalmente resistentes e ainda em condição quase perfeita. De acordo com suas inscrições, esta foi empunhada pelo primeiro Monarca dos Mortalen e passada através da linhagem dos Reis Mortalen até que o antigo cataclismo interrompesse essa cadeia. Também está inscrito em seu cabo o antigo Código Mortalen, inalterado pela passagem do tempo."
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "The Glaive of Mor",
+        "O Gládio de Mor"
+      ],
+      "Description": [
+        "An unusual weapon, Mortalen in style but Zenox in manufacture and made of an extremely advanced alloy.  It consists of multiple angled blades around a central disc and seems designed and balanced for throwing.  As with other ancient Mortalen weapons, it also contains a miniature generator within, which both energizes the blades and accelerates the disc to its target as well as then returning it expeditiously to its wielder, who wears a matching bracer which interlocks with this weapon.  Something else about the energy field around this weapon also seems to increase aggression at a remarkable range, even to most of the surface of planet.",
+        "Uma arma incomum, de estilo Mortalen, mas de fabricação Zenox e feita de uma liga extremamente avançada. Consiste em múltiplas lâminas anguladas ao redor de um disco central e parece projetada e balanceada para ser arremessada. Assim como outras armas antigas dos Mortalen, também contém um gerador em miniatura que energiza as lâminas e acelera o disco em direção ao alvo, além de devolvê-lo prontamente ao seu portador, que usa uma braçadeira correspondente que se encaixa nesta arma. Algo no campo de energia ao redor desta arma também parece aumentar a agressividade em um alcance notável, chegando até mesmo à maior parte da superfície de um planeta."
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Experimental Stellar Armor",
+        "Armadura Estelar Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental armor alloy which the ancient Mortalen appear to have been working on.  Initial testing indicates that it requires heat equivalent to that of a star to be properly forged.  It looks like it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de uma liga de armadura experimental na qual os antigos Mortalen pareciam estar trabalhando. Testes iniciais indicam que ela requer calor equivalente ao de uma estrela para ser devidamente forjada. Parece que estava quase concluída antes de suas pesquisas e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Experimental Planetary Exterminator",
+        "Exterminador Planetário Experimental"
+      ],
+      "Description": [
+        "The remains of what appears to be an ancient weapon of mass destruction.  Initial testing indicates it is is terrifyingly potent and volatile.  It bears the hallmarks of the ancient Mortalen, who seem to have nearly completed it before their research and engineering was interrupted.",
+        "Os restos do que parece ser uma antiga arma de destruição em massa. Testes iniciais indicam que ela é terrivelmente potente e volátil. Apresenta as características dos antigos Mortalen, que parecem tê-la quase concluído antes de sua pesquisa e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Experimental Supernova Torpedo",
+        "Torpedo de Supernova Experimental"
+      ],
+      "Description": [
+        "The remains of what appears to be an ancient experimental Mortalen energy torpedo weapon.  Initial testing shows an incredible level of plasma containment.  It looks like it was nearly completed it before their research and engineering was interrupted.",
+        "Os restos do que parece ser uma antiga arma experimental de torpedo de energia Mortalen. Testes iniciais mostram um nível incrível de contenção de plasma. Parece que estava quase concluída antes de sua pesquisa e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Experimental Death Ray",
+        "Raio da Morte Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental pulsed energy weapon of enormous power and range.  It is badly damaged and requires much study, but appears to have been engineered by the ancient Boskarans.",
+        "Os restos de uma arma experimental de energia pulsada de enorme poder e alcance. Está gravemente danificada e requer muito estudo, mas parece ter sido projetada pelos antigos Boskarans."
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Experimental Wormhole Drive",
+        "Motor de Buraco de Minhoca Experimental"
+      ],
+      "Description": [
+        "The remains of a hyperspace drive of unique and incredibly alien design.  It is badly damaged and requires much study, but markings suggest it was built by the ancient Boskarans.",
+        "Os restos de um motor de hiperespaço de design único e incrivelmente alienígena. Está gravemente danificado e requer muito estudo, mas marcas sugerem que foi construído pelos antigos Boskarans."
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Experimental Inertialess Thruster",
+        "Propulsor Inercial Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental thruster which the ancient Humans appear to have been working on.  It looks like it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de um propulsor experimental no qual os antigos Humanos pareciam estar trabalhando. Parece que estava quase concluído antes de sua pesquisa e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "University of Terra Databank",
+        "Banco de Dados da Universidade de Terra"
+      ],
+      "Description": [
+        "A databank, damaged but mostly functional, which contains a portion of the archives of the ancient human University of Terra.  While incomplete, there is still enough here to spark countless new discoveries.",
+        "Um banco de dados, danificado mas ainda funcional, que contém parte dos arquivos da antiga Universidade de Terra dos humanos. Embora incompleto, ainda há o suficiente aqui para inspirar inúmeras novas descobertas."
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "The Cube of Law",
+        "O Cubo da Lei"
+      ],
+      "Description": [
+        "A data cube, made of some kind of virtually indestructible metallic crystal.  Within is a comprehensive treatise on every aspect of ancient Zenox law, including both concepts that seem alien as well as universally applicable principles, all explained with remarkable logic and clarity.",
+        "Um cubo de dados, feito de algum tipo de cristal metálico praticamente indestrutível. Em seu interior há um tratado abrangente sobre todos os aspectos da lei Zenox antiga, incluindo tanto conceitos que parecem alienígenas quanto princípios universalmente aplicáveis, todos explicados com lógica e clareza notáveis."
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "\"The Epic of the Betrayal\"",
+        "\"A Epopeia da Traição\""
+      ],
+      "Description": [
+        "An ancient Zenox epic poem contained in a pyramid-shaped hologram projector, which when activated displays and recounts the tale in a dramatic audio-visual reading.  On the surface, it tells a tale of a great and ancient tragedy from two perspectives, in which a brother in dire circumstances betrays  and murders his sibling in order to save his own life.  The epic begins from the point of view of the murdered brother, but then explains in cold detail the reasoning of the betrayer in such a way that by the end, the listener finds themselves tied in a knot, no longer sure of who to trust or what is right.  To the ancient Zenox, this was high art because of its ability to capture the complexity and nuance they saw in morality and the interactions of sentient beings.",
+        "Um antigo poema épico Zenox contido em um projetor holográfico em forma de pirâmide, que, quando ativado, exibe e reconta a história em uma leitura audiovisual dramática. À primeira vista, narra um conto de uma grande e antiga tragédia sob duas perspectivas, na qual um irmão, em circunstâncias desesperadoras, trai e assassina seu irmão para salvar a própria vida. O épico começa do ponto de vista do irmão assassinado, mas então explica em detalhes frios o raciocínio do traidor, de modo que, ao final, o ouvinte se vê em um dilema, sem mais saber em quem confiar ou o que é certo. Para os antigos Zenox, isso era alta arte devido à sua capacidade de capturar a complexidade e a nuance que viam na moralidade e nas interações entre seres sencientes."
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "The Wander Map",
+        "O Mapa Errante"
+      ],
+      "Description": [
+        "A cracked ancient data pad, still barely functional, which once beloged to an ancient Teekan trading clan.  It contains a map of the star systems through which they wandered as well as notes regarding the increased gravitic instability they encountered before the ancient cataclysm befell them.  The observations of these gravitic anomalies as well as detailed descriptions of how the ancient Teekans safely navigated around them are still invaluable to any hyperspace scientist or navigator today.",
+        "Um antigo datapad rachado, ainda levemente funcional, que pertenceu a um antigo clã mercante Teekan. Ele contém um mapa dos sistemas estelares pelos quais vagaram, além de anotações sobre a crescente instabilidade gravitacional que encontraram antes do antigo cataclismo que os atingiu. As observações dessas anomalias gravitacionais, bem como descrições detalhadas de como os antigos Teekans navegaram com segurança ao redor delas, ainda são inestimáveis para qualquer cientista de hiperespaço ou navegador nos dias de hoje."
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "\"The Appraiser\"",
+        "\"O Avaliador\""
+      ],
+      "Description": [
+        "An ancient artificial intelligence, contained in an android built to resemble a Teekan.  Designed to be a brilliant administrator and assistant for all matters pertaining to Trade and Accounting, its programming does not extend much beyond those areas.",
+        "Uma antiga inteligência artificial, contida em um androide construído para se assemelhar a um Teekan. Projetada para ser uma brilhante administradora e assistente em todos os assuntos relacionados a Comércio e Contabilidade, sua programação não se estende muito além dessas áreas."
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "The Monolith of Gastronomy and Guile",
+        "O Monólito da Gastronomia e da Astúcia"
+      ],
+      "Description": [
+        "An ancient monolithic data storage device, weathered but functional.  The ancient Haakonish appear to have stored a significant portion of their cultural works on the subjects of preparing and eating fine food as well as artifice and subterfuge.  The Haakonish who wrote these works found that through the intersection of those two arts, they could find exploitable weaknesses in other inferior cultures through the analysis of their culinary preferences and customs.  Throughout these works, the superiority of Haakonish gastronomy, partly due to their superior biology, is often and repeatedly asserted as self-evident.  Perhaps most interesting, many of the finest Haakonish dishes make use of Korabbian Spice and several ancient locations where it may perhaps still be found are recorded herein.",
+        "Um antigo dispositivo monolítico de armazenamento de dados, desgastado, mas funcional. Os antigos Haakonish parecem ter armazenado uma parte significativa de suas obras culturais sobre os temas de preparo e consumo de comida refinada, bem como artimanha e subterfúgio. Os Haakonish que escreveram essas obras descobriram que, através da interseção dessas duas artes, podiam encontrar fraquezas exploráveis em outras culturas inferiores por meio da análise de suas preferências e costumes culinários. Ao longo dessas obras, a superioridade da gastronomia Haakonish, em parte devido à sua biologia superior, é frequentemente e repetidamente afirmada como evidente. Talvez o mais interessante seja que muitos dos pratos Haakonish mais refinados utilizam a Especiaria Korabbiana, e vários locais antigos onde ela ainda pode ser encontrada estão registrados aqui."
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Cloning Chamber",
+        "Câmara de Clonagem"
+      ],
+      "Description": [
+        "A remarkably advanced genetic manipulation chamber, apparently engineered by the ancient Haakonish to suit their biology, but adaptable to other species.  It is capable of creating clones at a rapid rate as well as healing all but the most severe wounds.  The only downside is that something in the unalterable base code causes any individual who makes repeated use of the chamber to gradually take on more Haakonish characteristics.",
+        "Uma câmara de manipulação genética notavelmente avançada, aparentemente projetada pelos antigos Haakonish para se adequar à sua biologia, mas adaptável a outras espécies. É capaz de criar clones em ritmo acelerado, além de curar ferimentos, exceto os mais graves. O único inconveniente é que algo no código-base inalterável faz com que qualquer indivíduo que faça uso repetido da câmara gradualmente adquira mais características Haakonish."
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Altar of Darkness",
+        "Altar das Trevas"
+      ],
+      "Description": [
+        "A powerful ancient artifact in the shape of an altar made of some kind of alloy which absorbs light, except where purple \"veins\" of energy cris-cross the surface and pulse with energy.  It appears completely undamaged and anyone approaching the vicinity realizes that it is inhabited by some kind of consciousness with telepathic abilities.  Those who stay for more than a moment are psychically enslaved to a new ideology known as the Way oF Darkness.   Those who are slaves of the altar then act as conduits for its telepathy to reach others.  Without a method of psychic containment, its control can spread across an entire planet in short order.",
+        "Um poderoso artefato antigo em forma de altar, feito de uma liga que absorve luz, exceto onde \"veias\" roxas de energia cruzam a superfície e pulsam com energia. Parece completamente intacto, e qualquer um que se aproxime percebe que ele é habitado por algum tipo de consciência com habilidades telepáticas. Aqueles que permanecem por mais de um momento são psicologicamente escravizados a uma nova ideologia conhecida como o Caminho das Trevas. Os escravos do altar então agem como condutos para que sua telepatia alcance outros. Sem um método de contenção psíquica, seu controle pode se espalhar por um planeta inteiro em pouco tempo."
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Experimental Citadel Shields",
+        "Escudos Experimentais da Cidadela"
+      ],
+      "Description": [
+        "The remains of an experimental shield generator of incredible strength which the ancient Zenox appear to have been working on.  It looks like it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de um gerador de escudo experimental de incrível resistência no qual os antigos Zenox pareciam estar trabalhando. Parece que estava quase concluído antes que suas pesquisas e engenharia fossem interrompidas."
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Experimental Void Sensors",
+        "Sensores Experimentais do Vazio"
+      ],
+      "Description": [
+        "The remains of an experimental incredibly sensitive long range sensor of extraordinary power which the ancient Zenox appear to have been working on.  It looks like it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de um sensor experimental de longo alcance incrivelmente sensível e de extraordinário poder no qual os antigos Zenox pareciam estar trabalhando. Parece que estava quase concluído antes que suas pesquisas e engenharia fossem interrompidas."
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Experimental Quantum Burst",
+        "Explosão Quântica Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental incredibly powerful ion-based area weapon which the ancient Teekans appear to have been working on.  It looks like it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de uma arma de área experimental incrivelmente poderosa baseada em íons, na qual os antigos Teekans pareciam estar trabalhando. Parece que estava quase concluída antes de suas pesquisas e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Experimental i-Space Generator",
+        "Gerador de i-Espaço Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental generator which could hide a ship by shifting it partially into another dimension.  The ancient Haakonish appear to have been working on this and it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de um gerador experimental que poderia ocultar uma nave ao deslocá-la parcialmente para outra dimensão. Os antigos Haakonish pareciam estar trabalhando nisso, e estava quase concluído antes de suas pesquisas e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Experimental Black Hole Projector",
+        "Projetor de Buraco Negro Experimental"
+      ],
+      "Description": [
+        "The remains of an experimental gravitic weapon so powerful that it can generate something equivalent to a black hole.  The ancient Haakonish appear to have been working on it and it appears that it was nearly completed before their research and engineering was interrupted.",
+        "Os restos de uma arma gravitacional experimental tão poderosa que pode gerar algo equivalente a um buraco negro. Os antigos Haakonish pareciam estar trabalhando nela, e parece que estava quase concluída antes de suas pesquisas e engenharia serem interrompidas."
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "The Book of Commerce",
+        "O Livro do Comércio"
+      ],
+      "Description": [
+        "An ancient book describing the clever and deceptive trade practices that guided the ancient Haakonish Star Guild. The wisdom in these pages will grant readers strategies to outwit even the most cautious of trading partners.",
+        "Um livro antigo que descreve as práticas comerciais astutas e enganosas que guiavam a antiga Guilda Estelar Haakonish. A sabedoria nestas páginas concederá aos leitores estratégias para superar até os parceiros comerciais mais cautelosos."
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Talisman of the Wise Navigator",
+        "Talismã do Navegador Sábio"
+      ],
+      "Description": [
+        "An extremely heavy wooden pendant on a silver chain meant to be worn around the neck. The pendant is in the shape of an early Ikkuro space vessel of the sort that would have been unable to travel beyond a solar system. These pendants were awarded to master craftsmen of the ancient Ikkuro shipwright guild, and they indicate its wearer has reached the pinnacle of knowledge in ship design and construction. Because of their great weight, these pendants were typically only worn on ceremonial occasions.",
+        "Um pingente de madeira extremamente pesado em uma corrente de prata, feito para ser usado no pescoço. O pingente tem o formato de uma antiga nave espacial Ikkuro, do tipo que não seria capaz de viajar além de um sistema solar. Esses pingentes eram concedidos aos mestres artesãos da antiga guilda de construtores navais Ikkuro e indicam que seu portador alcançou o ápice do conhecimento em design e construção de naves. Devido ao seu grande peso, esses pingentes geralmente eram usados apenas em ocasiões cerimoniais."
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Orb of Thriving",
+        "Orbe da Prosperidade"
+      ],
+      "Description": [
+        "An orb approximately the size of a grown Ikkuro’s skull, perfectly round, and made of a mysterious material unknown in modern times – possibly a sort of translucent aluminum. Within the orb is a cloud of swirling gases of different colors, interacting but never blending together. It is believed such orbs were used by the Ikkuro of the ancient galaxy as a meditation aid.",
+        "Um orbe aproximadamente do tamanho do crânio de um Ikkuro adulto, perfeitamente redondo e feito de um material misterioso desconhecido nos tempos modernos – possivelmente uma espécie de alumínio translúcido. Dentro do orbe há uma nuvem de gases rodopiantes de diferentes cores, que interagem sem nunca se misturarem. Acredita-se que tais orbes eram usados pelos Ikkuro da galáxia antiga como auxílio à meditação."
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Tree of Creation",
+        "Árvore da Criação"
+      ],
+      "Description": [
+        "Inspired by an ancient Ikkuro creation myth, this hologram depicts a massive and almost impossibly tall tree with a gnarled trunk and innumerable branches lush with foliage and bearing large pieces of ripe fruit. Those who sit under the tree and contemplate a life of harmony and balance are said to be able to taste the fruit, which is alleged to be sweet and slightly sour.",
+        "Inspirado em um antigo mito de criação Ikkuro, este holograma retrata uma árvore maciça e quase impossivelmente alta, com um tronco retorcido e inúmeros galhos exuberantes, repletos de folhagem e grandes frutos maduros. Diz-se que aqueles que se sentam sob a árvore e contemplam uma vida de harmonia e equilíbrio conseguem provar o fruto, que alegadamente é doce e levemente azedo."
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "The Book of Harmonious Necessity",
+        "O Livro da Necessidade Harmoniosa"
+      ],
+      "Description": [
+        "This ancient codex comes from the Ikkuro homeworld and is said to predate space travel and possibly even atmospheric flying vessels. The author’s name has been lost to time, but the book was allegedly written by the ruler of an ancient nation-state and considers how war is sometimes necessary to further the cause of peace. So that peace can be achieved all the more rapidly, it provides much useful information on crushing the enemies of harmony.",
+        "Este antigo códice vem do mundo natal dos Ikkuro e diz-se que é anterior às viagens espaciais e possivelmente até mesmo às aeronaves atmosféricas. O nome do autor se perdeu no tempo, mas o livro teria sido escrito pelo governante de um antigo Estado-nação e reflete sobre como a guerra às vezes é necessária para promover a causa da paz. Para que a paz seja alcançada ainda mais rapidamente, ele fornece muitas informações úteis sobre como esmagar os inimigos da harmonia."
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "The Clever Steward",
+        "O Mordomo Astuto"
+      ],
+      "Description": [
+        "An ancient painting (oil on a canvas made from the skin of an executed deserter) that depicts the steward of a primitive Dhayut estate. The steward is surrounded by the tools of his trade, and those familiar with Dhayut iconography are able to see how the various tools form a kind of implicit argument for the best system for managing and exploiting a property. These principles depicted can be expanded and applied on a planetary scale.",
+        "Uma pintura antiga (óleo em uma tela feita da pele de um desertor executado) que retrata o mordomo de uma propriedade primitiva Dhayut. O mordomo está cercado pelas ferramentas de seu ofício, e aqueles familiarizados com a iconografia Dhayut conseguem perceber como as várias ferramentas formam uma espécie de argumento implícito sobre o melhor sistema para gerenciar e explorar uma propriedade. Esses princípios retratados podem ser expandidos e aplicados em escala planetária."
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "The Great Deceiver",
+        "O Grande Enganador"
+      ],
+      "Description": [
+        "A marble statue presenting a diplomat of the early space faring age of the ancient Dhayut. The diplomat stands in a gesture signifying openness and generosity within Dhayut culture. The expression is one of welcome, though many non Dhayut find the face menacing or even terrifying. One of the diplomat’s hands conceals a deadly blade. It is not known if this statue depicts an actual diplomat or merely the diplomatic ideal.",
+        "Uma estátua de mármore que retrata um diplomata da era primitiva de viagens espaciais dos antigos Dhayut. O diplomata está em uma pose que simboliza abertura e generosidade dentro da cultura Dhayut. A expressão é de boas-vindas, embora muitos não-Dhayut achem o rosto ameaçador ou até aterrorizante. Uma das mãos do diplomata esconde uma lâmina mortal. Não se sabe se esta estátua retrata um diplomata real ou apenas o ideal diplomático."
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "The Threads of Research",
+        "Os Fios da Pesquisa"
+      ],
+      "Description": [
+        "This ancient data crystal is functional despite having been burned, crushed, submerged in sea water, and possibly regurgitated. It contains a scientific manifesto written by an anonymous Dhayut scientist from the ancient galaxy. This scientist spent decades writing down her theories (and also secretly abducting and devouring any of her co-workers whom she viewed as a threat), and while her ideas were ignored in her own time, the revolutionary principles have the potential to supercharge scientific research.",
+        "Este antigo cristal de dados ainda funciona, apesar de ter sido queimado, esmagado, submerso em água do mar e possivelmente regurgitado. Ele contém um manifesto científico escrito por uma cientista Dhayut anônima da galáxia antiga. Essa cientista passou décadas anotando suas teorias (e também sequestrando e devorando secretamente qualquer colega que considerasse uma ameaça), e embora suas ideias tenham sido ignoradas em sua época, os princípios revolucionários têm o potencial de impulsionar a pesquisa científica."
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Ancient Guardian Development Drone",
+        "Drone de Desenvolvimento do Guardião Ancestral"
+      ],
+      "Description": [
+        "A drone designed to help reestablish colonies destroyed by the Shakturi during the war. It speeds construction of infrastructure and economic centers, thus helping the colony thrive at an accelerated pace. The drone actively resists all efforts to analyze its technology. Its designers went to great lengths to make certain it could not be replicated.",
+        "Um drone projetado para ajudar a reestabelecer colônias destruídas pelos Shakturi durante a guerra. Ele acelera a construção de infraestrutura e centros econômicos, ajudando a colônia a prosperar em um ritmo acelerado. O drone resiste ativamente a todas as tentativas de analisar sua tecnologia. Seus criadores tomaram grandes precauções para garantir que ele não pudesse ser replicado."
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "World Improvement Plan X-1084-W",
+        "Plano de Melhoria Mundial X-1084-W"
+      ],
+      "Description": [
+        "A data crystal containing information designed to facilitate both basic colony development and the development and maintenance of advanced facilities. Composed during the Shakturi war, it seems to anticipate a time when the galaxy would need to rebuild following a complete collapse of civilization. Even so, the text focuses on practical procedures and is entirely devoid of sentiment.",
+        "Um cristal de dados contendo informações projetadas para facilitar tanto o desenvolvimento básico de colônias quanto o desenvolvimento e manutenção de instalações avançadas. Composto durante a guerra dos Shakturi, parece antecipar uma época em que a galáxia precisaria se reconstruir após um colapso completo da civilização. Mesmo assim, o texto foca em procedimentos práticos e é totalmente desprovido de sentimentalismo."
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Unveiling Crystal",
+        "Cristal Revelador"
+      ],
+      "Description": [
+        "What rational being can fathom an item of Shakturi design? It contains no elements of technology as we understand it. It is only a tangle of intersecting crystals, and yet this device will allow us to enhance sensor readings throughout our empire. What else could the Shakturi do? ",
+        "Que ser racional pode compreender um item de design Shakturi? Ele não contém elementos de tecnologia como entendemos. É apenas um emaranhado de cristais entrelaçados, e ainda assim este dispositivo nos permitirá aprimorar as leituras de sensores em todo o nosso império. O que mais os Shakturi poderiam fazer? "
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Secrets of the Builders",
+        "Segredos dos Construtores"
+      ],
+      "Description": [
+        "Machine minds do not think in ways organic beings can understand. The decision of the Ancient Guardians to construct knowledge-preserving Vaults was made over an impossibly long period of time. It also happened in the blink of an eye. Do not try and fathom how both of these things can be true. You must merely accept that it is so.\n\nOnce Ancient Guardians understood the importance of preserving galactic knowledge, they began to construct Vaults at a speed unimaginable for organic beings. Many of their techniques are applicable only to machine intelligences, but a small portion of their wisdom can be passed along to biological creatures to aid in their own construction efforts.",
+        "Mentes mecânicas não pensam de maneiras que seres orgânicos possam compreender. A decisão dos Guardiões Ancestrais de construir Abóbadas para preservar conhecimento foi tomada ao longo de um período de tempo impossivelmente longo. Também aconteceu em um piscar de olhos. Não tente entender como ambas as coisas podem ser verdadeiras. Você deve apenas aceitar que é assim.\n\nQuando os Guardiões Ancestrais compreenderam a importância de preservar o conhecimento galáctico, começaram a construir Abóbadas em uma velocidade inimaginável para seres orgânicos. Muitas de suas técnicas são aplicáveis apenas a inteligências mecânicas, mas uma pequena parte de sua sabedoria pode ser transmitida a criaturas biológicas para auxiliar em seus próprios esforços de construção."
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Tactical Balance Datacore",
+        "Núcleo de Dados de Equilíbrio Tático"
+      ],
+      "Description": [
+        "A compendium of observations and strategies compiled by the ancient Gizureans detailing both offensive and defensive strategies. Much of the content is written in the clipped style typical of the ancient Gizureans, but there are annotations that suggest the content may have included input from at least one tactician of another species.",
+        "Um compêndio de observações e estratégias compilado pelos antigos Gizureanos, detalhando tanto estratégias ofensivas quanto defensivas. Grande parte do conteúdo está escrita no estilo conciso típico dos antigos Gizureanos, mas há anotações que sugerem que o material pode ter incluído contribuições de pelo menos um tático de outra espécie."
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Gizurean Shipyard Schematic",
+        "Esquema de Estaleiro Gizureano"
+      ],
+      "Description": [
+        "A manual composed by the ancient Gizureans outlining best practices for shipbuilding and ship maintenance. Some references in the text suggest the document was compiled in the final days of the Shakturi War as the galaxy's hive mind species found themselves fighting for survival against their former allies. The tone of desperation is somewhat… unnerving.",
+        "Um manual elaborado pelos antigos Gizureanos descrevendo as melhores práticas para construção e manutenção de naves. Algumas referências no texto sugerem que o documento foi compilado nos últimos dias da Guerra Shakturi, quando a espécie de mente coletiva da galáxia se viu lutando pela sobrevivência contra seus antigos aliados. O tom de desespero é um tanto... perturbador."
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Hive Fleet Compendium",
+        "Compêndio da Frota Colmeia"
+      ],
+      "Description": [
+        "An analysis of Hive ships completed by the Ancient Gizureans during the time of the Cataclysm. It is particularly focused on Hive techniques for rapidly boarding enemy vessels.",
+        "Uma análise das naves Colmeia realizada pelos antigos Gizureanos durante a época do Cataclismo. O foco principal é nas técnicas Colmeia para embarque rápido de naves inimigas."
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Priorities of Governance",
+        "Prioridades de Governança"
+      ],
+      "Description": [
+        "By the 9th century, as reckoned by the old Teekan calendar, the vast Teekan Conglomerate began to experience an unprecedented economic decline. Their trade networks remained robust, but high inflation, unemployment, and shrinking incomes created a tenuous political situation for the ruling Board of Directors.\n\t\n\tA Teekan fringe world called New Market broke away from the Conglomerate under the leadership of Rugural Deknir, who established her Priorities of Governance. While the rest of the Teekan Conglomerate continued to languish, New Market prospered as an independent world, drawing Ancient Guardian attention.\n\t\n\tSome thirty years after its succession, New Market eventually rejoined the Teekan Conglomerate, this time as its capital world and with Deknir as the new Executive Officer. Her Priorities of Governance became the key to Teekan prosperity for centuries to come until those methods came to be diluted, misrepresented, or distorted by a string of Executive Officers pursuing private agendas. Such is the way with all cultures. Though they disdain the accumulation of wealth for its own sake as a meaningless pursuit, the Ancient Guardians recognize that civilizations do not thrive without strong economies.  Thus they have deemed Deknir's methods worthy of preservation.",
+        "No século IX, segundo o antigo calendário Teekan, o vasto Conglomerado Teekan começou a enfrentar um declínio econômico sem precedentes. Suas redes comerciais permaneciam robustas, mas a alta inflação, o desemprego e a redução dos rendimentos criaram uma situação política instável para o Conselho de Diretores governante.\n\t\n\tUm mundo periférico Teekan chamado Novo Mercado se separou do Conglomerado sob a liderança de Rugural Deknir, que estabeleceu suas Prioridades de Governança. Enquanto o restante do Conglomerado Teekan continuava a definhar, Novo Mercado prosperou como um mundo independente, atraindo a atenção dos Guardiões Ancestrais.\n\t\n\tCerca de trinta anos após sua secessão, Novo Mercado acabou se reintegrando ao Conglomerado Teekan, desta vez como seu mundo-capital e com Deknir como a nova Diretora Executiva. Suas Prioridades de Governança se tornaram a chave para a prosperidade Teekan nos séculos seguintes, até que esses métodos começaram a ser diluídos, deturpados ou distorcidos por uma série de Diretores Executivos que perseguiam agendas pessoais. Assim é o destino de todas as culturas. Embora desprezem o acúmulo de riqueza por si só como uma busca sem sentido, os Guardiões Ancestrais reconhecem que as civilizações não prosperam sem economias fortes. Por isso, consideraram os métodos de Deknir dignos de preservação."
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Zenox Fertility Treatment",
+        "Tratamento de Fertilidade Zenox"
+      ],
+      "Description": [
+        "The Eradication, as the virus later came to be called, spread for years before detection. The disease adapted to the genetic code of all life it encountered, regardless of species. Only as demographers began to notice a galaxy wide population decline – not only in sentient species, but also in animals and some plants -  did the search for a trans-species virus begin.\n\nOnce discovered, it soon became clear that the Eradication posed an existential threat not only to civilization but to life itself. Fortunately, the Eradication attacked only reproductive systems, and then only on a percentage basis. The galaxy had years, perhaps centuries, before population declined to the point of civilization collapse. Nevertheless, the sense that all was doomed pervaded most cultures, leading to a period to be known as the Great Decline.\n\nSome seventy years after the virus's discovery, the Zenox Institute for Advanced Medicine announced the development of a vaccine. Its dissemination launched a new era of galactic optimism and cooperation, and the years that followed were the most peaceful in recorded history. Unknown to the rest of the galaxy, the Zenox kept for themselves an additional fertility treatment they discovered as a possible workaround to the virus. This enabled them, and only them, to return to pre-Eradication levels faster than any other civilization.\n\nThe Ancient Guardians were able to secure a sample of this remarkable serum in exchange for other secrets.",
+        "A Erradicação, como o vírus mais tarde passou a ser chamado, se espalhou por anos antes de ser detectado. A doença se adaptava ao código genético de toda forma de vida que encontrava, independentemente da espécie. Somente quando os demógrafos começaram a notar um declínio populacional em toda a galáxia – não apenas em espécies sencientes, mas também em animais e algumas plantas – é que a busca por um vírus transespécies teve início.\n\nUma vez descoberto, logo ficou claro que a Erradicação representava uma ameaça existencial não apenas para a civilização, mas para a própria vida. Felizmente, o vírus atacava apenas os sistemas reprodutivos, e mesmo assim em uma porcentagem limitada. A galáxia tinha anos, talvez séculos, antes que a população declinasse a ponto de causar o colapso da civilização. No entanto, a sensação de que tudo estava condenado permeava a maioria das culturas, levando a um período conhecido como o Grande Declínio.\n\nCerca de setenta anos após a descoberta do vírus, o Instituto Zenox de Medicina Avançada anunciou o desenvolvimento de uma vacina. Sua disseminação deu início a uma nova era de otimismo e cooperação galáctica, e os anos que se seguiram foram os mais pacíficos da história registrada. Sem que o restante da galáxia soubesse, os Zenox guardaram para si um tratamento adicional de fertilidade que haviam descoberto como uma possível solução alternativa para o vírus. Isso permitiu que eles, e somente eles, retornassem aos níveis pré-Erradicação mais rapidamente do que qualquer outra civilização.\n\nOs Guardiões Ancestrais conseguiram obter uma amostra desse notável soro em troca de outros segredos."
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Kiraditu's Principles of Colonial Defense",
+        "Princípios de Defesa Colonial de Kiraditu"
+      ],
+      "Description": [
+        "The story has the quality of myth, but the ancient Guardians have verified its truth (though myths are often worthy of preservation). Two brothers, who grew up poor and friendless in the slums of Port Greataxe, somehow ingratiated themselves with the local militia and ended up as students in the prestigious Grand Mortalen Academy for Military Advancement.\n\nNever before had the Academy accept any students from an insignificant family, let alone two at once. Both brothers graduated with \"violent distinction\" and later rose through the ranks during the Second Haakonish Uprising, on the very same day, both were promoted to admiral. There is no definitive account of the cause of their rupture, though most historians believe it emerged from a friendly jest misconstrued as a deliberate and cruel insult of the sort that cannot be forgiven in the Mortalen culture. The brothers became bitter enemies, each recruiting Mortalen worlds to their cause. Perhaps it would have led to little had the Mortalen Interstellar Protectorate not already grown too large in too short a period of time, causing it to begin crumbling under its own administrative weight. As it happened, both brothers came to lead the two principal factions in the emerging civil war.\n\nKiraditu, the elder brother, emerged as clearly superior in formulating situational tactics, where as Hudnar, the younger brother, was a master of grand strategy. Kiraditu's side was soon on the run, and he and his forces took refuge on the aptly-named backwater world of Desert Crag. Hudnar expected to eliminate his younger brother's forces in a matter of days, but, under the undetected gaze of the Ancient Guardians, the siege of Desert Crag lasted for more than two years as Kiraditu defied odds, expectations, and supply shortages. A program he devised and recorded, designed to maximize and amplify all available defensive measures, delayed the inevitable.\n\nWhen Kiraditu did fall in the end, Hudnar immediately set out to destroy his brother's Principles of Colonial Defense, which he feared could cause Kiraditu's name to become immortal. It could also make Hudnar's future conquests more difficult if the work fell into the wrong hands. Hudnar could not know that the Ancient Guardians had already preserved his brother's work.",
+        "A história tem um tom de lenda, mas os Guardiões Ancestrais verificaram sua veracidade (embora lendas muitas vezes mereçam ser preservadas). Dois irmãos, que cresceram pobres e sem amigos nos cortiços de Porto Machado Grande, de alguma forma se aproximaram da milícia local e acabaram como alunos na prestigiada Academia Militar Grand Mortalen para o Avanço Militar.\n\nNunca antes a Academia havia aceitado alunos de uma família insignificante, muito menos dois de uma só vez. Ambos os irmãos se formaram com \"distinção violenta\" e mais tarde ascenderam nas fileiras durante a Segunda Revolta Haakonish. No mesmo dia, ambos foram promovidos a almirante. Não há um relato definitivo sobre a causa de sua ruptura, embora a maioria dos historiadores acredite que tenha surgido de uma brincadeira amigável interpretada como um insulto deliberado e cruel, do tipo que não pode ser perdoado na cultura Mortalen. Os irmãos se tornaram inimigos ferrenhos, cada um recrutando mundos Mortalen para sua causa. Talvez isso tivesse resultado em pouco, não fosse o Protetorado Interestelar Mortalen já ter crescido demais em um período muito curto, começando a desmoronar sob seu próprio peso administrativo. Como aconteceu, ambos os irmãos acabaram liderando as duas principais facções na guerra civil emergente.\n\nKiraditu, o irmão mais velho, se destacou claramente na formulação de táticas situacionais, enquanto Hudnar, o irmão mais novo, era um mestre da estratégia grandiosa. O lado de Kiraditu logo estava na defensiva, e ele e suas forças se refugiaram no mundo atrasado e apropriadamente chamado de Deserto Rochoso. Hudnar esperava eliminar as forças de seu irmão mais novo em questão de dias, mas, sob o olhar despercebido dos Guardiões Ancestrais, o cerco a Deserto Rochoso durou mais de dois anos, enquanto Kiraditu desafiava probabilidades, expectativas e escassez de suprimentos. Um programa que ele desenvolveu e registrou, projetado para maximizar e amplificar todas as medidas defensivas disponíveis, adiou o inevitável.\n\nQuando Kiraditu finalmente caiu, Hudnar imediatamente partiu para destruir os Princípios de Defesa Colonial de seu irmão, temendo que o nome de Kiraditu se tornasse imortal. Também poderia dificultar futuras conquistas de Hudnar se a obra caísse em mãos erradas. Hudnar não podia saber que os Guardiões Ancestrais já haviam preservado o trabalho de seu irmão."
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Laughter and Leadership",
+        "Riso e Liderança"
+      ],
+      "Description": [
+        "Many species employ various types of humor, some of which can even translate between cultures. Of all known species, humans are among the few who have turned the production of humor into full employment (though there has been some debate as to whether certain types of Dhayut public executioners serve a similar role).\n\nSuch human humor laborers are known as comedians, and while their work was generally ignored by other species, the comedian known as Trang Pham rose to galactic prominence when she found herself trapped on an isolated colony during an unexpected crisis. The details remain unclear, but there were elements of disease and famine, and a massive war against the Boskarans meant no ships could be spared to rescue the inhabitants of Bandar IV.\n\nThough foreign to the world, and possessing no leadership experience, Pham used her interstellar fame as a humorist to galvanize the citizens of Bandar IV, helping them not only survive until they could receive aid, but to survive with a positive attitude and a good laugh. Pham later wrote of her experiences in a memoir entitled Laughter and Leadership. Even non-human leaders claim to have learned much from it.\n\nDespite extensive analysis, the Ancient Guardians have been unable to quantify the success of Pham's humor or, at times, to even detect when lines of text are meant to be humorous or serious. Nevertheless, several biological species have demonstrated an ability to glean much of value from the text.",
+        "Muitas espécies empregam vários tipos de humor, alguns dos quais podem até ser traduzidos entre culturas. De todas as espécies conhecidas, os humanos estão entre as poucas que transformaram a produção de humor em uma profissão de tempo integral (embora haja algum debate sobre se certos carrascos públicos Dhayut desempenham um papel semelhante).\n\nEsses trabalhadores do humor humano são conhecidos como comediantes, e, embora seu trabalho geralmente fosse ignorado por outras espécies, a comediante conhecida como Trang Pham alcançou proeminência galáctica quando se viu presa em uma colônia isolada durante uma crise inesperada. Os detalhes permanecem obscuros, mas havia elementos de doença e fome, e uma guerra massiva contra os Boskarans significava que nenhuma nave poderia ser poupada para resgatar os habitantes de Bandar IV.\n\nEmbora estrangeira naquele mundo e sem experiência em liderança, Pham usou sua fama interestelar como humorista para mobilizar os cidadãos de Bandar IV, ajudando-os não apenas a sobreviver até que pudessem receber ajuda, mas a sobreviver com uma atitude positiva e boas risadas. Pham mais tarde escreveu sobre suas experiências em um livro de memórias intitulado *Riso e Liderança*. Até mesmo líderes não humanos afirmam ter aprendido muito com ele.\n\nApesar de extensas análises, os Guardiões Ancestrais não conseguiram quantificar o sucesso do humor de Pham ou, às vezes, sequer detectar quando linhas de texto eram destinadas a ser engraçadas ou sérias. No entanto, várias espécies biológicas demonstraram capacidade de extrair muito valor do texto."
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Thoughtful Retreat Archives",
+        "Arquivos do Retiro Reflexivo"
+      ],
+      "Description": [
+        "The Zenox world of Thoughtful Retreat was originally established as a research base, meant to house no more than a few thousand scientists along with their families and whatever secondary workers were required to maintain the outpost. Over the course of a century, it developed into the primary center of Zenox experimental scientific research, including many lines of inquiry the Ancient Guardians found both interesting and alarming.\n\nAmong its most top-secret projects was experimentation with wormhole tech for the purposes of visiting other galaxies. The viability of this kind of technology was always dubious, but it nevertheless inevitably led to developments and innovations in only tangentially related fields. For example, research into alternating shield frequency to produce a single-ship wormhole generator failed miserably, but did lead to a new method for increasing shield recharge rates.\n\nThere was some debate among the Ancient Guardians as to whether the Thoughtful Retreat Archives were worthy of preservation, or even if they were too dangerous to be preserved because of [CONTENT REDACTED]. At the Battle of Dactilla VII during the Shakturi War, when the fate of all life in the galaxy hung in the balance (even if the participants did not understand this was a turning point), it was the Zenox shield recharge rates that allowed the Freedom Alliance forces to survive. For that reason, a carefully edited version of the Thoughtful Retreat Archives was selected for Vault inclusion.",
+        "O mundo Zenox de Refúgio Pensativo foi originalmente estabelecido como uma base de pesquisa, destinada a abrigar não mais do que alguns milhares de cientistas, junto com suas famílias e quaisquer trabalhadores secundários necessários para manter o posto avançado. Ao longo de um século, desenvolveu-se no principal centro de pesquisa científica experimental dos Zenox, incluindo muitas linhas de investigação que os Guardiões Ancestrais consideraram tanto interessantes quanto alarmantes.\n\nEntre seus projetos mais ultrassecretos estava a experimentação com tecnologia de buracos de minhoca com o propósito de visitar outras galáxias. A viabilidade desse tipo de tecnologia sempre foi duvidosa, mas, inevitavelmente, levou a desenvolvimentos e inovações em campos apenas tangencialmente relacionados. Por exemplo, a pesquisa sobre a alternância de frequência de escudos para produzir um gerador de buracos de minhoca para uma única nave falhou miseravelmente, mas levou a um novo método para aumentar as taxas de recarga dos escudos.\n\nHouve algum debate entre os Guardiões Ancestrais sobre se os Arquivos de Refúgio Pensativo mereciam ser preservados, ou mesmo se eram perigosos demais para serem mantidos por causa de [CONTEÚDO REDIGIDO]. Na Batalha de Dactilla VII durante a Guerra Shakturi, quando o destino de toda a vida na galáxia estava em jogo (mesmo que os participantes não entendessem que aquele era um ponto de virada), foram as taxas de recarga de escudos dos Zenox que permitiram às forças da Aliança da Liberdade sobreviver. Por essa razão, uma versão cuidadosamente editada dos Arquivos de Refúgio Pensativo foi selecionada para inclusão no Cofre."
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "The Maditor Method",
+        "O Método Maditor"
+      ],
+      "Description": [
+        "The Teekans were celebrated throughout the galaxy for their mining prowess, an ability other cultures wished to emulate. Their cultural reputation as mining engineers was warranted, but it was also highly exaggerated to the point that some assumed all Teekans were gifted mining engineers.\n\nThe Ancient Guardians have observed that biological life forms are subject to generalizations. Because of these generalizations, the Teekan Birtum Maditor, a simple trader in ship parts, was abducted by pirates and sold to an independent Boskaran world that had been struggling to extract resources from its mines. The Boskarans sent Maditor to a penal mining colony with only thirty days' worth of food. Unless the mine's output increased during that period, the entire penal colony would be made to starve to death.\n\nThough he protested that he knew nothing of mining, the authorities would not listen to him. Legend states that Maditor drew upon his Teekan genetic knowledge to improve the colony's output, but this is false. In fact, he made use of a Boskaran prisoner who actually was a skilled engineer. Following their advice, Maditor was able to lead the mine to meet its quotas. Maditor was released and placed in charge of all mining operations across the Boskaran world. He protested, saying he still knew nothing of mining and begged the authorities to release the prisoner who had helped him, but the Boskarans would not believe him.\n\nWhen he failed to meet all future quotas, he was executed. Years later. The Boskaran prisoner escaped from the mining colony, sought out other Teekans and published their mining techniques under the assumed name of Birtum Maditor. This may have been to honor the Teekan, though we suspect this is a form of Boskaran irony we do not entirely understand. Regardless, the Ancient Guardians regard the Maditor Method too valuable to be lost.",
+        "Os Teekans eram celebrados por toda a galáxia por sua habilidade em mineração, uma capacidade que outras culturas desejavam imitar. Sua reputação cultural como engenheiros de mineração era justificada, mas também altamente exagerada a ponto de alguns assumirem que todos os Teekans eram engenheiros de mineração talentosos.\n\nOs Guardiões Ancestrais observaram que formas de vida biológicas estão sujeitas a generalizações. Por causa dessas generalizações, o Teekan Birtum Maditor, um simples comerciante de peças de naves, foi sequestrado por piratas e vendido a um mundo Boskaran independente que lutava para extrair recursos de suas minas. Os Boskarans enviaram Maditor para uma colônia penal de mineração com apenas trinta dias de comida. A menos que a produção da mina aumentasse durante esse período, toda a colônia penal seria deixada para morrer de fome.\n\nEmbora ele protestasse que não sabia nada sobre mineração, as autoridades não o ouviram. A lenda diz que Maditor recorreu ao seu conhecimento genético Teekan para melhorar a produção da colônia, mas isso é falso. Na verdade, ele fez uso de um prisioneiro Boskaran que realmente era um engenheiro habilidoso. Seguindo seus conselhos, Maditor conseguiu liderar a mina para cumprir suas cotas. Maditor foi libertado e colocado no comando de todas as operações de mineração no mundo Boskaran. Ele protestou, dizendo que ainda não sabia nada sobre mineração e implorou às autoridades para libertar o prisioneiro que o ajudara, mas os Boskarans não acreditaram nele.\n\nQuando falhou em cumprir todas as cotas futuras, foi executado. Anos depois, o prisioneiro Boskaran escapou da colônia de mineração, procurou outros Teekans e publicou suas técnicas de mineração sob o nome falso de Birtum Maditor. Isso pode ter sido para honrar o Teekan, embora suspeitemos que seja uma forma de ironia Boskaran que não compreendemos totalmente. Independentemente disso, os Guardiões Ancestrais consideram o Método Maditor valioso demais para ser perdido."
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Diplomacy and Other Means",
+        "Diplomacia e Outros Meios"
+      ],
+      "Description": [
+        "In the old galaxy, humans were often regarded as the most gifted diplomats. The Human Diplomatic Corps sent its representatives to major galactic conflicts where they believed peaceful resolutions were possible. It was widely suspected (and Ancient Guardian research bears out these suspicions) that the Human Diplomatic Corps was also motivated to deploy its services in ways that best furthered Human interests.\n\nHumans are particularly skilled at pursuing simultaneous, sometimes contradictory, goals. The case of the Great Boskara-Haakonish Confrontation makes for an illustrative example. The Boskara and Haakonish had been skirmishing along their borders for decades when full blown war broke out. It threatened to plunge the entire sector into chaos. The fact that there were several major Human Caslon mining facilities in that sector made the war of great importance to Human interests. Neither side was interested in working with the Humans or in a ceasefire. For both sides, it had become a grudge match.\n\nIn order to protect their interests, as well as to burnish their reputations as skilled diplomats, the Humans were determined to bring the two warring parties to the negotiating table. When they succeeded, it earned them the admiration of much of the galaxy. It also attracted the attention of the Ancient Guardians, who did not quite believe the Boskarans and Haakonish could be so easily convinced to set aside their differences. Further investigation revealed that Human espionage was almost as impressive as Human diplomacy. Agents infiltrated both sides of the conflict, directed to spread the message that their adversaries were prepared to make common cause with the Humans.\n\nThe Boskarans and Haakonish felt they had no choice but to attend the negotiations. At first glance, this story may seem to suggest that the humans were better tricksters than diplomats, but it is worth noting that once Boskarans and Haakonish attended the negotiations, the Humans were able, after many months, to secure a ceasefire. Their diplomatic principles, once they had created the conditions in which they could exercise them, were judged to be sound and worth recording.",
+        "Na antiga galáxia, os humanos eram frequentemente considerados os diplomatas mais talentosos. O Corpo Diplomático Humano enviava seus representantes para grandes conflitos galácticos onde acreditavam que resoluções pacíficas eram possíveis. Suspeitava-se amplamente (e pesquisas dos Guardiões Ancestrais confirmam essas suspeitas) que o Corpo Diplomático Humano também era motivado a empregar seus serviços de maneiras que melhor promovessem os interesses humanos.\n\nOs humanos são particularmente habilidosos em perseguir objetivos simultâneos e, às vezes, contraditórios. O caso do Grande Confronto Boskara-Haakonish serve como um exemplo ilustrativo. Os Boskara e Haakonish vinham realizando escaramuças ao longo de suas fronteiras por décadas quando uma guerra total eclodiu. Isso ameaçava mergulhar todo o setor no caos. O fato de haver várias instalações de mineração importantes da Caslon Humana naquele setor tornou a guerra de grande importância para os interesses humanos. Nenhum dos lados estava interessado em trabalhar com os humanos ou em um cessar-fogo. Para ambos, havia se tornado uma questão de honra.\n\nPara proteger seus interesses, bem como para aprimorar suas reputações como diplomatas habilidosos, os humanos estavam determinados a levar as duas partes beligerantes à mesa de negociações. Quando conseguiram, isso lhes rendeu a admiração de grande parte da galáxia. Também atraiu a atenção dos Guardiões Ancestrais, que não acreditavam que os Boskarans e Haakonish pudessem ser convencidos tão facilmente a deixar de lado suas diferenças. Investigações posteriores revelaram que a espionagem humana era quase tão impressionante quanto a diplomacia humana. Agentes infiltraram-se em ambos os lados do conflito, instruídos a espalhar a mensagem de que seus adversários estavam preparados para fazer causa comum com os humanos.\n\nOs Boskarans e Haakonish sentiram que não tinham escolha a não ser comparecer às negociações. À primeira vista, essa história pode sugerir que os humanos eram melhores trapaceiros do que diplomatas, mas vale notar que, uma vez que os Boskarans e Haakonish compareceram às negociações, os humanos conseguiram, após muitos meses, garantir um cessar-fogo. Seus princípios diplomáticos, uma vez criadas as condições para exercê-los, foram considerados sólidos e dignos de registro."
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Hattir's Training Manual",
+        "Manual de Treinamento de Hattir"
+      ],
+      "Description": [
+        "Within the span of a half century, three different Mortalen worlds came under siege by vastly superior invading armies. Outnumbered and overwhelmed, in each case the Mortalen worlds survived against nearly impossible odds. Consequently, the Mortalen gained a reputation not only as fierce warriors, but as unmatched defenders.\n\nIn all three cases, the Mortalen survived because of a series of unique circumstances and fortunate random occurrences. In other words, there was no strategy or replicable process which Mortalen defenders could use to achieve the same results in similar circumstances. Nevertheless, when Hattir, Emperor of the Mortalen Grand Domain, foresaw the near imminent economic collapse of his empire, he recognized an opportunity to capitalize on his people's reputation, despite it being unearned. Hattir began to sell his armies services as defenders to worlds under siege. This eased some of Hattir's immediate financial stress, but it created new problems.\n\nWith each world the Mortalen Grand Domain defended, it gained a new enemy. Soon a confederation of more than eight united enemies besieged Hattir's throne world, determined to destroy the myth of the great Mortalen defenders. Most of his armies were off world, selling their services to the highest bidder, and so Hattir faced not only death and the loss of him empire, but also the shame of being exposed as a fraud.\n\nRather than admit weakness, Hattir began to forge a strategy based on the teachings of some brilliant but forgotten military thinkers from Mortalen history. If he could not survive the siege, Hattir was determined to at least mount a heroic defense that would preserve his reputation. The Ancient Guardians traveled to the Mortalen Grand Domain to observe the battle, in which Hattir maximized his planet's defensive capacity and held out long enough for his mercenary fleets to return home and drive off the invaders. Though he depended on ideas not his own, Hattir combined these strategies in unique and often ingenious ways, making his methods worthy of Ancient Guardian preservation.",
+        "No espaço de meio século, três mundos Mortalen diferentes foram sitiados por exércitos invasores vastamente superiores. Em menor número e sobrepujados, em cada caso os mundos Mortalen sobreviveram contra probabilidades quase impossíveis. Consequentemente, os Mortalen ganharam a reputação não apenas de guerreiros ferozes, mas também de defensores inigualáveis.\n\nEm todos os três casos, os Mortalen sobreviveram devido a uma série de circunstâncias únicas e ocorrências aleatórias afortunadas. Em outras palavras, não havia estratégia ou processo replicável que os defensores Mortalen pudessem usar para alcançar os mesmos resultados em circunstâncias semelhantes. No entanto, quando Hattir, Imperador do Grande Domínio Mortalen, previu o colapso econômico iminente de seu império, reconheceu uma oportunidade de capitalizar sobre a reputação de seu povo, apesar de ela ser imerecida. Hattir começou a vender os serviços de seus exércitos como defensores a mundos sitiados. Isso aliviou parte do estresse financeiro imediato de Hattir, mas criou novos problemas.\n\nCom cada mundo que o Grande Domínio Mortalen defendia, ganhava um novo inimigo. Logo, uma confederação de mais de oito inimigos unidos sitiou o mundo trono de Hattir, determinada a destruir o mito dos grandes defensores Mortalen. A maioria de seus exércitos estava fora do mundo, vendendo seus serviços ao maior lance, e assim Hattir enfrentava não apenas a morte e a perda de seu império, mas também a vergonha de ser exposto como um fraudador.\n\nEm vez de admitir fraqueza, Hattir começou a forjar uma estratégia baseada nos ensinamentos de alguns brilhantes, mas esquecidos, pensadores militares da história Mortalen. Se não pudesse sobreviver ao cerco, Hattir estava determinado a pelo menos montar uma defesa heroica que preservasse sua reputação. Os Guardiões Ancestrais viajaram até o Grande Domínio Mortalen para observar a batalha, na qual Hattir maximizou a capacidade defensiva de seu planeta e resistiu tempo suficiente para que suas frotas mercenárias retornassem para casa e repelissem os invasores. Embora dependesse de ideias que não eram suas, Hattir combinou essas estratégias de maneiras únicas e muitas vezes engenhosas, tornando seus métodos dignos de preservação pelos Guardiões Ancestrais."
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "The Itimai Method",
+        "O Método Itimai"
+      ],
+      "Description": [
+        "\"They're with Hadi Itimai.\" It's an old Ackdarian expression meaning that someone is lost and will never be found. But who was Hadi Itimai?\n\nIn the years prior to the Shakturi War, Hadi Itimai emerged as the most brilliant ship designer in a culture known for its brilliant ship designs. A household name among Ackdarians, Hadi Itimai's fame soon spread across the galaxy as others wished to learn from the great master. Itimai refused all invitations to lecture and meet an adoring public, instead focusing on a project meant to improve Ackdarian ship speeds beyond what was currently believed possible. Then Itimai vanished.\n\nThis disappearance became something of a cultural phenomenon. Rumors, conspiracy theories, and false sightings abounded. Fictional holovids purporting to explain Itimai's disappearance became popular among many species. When the Shakturi War began, the Freedom Alliance had cause to lament that it did not have Itimai's knowledge upon which to draw. It was only after the war that the Ancient Guardians were able to learn that Hadi Itimai was abducted by the Shakturi and forced to improve the Shakturi fleet. A terrible fate for a brilliant mind, but Itimai's insights remain fascinating and useful.",
+        "\"Eles estão com Hadi Itimai.\" É uma antiga expressão Ackdariana que significa que alguém está perdido e nunca será encontrado. Mas quem foi Hadi Itimai?\n\nNos anos anteriores à Guerra Shakturi, Hadi Itimai surgiu como o mais brilhante projetista de naves em uma cultura conhecida por seus projetos brilhantes de naves. Um nome familiar entre os Ackdarianos, a fama de Hadi Itimai logo se espalhou pela galáxia, à medida que outros desejavam aprender com o grande mestre. Itimai recusou todos os convites para palestras e encontros com um público adorador, focando-se, em vez disso, em um projeto destinado a melhorar a velocidade das naves Ackdarianas além do que era considerado possível na época. Então, Itimai desapareceu.\n\nEsse desaparecimento se tornou algo de um fenômeno cultural. Rumores, teorias da conspiração e falsos avistamentos abundavam. Holovídeos fictícios que alegavam explicar o desaparecimento de Itimai se tornaram populares entre muitas espécies. Quando a Guerra Shakturi começou, a Aliança da Liberdade teve motivos para lamentar não ter o conhecimento de Itimai ao qual recorrer. Foi somente após a guerra que os Guardiões Ancestrais conseguiram descobrir que Hadi Itimai foi sequestrado pelos Shakturi e forçado a aprimorar a frota Shakturi. Um destino terrível para uma mente brilhante, mas os insights de Itimai continuam fascinantes e úteis."
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "The Jhahtu Reforms",
+        "As Reformas Jhahtu"
+      ],
+      "Description": [
+        "Once the Shakturi War had begun, and the full power of the invaders began to make itself known, a massive push began to increase the size of the Freedom Alliance fleets. Even those governments that had believed their defensives to be ample to the point of excessive now realized they were woefully unprepared for the threat of extinction they now faced.\n\nIn the push to increase ship production, the Freedom Alliance received assistance from an unlikely source, a Dhayut engineer and defector named Jhahtu. This curious thinker, through the power of his will, had severed himself from his people's hive mind at an early age.\n\nSimilarly, he rejected the values of his people and sought asylum on the Ikkuro homeworld, where he pursued a career in ship building. There he married and, because of Ikkuro-Dhayut genetic incompatibility, mourned that he was unable to have children. Instead, he dedicated himself to his work.\n\nAt the time, there were rumors that Jhahtu's un-Dhayut nature was the result of some secret genetic engineering experiments, but this allegation has never been proved. Ancient Guardians possess the answer, but consider it irrelevant. To the Ancient Guardians, all that matters is that Jhahtu initiated several shipbuilding reforms that allowed the Freedom Alliance to hold out for as long as they did.",
+        "Assim que a Guerra Shakturi começou e o verdadeiro poder dos invasores se tornou evidente, um grande esforço foi iniciado para aumentar o tamanho das frotas da Aliança da Liberdade. Mesmo aqueles governos que acreditavam que suas defesas eram mais do que suficientes agora percebiam que estavam lamentavelmente despreparados para a ameaça de extinção que enfrentavam.\n\nNo esforço para aumentar a produção de naves, a Aliança da Liberdade recebeu ajuda de uma fonte improvável: um engenheiro e desertor Dhayut chamado Jhahtu. Esse pensador curioso, pelo poder de sua vontade, havia se separado da mente coletiva de seu povo ainda jovem.\n\nDa mesma forma, ele rejeitou os valores de seu povo e buscou asilo no mundo natal dos Ikkuro, onde seguiu carreira na construção de naves. Lá, casou-se e, devido à incompatibilidade genética entre Ikkuro e Dhayut, lamentou não poder ter filhos. Em vez disso, dedicou-se ao seu trabalho.\n\nNa época, havia rumores de que a natureza não-Dhayut de Jhahtu era resultado de algum experimento secreto de engenharia genética, mas essa alegação nunca foi comprovada. Os Guardiões Ancestrais possuem a resposta, mas a consideram irrelevante. Para os Guardiões Ancestrais, o que importa é que Jhahtu iniciou várias reformas na construção de naves que permitiram à Aliança da Liberdade resistir pelo tempo que resistiu."
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Memory of Shaktur",
+        "Memória de Shaktur"
+      ],
+      "Description": [
+        "An ancient Shakturi relic that projects a strange power across the entire planet where it is located. The relic evokes nostalgic memories of the Shakturi homeworld, somehow improving the development and quality of the planet itself. Or at least that is the perception of those on the planet.",
+        "Uma relíquia shakturi antiga que projeta um estranho poder por todo o planeta onde está localizada. A relíquia evoca memórias nostálgicas do mundo natal dos shakturis, melhorando de alguma forma o desenvolvimento e a qualidade do próprio planeta. Ou pelo menos essa é a percepção daqueles que estão no planeta."
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Concealment Crystal",
+        "Cristal de Ocultação"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Statuette of Genetic Engineering",
+        "Estatueta da Engenharia Genética"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Sphere of Aggression",
+        "Esfera da Agressão"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Helmet of Shakturi Understanding",
+        "Capacete da Compreensão Shakturi"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "The Soldiers' Anthem",
+        "O Hino dos Soldados"
+      ],
+      "Description": [
+        "This audio playback device contains a single recording of remarkable audio fidelity. Many species will be unable to decipher the lyrics, but all who listen will be filled with courage and inspired to new heights of martial prowess.",
+        "Este dispositivo de reprodução de áudio contém uma única gravação com fidelidade sonora notável. Muitas espécies serão incapazes de decifrar as letras, mas todos que ouvirem serão tomados por coragem e inspirados a novos patamares de proeza marcial."
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Tactical Bombardment Computer",
+        "Computador de Bombardeio Tático"
+      ],
+      "Description": [
+        "A small, portable computer, featuring an exterior casing consistent with Boskara aesthetics. This device is designed to interface easily with other computer systems, maximizing bombardment effectiveness.",
+        "Um pequeno computador portátil, com uma carcaça externa condizente com a estética Boskara. Este dispositivo foi projetado para se conectar facilmente a outros sistemas computacionais, maximizando a eficácia de bombardeios."
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Cenotaph of the First Generation",
+        "Cenotáfio da Primeira Geração"
+      ],
+      "Description": [
+        "A stone rectangle approximately as tall as an adult Wekkarus. Regal decorations of the ancient Wekkarus keep the monument upright and accent the stone’s engravings. Though quite heavy, an ancient gravity reduction device is affixed to the Cenotaph’s base, promoting portability. Many who are near this artifact report feelings of competence and safety.\\n\\nIn addition this artifact will double the chance of Ancestors Among Us ghost character events (when owned by a Wekkarus faction).",
+        "Um retângulo de pedra com aproximadamente a altura de um Wekkarus adulto. Decorações régias dos antigos Wekkarus mantêm o monumento erguido e destacam os entalhes na pedra. Embora bastante pesado, um antigo dispositivo de redução de gravidade está afixado à base do Cenotáfio, promovendo sua portabilidade. Muitos que estão próximos deste artefato relatam sensações de competência e segurança.\n\nAlém disso, este artefato dobrará a chance de eventos de personagens fantasmas Ancestrais Entre Nós (quando possuído por uma facção Wekkarus)."
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Airship of the Ancestors",
+        "Dirigível dos Ancestrais"
+      ],
+      "Description": [
+        "A tabletop model of an ancient Wekkarus vehicle which adventurers used to explore the Wekkarus homeworld beyond the oceans. It is made of an unknown metal, darker blue in color though certain kinds of light reveal it is marbled with hues of lighter blue inscriptions, creating the impression of an ocean surface.\\n\\nIn addition this artifact will double the chance of Ancestors Among Us ghost ship appearance (when owned by a Wekkarus faction).",
+        "Uma miniatura de mesa de um veículo antigo dos Wekkarus, usado por aventureiros para explorar o mundo natal dos Wekkarus além dos oceanos. É feito de um metal desconhecido, de cor azul-escuro, embora certos tipos de luz revelem que é marmorizado com tons de inscrições azuis-claras, criando a impressão de uma superfície oceânica.\n\nAlém disso, este artefato dobrará a chance de aparição de naves fantasmas Ancestrais Entre Nós (quando possuído por uma facção Wekkarus)."
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Orb of Ancestral Strength",
+        "Orbe da Força Ancestral"
+      ],
+      "Description": [
+        "This is a metal sphere, small enough to hold. Tapping on it suggests it is hollow, but the sphere is nevertheless curiously heavy. All who hold is report seeing mental images of ground combat. These are strong impressions rather than full hallucinations.\\n\\nIn addition this artifact will double the chance of Ancestors Among Us ghost troop appearance (when owned by a Wekkarus faction).",
+        "Esta é uma esfera de metal, pequena o suficiente para ser segurada. Batidas nela sugerem que é oca, mas a esfera é, no entanto, curiosamente pesada. Todos que a seguram relatam ver imagens mentais de combate terrestre. São impressões fortes, em vez de alucinações completas.\n\nAlém disso, este artefato dobrará a chance de aparição de tropas fantasmas Ancestrais Entre Nós (quando possuído por uma facção Wekkarus)."
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "The Devastator Compendium",
+        "O Compêndio Devastador"
+      ],
+      "Description": [
+        "An Ancient Wekkarus Artifact. Though charred and chipped, this data crystal remains mostly intact and entirely functional. Because it was created by the Ancient Wekkarus, its dimensions do not precisely conform with modern technology. Nevertheless, through means that our scientists find baffling, it is able to interface with our computer systems. An Ancient Wekkarus Data Crystal that is somehow hooked up to a computer. The crystal shows signs of damage.",
+        "Um artefato dos antigos Wekkarus. Embora chamuscado e lascado, este cristal de dados permanece quase intacto e totalmente funcional. Por ter sido criado pelos antigos Wekkarus, suas dimensões não se conformam precisamente com a tecnologia moderna. No entanto, por meios que nossos cientistas consideram intrigantes, ele é capaz de se conectar aos nossos sistemas de computador. Um cristal de dados dos antigos Wekkarus que, de alguma forma, está conectado a um computador. O cristal apresenta sinais de danos."
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "The Figurine of Inspiring Heroes",
+        "A Estatueta dos Heróis Inspiradores"
+      ],
+      "Description": [
+        "This lightweight statuette depicts an important-looking Atuuk figure gazing contentedly outward. There are visible seams where parts of the statuette were joined together. This relic of the ancient galaxy would make an excellent museum piece and is likely to promote happiness and wonder in all who gaze upon it.",
+        "Esta estatueta leve retrata uma figura Atuuk de aparência importante, olhando serenamente para fora. Há costuras visíveis onde partes da estatueta foram unidas. Esta relíquia da galáxia antiga seria uma excelente peça de museu e provavelmente promoverá felicidade e admiração em todos que a contemplarem."
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "S.L.I.T.H.E.R.I.N.E. Mainframe",
+        "Mainframe S.L.I.T.H.E.R.I.N.E."
+      ],
+      "Description": [
+        "A multilayered collection of integrated computer servers that glows brightly with raw potential. This device is made of dense metal and is quite heavy, though five or six strong members of most sentient species might be able to lift it. The S.L.I.T.H.E.R.I.N.E. Mainframe is remarkably powerful and not to be underestimated.",
+        "Uma coleção multicamadas de servidores de computador integrados que brilha intensamente com potencial bruto. Este dispositivo é feito de metal denso e é bastante pesado, embora cinco ou seis membros fortes da maioria das espécies sencientes consigam levantá-lo. O Mainframe S.L.I.T.H.E.R.I.N.E. é notavelmente poderoso e não deve ser subestimado."
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Cartographer's Log",
+        "Diário do Cartógrafo"
+      ],
+      "Description": [
+        "This leather-bound journal contains hand-drawn star charts created by early human explorers when they left their homeworld. While the Cataclysm has rendered many entries outdated, several hidden routes remain accurate. Ships using these logs can significantly improve their hyperspace jump accuracy.",
+        "Este jornal encadernado em couro contém cartas estelares desenhadas à mão por exploradores humanos primitivos quando deixaram seu planeta natal. Embora o Cataclismo tenha tornado muitas entradas obsoletas, várias rotas ocultas permanecem precisas. Naves que usam esses registros podem melhorar significativamente a precisão de seus saltos no hiperespaço."
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Tech Trader Coin",
+        "Moeda do Comerciante de Tecnologia"
+      ],
+      "Description": [
+        "This intricately detailed coin was once used as a sign of trust among a lawless band of technology traders. The coin's bearer would be admitted to negotiations forbidden to all others. While those ancient traders may no longer exist, the coin’s owner cannot help but approach negotiations with a newfound sense of confidence.",
+        "Esta moeda ricamente detalhada já foi usada como símbolo de confiança entre um grupo de comerciantes de tecnologia fora da lei. O portador da moeda seria admitido em negociações proibidas a todos os outros. Embora esses antigos comerciantes possam não existir mais, o dono da moeda não consegue evitar abordar negociações com uma nova sensação de confiança."
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "The Persuasive Disc",
+        "Disco Persuasivo"
+      ],
+      "Description": [
+        "A shiny metallic disc embedded with ancient trade runes whose meanings have been lost to time. Originally used by Teekan smugglers to secure favorable deals, the disc remains a well known icon representing vigorous negotiations.",
+        "Um disco metálico brilhante incrustado com runas comerciais antigas cujos significados se perderam no tempo. Originalmente usado por contrabandistas Teekan para garantir acordos favoráveis, o disco continua sendo um ícone conhecido que representa negociações vigorosas."
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "The Hunter's Blade",
+        "Lâmina do Caçador"
+      ],
+      "Description": [
+        "A battered blade hewn from an unknown metal, this weapon was once used by a celebrated Mortalen bounty hunter who gave his life to stop a brutal pirate warlord. It has become a symbol of Mortalen resolve.",
+        "Uma lâmina desgastada forjada em um metal desconhecido, esta arma já foi usada por um célebre caçador de recompensas Mortalen que deu sua vida para deter um brutal senhor da guerra pirata. Ela se tornou um símbolo da determinação Mortalen."
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Digitromacus of the Survivors",
+        "Digitromacus dos Sobreviventes"
+      ],
+      "Description": [
+        "A battered computational device used by the ancient pre-industrial Zenox, and still favored by some Zenox mathematicians, who claim it provides unique and otherwise inaccessible insights. Logistics officers who employ it report notable maintenance savings.",
+        "Um dispositivo computacional desgastado usado pelos antigos Zenox pré-industriais, ainda preferido por alguns matemáticos Zenox, que afirmam que ele fornece insights únicos e inacessíveis de outra forma. Oficiais de logística que o utilizam relatam economias notáveis em manutenção."
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Battle Plans of the Heroes",
+        "Planos de Batalha dos Heróis"
+      ],
+      "Description": [
+        "These plans are so tattered and faded, the strange cross and circle symbols on them are almost impossible to discern. They are said to have been transcribed from the battle computer on the flagship of a Naxxilian fleet that saved an entire colony from a bloodthirsty pirate assault. They provide effective patterns for gunnery and evasive maneuvers in space combat.",
+        "Esses planos estão tão esfarrapados e desbotados que os estranhos símbolos de cruz e círculo neles são quase impossíveis de discernir. Diz-se que foram transcritos do computador de batalha da nau capitânia de uma frota Naxxiliana que salvou uma colônia inteira de um ataque pirata sanguinário. Eles fornecem padrões eficazes para artilharia e manobras evasivas em combate espacial."
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "The Helping Additional Hand",
+        "A Mão Adicional Útil"
+      ],
+      "Description": [
+        "A crude mechanical limb, too massive to be attached to a living Sluken body, this appendage is believed to have been affixed to the back of a giant automaton from the ancient galaxy. Though it cannot be used as originally designed, it nevertheless contains a remarkable array of detection and defense computers that can be plugged into any planetary defense network.",
+        "Um membro mecânico rudimentar, grande demais para ser acoplado a um corpo Sluken vivo, acredita-se que este apêndice tenha sido fixado na parte traseira de um autômato gigante da galáxia antiga. Embora não possa ser usado como originalmente projetado, ainda assim contém uma notável variedade de computadores de detecção e defesa que podem ser conectados a qualquer rede de defesa planetária."
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Void Kings Power Injector",
+        "Injetor de Poder dos Reis do Vazio"
+      ],
+      "Description": [
+        "This heavily modified propulsion accelerator was salvaged from a dangerous pirate faction known as the Void Kings. Though how it functions remains unclear, the Injector dramatically improves ship speed and maneuverability when integrated into navigational computers.",
+        "Este acelerador de propulsão altamente modificado foi resgatado de uma perigosa facção pirata conhecida como os Reis do Vazio. Embora seu funcionamento permaneça obscuro, o Injetor melhora drasticamente a velocidade e a manobrabilidade das naves quando integrado aos computadores de navegação."
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Black Market Infiltrator",
+        "Infiltrador do Mercado Negro"
+      ],
+      "Description": [
+        "A compact device designed to weaken ship anti-infiltration systems. It was first developed for pirate boarding parties but was taken during an unsuccessful raid on Haakonish trade routes.",
+        "Um dispositivo compacto projetado para enfraquecer os sistemas anti-infiltração de naves. Foi desenvolvido inicialmente para grupos de abordagem piratas, mas foi tomado durante uma incursão malsucedida nas rotas comerciais Haakonish."
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Hyper Express' Organizational Paperweight",
+        "Pisa-papéis Organizacional da 'Hyper Express'"
+      ],
+      "Description": [
+        "This smooth plastic spherocube was once the desk ornament of the admiral of the Hyper Express smuggling fleet. This notorious pirate brokered numerous deals with fringe colonies and independents, and many suspected the sphereocube exerted the admiral’s influence upon his negotiating partners.",
+        "Este esféricubo de plástico liso já foi o enfeite de mesa do almirante da frota de contrabando Hyper Express. Esse notório pirata intermediou inúmeros acordos com colônias marginais e independentes, e muitos suspeitavam que o esféricubo exercia influência do almirante sobre seus parceiros de negociação."
+      ]
+    },
+    {
+      "id": 81,
+      "Name": [
+        "Marching Song of the Devourers",
+        "Marcha dos Devoradores"
+      ],
+      "Description": [
+        "The only content found on an ancient recording device, this march was first played by the ancient Boskara as they defended themselves against pirates in the years following the Cataclysm. The rhythm stimulates certain aggressive centers in the Boskara brain, and is rumored to work on other species as well. When broadcast across a battlefield, it significantly strengthens the effects of ground assaults.",
+        "O único conteúdo encontrado em um antigo dispositivo de gravação, esta marcha foi tocada pela primeira vez pelos antigos Boskara enquanto se defendiam de piratas nos anos que se seguiram ao Cataclismo. O ritmo estimula certos centros agressivos no cérebro Boskara e rumores dizem que funciona em outras espécies também. Quando transmitida em um campo de batalha, ela fortalece significativamente os efeitos de assaltos terrestres."
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Grudgehold Subversion Cylinders",
+        "Cilindros de Subversão do Grudgehold"
+      ],
+      "Description": [
+        "An attached pair of gold data cylinders, this device contains centuries of encrypted communications gathered when outsiders visited a popular and notorious pirate fighting pit. This fighting pit was often used as a meeting place for various factions in conflict, and knowledge of these meetings were routinely exploited by a variety of pirate factions. Dhayut spymasters have determined that the data provides crucial insights into psyops techniques of most known species.",
+        "Um par de cilindros de dados dourados acoplados, este dispositivo contém séculos de comunicações criptografadas coletadas quando forasteiros visitaram uma popular e notória arena de lutas piratas. Essa arena era frequentemente usada como ponto de encontro para várias facções em conflito, e o conhecimento dessas reuniões era rotineiramente explorado por diversas facções piratas. Mestres espiões Dhayut determinaram que os dados fornecem insights cruciais sobre técnicas de operações psicológicas da maioria das espécies conhecidas."
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Crystal of Inspiration",
+        "Cristal da Inspiração"
+      ],
+      "Description": [
+        "This crystal, unremarkable in appearance, is capable of recognizing the potential of a wide variety or planetary types. It then emits a subsonic signal that can stimulate the environment, creating new opportunities for growth and development.",
+        "Este cristal, de aparência comum, é capaz de reconhecer o potencial de uma grande variedade de tipos planetários. Ele então emite um sinal subsônico que pode estimular o ambiente, criando novas oportunidades de crescimento e desenvolvimento."
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Statuette of Vigilance",
+        "Estatueta da Vigilância"
+      ],
+      "Description": [
+        "A small recording device inhabited by an advanced AI believed to have remarkable powers of observation. The AI is dedicated to reporting any disruption in known patterns and behaviors, which it then analyzed for potential intent. Careful use of the device can help expose the workings of clandestine agents.",
+        "Um pequeno dispositivo de gravação habitado por uma IA avançada, que se acredita possuir notáveis poderes de observação. A IA é dedicada a relatar qualquer interrupção em padrões e comportamentos conhecidos, analisando-os em busca de intenções potenciais. O uso cuidadoso do dispositivo pode ajudar a expor as atividades de agentes clandestinos."
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Crown of Efficiency",
+        "Coroa da Eficiência"
+      ],
+      "Description": [
+        "Ornately designed, and lined with the fur of an unknown creature, this headpiece enhances the wearer’s ability to organize the logistics across multiple mining networks with remarkable speed. Though it can only be worn by one engineer at a time, it is capable of enhancing the mining capabilities of an entire empire through some kind of built-in hyperspace communication.",
+        "Projetada de forma ornamentada e forrada com o pelo de uma criatura desconhecida, esta peça de cabeça aprimora a capacidade do usuário de organizar a logística em múltiplas redes de mineração com velocidade notável. Embora possa ser usada por apenas um engenheiro por vez, ela é capaz de aprimorar as capacidades de mineração de um império inteiro por meio de algum tipo de comunicação hiperspatial integrada."
+      ]
+    }
+  ]
+}

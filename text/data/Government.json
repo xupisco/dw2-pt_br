@@ -1,0 +1,305 @@
+{
+  "type": "Government",
+  "idMember": "GovernmentId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Republic",
+        "República"
+      ],
+      "Description": [
+        "Republics are governments that are led by a head of state who is usually elected. The head of state, often called the President, serves for a set term, after which a new president is elected. While the president is elected, this may actually happen indirectly, where a council of some sort is elected by the people, and this council then elects a president. In many respects Republics are similar to Democracies and usually hold comparable ideals.\n\nCitizens of Republics typically enjoy many freedoms and liberties. Republics invariably divide governmental power carefully between the executive, legislative and judicial areas. The president controls the executive area, while other elected representatives control the legislative area. The courts control the judicial area.",
+        "Repúblicas são governos liderados por um chefe de Estado, geralmente eleito. O chefe de Estado, frequentemente chamado de Presidente, exerce o cargo por um mandato definido, após o qual um novo presidente é eleito. Embora o presidente seja eleito, isso pode ocorrer de forma indireta, onde um conselho de algum tipo é eleito pelo povo, e esse conselho então elege o presidente. Em muitos aspectos, as Repúblicas são semelhantes às Democracias e geralmente compartilham ideais comparáveis.\n\nOs cidadãos de Repúblicas normalmente desfrutam de muitas liberdades e direitos. As Repúblicas invariavelmente dividem o poder governamental cuidadosamente entre as áreas executiva, legislativa e judiciária. O presidente controla a área executiva, enquanto outros representantes eleitos controlam a área legislativa. Os tribunais controlam a área judiciária."
+      ],
+      "LeaderTitle": [
+        "President",
+        "Presidente"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Mercantile Guild",
+        "Guilda Mercantil"
+      ],
+      "Description": [
+        "Mercantile Guild governments are highly focussed towards commerce, trade and industry. The ruling structure is often loose and informal – a collection of leading members of the business community make key decisions that affect all citizens.\n\nMercantile Guilds generally allow a high degree of freedom and autonomy to their citizens. Basic rights and liberties are guaranteed by a simple set of laws that can apply to many situations. Entrepreneurial activity is very common, creating a dynamic business environment where high levels of wealth are generated quickly.",
+        "Governos de Guildas Mercantis são altamente focados em comércio, troca e indústria. A estrutura de poder é frequentemente flexível e informal – um grupo de membros proeminentes da comunidade empresarial toma decisões-chave que afetam todos os cidadãos.\n\nAs Guildas Mercantis geralmente permitem um alto grau de liberdade e autonomia aos seus cidadãos. Direitos e liberdades básicos são garantidos por um conjunto simples de leis que podem ser aplicadas a muitas situações. A atividade empreendedora é muito comum, criando um ambiente de negócios dinâmico onde altos níveis de riqueza são gerados rapidamente."
+      ],
+      "LeaderTitle": [
+        "Grand Merchant",
+        "Grande Comerciante"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Democracy",
+        "Democracia"
+      ],
+      "Description": [
+        "Democratic governments draw their power from the people that live under them. Competitive elections are held to select representatives who rule for a specified period.\n\nCitizens of democratic governments enjoy universally recognized freedoms and liberties including: freedom of political expression, freedom of speech and freedom of the press. Democratic governments typically also uphold other important principles such as: equality before the law, due process and civil liberties.",
+        "Governos democráticos derivam seu poder das pessoas que vivem sob eles. Eleições competitivas são realizadas para selecionar representantes que governam por um período determinado.\n\nOs cidadãos de governos democráticos desfrutam de liberdades e direitos universalmente reconhecidos, incluindo: liberdade de expressão política, liberdade de expressão e liberdade de imprensa. Os governos democráticos também costumam defender outros princípios importantes, como: igualdade perante a lei, devido processo legal e liberdades civis."
+      ],
+      "LeaderTitle": [
+        "Prime Minister",
+        "Primeiro-Ministro"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Feudalism",
+        "Feudalismo"
+      ],
+      "Description": [
+        "Feudalisms are governments that rely on a set of reciprocal legal and military obligations among the warrior nobility. In its most basic essence, Feudalism is the granting of land and rights in return for military service.\n\nUnder Feudalistic governments a noble class effectively forms a ruling council. They grant rights and freedoms to the common people in exchange for military support from them.\n\nFeudalistic societies give heavy emphasis to hierarchy and rank. Their social structures are typically very static. Everyone has their predefined place in society – they submit to their local chief.",
+        "Feudalismos são governos que se baseiam em um conjunto de obrigações legais e militares recíprocas entre a nobreza guerreira. Em sua essência mais básica, o Feudalismo é a concessão de terras e direitos em troca de serviço militar.\n\nSob governos feudalistas, uma classe nobre efetivamente forma um conselho governante. Eles concedem direitos e liberdades ao povo comum em troca de apoio militar.\n\nSociedades feudalistas dão grande ênfase à hierarquia e ao status. Suas estruturas sociais são tipicamente muito estáticas. Todos têm seu lugar predefinido na sociedade – eles se submetem ao seu chefe local."
+      ],
+      "LeaderTitle": [
+        "First Lord",
+        "Primeiro Lorde"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Monarchy",
+        "Monarquia"
+      ],
+      "Description": [
+        "Monarchies invest supreme power in an individual (the Monarch) who is the head of state, often for life or until abdication. Monarchies are usually hereditary, with a child of the Monarch inheriting power on the death of their parent.\n\nMonarchs may rule with absolute power, or they may share power with a ruling council of nobles or elected representatives.",
+        "Monarquias concentram o poder supremo em um indivíduo (o Monarca), que é o chefe de Estado, frequentemente vitalício ou até a abdicação. As monarquias são geralmente hereditárias, com um filho do Monarca herdando o poder após a morte de seu progenitor.\n\nOs monarcas podem governar com poder absoluto ou podem compartilhar o poder com um conselho governante de nobres ou representantes eleitos."
+      ],
+      "LeaderTitle": [
+        "Emperor",
+        "Imperador"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Military Dictatorship",
+        "Ditadura Militar"
+      ],
+      "Description": [
+        "Military Dictatorship is an autocratic form of absolute rule that is unrestricted by law, constitutions, or other social and political factors.\n\nMilitary Dictatorships regulate nearly every aspect of the public and private behavior of their subjects. Their political, social and civil structure is tuned towards military concerns and warfare. These types of governments are typically concerned with conquest and expansion.",
+        "A Ditadura Militar é uma forma autocrática de governo absoluto que não é restringida por leis, constituições ou outros fatores sociais e políticos.\n\nDitaduras Militares regulam quase todos os aspectos do comportamento público e privado de seus súditos. Sua estrutura política, social e civil é voltada para questões militares e guerra. Esses tipos de governo geralmente se preocupam com conquista e expansão."
+      ],
+      "LeaderTitle": [
+        "Warlord",
+        "Senhor da Guerra"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Technocracy",
+        "Tecnocracia"
+      ],
+      "Description": [
+        "Technocratic governments place engineers, scientists and technical experts in control. Decision makers are selected based upon how knowledgeable and capable they are.\n\nTechnocracies are typically highly efficient and free from corruption. However they often enforce tight control over their citizen’s behaviour. This loss of personal freedom can sometimes lead to unrest.\n\nTechnocracy government type is only available to the Ackdarian and Zenox races.",
+        "Governos tecnocráticos colocam engenheiros, cientistas e especialistas técnicos no controle. Os tomadores de decisão são selecionados com base em seu conhecimento e capacidade.\n\nTecnocracias são tipicamente altamente eficientes e livres de corrupção. No entanto, muitas vezes impõem um controle rígido sobre o comportamento de seus cidadãos. Essa perda de liberdade pessoal pode, às vezes, levar a distúrbios.\n\nO tipo de governo Tecnocracia está disponível apenas para as raças Ackdarianas e Zenox."
+      ],
+      "LeaderTitle": [
+        "Administrator",
+        "Administrador"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Hive Mind",
+        "Mente Coletiva"
+      ],
+      "Description": [
+        "Hive Mind governments can be formed by alien races that have a natural telepathic ability. The prime value is loyalty to the community as a whole – individual expression and freedom is suppressed for this greater common good.\n\nIn Hive Minds all work is divided amongst distinct social castes. Some castes are responsible for food production, others for defense, while others care for administration. In some alien societies even reproduction is specialized to a small caste, with one or more “queens” producing each new generation.\n\nHive Mind government type is only available to the Boskara and Dhayut races.",
+        "Governos de Mente Coletiva podem ser formados por raças alienígenas que possuem habilidade telepática natural. O valor primordial é a lealdade à comunidade como um todo – a expressão e a liberdade individuais são suprimidas em prol desse bem comum maior.\n\nEm Mentes Coletivas, todo o trabalho é dividido entre castas sociais distintas. Algumas castas são responsáveis pela produção de alimentos, outras pela defesa, enquanto outras cuidam da administração. Em algumas sociedades alienígenas, até mesmo a reprodução é especializada em uma pequena casta, com uma ou mais “rainhas” produzindo cada nova geração.\n\nO tipo de governo Mente Coletiva está disponível apenas para as raças Boskara e Dhayut."
+      ],
+      "LeaderTitle": [
+        "Great Overseer",
+        "Grande Supervisor"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Way of Darkness",
+        "Caminho das Trevas"
+      ],
+      "LeaderTitle": [
+        "Dark Lord",
+        "Lorde das Trevas"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Way of the Ancients",
+        "Caminho dos Antigos"
+      ],
+      "LeaderTitle": [
+        "Supreme Leader",
+        "Líder Supremo"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Path of the Ancients",
+        "Sendero dos Antigos"
+      ],
+      "LeaderTitle": [
+        "Supreme Leader",
+        "Líder Supremo"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Harmonious Utopia",
+        "Utopia Harmoniosa"
+      ],
+      "Description": [
+        "Harmonious Utopias are a form of ideal society which attempts to achieve a way for its members to live in peace, happiness, and prosperity. It is at times more of a fantasy than a reality, though some species and cultures are able to reach the ideal more closely than others.\n\nIn practice Harmonious Utopias can be stifling for some due to the emphasis on harmony. This emphasis creates societal pressure to silence any discontent or expression of disagreement. There is also the risk of a degree of stagnation if harmony and happiness are more fully achieved.\n\nThe typical goals of the leaders and people in a Harmonious Utopia are longevity, harmony, and wisdom as well as pleasurable new experiences. By and large such places draw others from all over the galaxy because they come closest to realizing the idea of paradise.\n\nHarmonious Utopias are generally open societies and can struggle in times of conflict and strife, as the measures required for defense or offense are often contrary to their basic philosophies.",
+        "Utopias Harmoniosas são uma forma de sociedade ideal que busca alcançar um modo de vida em paz, felicidade e prosperidade para seus membros. Às vezes, é mais um sonho do que uma realidade, embora algumas espécies e culturas consigam se aproximar mais do ideal do que outras.\n\nNa prática, as Utopias Harmoniosas podem ser sufocantes para alguns devido à ênfase na harmonia. Essa ênfase cria pressão social para silenciar qualquer descontentamento ou expressão de discordância. Há também o risco de certo grau de estagnação se a harmonia e a felicidade forem plenamente alcançadas.\n\nOs objetivos típicos dos líderes e do povo em uma Utopia Harmoniosa são longevidade, harmonia e sabedoria, além de novas experiências prazerosas. Em geral, esses lugares atraem outros de toda a galáxia, pois são os que mais se aproximam da ideia de paraíso.\n\nUtopias Harmoniosas são geralmente sociedades abertas e podem enfrentar dificuldades em tempos de conflito e discórdia, já que as medidas necessárias para defesa ou ataque muitas vezes contrariam suas filosofias básicas."
+      ],
+      "LeaderTitle": [
+        "Guardian of Life",
+        "Guardião da Vida"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Surveillance Oligarchy",
+        "Oligarquia de Vigilância"
+      ],
+      "Description": [
+        "Surveillance Oligarchy governments excel at manipulating others, both within their own borders and beyond. \n\nTypically they involve a power structure in which a small group exercises control over a large population through extensive and intrusive monitoring of their activities and data. This could be done for corrupt or selfish purposes, such as maintaining their wealth and influence, or suppressing dissent and opposition.\n\nThose in power typically view those beneath them as pawns to be controlled in every respect through the use of carefully crafted propaganda. They also employ a constant process of creating divisions, then using these as leverage to maintain power.\n\nSurveillance Oligarchies are closed societies. But when they turn their abilities outward they tend to be quite capable at infiltrating and manipulating others, as they have perfected the necessary methods on their own populations.",
+        "Governos de Oligarquia de Vigilância se destacam em manipular os outros, tanto dentro de suas próprias fronteiras quanto além delas.\n\nGeralmente envolvem uma estrutura de poder na qual um pequeno grupo exerce controle sobre uma grande população por meio de monitoramento extensivo e intrusivo de suas atividades e dados. Isso pode ser feito para fins corruptos ou egoístas, como manter sua riqueza e influência ou suprimir dissidências e oposição.\n\nOs que estão no poder normalmente veem aqueles abaixo deles como peões a serem controlados em todos os aspectos por meio do uso de propaganda cuidadosamente elaborada. Eles também empregam um processo constante de criar divisões e, em seguida, usar essas divisões como alavanca para manter o poder.\n\nAs Oligarquias de Vigilância são sociedades fechadas. Mas quando direcionam suas habilidades para fora, tendem a ser bastante capazes de infiltrar e manipular outros, já que aperfeiçoaram os métodos necessários em suas próprias populações."
+      ],
+      "LeaderTitle": [
+        "Supreme Inquisitor",
+        "Oligarquia de Vigilância"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Geniocracy",
+        "Geniocracia"
+      ],
+      "Description": [
+        "A Geniocracy is ruled by the most intelligent members of a society – the geniuses. Those who wish to lead must first pass elaborate tests of intelligence and problem-solving abilities, which generally begin shortly after birth. These tests are comprehensive and continuous as a candidate seeks to rise through the ranks. The ultimate goal is to ensure that only those who have proven themselves the most intellectually capable are in charge.\n\nA Geniocracy also organizes society's purpose and efforts towards one goal – to advance knowledge. All other considerations are secondary, which means that Geniocracies can seem relatively austere and single-minded. Through the advancement of science, all other needs are expected to be met over time. The pursuit of knowledge as the primary goal results in innovations in all areas that progress the general well-being. In order to maintain that focus, Geniocracies are generally harmonious, but that harmony is enforced through a strict internal order.",
+        "Uma Geniocracia é governada pelos membros mais inteligentes de uma sociedade – os gênios. Aqueles que desejam liderar devem primeiro passar por elaborados testes de inteligência e habilidades de resolução de problemas, que geralmente começam logo após o nascimento. Esses testes são abrangentes e contínuos, à medida que um candidato busca subir na hierarquia. O objetivo final é garantir que apenas aqueles que provaram ser os mais capazes intelectualmente estejam no comando.\n\nUma Geniocracia também organiza o propósito e os esforços da sociedade em torno de um único objetivo – avançar o conhecimento. Todas as outras considerações são secundárias, o que faz com que as Geniocracias pareçam relativamente austeras e focadas. Por meio do avanço da ciência, espera-se que todas as outras necessidades sejam atendidas com o tempo. A busca pelo conhecimento como objetivo principal resulta em inovações em todas as áreas que promovem o bem-estar geral. Para manter esse foco, as Geniocracias são geralmente harmoniosas, mas essa harmonia é imposta por uma rígida ordem interna."
+      ],
+      "LeaderTitle": [
+        "Enlightened Master",
+        "Mestre Iluminado"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Cell Hegemony",
+        "Hegemonia Celular"
+      ],
+      "Description": [
+        "A Cell Hegemony is a form of government where the rulers are chosen based on their ability to share an empathic connection with groups of their citizens. Only those who are able to maintain such a connection are considered suitable for leadership.\n\nThe society itself is divided into many groups that are able to share such limited connections, which are referred to as Cells. These cells self-organize through their ability to form empathic bonds with each other and end up similar in character to a tribe. Within their Cell, they are able to share feelings and impressions of thoughts and memories to a limited extent. Each Cell is generally ruled by the member with the strongest connection, who becomes the Hegemon of that Cell.\n\nThese Hegemons then form a larger Cell which makes decisions for the society. Usually the Hegemons are able to form connections with one another, but not always as strongly as within their own Cell. This Council of Hegemons rules the Cell Hegemony based on their collective will and that of the various Cells, expressed through them.\n\nA Cell Hegemony is in some ways a different form of Hive Mind, more limited in what it can share and more divided, but still based on the principle that these empathic connections are the best basis for overall unity and effective governance. In practice, the differences between Cells and the Hegemons result in more individualism than is found in a full Hive Mind but also tends towards oligarchy.",
+        "Uma Hegemonia Celular é uma forma de governo em que os governantes são escolhidos com base em sua capacidade de compartilhar uma conexão empática com grupos de seus cidadãos. Apenas aqueles capazes de manter tal conexão são considerados aptos para a liderança.\n\nA sociedade em si é dividida em muitos grupos que conseguem compartilhar essas conexões limitadas, chamados de Células. Essas células se auto-organizam por meio de sua capacidade de formar laços empáticos entre si e acabam se assemelhando em caráter a uma tribo. Dentro de sua Célula, eles conseguem compartilhar sentimentos e impressões de pensamentos e memórias em certa medida. Cada Célula é geralmente governada pelo membro com a conexão mais forte, que se torna o Hegêmona daquela Célula.\n\nEsses Hegêmonas então formam uma Célula maior que toma decisões para a sociedade. Normalmente, os Hegêmonas conseguem formar conexões uns com os outros, mas nem sempre com a mesma intensidade que dentro de suas próprias Células. Esse Conselho de Hegêmonas governa a Hegemonia Celular com base em sua vontade coletiva e na das várias Células, expressa por meio deles.\n\nUma Hegemonia Celular é, de certa forma, uma variação da Mente Coletiva, mais limitada no que pode compartilhar e mais dividida, mas ainda baseada no princípio de que essas conexões empáticas são a melhor base para a unidade geral e a governança eficaz. Na prática, as diferenças entre as Células e os Hegêmonas resultam em mais individualismo do que o encontrado em uma Mente Coletiva completa, mas também tendem à oligarquia."
+      ],
+      "LeaderTitle": [
+        "Overlord",
+        "Suserano"
+      ]
+    },
+    {
+      "id": 32750,
+      "Name": [
+        "Pirates",
+        "Piratas"
+      ],
+      "Description": [
+        "Balanced Pirates are not strongly focussed in any one area. They are versatile and can try a bit of everything.\\n\\nThey attempt to control colonies, gain income from protection arrangements with other empires, and capture enemy ships and bases.",
+        "Piratas equilibrados não têm forte foco em nenhuma área específica. São versáteis e podem tentar um pouco de tudo.\n\nEles tentam controlar colônias, obter renda por meio de acordos de proteção com outros impérios e capturar naves e bases inimigas."
+      ],
+      "LeaderTitle": [
+        "Chief Raider",
+        "Chefe Saqueador"
+      ]
+    },
+    {
+      "id": 32751,
+      "Name": [
+        "Smugglers",
+        "Contrabandistas"
+      ],
+      "Description": [
+        "Smugglers are focussed on trading resources to other factions.\\n\\nThey typically also build a network of mining stations to supply key resources that they can then sell to others.\\n\\nSmugglers value stability and peaceful coexistence with other factions instead of open conflict. They also make good use of spies to influence events in their favor.",
+        "Contrabandistas focam no comércio de recursos com outras facções.\n\nNormalmente, também constroem uma rede de estações de mineração para suprir recursos-chave que podem vender a outros.\n\nContrabandistas valorizam a estabilidade e a coexistência pacífica com outras facções, em vez de conflitos abertos. Eles também fazem bom uso de espiões para influenciar eventos a seu favor."
+      ],
+      "LeaderTitle": [
+        "Chief Trader",
+        "Chefe Comerciante"
+      ]
+    },
+    {
+      "id": 32752,
+      "Name": [
+        "Raiders",
+        "Saqueadores"
+      ],
+      "Description": [
+        "Raiders attempt to control colonies, both independent and those owned by standard empires. They grow rich by siphoning off the wealth from these controlled colonies.\\n\\nTo cement their control they fight off competing rival pirates and attempt to build pirate bases and fortresses at their colonies.",
+        "Saqueadores tentam controlar colônias, tanto independentes quanto aquelas pertencentes a impérios padrão. Eles enriquecem desviando a riqueza dessas colônias controladas.\n\nPara consolidar seu domínio, combatem piratas rivais concorrentes e tentam construir bases e fortalezas piratas em suas colônias."
+      ],
+      "LeaderTitle": [
+        "Chief Raider",
+        "Chefe Saqueador"
+      ]
+    },
+    {
+      "id": 32753,
+      "Name": [
+        "Mercenaries",
+        "Mercenários"
+      ],
+      "Description": [
+        "Mercenaries are guns for hire who seek out attack and defense contracts offered by other empires.\\n\\nWhen not carrying out contracts, they build up their fleets by boarding and capturing ships from enemy empires. Mercenaries also raid colonies and bases for loot.\\n\\nThey may also undertake Privateering agreements for other empires.",
+        "Mercenários são armas de aluguel que buscam contratos de ataque e defesa oferecidos por outros impérios.\n\nQuando não estão cumprindo contratos, fortalecem suas frotas abordando e capturando naves de impérios inimigos. Mercenários também saqueiam colônias e bases em busca de espólios.\n\nEles podem ainda firmar acordos de corso para outros impérios."
+      ],
+      "LeaderTitle": [
+        "Bounty Hunter",
+        "Caçador de Recompensas"
+      ]
+    },
+    {
+      "id": 32759,
+      "Name": [
+        "Refugee Fleet",
+        "Frota de Refugiados"
+      ],
+      "Description": [
+        "[HL]Note that this is an advanced start for experienced players who are comfortable with manual play.[/HL]\n\t\t\nRefugee Fleet government gives you a unique starting situation: Cruel alien invaders have forced you to flee your homeworld, and you are on the run.\n\nYou have no colonies. Instead you start with a small fleet of ships, including a few military ships, some fuel tankers, some exploration ships, and your lone Colony Ship. Your objective is to establish a new homeworld, then select a new government and transition to normal play.\n\nBut where will you go?\n\nAncient myths record a time in the distant past when a band of your people were exiled, leaving your homeworld behind and travelling far across the stars to establish their own new world. Over time contact with them was lost. Can we find them again and join forces?\n\nWe have several clues as to their location in the galaxy. We should travel to these coordinates (marked on our map) and investigate. Perhaps we will eventually find our long-lost brothers, and become reunited with them once again.\n\nAlternatively, if we cannot find them, we can also establish a new colony of our own. We have a massive Colony Ship containing all of the remaining population in our faction. We can use that to establish our new homeworld. We should carefully look for a planet that is suitable for our race. It is essential that we protect our Colony Ship. If we lose this then we have lost all.\n\nOnce we establish our new homeworld we will select a new government and transition to a normal empire, with all of the usual features: research, construction, mining, and further colonization. If we fail to manually select a new government, a default government will automatically be chosen for us",
+        "[HL]Observe que este é um início avançado para jogadores experientes que se sentem confortáveis com jogabilidade manual.[/HL]\n\t\t\nO governo Frota de Refugiados oferece uma situação inicial única: cruéis invasores alienígenas forçaram você a fugir de seu mundo natal, e você está em fuga.\n\nVocê não possui colônias. Em vez disso, começa com uma pequena frota de naves, incluindo algumas naves militares, alguns navios-tanque de combustível, algumas naves de exploração e seu único Navio-Colônia. Seu objetivo é estabelecer um novo mundo natal e, em seguida, selecionar um novo governo e fazer a transição para o jogo normal.\n\nMas para onde iremos?\n\nMitos antigos registram uma época no passado distante em que um grupo do seu povo foi exilado, deixando seu mundo natal para trás e viajando longe pelas estrelas para estabelecer seu próprio novo mundo. Com o tempo, o contato com eles foi perdido. Será que podemos encontrá-los novamente e unir forças?\n\nTemos várias pistas sobre sua localização na galáxia. Devemos viajar para essas coordenadas (marcadas em nosso mapa) e investigar. Talvez acabemos encontrando nossos irmãos há muito perdidos e nos reunamos a eles mais uma vez.\n\nAlternativamente, se não conseguirmos encontrá-los, também podemos estabelecer uma nova colônia por conta própria. Temos um enorme Navio-Colônia contendo toda a população restante de nossa facção. Podemos usá-lo para estabelecer nosso novo mundo natal. Devemos procurar cuidadosamente por um planeta adequado para nossa raça. É essencial proteger nosso Navio-Colônia. Se o perdermos, perderemos tudo.\n\nUma vez que estabelecermos nosso novo mundo natal, selecionaremos um novo governo e faremos a transição para um império normal, com todos os recursos habituais: pesquisa, construção, mineração e mais colonização. Se não selecionarmos manualmente um novo governo, um governo padrão será escolhido automaticamente para nós"
+      ],
+      "LeaderTitle": [
+        "President",
+        "Presidente"
+      ]
+    },
+    {
+      "id": 32760,
+      "Name": [
+        "Rift Refugee Fleet",
+        "Frota de Refugiados da Fenda"
+      ],
+      "LeaderTitle": [
+        "Dark Lord",
+        "Lorde Sombrio"
+      ]
+    }
+  ]
+}

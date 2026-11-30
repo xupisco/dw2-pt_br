@@ -1,0 +1,279 @@
+{
+  "type": "OrbType",
+  "idMember": "OrbTypeId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Main Sequence",
+        "Sequência Principal"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Red Giant",
+        "Gigante Vermelha"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Super Giant",
+        "Supergigante"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "White Dwarf",
+        "Anã Branca"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Red Dwarf",
+        "Anã Vermelha"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Neutron",
+        "Estrela de Nêutrons"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Black Hole",
+        "Buraco Negro"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Marshy Swamp",
+        "Pântano Lamacento"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Ocean",
+        "Oceânico"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Sandy Desert",
+        "Deserto Arenoso"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Ice",
+        "Gelado"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Volcanic",
+        "Vulcânico"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Rocky Silicon",
+        "Rochoso Silicoso"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Gas Giant",
+        "Gigante Gasoso"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Frozen Gas Giant",
+        "Gigante Gasoso Congelado"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Rocky Asteroid",
+        "Asteroide Rochoso"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Forest",
+        "Floresta"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Grasslands",
+        "Pradaria"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Rocky Desert",
+        "Deserto Rochoso"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Desert Savanna",
+        "Savana Desértica"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Ice Tundra",
+        "Tundra Gelada"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Frozen Ice",
+        "Gelo Congelado"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Deep Ocean",
+        "Oceano Profundo"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Brown Dwarf",
+        "Anã Marrom"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Rocky Metallic",
+        "Rochoso Metálico"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Rocky Ice",
+        "Rochoso Gélido"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Mangrove Forest",
+        "Manguezal"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Blue Giant",
+        "Gigante Azul"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Carbonaceous",
+        "Carbonáceo"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Sulphur Volcanic",
+        "Vulcânica de Enxofre"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Ice Asteroid",
+        "Asteroide de Gelo"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Metallic Asteroid",
+        "Asteroide Metálico"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Destroyed Planet Shard",
+        "Fragmento de Planeta Destruído"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Destroyed Planet Shard",
+        "Fragmento de Planeta Destruído"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Destroyed Planet Shard",
+        "Fragmento de Planeta Destruído"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Destroyed Planet Shard",
+        "Fragmento de Planeta Destruído"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Destroyed Planet Shard",
+        "Fragmento de Planeta Destruído"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Destroyed Planet Shard",
+        "Fragmento de Planeta Destruído"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Destroyed Planet Asteroid",
+        "Asteroide de Planeta Destruído"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "FixedStructureDefinition",
+  "idMember": "FixedStructureDefinitionId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Gravitic Rift",
+        "Fenda Gravitacional"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Gravitic Rift",
+        "Fenda Gravitacional"
+      ]
+    }
+  ]
+}

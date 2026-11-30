@@ -1,0 +1,1286 @@
+{
+  "type": "ColonyEventDefinition",
+  "idMember": "ColonyEventDefinitionId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Colossal Quake",
+        "Terremoto Colossal"
+      ],
+      "Description": [
+        "The quake has leveled many cities and opened vast fissures in the planet surface. Much of the planetary infrastructure has been reduced to rubble.\n\nAs a result there has been extensive loss of life and the quake has even damaged the quality of the planet itself.",
+        "O terremoto arrasou muitas cidades e abriu enormes fendas na superfície do planeta. Grande parte da infraestrutura planetária foi reduzida a escombros.\n\nComo resultado, houve uma perda extensa de vidas, e o terremoto até mesmo danificou a qualidade do próprio planeta."
+      ]
+    },
+    {
+      "id": 1,
+      "Description": [
+        "Powerful underwater surges have swept away many suboceanic cities and manufacturing centers.\n\nAs a result there has been extensive loss of life and the tsunami has even damaged the quality of the planet itself.",
+        "Poderosas ondas subaquáticas arrastaram muitas cidades e centros de produção suboceânicos.\n\nComo resultado, houve uma perda extensa de vidas, e o tsunami até mesmo danificou a qualidade do próprio planeta."
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Massive Sinkhole",
+        "Cratera Gigantesca"
+      ],
+      "Description": [
+        "An entire continent has suffered extensive crustal collapse, sending entire cities plunging into vast undergound pools of mud and debris.\n\nAs a result there has been extensive loss of life and the sinkhole has even damaged the quality of the planet itself.",
+        "Um continente inteiro sofreu um colapso crustal extenso, fazendo cidades inteiras despencarem em vastas piscinas subterrâneas de lama e detritos.\n\nComo resultado, houve uma perda extensa de vidas, e a cratera até mesmo danificou a qualidade do próprio planeta."
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Enormous Sandstorm",
+        "Tempestade de Areia Enorme"
+      ],
+      "Description": [
+        "Colossal storm winds have sent a wall of sand across half the planet's surface, irretrievably burying many cities underneath.\n\nAs a result there has been extensive loss of life and the sandstorm has even damaged the quality of the planet itself.",
+        "Ventos colossais de tempestade lançaram uma muralha de areia sobre metade da superfície do planeta, enterrando muitas cidades de forma irrecuperável.\n\nComo resultado, houve uma perda extensa de vidas, e a tempestade de areia até mesmo danificou a qualidade do próprio planeta."
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Super-freezing Blizzard",
+        "Nevasca Supercongelante"
+      ],
+      "Description": [
+        "Powerful storm winds and huge chunks of super-chilled ice have wiped out many above-ground installations, and even damaged some cities in underground ice-caves.\n\nAs a result there has been extensive loss of life and the blizzard has even damaged the quality of the planet itself.",
+        "Ventos poderosos de tempestade e enormes blocos de gelo supercongelado destruíram muitas instalações acima do solo e até danificaram algumas cidades em cavernas de gelo subterrâneas.\n\nComo resultado, houve uma perda extensa de vidas, e a nevasca até mesmo danificou a qualidade do próprio planeta."
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Catastrophic Volcanic Eruption",
+        "Erupção Vulcânica Catastrófica"
+      ],
+      "Description": [
+        "Multiple new super-volcanoes have burst through the planet crust, spewing huge oceans of lava across entire continents.\n\nAs a result there has been extensive loss of life and the eruption has even damaged the quality of the planet itself.",
+        "Múltiplos novos supervulcões irromperam através da crosta planetária, expelindo enormes oceanos de lava por continentes inteiros.\n\nComo resultado, houve uma perda extensa de vidas, e a erupção até mesmo danificou a qualidade do próprio planeta."
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Hekretos Fever",
+        "Febre Hekretos"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Dekara Virus",
+        "Vírus Dekara"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Genetic Scrambling Syndrome",
+        "Síndrome de Desequilíbrio Genético"
+      ],
+      "Description": [
+        "Genetic Scrambling Syndrome attacks the genetic code in all of the cells of an infected creature, wiping out any useful biological instructions. This leads to very rapid disintegration of the infected creature, finally breaking them down to a puddle of protein slime. An outbreak of Genetic Scrambling Syndrome typically lasts 1-2 years. However it is highly infectious and thus can spread rapidly.",
+        "A Síndrome de Desequilíbrio Genético ataca o código genético em todas as células de uma criatura infectada, eliminando quaisquer instruções biológicas úteis. Isso leva à desintegração muito rápida da criatura infectada, decompondo-a finalmente em uma poça de gosma proteica. Um surto de Síndrome de Desequilíbrio Genético geralmente dura de 1 a 2 anos. No entanto, é altamente infecciosa e, portanto, pode se espalhar rapidamente."
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Merturov Plague",
+        "Peste de Merturov"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Shakturi Psionic Virus - Variant K7",
+        "Vírus Psíquico Shakturi - Variante K7"
+      ],
+      "Description": [
+        "Shakturi Psionic Virus makes a species more vulnerable to Shakturi psychic powers.\\n\\nAlthough not particularly deadly, it's lethality correlates with how resistant a species is to psychic attacks.\\n\\nInfected victims come under a form of psychic suggestion, making them behave in ways that maximize the spread of the virus. Thus Shakturi Psionic Virus is very infectious and can spread rapidly.",
+        "O Vírus Psíquico Shakturi torna uma espécie mais vulnerável aos poderes psíquicos dos Shakturi.\n\nEmbora não seja particularmente mortal, sua letalidade está correlacionada com a resistência de uma espécie a ataques psíquicos.\n\nVítimas infectadas ficam sob uma forma de sugestão psíquica, fazendo com que se comportem de maneiras que maximizam a propagação do vírus. Assim, o Vírus Psíquico Shakturi é muito infeccioso e pode se espalhar rapidamente."
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Xenophobic Riots",
+        "Rebeliões Xenofóbicas"
+      ],
+      "Description": [
+        "Xenophobic Riots against non-Haakonish population, with the following effects:[ULI]Immediately reduces non-Haakonish populations at the colony by 25%[/ULI][ULI][GOOD]+10 Colony Happiness[/GOOD] for 5 years[/ULI][ULI]Significantly [BAD]harms our reputation[/BAD][/ULI][ULI]Negatively affects [BAD]migration[/BAD] to the colony for 10 years[/ULI]",
+        "Rebeliões xenofóbicas contra a população não-haakonish, com os seguintes efeitos:[ULI]Reduz imediatamente as populações não-haakonish na colônia em 25%[/ULI][ULI][GOOD]+10 Felicidade na Colônia[/GOOD] por 5 anos[/ULI][ULI]Prejudica [BAD]significativamente nossa reputação[/BAD][/ULI][ULI]Afeta negativamente a [BAD]migração[/BAD] para a colônia por 10 anos[/ULI]"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Underwater Leviathan",
+        "Leviatã Subaquático"
+      ],
+      "Description": [
+        "The main underwater city of our colony {0} has suffered a devastating attack by an enormous Darkhul sea monster!\n\nMany lives have been lost at {0}, and the quality of the colony has also been reduced.",
+        "A principal cidade submarina de nossa colônia {0} sofreu um ataque devastador de um enorme monstro marinho Darkhul!\n\nMuitas vidas foram perdidas em {0}, e a qualidade da colônia também foi reduzida."
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Research Insight",
+        "Vislumbre Científico"
+      ],
+      "Description": [
+        "The great minds of our scientists and engineers at {0} have had a series of brilliant insights. Our empire-wide research efforts will receive a +10% boost for the next year!",
+        "As grandes mentes de nossos cientistas e engenheiros em {0} tiveram uma série de insights brilhantes. Nossos esforços de pesquisa em todo o império receberão um aumento de +10% no próximo ano!"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Warrior Wave",
+        "Onda de Guerreiros"
+      ],
+      "Description": [
+        "Our armies are preparing for a surge of new troops at our colony {0}.\n\nAll troops recruited in the next year will be trained 20% faster and will be 10% stronger.",
+        "Nossos exércitos estão se preparando para um aumento de novas tropas em nossa colônia {0}.\n\nTodas as tropas recrutadas no próximo ano serão treinadas 20% mais rápido e serão 10% mais fortes."
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Patriotic Wave",
+        "Onda Patriótica"
+      ],
+      "Description": [
+        "A wave of intense patriotic spirit sweeps through our colony {0}!\n\nWar weariness has been dramatically reduced throughout our empire for the next 2 years.",
+        "Uma onda de intenso espírito patriótico varre nossa colônia {0}!\n\nO cansaço da guerra foi dramaticamente reduzido em todo o nosso império pelos próximos 2 anos."
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Predictive History",
+        "História Preditiva"
+      ],
+      "Description": [
+        "Our analysts have made an ingenious application of our recent discoveries when exploring some ruins. Using our detailed examination of the past, combined with our extensive exploration discoveries, we can now predict events of the near future with some accuracy.\\n\\nThus for the next two years our empire will enjoy the following benefits and penalties:\\n[ULI]-5% All Research[/ULI][ULI]+10% Diplomacy[/ULI][ULI]+10% Counter Espionage[/ULI][ULI]+10% Espionage[/ULI][ULI]+10% PsyOps[/ULI]",
+        "Nossos analistas fizeram uma aplicação engenhosa de nossas recentes descobertas ao explorar algumas ruínas. Usando nosso exame detalhado do passado, combinado com nossas extensas descobertas de exploração, agora podemos prever eventos do futuro próximo com certa precisão.\n\nAssim, pelos próximos dois anos, nosso império desfrutará dos seguintes benefícios e penalidades:\n[ULI]-5% em Toda a Pesquisa[/ULI][ULI]+10% em Diplomacia[/ULI][ULI]+10% em Contraespionagem[/ULI][ULI]+10% em Espionagem[/ULI][ULI]+10% em PsyOps[/ULI]"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Economic Boost",
+        "Impulso Econômico"
+      ],
+      "Description": [
+        "Our clever finance wizards have figured out a way to temporarily boost economic output through some creative accounting!\n\nInitiating this Economic Boost will [GOOD]increase empire income by +10% for 5 years[/GOOD]. Apparently there might also be some [BAD]minor increase to corruption later[/BAD], but that sounds like an unimportant detail.",
+        "Nossos brilhantes magos das finanças descobriram uma maneira de temporariamente aumentar a produção econômica por meio de uma contabilidade criativa!\n\nIniciar este Impulso Econômico [GOOD]aumentará a renda do império em +10% por 5 anos[/GOOD]. Aparentemente, também pode haver um [BAD]pequeno aumento na corrupção mais tarde[/BAD], mas isso parece um detalhe sem importância."
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Great Bakdur Hunt",
+        "Grande Caçada ao Bakdur"
+      ],
+      "Description": [
+        "Initiate a Great Bakdur Hunt at a Desert colony. The outcome of the hunt will vary, but will always provide some benefits: typically an empire-wide Happiness bonus and a Development bonus at the colony. Can only be started once every 5 years.",
+        "Inicie uma Grande Caçada ao Bakdur em uma colônia do tipo Deserto. O resultado da caçada pode variar, mas sempre trará alguns benefícios: normalmente um bônus de Felicidade em todo o império e um bônus de Desenvolvimento na colônia. Só pode ser iniciada uma vez a cada 5 anos."
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Crazed Cannibalism",
+        "Canibalismo Enlouquecido"
+      ],
+      "Description": [
+        "The populace at our colony {0} has been driven into an insane frenzy. Due to this hyper-aggressive paranoia, there has been widespread cannibalism!\n\nAs a result the population of {0} has been reduced.",
+        "A população de nossa colônia {0} foi lançada em um frenesi insano. Devido a essa paranoia hiperagressiva, houve canibalismo generalizado!\n\nComo resultado, a população de {0} foi reduzida."
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Great Art Exposition",
+        "Grande Exposição de Arte"
+      ],
+      "Description": [
+        "A great art exposition is being held at our colony {0}. This exposition features the pinnacle of art and culture from the surrounding systems.\n\nAs a result our empire will enjoy a +10% boost to trade and tourism income for the next 2 years.\n\n{0} will also benefit from +10% colony income and +10% scenery bonus during that time.",
+        "Uma grande exposição de arte está sendo realizada em nossa colônia {0}. Esta exposição apresenta o ápice da arte e cultura dos sistemas vizinhos.\n\nComo resultado, nosso império desfrutará de um aumento de +10% na renda de comércio e turismo pelos próximos 2 anos.\n\n{0} também se beneficiará de +10% na renda da colônia e +10% de bônus de paisagem durante esse período."
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Mining Bonus",
+        "Bônus de Mineração"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "We're not alone in the universe...",
+        "Não estamos sozinhos no universo..."
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Our PR Campaign",
+        "Nossa Campanha de RP"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "We Paid Pirates",
+        "Pagamos aos Piratas"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "We've Eliminated a Threat",
+        "Eliminamos uma Ameaça"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "We Helped Aliens",
+        "Ajudamos Alienígenas"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Our People Have Been Inspired",
+        "Nosso Povo Foi Inspirado"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Morale Improvement Initiative",
+        "Iniciativa de Melhoria Moral"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Competition Initiative",
+        "Iniciativa de Competição"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "The Clones Attacked",
+        "Os Clones Atacaram"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Planetary Damage Repaired",
+        "Danos Planetários Reparados"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "We Recovered Ancient Knowledge",
+        "Recuperamos Conhecimento Ancestral"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Zenox Cognition Virus",
+        "Vírus de Cognição Zenox"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Alien Encounter",
+        "Encontro Alienígena"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Diplomatic Success",
+        "Sucesso Diplomático"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "War on Disharmony",
+        "Guerra contra a Desarmonia"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Harmonious Benefits",
+        "Benefícios da Harmonia"
+      ],
+      "Description": [
+        "The happiness on colony world {0} has prompted a new spirit of harmony. We can expect to see corruption rates decline 30% over the next year.",
+        "A felicidade no mundo-colônia {0} despertou um novo espírito de harmonia. Podemos esperar uma redução de 30% nos índices de corrupção ao longo do próximo ano."
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Inspired Conniving",
+        "Astúcia Inspiradora"
+      ],
+      "Description": [
+        "Our successful espionage efforts have inspired our people to embrace our Dhayut values! Over the next year, we can expect our efforts in Espionage, Sabotage, and Scan Evasion will all be 20% more successful.",
+        "Nossos esforços bem-sucedidos de espionagem inspiraram nosso povo a abraçar os valores Dhayut! Ao longo do próximo ano, podemos esperar que nossos esforços em Espionagem, Sabotagem e Evasão de Varredura sejam 20% mais bem-sucedidos."
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Bioagent Unease",
+        "Inquietação por Bioagentes"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Bioagent Used",
+        "Bioagente Utilizado"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Not Playing God",
+        "Não Brincando de Deus"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Engineers Praised",
+        "Engenheiros Elogiados"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Engineers Executed",
+        "Engenheiros Executados"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Enjoyable Deception",
+        "Enganação Prazerosa"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Pillaging Success",
+        "Pilhagem Bem-Sucedida"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Deception Success",
+        "Enganação Bem-Sucedida"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Scientist Spreading Fear",
+        "Cientista Espalhando Medo"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Ancient Homeworld Exposed",
+        "Mundo Natal Ancestral Exposto"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Not Manipulated by Ancient Ikkuro",
+        "Não Manipulados pelos Antigos Ikkuro"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Following Our Own Path",
+        "Seguindo Nosso Próprio Caminho"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Focusing on what matters",
+        "Focando no que Importa"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "The corrupt Dhayut are dead",
+        "Os corruptos Dhayut estão mortos"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "The corrupt Dhayut are our slaves",
+        "Os corruptos Dhayut são nossos escravos"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Respect for Life",
+        "Respeito à Vida"
+      ],
+      "Description": [
+        "Recent atrocities committed by our empire have shocked our citizens and temporarily reduced their happiness",
+        "Atrocidades recentes cometidas por nosso império chocaram nossos cidadãos e reduziram temporariamente sua felicidade"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Secrets of Life",
+        "Segredos da Vida"
+      ],
+      "Description": [
+        "The recent colonization of a new type of world has thrilled our citizens and temporarily increased their happiness and growth rate",
+        "A recente colonização de um novo tipo de mundo entusiasmou nossos cidadãos e aumentou temporariamente sua felicidade e taxa de crescimento"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Protection of Life",
+        "Proteção à Vida"
+      ],
+      "Description": [
+        "The recent signing of a new treaty has thrilled our citizens and temporarily increased their happiness",
+        "A recente assinatura de um novo tratado entusiasmou nossos cidadãos e aumentou temporariamente sua felicidade"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Disharmony",
+        "Desarmonia"
+      ],
+      "Description": [
+        "The recent outbreak of war has dismayed our citizens and temporarily decreased their happiness",
+        "O recente surto de guerra deixou nossos cidadãos consternados e reduziu temporariamente sua felicidade"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Alien Distractions",
+        "Distrações Alienígenas"
+      ],
+      "Description": [
+        "Our recently signed treaty has distracted our citizens from their tasks as they become temporarily preoccupied with the new alien peoples. As a result empire-wide happiness has increased, but research output has decreased.",
+        "Nosso tratado recentemente assinado distraiu nossos cidadãos de suas tarefas, pois eles ficaram temporariamente preocupados com os novos povos alienígenas. Como resultado, a felicidade em todo o império aumentou, mas a produção de pesquisa diminuiu."
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Integration Studies",
+        "Estudos de Integração"
+      ],
+      "Description": [
+        "Unassimilated alien populations at our colonies have reduced our empire-wide happiness and decreased our research output.",
+        "Populações alienígenas não assimiladas em nossas colônias reduziram a felicidade em todo o império e diminuíram nossa produção de pesquisa."
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "The Answer",
+        "A Resposta"
+      ],
+      "Description": [
+        "The recent construction of the Transcendence Hub has provided a boost to our empire happiness",
+        "A recente construção do Centro de Transcendência proporcionou um aumento na felicidade do nosso império"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "A Puzzle Solved",
+        "Um Enigma Resolvido"
+      ],
+      "Description": [
+        "The recent completion of an advanced research project has provided a 2-year boost to our empire happiness and research output.\\n\\n[BONUS]+10% All Research[/BONUS]\\n[BONUS]+10% Happiness[/BONUS]\\n\\nIt has also provided [CHARACTER]bonus traits for our Leader and one of our Scientists[/CHARACTER].",
+        "A recente conclusão de um projeto de pesquisa avançado proporcionou um aumento de 2 anos na felicidade e na produção de pesquisa do nosso império.\n\n[BONUS]+10% Toda a Pesquisa[/BONUS]\n[BONUS]+10% Felicidade[/BONUS]\n\nTambém proporcionou [CHARACTER]traços bônus para nosso Líder e um de nossos Cientistas[/CHARACTER]."
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Building the Future",
+        "Construindo o Futuro"
+      ],
+      "Description": [
+        "The recent construction of a new research station has provided a short-term boost to our empire happiness",
+        "A recente construção de uma nova estação de pesquisa proporcionou um aumento de curto prazo na felicidade do nosso império."
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Razing the Pirate Prison",
+        "Destruindo a Prisão Pirata"
+      ],
+      "Description": [
+        "Our decision to raze the ancient park used by the pirates has provided a short-term boost to our empire happiness",
+        "Nossa decisão de destruir o antigo parque usado pelos piratas proporcionou um aumento de curto prazo na felicidade do nosso império."
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Using the Pirate Prison",
+        "Usando a Prisão Pirata"
+      ],
+      "Description": [
+        "Our decision to use the ancient park used by the pirates has given us a short-term hit to our empire happiness",
+        "Nossa decisão de usar o antigo parque utilizado pelos piratas causou um impacto negativo de curto prazo na felicidade do nosso império."
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Destroyed the Cybernetic Brain",
+        "Cérebro Cibernético Destruído"
+      ],
+      "Description": [
+        "Our decision to destroy the cybernetic brain has provided a 3 year boost to our empire happiness",
+        "Nossa decisão de destruir o cérebro cibernético proporcionou um aumento de 3 anos na felicidade do nosso império"
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Scouring Unhappiness",
+        "Insatisfação por Expurgo"
+      ],
+      "Description": [
+        "Our recent 'scouring' of this colony has reduced happiness",
+        "Nosso recente 'expurgo' nesta colônia reduziu a felicidade"
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Scouring Gizurean Population Growth",
+        "Expurgo Acelera Crescimento Populacional Gizureano"
+      ],
+      "Description": [
+        "Our recent 'scouring' of this colony has accelerated the growth rate for the Gizurean population throughout our empire",
+        "Nosso recente 'expurgo' nesta colônia acelerou a taxa de crescimento da população Gizureana em todo o nosso império"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Tribal Conflict",
+        "Conflito Tribal"
+      ],
+      "Description": [
+        "Inter-tribal conflicts have broken out.\\n\\nThis has boosted population growth rates for Gizureans throughout our empire.\\n\\nHowever it has also reduced empire-wide happiness.\\n\\nWe expect this tribal conflict to last anywhere from one to three years.",
+        "Conflitos intertribais eclodiram.\n\nIsso aumentou as taxas de crescimento populacional dos Gizureanos em todo o nosso império.\n\nNo entanto, também reduziu a felicidade em todo o império.\n\nEsperamos que esse conflito tribal dure de um a três anos."
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Tasty Teekans",
+        "Teekans Saborosos"
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Proud Gizureans",
+        "Gizureanos Orgulhosos"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Destroyed Dangerous Ship",
+        "Nave Perigosa Destruída"
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Shakturi Psionic Virus - Delta Variant",
+        "Vírus Psíquico Shakturi - Variante Delta"
+      ],
+      "Description": [
+        "Shakturi Psionic Virus makes a species more vulnerable to Shakturi psychic powers.\\n\\nThis is a particularly deadly variant.\\n\\nInfected victims come under a form of psychic suggestion, making them behave in ways that maximize the spread of the virus. Thus Shakturi Psionic Virus is very infectious and can spread rapidly.",
+        "O Vírus Psíquico Shakturi torna uma espécie mais vulnerável aos poderes psíquicos dos Shakturi.\n\nEsta é uma variante particularmente mortal.\n\nVítimas infectadas ficam sob uma forma de sugestão psíquica, fazendo com que se comportem de maneiras que maximizam a propagação do vírus. Assim, o Vírus Psíquico Shakturi é altamente infeccioso e pode se espalhar rapidamente."
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Breeding World",
+        "Mundo de Reprodução"
+      ],
+      "Description": [
+        "We are exterminating foreign populations at our colony {0}, providing a tasty food source for a new generation of Gizureans!\\n\\nEach Breeding World in our empire will provide a cumulative [BONUS]+10% Gizurean population growth rate bonus[/BONUS].",
+        "Estamos exterminando populações estrangeiras em nossa colônia {0}, fornecendo uma fonte de alimento saborosa para uma nova geração de Gizureanos!\n\nCada Mundo de Reprodução em nosso império proporcionará um bônus cumulativo de [BONUS]+10% na taxa de crescimento populacional Gizureano[/BONUS]."
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Internal Debates",
+        "Debates Internos"
+      ],
+      "Description": [
+        "Our recent signing of a Defense treaty has caused concern amongst our population, prompting debates for and against. This has lowered happiness throughout our empire",
+        "Nossa recente assinatura de um tratado de defesa gerou preocupação entre a população, provocando debates a favor e contra. Isso reduziu a felicidade em todo o nosso império"
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Heightened Security",
+        "Segurança Reforçada"
+      ],
+      "Description": [
+        "Counter Espionage has improved, but happiness has deteriorated after the recent efforts to improve internal security following the success of a foreign intelligence mission against us",
+        "O contraespionagem melhorou, mas a felicidade piorou após os recentes esforços para aprimorar a segurança interna, seguindo o sucesso de uma missão de inteligência estrangeira contra nós"
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Warrior Wave",
+        "Onda de Guerreiros"
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Warrior Wave",
+        "Onda de Guerreiros"
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Patriotic Wave",
+        "Onda Patriótica"
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Patriotic Wave",
+        "Onda Patriótica"
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Know Your Enemy",
+        "Conheça Seu Inimigo"
+      ]
+    },
+    {
+      "id": 81,
+      "Name": [
+        "Know Your Enemy",
+        "Conheça Seu Inimigo"
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Research and Development Surge",
+        "Surto de Pesquisa e Desenvolvimento"
+      ],
+      "Description": [
+        "Our [B]Democratic form of government[/B] has encouraged the enterprising spirit of our people.\n\t\t\t\nResearch and Development spending by our private corporations has soared.\n\t\t\t\nThus for the next year our empire will enjoy the following bonuses:\n\n[ULI][BONUS]+10% boost to All Research[/BONUS][/ULI]",
+        "Nossa [B]forma de governo democrática[/B] incentivou o espírito empreendedor de nosso povo.\n\t\t\t\nOs gastos em Pesquisa e Desenvolvimento por parte de nossas corporações privadas dispararam.\n\t\t\t\nAssim, durante o próximo ano, nosso império desfrutará dos seguintes bônus:\n\n[ULI][BONUS]+10% de aumento em Toda a Pesquisa[/BONUS][/ULI]"
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Cooperative Energy",
+        "Energia Cooperativa"
+      ],
+      "Description": [
+        "Our [B]Democratic form of government[/B] has encouraged the enterprising spirit of our people.\n\nA strong desire for unity and cooperation is growing throughout our population.\n\nThus for the next year our empire will enjoy the following bonuses:\n\n[ULI][BONUS]+10% boost to Diplomacy[/BONUS][/ULI]",
+        "Nossa [B]forma de governo democrática[/B] incentivou o espírito empreendedor de nosso povo.\n\nUm forte desejo de unidade e cooperação está crescendo em toda a nossa população.\n\nAssim, durante o próximo ano, nosso império desfrutará dos seguintes bônus:\n\n[ULI][BONUS]+10% de aumento em Diplomacia[/BONUS][/ULI]"
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Spy Thrillers",
+        "Thrillers de Espionagem"
+      ],
+      "Description": [
+        "Our [B]Democratic form of government[/B] has encouraged the enterprising spirit of our people.\n\nA popular fascination with spy thriller novels and movies has caused a focus on espionage and intelligence missions.\n\nThus for the next year our empire will enjoy the following bonuses:\n\n[ULI][BONUS]+10% boost to Espionage[/BONUS][/ULI]",
+        "Nossa [B]forma de governo democrática[/B] incentivou o espírito empreendedor de nosso povo.\n\nUma fascinação popular por romances e filmes de espionagem gerou um foco em missões de inteligência e espionagem.\n\nAssim, durante o próximo ano, nosso império desfrutará dos seguintes bônus:\n\n[ULI][BONUS]+10% de aumento em Espionagem[/BONUS][/ULI]"
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Action Movies",
+        "Filmes de Ação"
+      ],
+      "Description": [
+        "Our [B]Democratic form of government[/B] has encouraged the enterprising spirit of our people.\n\nA popular fascination with patriotic action movies has caused a focus on military matters.\n\nThus for the next year our empire will enjoy the following bonuses:\n\n[ULI][BONUS]+10% boost to Troop Recruitment Rate[/BONUS][/ULI]\n[ULI][BONUS]+10% boost to Troop Maintenance Savings[/BONUS][/ULI]",
+        "Nossa [B]forma de governo democrática[/B] incentivou o espírito empreendedor de nosso povo.\n\nUma fascinação popular por filmes de ação patrióticos gerou um foco em assuntos militares.\n\nAssim, durante o próximo ano, nosso império desfrutará dos seguintes bônus:\n\n[ULI][BONUS]+10% de aumento na Taxa de Recrutamento de Tropas[/BONUS][/ULI]\n[ULI][BONUS]+10% de economia na Manutenção de Tropas[/BONUS][/ULI]"
+      ]
+    },
+    {
+      "id": 86,
+      "Name": [
+        "War World",
+        "Mundo em Guerra"
+      ]
+    },
+    {
+      "id": 87,
+      "Name": [
+        "Flag Ship Destroyed",
+        "Nave Capitânia Destruída"
+      ],
+      "Description": [
+        "Our empire flag ship has been lost in battle.\\n\\nThis catastrophic event has produced a wave of mourning, lowering happiness for the next year.",
+        "Nossa nave capitânia imperial foi perdida em batalha.\n\nEste evento catastrófico provocou uma onda de luto, reduzindo a felicidade durante o próximo ano."
+      ]
+    },
+    {
+      "id": 88,
+      "Name": [
+        "Flag Ship Triumphs",
+        "Triunfo da Nave Capitânia"
+      ],
+      "Description": [
+        "Our empire flag ship has triumphed in a decisive battle.\\n\\nThis great exploit has produced a wave of patriotic sentiment, raising happiness for the next year.",
+        "Nossa nave capitânia imperial triunfou em uma batalha decisiva.\n\nEste grande feito gerou uma onda de sentimento patriótico, aumentando a felicidade durante o próximo ano."
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "War Hive",
+        "Colmeia em Guerra"
+      ]
+    },
+    {
+      "id": 90,
+      "Name": [
+        "Feudal Obligation",
+        "Obrigação Feudal"
+      ]
+    },
+    {
+      "id": 91,
+      "Name": [
+        "Shakturi Infiltration Stopped",
+        "Infiltração Shakturi Detida"
+      ]
+    },
+    {
+      "id": 92,
+      "Name": [
+        "Investment in Bribery",
+        "Investimento em Suborno"
+      ]
+    },
+    {
+      "id": 93,
+      "Name": [
+        "Investment in Bribery Again",
+        "Novo Investimento em Suborno"
+      ]
+    },
+    {
+      "id": 94,
+      "Name": [
+        "Beacon Impacting Research",
+        "Sinalizador Afetando Pesquisa"
+      ]
+    },
+    {
+      "id": 95,
+      "Name": [
+        "Beacon Heavily Impacting Research",
+        "Sinalizador Afetando Pesquisa Severamente"
+      ]
+    },
+    {
+      "id": 96,
+      "Name": [
+        "Experimental Xaraktor Virus",
+        "Vírus Xaraktor Experimental"
+      ],
+      "Description": [
+        "Xaraktor Virus is an especially lethal synthetic plague. It is particularly targeted at the Shakturi. [HL]This variant is 1.5 times more lethal to Shakturi than other species.[/HL]",
+        "O Vírus Xaraktor é uma praga sintética especialmente letal. Ele é particularmente direcionado aos Shakturi. [HL]Esta variante é 1,5 vez mais letal para os Shakturi do que para outras espécies.[/HL]"
+      ]
+    },
+    {
+      "id": 97,
+      "Name": [
+        "Improved Xaraktor Virus",
+        "Vírus Xaraktor Aprimorado"
+      ],
+      "Description": [
+        "Xaraktor Virus is an especially lethal synthetic plague. It is particularly targeted at the Shakturi. [HL]This variant is 2.25 times more lethal to Shakturi than other species.[/HL]",
+        "O Vírus Xaraktor é uma praga sintética especialmente letal. Ele é particularmente direcionado aos Shakturi. [HL]Esta variante é 2,25 vezes mais letal para os Shakturi do que para outras espécies.[/HL]"
+      ]
+    },
+    {
+      "id": 98,
+      "Name": [
+        "Xaraktor Virus",
+        "Vírus Xaraktor"
+      ],
+      "Description": [
+        "Xaraktor Virus is an especially lethal synthetic plague. It is particularly targeted at the Shakturi. [HL]This variant is 4 times more lethal to Shakturi than other species.[/HL]",
+        "O Vírus Xaraktor é uma praga sintética especialmente letal. Ele é particularmente direcionado aos Shakturi. [HL]Esta variante é 4 vezes mais letal para os Shakturi do que para outras espécies.[/HL]"
+      ]
+    },
+    {
+      "id": 99,
+      "Name": [
+        "Happiness from Completed War Mission",
+        "Felicidade pela Conclusão de Missão de Guerra"
+      ],
+      "Description": [
+        "Our recent completion of a War Mission has temporarily increased happiness throughout our empire",
+        "Nossa recente conclusão de uma Missão de Guerra aumentou temporariamente a felicidade em todo o nosso império"
+      ]
+    },
+    {
+      "id": 100,
+      "Name": [
+        "Learned Troubling Things",
+        "Descobrimos Coisas Perturbadoras"
+      ]
+    },
+    {
+      "id": 101,
+      "Name": [
+        "Avoided Hard Questions",
+        "Evitamos Perguntas Difíceis"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Learned of Ancient Cruelty",
+        "Descobrimos uma Crueldade Ancestral"
+      ]
+    },
+    {
+      "id": 103,
+      "Name": [
+        "We Found the Friend Map",
+        "Encontramos o Mapa dos Amigos"
+      ]
+    },
+    {
+      "id": 104,
+      "Name": [
+        "We Found the Remnant of an Ancient Alliance",
+        "Encontramos o Remanescente de uma Aliança Ancestral"
+      ]
+    },
+    {
+      "id": 105,
+      "Name": [
+        "We are Disturbed by Shakturi Legends",
+        "Ficamos Perturbados com Lendas dos Shakturi"
+      ]
+    },
+    {
+      "id": 106,
+      "Name": [
+        "Tired Scientists",
+        "Cientistas Exaustos"
+      ]
+    },
+    {
+      "id": 107,
+      "Name": [
+        "The Great Direction - Smarter",
+        "A Grande Direção - Mais Inteligentes"
+      ]
+    },
+    {
+      "id": 108,
+      "Name": [
+        "The Great Direction - Friendlier",
+        "A Grande Direção - Mais Amigáveis"
+      ]
+    },
+    {
+      "id": 109,
+      "Name": [
+        "The Great Direction - Stronger",
+        "A Grande Direção - Mais Fortes"
+      ]
+    },
+    {
+      "id": 110,
+      "Name": [
+        "The Great Direction - Richer",
+        "A Grande Direção - Mais Ricos"
+      ]
+    },
+    {
+      "id": 111,
+      "Name": [
+        "The Great Direction - Faster",
+        "A Grande Direção - Mais Rápidos"
+      ]
+    },
+    {
+      "id": 112,
+      "Name": [
+        "The Great Direction - Sneakier",
+        "A Grande Direção - Mais Furtivos"
+      ]
+    },
+    {
+      "id": 113,
+      "Name": [
+        "The Great Direction - Multiply",
+        "A Grande Direção - Multiplicar"
+      ]
+    },
+    {
+      "id": 114,
+      "Name": [
+        "Direction Doubt",
+        "Dúvida na Direção"
+      ]
+    },
+    {
+      "id": 115,
+      "Name": [
+        "You Didn't Push the Button",
+        "Você Não Apertou o Botão"
+      ]
+    },
+    {
+      "id": 116,
+      "Name": [
+        "We Are Great!",
+        "Nós Somos Grandiosos!"
+      ]
+    },
+    {
+      "id": 117,
+      "Name": [
+        "What Does This Button Do - Sensor Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Sensores"
+      ]
+    },
+    {
+      "id": 118,
+      "Name": [
+        "What Does This Button Do - Weapons Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Armamentos"
+      ]
+    },
+    {
+      "id": 119,
+      "Name": [
+        "What Does This Button Do - HyperDrive Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Hiperpropulsão"
+      ]
+    },
+    {
+      "id": 120,
+      "Name": [
+        "What Does This Button Do - Reactor Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Reatores"
+      ]
+    },
+    {
+      "id": 121,
+      "Name": [
+        "What Does This Button Do - Shield Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Escudos"
+      ]
+    },
+    {
+      "id": 122,
+      "Name": [
+        "What Does This Button Do - Engine Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Motores"
+      ]
+    },
+    {
+      "id": 123,
+      "Name": [
+        "What Does This Button Do - Armor Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Blindagem"
+      ]
+    },
+    {
+      "id": 124,
+      "Name": [
+        "What Does This Button Do - Construction Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Construção"
+      ]
+    },
+    {
+      "id": 125,
+      "Name": [
+        "What Does This Button Do - HighTech Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Alta Tecnologia"
+      ]
+    },
+    {
+      "id": 126,
+      "Name": [
+        "What Does This Button Do - Industrial Research Bonus",
+        "O Que Esse Botão Faz - Bônus de Pesquisa em Indústria"
+      ]
+    },
+    {
+      "id": 127,
+      "Name": [
+        "Wonders of the Past - Happiness",
+        "Maravilhas do Passado - Felicidade"
+      ],
+      "Description": [
+        "Our recent ruins exploration has increased happiness throughout our empire",
+        "Nossa recente exploração de ruínas aumentou a felicidade em todo o nosso império"
+      ]
+    },
+    {
+      "id": 128,
+      "Name": [
+        "Wonders of the Past - Research",
+        "Maravilhas do Passado - Pesquisa"
+      ],
+      "Description": [
+        "Our recent ruins exploration has improved our research output",
+        "Nossa recente exploração de ruínas melhorou nossa produção de pesquisa"
+      ]
+    },
+    {
+      "id": 129,
+      "Name": [
+        "Search the Archives",
+        "Pesquisar os Arquivos"
+      ]
+    },
+    {
+      "id": 130,
+      "Name": [
+        "Search the Archives - Research Boost",
+        "Pesquisar os Arquivos - Aumento em Pesquisa"
+      ],
+      "Description": [
+        "Our search of the archives has revealed lost scientific knowledge that accelerates our research efforts",
+        "Nossa pesquisa nos arquivos revelou conhecimentos científicos perdidos que aceleram nossos esforços de pesquisa"
+      ]
+    },
+    {
+      "id": 131,
+      "Name": [
+        "Search the Archives - Happiness Boost",
+        "Pesquisar os Arquivos - Aumento em Felicidade"
+      ],
+      "Description": [
+        "Our search of the archives has revealed more details about the ancient Zenox, fascinating the people of our empire",
+        "Nossa pesquisa nos arquivos revelou mais detalhes sobre os antigos Zenox, fascinando o povo do nosso império"
+      ]
+    },
+    {
+      "id": 132,
+      "Name": [
+        "We Reign Supreme",
+        "Nós Reinamos Supremos"
+      ],
+      "Description": [
+        "Our conquest of another empire's homeworld has filled our population with euphoric pride!",
+        "Nossa conquista do mundo natal de outro império encheu nossa população de orgulho eufórico!"
+      ]
+    },
+    {
+      "id": 133,
+      "Name": [
+        "Total War",
+        "Guerra Total"
+      ]
+    },
+    {
+      "id": 134,
+      "Name": [
+        "War Spawning",
+        "Geração de Guerra"
+      ],
+      "Description": [
+        "Converts 10% of the population at the colony into 10 Infantry troop units",
+        "Converte 10% da população da colônia em 10 unidades de tropas de Infantaria"
+      ]
+    },
+    {
+      "id": 135,
+      "Name": [
+        "Wander Time",
+        "Tempo de Peregrinação"
+      ],
+      "Description": [
+        "Our new colony is attracting new settlers from all across the region!",
+        "Nossa nova colônia está atraindo novos colonos de toda a região!"
+      ]
+    },
+    {
+      "id": 136,
+      "Name": [
+        "Mediocre Bakdur Hunt",
+        "Caçada Medíocre ao Bakdur"
+      ],
+      "Description": [
+        "The Great Bakdur Hunt at our colony {0} has proved disappointing, with only a mediocre haul.\n\nStill, for the next 5 years we will experience a [GOOD]+5% boost to empire-wide happiness[/GOOD].\n\nIn addition, our colony [LOCATION]{0}[/LOCATION] will gain a [GOOD]+5 development boost[/GOOD] for 5 years.",
+        "A Grande Caçada ao Bakdur em nossa colônia {0} foi decepcionante, com uma captura apenas medíocre.\n\nAinda assim, pelos próximos 5 anos, teremos um [GOOD]aumento de 5% na felicidade em todo o império[/GOOD].\n\nAlém disso, nossa colônia [LOCATION]{0}[/LOCATION] receberá um [GOOD]impulso de +5 no desenvolvimento[/GOOD] por 5 anos."
+      ]
+    },
+    {
+      "id": 137,
+      "Name": [
+        "Good Bakdur Hunt",
+        "Boa Caçada ao Bakdur"
+      ],
+      "Description": [
+        "The Great Bakdur Hunt at our colony {0} has been good, with many Bakdur harvested!\n\nThus for the next 5 years we will experience a [GOOD]+10% boost to empire-wide happiness[/GOOD].\n\nIn addition, our colony [LOCATION]{0}[/LOCATION] will gain a [GOOD]+10 development boost[/GOOD] for 5 years.\n\t\t",
+        "A Grande Caçada ao Bakdur em nossa colônia {0} foi boa, com muitos Bakdur capturados!\n\nAssim, pelos próximos 5 anos, teremos um [GOOD]aumento de 10% na felicidade em todo o império[/GOOD].\n\nAlém disso, nossa colônia [LOCATION]{0}[/LOCATION] receberá um [GOOD]impulso de +10 no desenvolvimento[/GOOD] por 5 anos.\n\t\t"
+      ]
+    },
+    {
+      "id": 138,
+      "Name": [
+        "Oustanding Bakdur Hunt",
+        "Caçada Excepcional ao Bakdur"
+      ],
+      "Description": [
+        "The Great Bakdur Hunt at our colony {0} has been a spectacular success, with an enormous haul of Bakdur!\n\nThus for the next 5 years we will experience a [GOOD]+10% boost to empire-wide happiness[/GOOD].\n\nIn addition, our colony [LOCATION]{0}[/LOCATION] will gain a [GOOD]+5 development boost[/GOOD] for 5 years.\n\nThis oustanding Hunt also uncovered a large deposit of [RESOURCE]Korabbian Spice[/RESOURCE] which will provide a huge boost to the development of our empire!",
+        "A Grande Caçada ao Bakdur em nossa colônia {0} foi um sucesso espetacular, com uma captura enorme de Bakdur!\n\nAssim, pelos próximos 5 anos, teremos um [GOOD]aumento de 10% na felicidade em todo o império[/GOOD].\n\nAlém disso, nossa colônia [LOCATION]{0}[/LOCATION] receberá um [GOOD]impulso de +5 no desenvolvimento[/GOOD] por 5 anos.\n\nEsta caçada excepcional também revelou um grande depósito de [RESOURCE]Tempero Korabbiano[/RESOURCE], que proporcionará um enorme impulso ao desenvolvimento do nosso império!"
+      ]
+    },
+    {
+      "id": 139,
+      "Name": [
+        "Superior Destiny",
+        "Destino Superior"
+      ],
+      "Description": [
+        "Our recent research breakthrough in a Haakonish tech has reinforced our confidence in our superior destiny",
+        "Nosso recente avanço em uma tecnologia Haakonish reforçou nossa confiança em nosso destino superior"
+      ]
+    },
+    {
+      "id": 140,
+      "Name": [
+        "Economic Boost - Income",
+        "Impulso Econômico - Renda"
+      ],
+      "Description": [
+        "Our clever finance wizards have figured out a way to temporarily boost economic output through some creative accounting!\n\nOur entire empire will enjoy a +10% boost to income for 5 years",
+        "Nossos brilhantes magos das finanças descobriram uma maneira de impulsionar temporariamente a produção econômica por meio de uma contabilidade criativa!\n\nTodo o nosso império desfrutará de um aumento de 10% na renda por 5 anos"
+      ]
+    },
+    {
+      "id": 141,
+      "Name": [
+        "Economic Boost - Corruption",
+        "Impulso Econômico - Corrupção"
+      ],
+      "Description": [
+        "The creative accounting of our supposedly clever finance wizards has had the unfortunate side-effect of increasing corruption throughout our empire! And the corruption seems to be increasing over time!\n\nOur entire empire will suffer a growing level of corruption for 5 years",
+        "A contabilidade criativa de nossos supostamente brilhantes magos das finanças teve o infeliz efeito colateral de aumentar a corrupção em todo o nosso império! E a corrupção parece estar crescendo com o tempo!\n\nTodo o nosso império sofrerá com um nível crescente de corrupção por 5 anos"
+      ]
+    },
+    {
+      "id": 142,
+      "Name": [
+        "Xenophobic Riots - Happiness",
+        "Distúrbios Xenófobos - Felicidade"
+      ]
+    },
+    {
+      "id": 143,
+      "Name": [
+        "Xenophobic Riots - Harming Migration",
+        "Distúrbios Xenófobos - Prejudicando a Migração"
+      ]
+    },
+    {
+      "id": 32760,
+      "Name": [
+        "Shakturi Psionic Virus",
+        "Vírus Psíquico Shakturi"
+      ]
+    },
+    {
+      "id": 32761,
+      "Name": [
+        "Enhanced Psionic Virus",
+        "Vírus Psíquico Aprimorado"
+      ]
+    },
+    {
+      "id": 32762,
+      "Name": [
+        "Advanced Psionic Virus",
+        "Vírus Psíquico Avançado"
+      ]
+    },
+    {
+      "id": 32763,
+      "Name": [
+        "Ultimate Psionic Virus",
+        "Vírus Psíquico Supremo"
+      ]
+    }
+  ]
+}

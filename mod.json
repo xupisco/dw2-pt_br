@@ -1,0 +1,10 @@
+{
+  "name": "DW2PtBr",
+  "mainModule": "DW2PtBr.dll",
+  "mainClass": "DW2PtBr.Mod",
+  "dependencies": [],
+  "displayName": "Brazilian Portuguese (probe)",
+  "shortDescription": "Development probe for a Brazilian Portuguese translation. Not for players yet.",
+  "version": "0.0.3",
+  "bundles": []
+}

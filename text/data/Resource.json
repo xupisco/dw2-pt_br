@@ -1,0 +1,857 @@
+{
+  "type": "Resource",
+  "idMember": "ResourceId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Emeros Crystal",
+        "Cristal de Emeros"
+      ],
+      "Description": [
+        "Emeros Crystal is a brilliant green gemstone. It is typically used in weapons components. Emeros crystal is found on Volcanic worlds and occasionally at Carbonaceous worlds.",
+        "Cristal de Emeros é uma pedra preciosa verde brilhante. É tipicamente usado em componentes de armas. Cristal de Emeros é encontrado em mundos Vulcânicos e ocasionalmente em mundos Carbonáceos."
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Nekros Stone",
+        "Pedra de Nekros"
+      ],
+      "Description": [
+        "Nekros Stone is a deep red gemstone used in weapons components. Nekros stone is found on Volcanic worlds and occasionally at Rocky Desert worlds.",
+        "Pedra de Nekros é uma pedra preciosa vermelho-escura usada em componentes de armas. Pedra de Nekros é encontrada em mundos Vulcânicos e ocasionalmente em mundos Desérticos Rochosos."
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Osalia",
+        "Osália"
+      ],
+      "Description": [
+        "Osalia is a purple gemstone used in weapons components. Osalia stones are found at Volcanic, Desert and Continental worlds.",
+        "Osália é uma pedra preciosa roxa usada em componentes de armas. Pedras de Osália são encontradas em mundos Vulcânicos, Desérticos e Continentais."
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Kaasian Crystal",
+        "Cristal Kaasiano"
+      ],
+      "Description": [
+        "Kaasian Crystal is a rare aqua-blue gemstone. It is typically used in high-end weapons components. Kaasian Crystal is found on Ocean worlds.",
+        "Cristal Kaasiano é uma pedra preciosa rara de cor azul-petróleo. É tipicamente usado em componentes de armas de alta qualidade. Cristal Kaasiano é encontrado em mundos Oceânicos."
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Argon",
+        "Argônio"
+      ],
+      "Description": [
+        "Argon is an inert yellow gas. It is typically used in weapons, shielding and reactor components. Argon is found at Gas Giant and Frozen Gas Giant worlds.",
+        "Argônio é um gás inerte amarelo. É tipicamente usado em armas, escudos e componentes de reatores. Argônio é encontrado em mundos Gigantes Gasosos e Gigantes Gasosos Congelados."
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Krypton",
+        "Criptônio"
+      ],
+      "Description": [
+        "Krypton is an inert green gas. It is typically used in weapons, shielding and reactor components. Trace quantities are found at Gas Giant and Frozen Gas Giant worlds.",
+        "Criptônio é um gás inerte verde. É tipicamente usado em armas, escudos e componentes de reatores. Quantidades mínimas são encontradas em mundos Gigantes Gasosos e Gigantes Gasosos Congelados."
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Tyderios",
+        "Tidério"
+      ],
+      "Description": [
+        "Tyderios is a rare inert gas used in weapons, shielding and reactor components. Tyderios gas has a pinkish tinge. It is heavier than air and will sink to ground-level unless buoyed by other surrounding gases. It is found in trace quantities at Ice and Frozen Gas Giant worlds.",
+        "Tidério é um gás inerte raro usado em armas, escudos e componentes de reatores. O gás Tidério tem um tom rosado. É mais pesado que o ar e afunda ao nível do solo, a menos que seja sustentado por outros gases ao redor. É encontrado em quantidades mínimas em mundos Gelados e Gigantes Gasosos Congelados."
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Silicon",
+        "Silício"
+      ],
+      "Description": [
+        "Silicon is used in electronic components and energy collectors. It is found at Rocky Silicon and Desert worlds.",
+        "Silício é usado em componentes eletrônicos e coletores de energia. É encontrado em mundos Rochosos de Silício e Desérticos."
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Steel",
+        "Aço"
+      ],
+      "Description": [
+        "Steel is a very common construction material smelted from iron ore. Large amounts of steel are required to build most ships and bases. Iron ore is usually found at Rocky Metallic and Continental worlds, or asteroids.",
+        "Aço é um material de construção muito comum, fundido a partir de minério de ferro. Grandes quantidades de aço são necessárias para construir a maioria das naves e bases. Minério de ferro geralmente é encontrado em mundos Rochosos Metálicos e Continentais, ou em asteroides."
+      ]
+    },
+    {
+      "id": 9,
+      "Description": [
+        "Mebnar is a very dense metal smelted from Mebnar ore. It has a dull dark grey, almost black appearance. It is particularly useful as heavy shielding in Reactor components. Mebnar is often found at Rocky Metallic worlds and asteroids",
+        "Mebnar é um metal muito denso, fundido a partir de minério de Mebnar. Tem uma aparência opaca cinza-escuro, quase preta. É particularmente útil como blindagem pesada em componentes de Reator. Mebnar é frequentemente encontrado em mundos Rochosos Metálicos e asteroides."
+      ]
+    },
+    {
+      "id": 10,
+      "Description": [
+        "Aculon is a very strong, heat-resistant blue metal smelted from Aculon ore. It is typically used in components that are exposed to extreme temperatures. Aculon ore is found at Volcanic and Rocky Metallic worlds and at asteroids.",
+        "Aculon é um metal azul muito resistente ao calor, fundido a partir de minério de Aculon. É tipicamente usado em componentes expostos a temperaturas extremas. Minério de Aculon é encontrado em mundos Vulcânicos e Rochosos Metálicos e em asteroides."
+      ]
+    },
+    {
+      "id": 11,
+      "Description": [
+        "Cuprica is a shiny metal smelted from Cuprica ore. It is extremely strong and light-weight and has a shiny red-brown appearance. Cuprica is commonly used in beam and torpedo weapons. It is found at some Rocky Metallic planets and at asteroids.",
+        "Cuprica é um metal brilhante, fundido a partir de minério de Cuprica. É extremamente resistente e leve, com uma aparência vermelho-acastanhada brilhante. Cuprica é comumente usada em armas de feixe e torpedos. É encontrada em alguns planetas Rochosos Metálicos e em asteroides."
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Polymer",
+        "Polímero"
+      ],
+      "Description": [
+        "Polymers are various types of plastics, usually produced from petroleum. It is typically used in electronic components. Polymer is found at Ocean, Marshy Swamp and Continental worlds.",
+        "Polímeros são vários tipos de plásticos, geralmente produzidos a partir de petróleo. São tipicamente usados em componentes eletrônicos. Polímero é encontrado em mundos Oceânicos, Pântanos Lamacentos e Continentais."
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Carbonite",
+        "Carbonita"
+      ],
+      "Description": [
+        "Carbonite is a super-strong carbon compound. It is typically used in components that require great strength and resistance to high temperatures. Carbonite is found at Marshy Swamp, Mangrove Forest, Continental and Carbonaceous worlds.",
+        "Carbonita é um composto de carbono super-resistente. É tipicamente usado em componentes que exigem grande resistência e tolerância a altas temperaturas. Carbonita é encontrada em mundos Pântanos Lamacentos, Florestas de Mangue, Continentais e Carbonáceos."
+      ]
+    },
+    {
+      "id": 14,
+      "Description": [
+        "Caslon is a common gas that is a universal reactor fuel. It is found at Gas Giant worlds.",
+        "Caslon é um gás comum que serve como combustível universal para reatores. É encontrado em mundos Gigantes Gasosos."
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Loros Fruit",
+        "Fruta Loros"
+      ],
+      "Description": [
+        "Loros Fruit is an extremely rare, sweet pink fruit of the Loros tree. It is prized for its amazing restorative properties, as well as its rich flavor and velvety texture. Loros fruit dramatically increases lifespan. The natural aging process is slowed radically, allowing a being to live much longer than normal. Any colony supplied with Loros fruit thus receives a large development bonus, over and above any other bonus. Once discovered, every effort should be made to control the trade of this highly valuable resource. Loros fruit grows only on Marshy Swamp worlds.",
+        "A Fruta Loros é uma fruta rosa doce extremamente rara da árvore Loros. É valorizada por suas incríveis propriedades restauradoras, além de seu sabor rico e textura aveludada. A fruta Loros aumenta drasticamente a expectativa de vida. O processo natural de envelhecimento é radicalmente desacelerado, permitindo que um ser viva muito mais do que o normal. Qualquer colônia abastecida com Fruta Loros, portanto, recebe um grande bônus de desenvolvimento, além de qualquer outro bônus. Uma vez descoberta, todos os esforços devem ser feitos para controlar o comércio desse recurso altamente valioso. A Fruta Loros cresce apenas em mundos de Pântano Lamacento."
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Megallos Nut",
+        "Noz Megallos"
+      ],
+      "Description": [
+        "Megallos Nut is the tangy yellow nut of the Megallos tree. These trees have a gnarled, twisted appearance. They grow very slowly, usually taking 2,000 years to reach a mature height of 5 meters. Their vast root system can spread for up to 30 meters in every direction. They grow deep within dense forests on Continental worlds.",
+        "A Noz Megallos é a noz amarelada e azeda da árvore Megallos. Essas árvores têm uma aparência nodosa e retorcida. Crescem muito lentamente, geralmente levando 2.000 anos para atingir uma altura madura de 5 metros. Seu vasto sistema radicular pode se espalhar por até 30 metros em todas as direções. Elas crescem no interior de florestas densas em mundos Continentais."
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Falajian Spice",
+        "Tempero Falajiano"
+      ],
+      "Description": [
+        "Falajian Spice is a powdery brown spice harvested from the Falajian bush. It is highly valued for its distinctive rich flavor. Falajian spice is used extensively in exotic cuisine. Falajian spice is made from the leaves of the Falajian bush by slowly drying them and then grinding them to a fine powder. Falajian bushes grow in swampy ponds on Marshy Swamp worlds.",
+        "O Tempero Falajiano é um tempero marrom em pó colhido do arbusto Falajiano. É altamente valorizado por seu sabor rico e distinto. O tempero Falajiano é amplamente utilizado na culinária exótica. Ele é feito das folhas do arbusto Falajiano, secando-as lentamente e depois moendo-as até obter um pó fino. Os arbustos Falajianos crescem em lagoas pantanosas em mundos de Pântano Lamacento."
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Korabbian Spice",
+        "Tempero Korabbiano"
+      ],
+      "Description": [
+        "Korabbian Spice is an extremely rare crystallized white spice. It is valued for its unique medicinal properties. Under special circumstances deposits of Korabbian spice will spontaneously accumulate on the walls of rocky canyons. The exact process that forms Korabbian spice has never been precisely identified. But it is theorized that the spice is created by a chemical reaction between certain types of rocks and the harsh, hot winds that sometimes gust through the canyons. It dramatically increases mental sharpness, allowing a being to perform incredible intellectual feats. Any colony supplied with Korabbian spice thus receives a large development bonus, over and above any other bonus. Once discovered, every effort should be made to control the trade of this highly valuable resource. Korabbian spice is found exclusively on Desert worlds.",
+        "O Tempero Korabbiano é um tempero cristalizado branco extremamente raro. É valorizado por suas propriedades medicinais únicas. Sob circunstâncias especiais, depósitos de Tempero Korabbiano se acumulam espontaneamente nas paredes de cânions rochosos. O processo exato que forma o Tempero Korabbiano nunca foi precisamente identificado. Mas teoriza-se que o tempero é criado por uma reação química entre certos tipos de rochas e os ventos quentes e fortes que às vezes sopram pelos cânions. Ele aumenta drasticamente a acuidade mental, permitindo que um ser realize feitos intelectuais incríveis. Qualquer colônia abastecida com Tempero Korabbiano, portanto, recebe um grande bônus de desenvolvimento, além de qualquer outro bônus. Uma vez descoberto, todos os esforços devem ser feitos para controlar o comércio desse recurso altamente valioso. O Tempero Korabbiano é encontrado exclusivamente em mundos Desérticos."
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Ekarus Meat",
+        "Carne de Ekarus"
+      ],
+      "Description": [
+        "Ekarus Meat is the tender meat of the Ekarus beast. The Ekarus is a fierce predator that inhabits watery bogs on Marshy Swamp worlds. It can remain submerged underwater for hours at a time, only surfacing when it locates suitable prey swimming above.",
+        "A Carne de Ekarus é a carne tenra da besta Ekarus. O Ekarus é um predador feroz que habita pântanos aquáticos em mundos de Pântano Lamacento. Ele pode permanecer submerso debaixo d'água por horas, emergindo apenas quando localiza uma presa adequada nadando acima."
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Nepthys Wine",
+        "Vinho Nepthys"
+      ],
+      "Description": [
+        "Nepthys Wine is a fine wine made from Nepthys seaweed. Enormous forests of the seaweed grow deep beneath the oceans. Stands of the seaweed can reach heights of 40 meters or more. Nepthys seaweed is unique to Ocean worlds.",
+        "O Vinho Nepthys é um vinho fino feito de algas Nepthys. Enormes florestas dessas algas crescem nas profundezas dos oceanos. Os agrupamentos de algas podem atingir alturas de 40 metros ou mais. As algas Nepthys são exclusivas de mundos Oceânicos."
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Rephidium Ale",
+        "Cerveja Rephidium"
+      ],
+      "Description": [
+        "Rephidium Ale is a delicious, super-dry beer. Several different variations of Rephidium ale are produced. Some of these blends use secret ingredients. However the primary common ingredient is the leaves and stalks of the Repha bush. Rephidium Ale is produced on Forest worlds.",
+        "A Cerveja Rephidium é uma cerveja deliciosa e super seca. Várias variações diferentes de cerveja Rephidium são produzidas. Algumas dessas misturas usam ingredientes secretos. No entanto, o principal ingrediente comum são as folhas e caules do arbusto Repha. A Cerveja Rephidium é produzida em mundos Florestais."
+      ]
+    },
+    {
+      "id": 22,
+      "Description": [
+        "Wiconium is an incredibly sweet type of alcohol made from the rare Wiconius plant. This plant is a cactus-like succulent. It has thick spongy leaves that contain the rich Wiconium juice. The Wiconius plant is found only on Desert Savanna worlds.",
+        "Wiconium é um tipo de álcool incrivelmente doce feito a partir da rara planta Wiconius. Essa planta é uma suculenta semelhante a um cacto, com folhas grossas e esponjosas que contêm o rico suco de Wiconium. A planta Wiconius é encontrada apenas em mundos de Savana Desértica."
+      ]
+    },
+    {
+      "id": 23,
+      "Description": [
+        "Vodkol is a powerful alcoholic beverage made from the roots of the Vodia plant. This hardy plant grows in the tundra wastelands of Ice worlds. Above ground the Vodia plant appears as a scraggly shrub with broad, pale yellow leaves. Below ground it has bulbous, white roots.",
+        "Vodkol é uma bebida alcoólica poderosa feita a partir das raízes da planta Vodia. Essa planta resistente cresce nas terras áridas de tundra de mundos de Gelo. Acima do solo, a planta Vodia parece um arbusto ralo com folhas largas e amarelo-pálidas. Abaixo do solo, possui raízes bulbosas e brancas."
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Questurian Skin",
+        "Pele de Questuriano"
+      ],
+      "Description": [
+        "Questurian Skin is the soft, scaly skin of the Questurian, an enormous aquatic reptile. Questurians are deadly predators that can grow to lengths of 100 meters or more. They inhabit dark undersea tunnels and caves in the depths of vast oceans. They are found exclusively on Ocean worlds.",
+        "Pele de Questuriano é a pele macia e escamosa do Questuriano, um enorme réptil aquático. Os Questurianos são predadores mortais que podem atingir mais de 100 metros de comprimento. Habitam túneis e cavernas submarinas escuras nas profundezas de vastos oceanos e são encontrados exclusivamente em mundos Oceânicos."
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Bifurian Silk",
+        "Seda Bifuriana"
+      ],
+      "Description": [
+        "Bifurian Silk is an extremely fine shimmering blue silk, spun by the Bifuria worm. Bifuria worms live deep in dark underground caves on Grasslands and Continental worlds. They attach themselves to the ceiling and walls of damp grottos and spin vast webs of ultra-fine gossamer fibers. These fibers can be collected and woven into Bifurian silk.",
+        "Seda Bifuriana é uma seda azul cintilante extremamente fina, tecida pelo verme Bifuria. Os vermes Bifuria vivem nas profundezas de cavernas subterrâneas escuras em mundos de Terras Gramíneas e Continentais. Eles se fixam no teto e nas paredes de grutas úmidas e tecem vastas teias de fibras ultrafinas. Essas fibras podem ser coletadas e transformadas em seda Bifuriana."
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Caguar Fur",
+        "Pelo de Caguar"
+      ],
+      "Description": [
+        "Caguar Fur is the luxuriant fur of the striped Caguar. The Caguar is a huge sabre-cat that prowls the wild rainforests of Forest and Marshy Swamp worlds. The adult length of a Caguar from nose to tail is approximately 4 meters. They have razor-sharp claws that they use to capture their prey.",
+        "Pelo de Caguar é a pelagem luxuriante do Caguar listrado. O Caguar é um enorme felino dente-de-sabre que ronda as florestas tropicais selvagens de mundos de Floresta e Pântano Alagadiço. O comprimento de um Caguar adulto, do focinho à cauda, é de aproximadamente 4 metros. Eles possuem garras afiadíssimas que usam para capturar suas presas."
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Terallion Down",
+        "Plumagem de Terálio"
+      ],
+      "Description": [
+        "Terallion Down is the soft white down of the Terallion beast. Terallions are four-legged birds that inhabit the tundra wastelands of Frozen Ice worlds. They have a vast wingspan that can reach 6 meters. Terallions hunt small rodents, or even sentient species like Jintus or Ugnari.",
+        "Plumagem de Terálio é a penugem branca e macia da criatura Terálio. Os Terálios são aves quadrúpedes que habitam as terras áridas de tundra de mundos de Gelo Congelado. Possuem uma envergadura que pode chegar a 6 metros. Os Terálios caçam pequenos roedores ou até mesmo espécies sencientes, como Jintus ou Ugnaris."
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Dantha Fur",
+        "Pelo de Dantha"
+      ],
+      "Description": [
+        "Dantha Fur is the shaggy brown-white fur of the Dantha. Danthas are large animals that live on the vast desert plains of Desert worlds. They live in herds ranging in size from 30 to 200. Danthas migrate across the desert in search of food. Their preferred diet are the Lopid fungii that grow about half a meter beneath the desert sands. Danthas have a highly-developed sense of smell that allows them to locate these water-bearing fungal growths and dig them out.",
+        "Pelo de Dantha é a pelagem marrom-esbranquiçada e desgrenhada do Dantha. Os Danthas são grandes animais que vivem nas vastas planícies desérticas de mundos Desérticos. Vivem em manadas que variam de 30 a 200 indivíduos. Os Danthas migram pelo deserto em busca de alimento. Sua dieta preferida são os fungos Lopid, que crescem cerca de meio metro abaixo das areias do deserto. Os Danthas possuem um olfato altamente desenvolvido, que lhes permite localizar esses crescimentos fúngicos ricos em água e desenterrá-los."
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Aquasian Incense",
+        "Incenso Aquasiano"
+      ],
+      "Description": [
+        "Aquasian Incense is an intense blue-colored perfume. It is made from a combination of various unique ingredients found on Ocean worlds. The primary ingredient is poisonous spines from Dakhul deep sea anemones. Another constituent is brilliant blue Orkton coral, crushed to a fine powder.",
+        "Incenso Aquasiano é um perfume de cor azul intensa. É feito a partir de uma combinação de vários ingredientes únicos encontrados em mundos Oceânicos. O ingrediente principal são os espinhos venenosos das anêmonas-do-mar Dakhul. Outro componente é o coral Orkton azul brilhante, triturado até virar um pó fino."
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Natarran Incense",
+        "Incenso Natarrano"
+      ],
+      "Description": [
+        "Natarran Incense is a beautiful but subtle perfume made from the Natarril plant. Natarril is a small shrub with tiny blue-green leaves and dazzling multi-color flowers. It is typically found clinging to rocky cliff-faces on Rocky Desert worlds.",
+        "O Incenso Natarrano é um perfume belo, porém sutil, feito a partir da planta Natarril. O Natarril é um pequeno arbusto com folhas azul-esverdeadas e flores multicoloridas deslumbrantes. Geralmente é encontrado agarrado a penhascos rochosos em mundos Desérticos Rochosos."
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Zentabia Fluid",
+        "Fluido Zentabiano"
+      ],
+      "Description": [
+        "Zentabia Fluid is a potent healing fluid made from the rare Zentabia flower. These flowers occasionally grow in sheltered crevices on Volcanic worlds. Their petals are colored a brilliant green. They thrive in very hot environments. Zentabia fluid can heal nearly any wound or disease. It can even repair damaged limbs or organs. Any colony supplied with Zentabia fluid thus receives a large development bonus, over and above any other bonus. Once discovered, every effort should be made to control the trade of this highly valuable resource.",
+        "O Fluido Zentabiano é um potente fluido curativo feito a partir da rara flor Zentabia. Essas flores ocasionalmente crescem em fendas protegidas em mundos Vulcânicos. Seus pétalas têm uma coloração verde brilhante. Elas prosperam em ambientes muito quentes. O fluido Zentabiano pode curar quase qualquer ferimento ou doença. Ele pode até mesmo reparar membros ou órgãos danificados. Qualquer colônia abastecida com Fluido Zentabiano recebe, assim, um grande bônus de desenvolvimento, além de qualquer outro bônus. Uma vez descoberto, todo esforço deve ser feito para controlar o comércio desse recurso altamente valioso."
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Ilosian Jade",
+        "Jade Ilosiana"
+      ],
+      "Description": [
+        "Ilosian Jade is a beautiful translucent green stone. It is mined in great slabs from riverbed rocks. Ilosian jade is found exclusively on Marshy Swamp worlds.",
+        "A Jade Ilosiana é uma pedra verde translúcida e bela. Ela é minerada em grandes placas a partir de rochas de leitos de rios. A jade Ilosiana é encontrada exclusivamente em mundos Pântanos Lamacentos."
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Otandium Opal",
+        "Opala Otandiana"
+      ],
+      "Description": [
+        "Otandium Opal is a brilliant, sparkling, multi-colored stone. Otandium opals are found on the shores of lava lakes on Volcanic worlds. They are produced when certain types of lava cools very quickly.",
+        "A Opala Otandiana é uma pedra brilhante, cintilante e multicolorida. As opalas Otandianas são encontradas nas margens de lagos de lava em mundos Vulcânicos. Elas são produzidas quando certos tipos de lava esfriam muito rapidamente."
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Jakanta Ivory",
+        "Marfim Jakanta"
+      ],
+      "Description": [
+        "Jakanta Ivory comes from the ivory tusks of the Jakanta ice-beast. Jakantas are reclusive creatures that inhabit the mountains of Ice planets. They are large, six-legged bear-like animals with thick shaggy white fur. Their tusks can grow to lengths exceeding 3 meters.",
+        "O Marfim Jakanta vem das presas de marfim da fera de gelo Jakanta. Os Jakantas são criaturas reclusas que habitam as montanhas de planetas de Gelo. São animais grandes, semelhantes a ursos, com seis patas e pelagem branca e espessa. Suas presas podem crescer até mais de 3 metros de comprimento."
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Ucantium Pearl",
+        "Pérola Ucantiana"
+      ],
+      "Description": [
+        "Ucantium Pearls are enormous pink and blue pearls that grow in the Ucantium clam, a shell-fish found deep in the seas of Ocean worlds. The Ucantium clam can live for thousands of years and can reach diameters of 5 meters or more. A single clam can produce hundreds of pearls.",
+        "As Pérolas Ucantianas são pérolas enormes, rosas e azuis, que crescem na amêijoa Ucantiana, um molusco encontrado nas profundezas dos mares de mundos Oceânicos. A amêijoa Ucantiana pode viver por milhares de anos e atingir diâmetros de 5 metros ou mais. Uma única amêijoa pode produzir centenas de pérolas."
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Yarras Marble",
+        "Mármore Yarras"
+      ],
+      "Description": [
+        "Yarras Marble is a magnificently textured blue marble. Yarras marble is formed when carbonate rocks are infused with millions of tiny blue Agea crystals. This is usually caused by underground streams flowing through the rocky formations for thousands of years. Yarras marble is found on Continental worlds.",
+        "O Mármore Yarras é um mármore azul de textura magnífica. Ele é formado quando rochas carbonáticas são infundidas com milhões de minúsculos cristais Azuis de Agea. Isso geralmente é causado por riachos subterrâneos que fluem através das formações rochosas por milhares de anos. O mármore Yarras é encontrado em mundos Continentais."
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Podanthia Root",
+        "Raiz de Podantia"
+      ],
+      "Description": [
+        "Podanthia Root is a medicinal herb that helps cure many diseases. It’s fine, fibrous stems are packed with powerful nutrients that reinforce the immune system. It is found at Sulphur Volcanic worlds.",
+        "Raiz de Podântia é uma erva medicinal que ajuda a curar muitas doenças. Seus caules finos e fibrosos são repletos de nutrientes poderosos que fortalecem o sistema imunológico. É encontrada em mundos Vulcânicos de Enxofre."
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Vofula Scent",
+        "Perfume de Vofula"
+      ],
+      "Description": [
+        "Vofula Scent is an intoxicating perfume that comes from the brilliant green flowers of the Vofula plant. The Vofula plant is a small bush that grows next to the hydrocarbon lakes on Carbonaceous worlds.",
+        "Perfume de Vofula é uma fragrância inebriante que vem das flores verde-brilhantes da planta Vofula. A planta Vofula é um pequeno arbusto que cresce próximo aos lagos de hidrocarbonetos em mundos Carbonáceos."
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Suculos Wood",
+        "Madeira de Suculos"
+      ],
+      "Description": [
+        "Suculos is a rare exotic timber from the Suculos tree. The very hard wood of this tree has a deep red color with a beautiful grain and texture. Suculos trees grow to enormous heights of 400 meters or more. They are found on the vast bushlands of Desert Savanna worlds.",
+        "Suculos é uma madeira exótica rara proveniente da árvore Suculos. A madeira extremamente dura dessa árvore possui uma cor vermelho-escura com um belo veio e textura. As árvores Suculos crescem a alturas enormes de 400 metros ou mais. Elas são encontradas nas vastas savanas arbustivas de mundos Desérticos de Savana."
+      ]
+    },
+    {
+      "id": 40,
+      "Description": [
+        "Copandil is a very strong liquor that is fermented from the bulbs of the Copandil bush. The concentrated yellow fluid has an intense fiery flavour. It is found on Grasslands worlds.",
+        "Copandil é uma bebida alcoólica muito forte, fermentada a partir dos bulbos do arbusto Copandil. O líquido amarelo concentrado possui um sabor intenso e ardente. É encontrado em mundos de Campos."
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Norjak Eggs",
+        "Ovos de Norjak"
+      ],
+      "Description": [
+        "These eggs are laid by the Norjak - an enormous otter-like creature found on Ice planets. Norjak eggs are typically 30-40 cm in size and have a light blue color. They are valued for their delicate flavour and are highly nutritious.",
+        "Esses ovos são postos pelo Norjak — uma criatura enorme semelhante a uma lontra, encontrada em planetas de Gelo. Os ovos de Norjak têm tipicamente 30-40 cm de tamanho e uma cor azul-clara. São valorizados pelo seu sabor delicado e são altamente nutritivos."
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Breqiian Berries",
+        "Frutas de Breqiian"
+      ],
+      "Description": [
+        "Breqiian berries are the tiny purple fruit of the Breqiian vine. These vines grow high in the tree canopy of the vast jungles of Forest worlds. The Breqiian vine draws nutrients from its host tree, thus giving each vine and its berries a slightly different flavour.",
+        "As frutas de Breqiian são os pequenos frutos roxos da trepadeira Breqiian. Essas trepadeiras crescem no alto do dossel das vastas florestas de mundos Florestais. A trepadeira Breqiian retira nutrientes de sua árvore hospedeira, dando a cada trepadeira e suas frutas um sabor ligeiramente diferente."
+      ]
+    },
+    {
+      "id": 43,
+      "Description": [
+        "Kasotti is a creamy alcoholic drink that comes from the thick, juicy leaves of the Kasot plant, a ground-covering herb that grows in the lowland coastal plains of Ice Tundra worlds.",
+        "Kasotti é uma bebida alcoólica cremosa que vem das folhas grossas e suculentas da planta Kasot, uma erva rasteira que cresce nas planícies costeiras baixas de mundos de Tundra Gelada."
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Oksunum Steak",
+        "Filé de Oksunum"
+      ],
+      "Description": [
+        "Oksunum are sure-footed goat-like creatures that inhabit the secluded canyons of Rocky Desert worlds. They feed on many delicate mosses and lichens that grow in the shady side ravines. This gives their tender meat a delicious flavour.",
+        "Oksunum são criaturas ágeis semelhantes a cabras que habitam os cânions isolados de mundos Desérticos Rochosos. Elas se alimentam de muitos musgos e líquens delicados que crescem nas ravinas sombreadas. Isso dá à sua carne macia um sabor delicioso."
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Attarion Fur",
+        "Pelo de Attarion"
+      ],
+      "Description": [
+        "Attarions are predatory cats that live high in the mountains of Frozen Ice worlds. They grow to 2 meters in length, and have beautiful grey-white fur. The fur is extremely soft and light. It is prized for its warmth and durability when used in clothing.",
+        "Attarions são gatos predadores que vivem nas altas montanhas de mundos de Gelo Congelado. Eles chegam a 2 metros de comprimento e possuem uma bela pelagem cinza-esbranquiçada. O pelo é extremamente macio e leve. É valorizado por seu calor e durabilidade quando usado em roupas."
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Muurion Wine",
+        "Vinho Muurion"
+      ],
+      "Description": [
+        "Muurion plants are tall bamboo-like shoots that can reach 15 meters in height. They grow on the vast plains of Grassland worlds. Muurion plants have many small fragrant flowers. The yellow petals of these flowers are used to make Muurion wine.",
+        "As plantas Muurion são brotos altos semelhantes ao bambu, que podem atingir 15 metros de altura. Elas crescem nas vastas planícies de mundos de Campos. As plantas Muurion possuem muitas flores pequenas e fragrantes. As pétalas amarelas dessas flores são usadas para fazer o vinho Muurion."
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Inkasdia Fruit",
+        "Fruta Inkasdia"
+      ],
+      "Description": [
+        "Inkasdia Fruit grows on small bushes in the swamps of Mangrove Forest worlds. The fruit has a tough purple exterior with fuzzy spikes. But inside is a soft, rich, juicy flesh prized for its delightful flavour and texture.",
+        "A fruta Inkasdia cresce em pequenos arbustos nos pântanos de mundos de Floresta de Mangue. A fruta tem uma casca roxa e resistente com espinhos felpudos. Mas por dentro há uma polpa macia, rica e suculenta, valorizada por seu sabor e textura deliciosos."
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Feraxian Firestone",
+        "Pedra-de-Fogo Feraxiana"
+      ],
+      "Description": [
+        "Feraxian Firestones are sometimes found on Sulphur Volcanic worlds. They form when part of the planetary core is forced upwards by active sulphur volcanoes. The cooling core often contains firestones, named not only for their origin but because they seemingly glow from within when caught by rays of light. They are usually a brilliant yellow-gold color, but there is also a rare but naturally occurring luminous blue firestone.",
+        "Pedras-de-Fogo Feraxianas são encontradas às vezes em mundos Vulcânicos de Enxofre. Elas se formam quando parte do núcleo planetário é forçada para cima por vulcões de enxofre ativos. O núcleo resfriado frequentemente contém pedras-de-fogo, assim chamadas não apenas por sua origem, mas porque parecem brilhar por dentro quando atingidas por raios de luz. Geralmente são de uma cor amarelo-ouro brilhante, mas também existe uma pedra-de-fogo azul luminosa, rara, mas que ocorre naturalmente."
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Vakala Crystal",
+        "Cristal Vakala"
+      ],
+      "Description": [
+        "Vakala Crystals can produce a dazzling display of colors when light shines through them. They have the unique ability to also convert non-visible light into the visible spectrum, thus allowing visibility of infra-red and ultra-violet rays. Vakala Crystals are found near the shoreline of hydrocarbon lakes on Carbonaceous worlds.",
+        "Os Cristais Vakala podem produzir um espetáculo deslumbrante de cores quando a luz brilha através deles. Eles têm a capacidade única de converter luz não visível em espectro visível, permitindo assim a visibilidade de raios infravermelhos e ultravioletas. Os Cristais Vakala são encontrados perto da margem de lagos de hidrocarbonetos em mundos Carbonáceos."
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Decarion Ale",
+        "Cerveja Decarion"
+      ],
+      "Description": [
+        "Decarion Ale is a strong, bright-red colored alcohol that is made on Ice Tundra worlds. This alcohol comes from a small shrub called Decaria, which has yellow-red leaves. The alcohol is made from the roots of the plant, which reach deep into the ground. It is harvested in summer before being replanted in autumn.",
+        "A Cerveja Decarion é uma bebida alcoólica forte de cor vermelho-vivo, produzida em mundos de Tundra Gelada. Esse álcool vem de um pequeno arbusto chamado Decaria, que possui folhas amarelo-avermelhadas. A bebida é feita a partir das raízes da planta, que se estendem profundamente no solo. Ela é colhida no verão antes de ser replantada no outono."
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Obrudan Amber",
+        "Âmbar Obrudano"
+      ],
+      "Description": [
+        "Obrudan Amber is the iridescent red-orange resin from the Obrudan tree. These trees grow in small clumps on Marshy Swamp worlds. The bark of the tree is very fragile and when damaged the resin slowly leaks out and hardens on the trunk, creating the amber. It is often used in jewellery because of its eye-catching appearance.",
+        "O Âmbar Obrudano é a resina iridescente vermelho-alaranjada da árvore Obrudan. Essas árvores crescem em pequenos grupos em mundos de Pântano Lamacento. A casca da árvore é muito frágil e, quando danificada, a resina vaza lentamente e endurece no tronco, criando o âmbar. É frequentemente usado em joias devido à sua aparência chamativa."
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Yapara Leaf",
+        "Folha Yapara"
+      ],
+      "Description": [
+        "Yapara Leaf is a low-lying shrub that grows deep in the arid wastelands of Desert Savanna worlds. The leaves are a yellowish-green color. Yapara Leaf can withstand intense heat and can survive without water for almost 10 years. The leaves of this plant are packed full of powerful phytonutrients that are very effective at protecting against toxins and pathogens.",
+        "A Folha de Yapara é um arbusto rasteiro que cresce nas profundezas dos áridos desertos de mundos de Savana Desértica. As folhas têm uma coloração amarelada-esverdeada. A Folha de Yapara suporta calor intenso e pode sobreviver sem água por quase 10 anos. As folhas desta planta são repletas de poderosos fitonutrientes, muito eficazes na proteção contra toxinas e patógenos."
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "Giraxian Nectar",
+        "Néctar Giraxiano"
+      ],
+      "Description": [
+        "Giraxian nectar is a potent medicine that is found on Continental worlds. The nectar is produced in large tubes of the flowers of the Giraxian tree. The nectar has a radiant pink color. It is refined and combined with other ingredients to create a medicine that helps to break fevers.",
+        "O néctar giraxiano é um medicamento potente encontrado em mundos Continentais. O néctar é produzido em grandes tubos das flores da árvore Giraxiana. Ele possui uma cor rosa radiante. É refinado e combinado com outros ingredientes para criar um medicamento que ajuda a quebrar febres."
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Hapek Obsidian",
+        "Obsidiana de Hapek"
+      ],
+      "Description": [
+        "This rare type of obsidian is found on the surface of some Forest worlds. It is a dazzling blue or teal colour. Hapek Obsidian is especially valued when crafted into knives, as obsidian blade can have a cutting edge many times sharper than metal knives. It’s beautiful colour means it is also prized as a gemstone in jewellery as well as made into tools and ornaments.",
+        "Este tipo raro de obsidiana é encontrado na superfície de alguns mundos de Floresta. Tem uma cor azul ou verde-água deslumbrante. A Obsidiana de Hapek é especialmente valorizada quando transformada em facas, pois lâminas de obsidiana podem ter um fio de corte muitas vezes mais afiado do que facas de metal. Sua bela coloração também a torna cobiçada como gema em joias, além de ser usada em ferramentas e ornamentos."
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Lukaarin Fungus",
+        "Fungo Lukaarin"
+      ],
+      "Description": [
+        "Lukaarin Fungus is a rare delicacy that grows in the shallow waters around the roots of mangrove trees. Hundreds of these small brown nodules grow together in large masses. They are very sweet and have an intense aroma. They are found exclusively on Mangrove Forest worlds.",
+        "O Fungo Lukaarin é uma iguaria rara que cresce nas águas rasas ao redor das raízes de árvores de mangue. Centenas desses pequenos nódulos marrons crescem juntos em grandes massas. Eles são muito doces e possuem um aroma intenso. São encontrados exclusivamente em mundos de Floresta de Mangue."
+      ]
+    },
+    {
+      "id": 56,
+      "Description": [
+        "Rhylig is a crystal that naturally projects 3D holograms when light falls on it. Rhylig is created by pure molten lava interacting with obsidian rock. It has a dark orange color and is typically found on the shores of molten lava rivers on Volcanic worlds.",
+        "Rhylig é um cristal que projeta hologramas 3D naturalmente quando a luz incide sobre ele. É criado pela interação de lava derretida pura com rocha obsidiana. Tem uma cor laranja-escura e é tipicamente encontrado nas margens de rios de lava derretida em mundos Vulcânicos."
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Shudasta Scales",
+        "Escamas de Shudasta"
+      ],
+      "Description": [
+        "Shudasta Scales are the super-tough scaly skins of the giant Shudasta lizards. These lizards live mostly solitary lives on Rocky Desert worlds and can grow very large, some of the largest being 11 or 12 metres in length. They can be hard to capture and kill, but their skin is very valuable, used in clothing and chair coverings. The scales are a silvery grey color.",
+        "As Escamas de Shudasta são as peles escamosas super-resistentes dos gigantescos lagartos Shudasta. Esses lagartos vivem vidas majoritariamente solitárias em mundos de Deserto Rochoso e podem crescer muito, alguns dos maiores atingindo 11 ou 12 metros de comprimento. Podem ser difíceis de capturar e matar, mas sua pele é muito valiosa, usada em roupas e revestimentos de cadeiras. As escamas têm uma cor cinza-prateada."
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Tebraakian Granite",
+        "Granito Tebraakiano"
+      ],
+      "Description": [
+        "Tebraakian Granite is found only on Volcanic worlds. It is formed by magma mixing with basalt and being forced deeper underground. As the magma cools it forms crystals that have a radiant red glow. Tebraakian Granite comes in a mixture of colours such as red, white, grey and black. It is a very hard granite that is used to decorate and construct buildings.",
+        "O Granito Tebraakiano é encontrado apenas em mundos Vulcânicos. É formado pela mistura de magma com basalto, sendo forçado para camadas mais profundas do subsolo. À medida que o magma esfria, forma cristais que possuem um brilho vermelho radiante. O Granito Tebraakiano apresenta uma mistura de cores como vermelho, branco, cinza e preto. É um granito muito duro, usado para decorar e construir edifícios."
+      ]
+    },
+    {
+      "id": 59,
+      "Description": [
+        "Xukantar is a potent perfume distilled partly from an exotic type of Deep Ocean seaweed. The seaweed is purple in colour and has flat, crinkly leaves. When squeezed the leaves excrete a deep purple liquid with a beautiful scent. The liquid is occasionally used to dye fabrics, but more commonly it is used as a perfume. The reason for the rarity of this perfume is the very small amount of liquid produced from large amounts of seaweed, and thus it is always in demand.",
+        "Xukantar é um perfume potente destilado parcialmente de um tipo exótico de alga de Oceano Profundo. A alga é roxa e possui folhas planas e enrugadas. Quando espremidas, as folhas expelem um líquido roxo-escuro com um aroma maravilhoso. O líquido é ocasionalmente usado para tingir tecidos, mas mais comumente é utilizado como perfume. A raridade desse perfume se deve à pequena quantidade de líquido produzida a partir de grandes quantidades de alga, estando sempre em demanda."
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Korduva Grain",
+        "Grão Korduva"
+      ],
+      "Description": [
+        "Korduva Grain is grown on Grassland worlds. This grain grows on very tall stalks of 3-4 meters in height. Each stalk can have millions of grain heads, thus producing colossal harvests. The grain is a beige color and is valued for its high nutrition and pleasant flavour.",
+        "O Grão Korduva é cultivado em mundos de Campos. Esse grão cresce em hastes muito altas, de 3 a 4 metros de altura. Cada haste pode ter milhões de espigas, produzindo colheitas colossais. O grão tem uma cor bege e é valorizado por seu alto valor nutricional e sabor agradável."
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Losarn Syrup",
+        "Xarope Losarn"
+      ],
+      "Description": [
+        "Losarn Syrup is the thick sweet sap of the Losarn tree. Large forests of Losarn trees are farmed on Continental worlds. Losarn Syrup has a rich golden color and it is universally appreciated for its delicious flavour.",
+        "O Xarope Losarn é a seiva espessa e doce da árvore Losarn. Grandes florestas de árvores Losarn são cultivadas em mundos Continentais. O Xarope Losarn tem uma rica cor dourada e é universalmente apreciado por seu sabor delicioso."
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Akrasan Amber",
+        "Âmbar Akrasan"
+      ],
+      "Description": [
+        "Akrasan Amber is the sap of the Akrasan tree, which grows in areas of dense mist on Mangrove Forest planets. Akrasan trees have large hollow cavities. These cavities inside the tree act as insulated ovens, where the sap gets boiling hot. Weak sections of the tree trunk often explode from the pressure of the hot sap. The sap oozes out and bugs are attracted to it. They become stuck in the sap. The cool mist sets the sap hard, forming the beautiful golden amber.",
+        "O Âmbar Akrasan é a seiva da árvore Akrasan, que cresce em áreas de névoa densa em planetas de Floresta de Manguezais. As árvores Akrasan possuem grandes cavidades ocas. Essas cavidades dentro da árvore funcionam como fornos isolados, onde a seiva fica extremamente quente. Seções fracas do tronco frequentemente explodem devido à pressão da seiva quente. A seiva escorre e atrai insetos, que ficam presos nela. A névoa fria endurece a seiva, formando o belo âmbar dourado."
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Doakan Tea",
+        "Chá Doakan"
+      ],
+      "Description": [
+        "Doakan Tea is made from the leaves of Doakan bamboo. It grows in shady areas in the mountainous regions of Desert Savanna planets. It does not require much water to survive, making the leaves crinkly and scratchy. Tea made from the leaves has lots of flavour.",
+        "O Chá Doakan é feito das folhas do bambu Doakan. Ele cresce em áreas sombreadas nas regiões montanhosas de planetas de Savana Desértica. Não requer muita água para sobreviver, o que deixa as folhas enrugadas e ásperas. O chá feito com essas folhas tem muito sabor."
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Yotapian Onyx",
+        "Ônix Yotapiano"
+      ],
+      "Description": [
+        "Yotapian Onyx is a deep purple-black gemstone that is found in shallow underground caves on Rocky Desert planets. It is highly esteemed for its interaction with other gemstones, intensifying and deepening their colors. For this reason it is often used in jewellery.",
+        "O Ônix Yotapiano é uma pedra preciosa de cor roxo-escuro a negra, encontrada em cavernas subterrâneas rasas em planetas de Deserto Rochoso. É altamente valorizado por sua interação com outras pedras preciosas, intensificando e aprofundando suas cores. Por isso, é frequentemente usado em joias."
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Hyutil Resin",
+        "Resina Hyutil"
+      ],
+      "Description": [
+        "Hyutil Resin comes from bulbous plants on the deep ocean floor. These plants secrete the resin, especially when exposed to ultraviolet light. Hyutil Resin is most often a dark translucent red or purple, but blue and brown Hyutil Resin have also been found. The resin is extremely strong and must be exposed to high temperatures to be shaped into delicate utensils and ornaments, in which form it is most highly prized. It is found exclusively on Deep Ocean worlds.",
+        "A Resina Hyutil vem de plantas bulbosas no fundo do oceano profundo. Essas plantas secretam a resina, especialmente quando expostas à luz ultravioleta. A Resina Hyutil é geralmente vermelha ou roxa translúcida e escura, mas também já foram encontradas resinas azuis e marrons. A resina é extremamente resistente e deve ser exposta a altas temperaturas para ser moldada em utensílios delicados e ornamentos, forma na qual é mais valorizada. É encontrada exclusivamente em mundos de Oceano Profundo."
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Darkhul Tentacles",
+        "Tentáculos de Darkhul"
+      ],
+      "Description": [
+        "Darkhuls are formidable sea monsters that inhabit the bottomless undersea tunnels of Deep Ocean worlds. Darkhuls can grow to lengths of 100 meters or more. They are apex predators that fear nothing. Hunting these terrifying creatures is thus a perilous task, fraught with danger. Darkhul tentacles are a rare delicacy used as food and medicine across the galaxy.",
+        "Os Darkhuls são monstros marinhos formidáveis que habitam os túneis submarinos sem fundo de mundos de Oceano Profundo. Os Darkhuls podem atingir comprimentos de 100 metros ou mais. São predadores ápices que não temem nada. Caçar essas criaturas aterrorizantes é, portanto, uma tarefa perigosa, repleta de riscos. Os tentáculos de Darkhul são uma iguaria rara, usada como alimento e remédio em toda a galáxia."
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Sokalian Brandy",
+        "Conhaque Sokaliano"
+      ],
+      "Description": [
+        "Sokalian Brandy is distilled from Sokalian plum wine. The wine is made from rare Sokalian plums, which are a deep pink in colour. Sokalian plum trees grow only in the highland regions of Sandy Desert worlds. Sokalian Brandy is widely renowned for its caramel flavor and beautiful pink color. It is usually aged for more than 50 years to enrich its flavour.",
+        "O Conhaque Sokaliano é destilado a partir do vinho de ameixa Sokaliano. O vinho é feito de ameixas Sokalianas raras, que têm uma cor rosa profundo. As ameixeiras Sokalianas crescem apenas nas regiões montanhosas de mundos Desérticos Arenosos. O Conhaque Sokaliano é amplamente renomado por seu sabor de caramelo e sua bela cor rosa. Geralmente é envelhecido por mais de 50 anos para enriquecer seu sabor."
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Bartak Wood",
+        "Madeira Bartak"
+      ],
+      "Description": [
+        "Bartak Wood is the very dense timber of the Bartak tree, found mainly on Forest worlds. It has a beautiful dark brown grain and a very fine, smooth finish when sawn. It can be carved into furniture or used for building. Bartak trees can reach mammoth sizes, taking many centuries to reach heights of up to 300 meters.",
+        "A Madeira Bartak é a madeira muito densa da árvore Bartak, encontrada principalmente em mundos Florestais. Possui um belo grão marrom-escuro e um acabamento muito fino e liso quando serrada. Pode ser esculpida em móveis ou usada na construção. As árvores Bartak podem atingir tamanhos gigantescos, levando muitos séculos para alcançar alturas de até 300 metros."
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Wruzos Anemone",
+        "Anêmona Wruzos"
+      ],
+      "Description": [
+        "Wruzos Anemone floats in small clusters on the ocean’s surface, and is harvested for food. An interesting characteristic of this rare anemone is that it relaxes and expands in sunlight but contracts when exposed to stormy weather. It is considered a great delicacy, and usually marinated in various sauces or spices before being eaten. It is usually cream or pale pink in colour. Wruzos Anemones are found exclusively on Ocean worlds.",
+        "A Anêmona Wruzos flutua em pequenos aglomerados na superfície do oceano e é colhida para alimentação. Uma característica interessante dessa anêmona rara é que ela relaxa e se expande sob a luz do sol, mas se contrai quando exposta a tempestades. É considerada uma iguaria refinada e geralmente é marinada em vários molhos ou especiarias antes de ser consumida. Geralmente é de cor creme ou rosa-claro. As Anêmonas Wruzos são encontradas exclusivamente em mundos Oceânicos."
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Tassont Moth Fiber",
+        "Fibra de Mariposa Tassont"
+      ],
+      "Description": [
+        "The gigantic Tassont Moths are the largest of their species. They live deep in vast caves on Sandy Desert worlds, where the climate is most comfortable for them. The ingenious fiber of their wings can bear enormous loads though it is only a few microns thick. It is much in demand for use in garment making and tailoring ceremonial costumes. But it is also used in structural and safety work, such as rock climbing.",
+        "As gigantescas Mariposas Tassont são as maiores de sua espécie. Elas vivem nas profundezas de vastas cavernas em mundos Desérticos Arenosos, onde o clima é mais confortável para elas. A engenhosa fibra de suas asas suporta cargas enormes, embora tenha apenas alguns mícrons de espessura. É muito procurada para a confecção de roupas e trajes cerimoniais. Mas também é usada em trabalhos estruturais e de segurança, como escalada em rochas."
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Ordulos Shell",
+        "Concha Ordulos"
+      ],
+      "Description": [
+        "The rare Ordulos Shell is found on some Ocean worlds. The shells are small and roughly oval in shape, and very uniform in size. The outside is coated in an iridescent substance that provides a shimmering display of colours, much like an imperfect natural prism. The shells were once widely used as a form of currency on some worlds but are now primarily used as ornaments and in decorating clothes.",
+        "A rara Concha Ordulos é encontrada em alguns mundos Oceânicos. As conchas são pequenas e de formato aproximadamente oval, com tamanho muito uniforme. A parte externa é revestida por uma substância iridescente que proporciona um brilho de cores, semelhante a um prisma natural imperfeito. As conchas já foram amplamente usadas como forma de moeda em alguns mundos, mas agora são usadas principalmente como ornamentos e na decoração de roupas."
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Tebrullian Moss",
+        "Musgo Tebruliano"
+      ],
+      "Description": [
+        "Tebrullian Moss grows on a rare species of tree that grows horizontally off the ice cliffs of some Ice worlds. The moss is a pale grey color, and grows in strands draping from the tree trunks. It is used in many cuisines as a herb or garnish for certain dishes, and is considered a rare delicacy.",
+        "O Musgo Tebruliano cresce em uma espécie rara de árvore que se desenvolve horizontalmente nas falésias de gelo de alguns mundos Glaciais. O musgo tem uma cor cinza-claro e cresce em fios pendentes dos troncos das árvores. É usado em muitas culinárias como erva ou guarnição para certos pratos e é considerado uma iguaria rara."
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Sarrobia Coral",
+        "Coral Sarrobia"
+      ],
+      "Description": [
+        "Sarrobia Coral is very hard and sharp. It grows underwater in shallow coastal areas on Ocean planets. It comes in various colors such as turquoise, jade, and violet. The sunlight from some star types can make the coral sparkly and beautiful.",
+        "O Coral Sarrobia é muito duro e afiado. Cresce debaixo d'água em áreas costeiras rasas de planetas Oceânicos. Pode apresentar várias cores, como turquesa, jade e violeta. A luz solar de alguns tipos de estrelas pode fazer o coral brilhar e ficar belíssimo."
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Korhuga Beans",
+        "Feijões Korhuga"
+      ],
+      "Description": [
+        "Korhuga Beans grow on a small thorny tree found on Sandy Desert worlds. The tree takes many decades to grow to maturity. Once it finally matures it produces small bean pods that are collected and dried. Korhuga Beans are a tasty but very spicy foodstuff used as an ingredient in the dishes of many desert cultures. It is also used by many chefs throughout the galaxy.",
+        "Os Feijões Korhuga crescem em uma pequena árvore espinhosa encontrada em mundos Desérticos Arenosos. A árvore leva muitas décadas para atingir a maturidade. Quando finalmente amadurece, produz pequenas vagens que são colhidas e secas. Os Feijões Korhuga são um alimento saboroso, porém muito picante, usado como ingrediente em pratos de muitas culturas do deserto. Também é utilizado por muitos chefs em toda a galáxia."
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Ardilus Tentacles",
+        "Tentáculos de Ardilus"
+      ],
+      "Description": [
+        "Ardiluses are large, deep-space monsters that typically lurk near Gas Giant planets. Hunting them yields the prized Ardilus tentacles. These tentacles have many uses: some parts can be eaten, other parts produce dye. The spiny protrusions are popular in decorative construction.",
+        "Ardilus são grandes monstros do espaço profundo que normalmente espreitam perto de planetas Gigantes Gasosos. Caçá-los rende os cobiçados tentáculos de Ardilus. Esses tentáculos têm muitos usos: algumas partes podem ser consumidas, outras produzem corante. As protuberâncias espinhosas são populares na construção decorativa."
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Gravillex Crystal",
+        "Cristal Gravilex"
+      ],
+      "Description": [
+        "Gravillex are crystalline space monsters that typically live near the coronas of exotic star types. Hunting these Gravillex yields their unique crystal structures. The crystals can have a range of dazzling colors. They have special holographic properties that make them highly sought after as jewelry and decorations.",
+        "Gravilex são monstros espaciais cristalinos que normalmente vivem perto das coroas de tipos exóticos de estrelas. Caçar esses Gravilex rende suas estruturas cristalinas únicas. Os cristais podem apresentar uma variedade de cores deslumbrantes. Eles possuem propriedades holográficas especiais que os tornam muito procurados para joias e decorações."
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Dyrillium Quartz",
+        "Quartzo Dirílio"
+      ],
+      "Description": [
+        "Dyrillium Quartz is used in high-end electronic components and energy collectors. It is found at Sulphur Volcanic worlds.",
+        "O Quartzo Dirílio é usado em componentes eletrônicos de alta tecnologia e coletores de energia. Ele é encontrado em mundos Vulcânicos de Enxofre."
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Hexodorium",
+        "Hexodório"
+      ],
+      "Description": [
+        "Hexodorium is a unique type of polymer. It is very strong and damage resistant. It has many uses in various high-end components. Hexodorium is usually found at Frozen Ice worlds, although other Ice planets may also have small deposits.",
+        "Hexodório é um tipo único de polímero. É muito resistente e tolerante a danos. Tem muitos usos em diversos componentes de alta tecnologia. O Hexodório é geralmente encontrado em mundos Congelados de Gelo, embora outros planetas de Gelo também possam ter pequenos depósitos."
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Rift Crystal",
+        "Cristal de Fenda"
+      ],
+      "Description": [
+        "Rift Crystal is an organic crystalline structure with a deep pink color. It grows as part of the exoskeleton of the Rift Strider creature. Rift Striders emerge from gravitic tears in space that are portals to a mysterious psychic dimension. It is thought that Rift Crystal is formed from the interaction of psychic and gravitic energy. The crystals have unique properties that can accelerate population growth.",
+        "Cristal de Fenda é uma estrutura cristalina orgânica de cor rosa profundo. Ele cresce como parte do exoesqueleto da criatura Andarilho da Fenda. Os Andarilhos da Fenda emergem de rasgos gravitacionais no espaço que são portais para uma misteriosa dimensão psíquica. Acredita-se que o Cristal de Fenda seja formado pela interação de energia psíquica e gravitacional. Os cristais possuem propriedades únicas que podem acelerar o crescimento populacional."
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Strider Brain Plasma",
+        "Plasma Cerebral de Andarilho"
+      ],
+      "Description": [
+        "Rift Striders are enormous creatures that emerge from gravitic tears in space that are portals to a mysterious psychic dimension. Their brain plasma has unique properties that make it very effective at curing plagues. Rift Strider brains appear to have intense psychic powers, with residual traces of this in their brain plasma even after they are destroyed. Strider Brain Plasma has a bright pink color and is slightly luminous.",
+        "Os Andarilhos da Fenda são criaturas enormes que emergem de rasgos gravitacionais no espaço, portais para uma misteriosa dimensão psíquica. Seu plasma cerebral possui propriedades únicas que o tornam muito eficaz no combate a pragas. Os cérebros dos Andarilhos da Fenda parecem ter poderes psíquicos intensos, com traços residuais disso em seu plasma cerebral mesmo após sua destruição. O Plasma Cerebral de Andarilho tem uma cor rosa brilhante e é levemente luminoso."
+      ]
+    }
+  ]
+}

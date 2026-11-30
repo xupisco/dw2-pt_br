@@ -1,0 +1,113 @@
+# Builds text\data\*.json (id -> English and Portuguese name/description) from the upstream translation's XMLs.
+# Only text fields are taken; the upstream XMLs also carry outdated game numbers, which we never use.
+# Usage: .\tools\build-data.ps1 -Upstream <clone of isyuricunha/distant-worlds-2-traducao-portugues-brasileiro> [-GameDir ...]
+param(
+    [Parameter(Mandatory)] [string]$Upstream,
+    [string]$GameDir = 'D:\games\steam\steamapps\common\Distant Worlds 2'
+)
+$ErrorActionPreference = 'Stop'
+$outDir = Join-Path $PSScriptRoot '..\text\data'
+New-Item -ItemType Directory -Force $outDir | Out-Null
+
+# Item element -> the fields we translate. Left out on purpose:
+#   Race.Name (race names name files: dialog\human.txt, policy\Human.xml, ShipHulls_Human.xml),
+#   GameEvent / CharacterRoom / templates (other data refers to them by name).
+$fields = @{
+    ComponentDefinition           = @('Name')
+    ResearchProjectDefinition     = @('Name')
+    ShipHull                      = @('Name', 'Description')
+    Resource                      = @('Name', 'Description')
+    OrbType                       = @('Name', 'Description')
+    Race                          = @('Description')
+    Government                    = @('Name', 'Description', 'LeaderTitle')
+    PlanetaryFacilityDefinition   = @('Name', 'Description')
+    Artifact                      = @('Name', 'Description')
+    TroopDefinition               = @('Name', 'Description')
+    CreatureType                  = @('Name', 'Description')
+    SpaceItemDefinition           = @('Name', 'Description')
+    FixedStructureDefinition      = @('Name')
+    ColonyEventDefinition         = @('Name', 'Description')
+}
+
+function Load-Xml($path) { $x = New-Object xml; $x.Load($path); $x }
+function Children($node) { @($node.ChildNodes | Where-Object NodeType -eq 'Element') }
+function Child($node, $name) { Children $node | Where-Object { $_.get_LocalName() -eq $name } | Select-Object -First 1 }
+# The upstream files came through git with CRLF; the game's text uses LF.
+# Our corrections to the upstream Portuguese (regex -> replacement), applied to every value.
+$fixes = [ordered]@{
+    '\[Cça?\]' = '[Caça]'   # [Ftr] (fighter): upstream wrote [Cça] and [Cç]
+}
+function Fix([string]$s) { foreach ($k in $fixes.Keys) { $s = $s -creplace $k, $fixes[$k] }; $s }
+function N([string]$s) { if ($null -eq $s) { $s } else { $s.Replace("`r`n", "`n").Replace("`r", "`n") } }
+
+# The game's own English, per item type and id, from the installed data folder (base game; DLC files only if installed).
+$current = @{}
+foreach ($file in Get-ChildItem (Join-Path $GameDir 'data') -Filter *.xml) {
+    try { $x = Load-Xml $file.FullName } catch { continue }
+    foreach ($item in Children $x.DocumentElement) {
+        $type = $item.get_LocalName()
+        if (-not $fields.ContainsKey($type)) { continue }
+        $idNode = Children $item | Where-Object { $_.get_LocalName() -like '*Id' } | Select-Object -First 1
+        if (-not $idNode) { continue }
+        foreach ($f in $fields[$type]) {
+            $n = Child $item $f
+            # Ids repeat across files (ShipHulls_<race>.xml reuses ShipHulls.xml ids), so keep every English value.
+            if ($n) {
+                $k = "$type|$($idNode.InnerText)|$f"
+                if (-not $current.ContainsKey($k)) { $current[$k] = [System.Collections.Generic.HashSet[string]]::new() }
+                [void]$current[$k].Add((N $n.InnerText))
+            }
+        }
+    }
+}
+Write-Host "Game English: $($current.Count) fields"
+
+$byType = @{}
+$report = [ordered]@{}
+$seen = [System.Collections.Generic.HashSet[string]]::new()
+foreach ($en in Get-ChildItem (Join-Path $Upstream 'en') -Filter *.xml) {
+    $base = $en.BaseName
+    $ptPath = @((Join-Path $Upstream "pt\${base}_PORTUGUES.xml"), (Join-Path $Upstream "pt\$base.xml")) | Where-Object { Test-Path $_ } | Select-Object -First 1
+    if (-not $ptPath) { continue }
+    $xe = Load-Xml $en.FullName
+    $xp = Load-Xml $ptPath
+    $ie = @(Children $xe.DocumentElement)
+    $ip = @(Children $xp.DocumentElement)
+    if ($ie.Count -ne $ip.Count) { Write-Warning "${base}: $($ie.Count) English items, $($ip.Count) Portuguese; skipped"; continue }
+    for ($i = 0; $i -lt $ie.Count; $i++) {
+        $type = $ie[$i].get_LocalName()
+        if (-not $fields.ContainsKey($type)) { continue }
+        $idName = (Children $ie[$i] | Where-Object { $_.get_LocalName() -like '*Id' } | Select-Object -First 1)
+        if (-not $idName) { continue }
+        $idMember = $idName.get_LocalName()
+        $id = $idName.InnerText
+        $idPt = (Child $ip[$i] $idMember).InnerText
+        if ($idPt -ne $id) { Write-Warning "${base} item ${i}: id $id vs $idPt; skipped"; continue }
+        if (-not $byType.ContainsKey($type)) { $byType[$type] = [ordered]@{ type = $type; idMember = $idMember; items = [System.Collections.Generic.List[object]]::new() } }
+        $entry = [ordered]@{ id = [int]$id }
+        foreach ($f in $fields[$type]) {
+            $ne = Child $ie[$i] $f; $np = Child $ip[$i] $f
+            if (-not $ne -or -not $np) { continue }
+            $e = N $ne.InnerText; $p = Fix (N $np.InnerText)
+            if ([string]::IsNullOrWhiteSpace($e) -or $e -ceq $p) { continue }
+            if (-not $seen.Add("$type|$id|$f|$e")) { continue }   # same item repeated in another file
+            $key = "$type|$id|$f"
+            $state = if (-not $current.ContainsKey($key)) { 'not installed' } elseif ($current[$key].Contains($e)) { 'same' } else { 'changed' }
+            $report["$type $f $state"] = 1 + [int]$report["$type $f $state"]
+            if ($state -eq 'changed') { continue }   # the game's English moved on: needs a fresh translation
+            $entry[$f] = @($e, $p)
+        }
+        if ($entry.Count -gt 1) { $byType[$type].items.Add($entry) }
+    }
+}
+
+foreach ($t in $byType.Values) {
+    $path = Join-Path $outDir "$($t.type).json"
+    $sorted = [ordered]@{ type = $t.type; idMember = $t.idMember; items = @($t.items | Sort-Object { $_.id }) }
+    ($sorted | ConvertTo-Json -Depth 6) | Set-Content $path -Encoding utf8NoBOM
+    Write-Host ("{0,-28} {1,5} items -> {2}" -f $t.type, $t.items.Count, (Split-Path $path -Leaf))
+}
+Write-Host "`nFields (type field state: count):"
+$report.GetEnumerator() | Sort-Object Name | ForEach-Object { "  {0}: {1}" -f $_.Name, $_.Value }
+
+

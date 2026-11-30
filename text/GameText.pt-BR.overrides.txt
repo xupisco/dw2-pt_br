@@ -1,0 +1,48 @@
+CrewRequirement		;Tripulação
+WeaponInterceptDamageSeeking		;Interc. de Mísseis
+WeaponInterceptComponentTargetingBonus		;Mira de Interc.
+WeaponInterceptEnergyPerShot		;Energia/Disparo Interc.
+WeaponInterceptFireRate		;Cadência de Interc.
+ComponentIonDefense		;Defesa Íons (Comp.)
+Small Spaceport		;Porto Esp. Pequeno
+Colony Approval		;Aprovação
+Development		;Desenvolv.
+Corruption Losses		;Corrupção
+Gross Tax Revenue		;Impostos Brutos
+Net Tax Revenue		;Impostos Líquidos
+
+GameTaskType Short InitiateCrashResearch		;Iniciar Pesquisa Acelerada
+
+Population Boom		;Explosão Populacional
+Population Boom Description		;A formação do nosso novo império causou uma explosão populacional! O crescimento populacional, o desenvolvimento das colônias e a felicidade em todo o império receberam grandes impulsos pelos próximos anos.
+The formation of our new empire has caused a population boom		;A formação do nosso novo império causou uma explosão populacional
+The formation of our new empire has boosted our development		;A formação do nosso novo império impulsionou nosso desenvolvimento
+Sell Price - lowest first		;Preço de Venda - menor
+Sell Price - highest first		;Preço de Venda - maior
+Buy Price - lowest first		;Preço de Compra - menor
+Buy Price - highest first		;Preço de Compra - maior
+Extended Music		;Música Extra
+Settings Explanation ExtendedMusicEnabled		;Ativa músicas adicionais do Distant Worlds Universe.\n\n[WARN]Observe que essas músicas adicionais podem não ser adequadas para transmissões ao vivo.[/WARN]
+All Pirate Types		;Todos os Tipos de Piratas
+Troop Attack Strength - highest		;Força de Ataque das Tropas - maior
+Troop Attack Strength - lowest		;Força de Ataque das Tropas - menor
+Troop Defend Strength - highest		;Força de Defesa das Tropas - maior
+Troop Defend Strength - lowest		;Força de Defesa das Tropas - menor
+Known Debris		;Destroços Conhecidos
+Escape Pods		;Cápsulas de Fuga
+Computer Cores		;Núcleos de Computador
+Cargo Containers		;Contêineres de Carga
+Wrecks and Ship Debris		;Naufrágios e Destroços de Naves
+Creature Carcasses and Debris		;Carcaças e Restos de Criaturas
+All - including foreign occupied		;Todas - incluindo ocupadas por estrangeiros
+Refuel		;Reabastecer
+Repair		;Reparar
+ShadowNet Contract		;Contrato da ShadowNet
+Select Ship Hull with Components Explanation		;Gera um projeto de nave com os melhores componentes disponíveis no Porto Sombrio
+Message SubType ShipDocked		;Nave Atracada
+Message SubType ShadowNetThreatEmpires		;ShadowNet: Impérios Ameaçadores
+Message SubType ShadowNetOffers		;ShadowNet: Ofertas
+X idle Fleets		;{0} frotas ociosas
+Right-click to initiate Crash Research program for X credits		;Clique com o botão direito para iniciar um programa de pesquisa acelerada por {0} créditos
+Basic Tour		;Tour Básico
+Includes X Militia		;inclui {0} de milícia

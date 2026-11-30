@@ -1,0 +1,62 @@
+{
+  "type": "CreatureType",
+  "idMember": "CreatureTypeId",
+  "items": [
+    {
+      "id": 2,
+      "Name": [
+        "Gravillex (White Dwarf)",
+        "Gravillex (Anã Branca)"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Gravillex (Main Sequence)",
+        "Gravillex (Sequência Principal)"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Gravillex (Red Giant)",
+        "Gravillex (Gigante Vermelha)"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Gravillex (Blue Giant)",
+        "Gravillex (Gigante Azul)"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Gravillex (Super Giant)",
+        "Gravillex (Supergigante)"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Gravillex (Neutron)",
+        "Gravillex (Estrela de Nêutrons)"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Gravillex (Black Hole)",
+        "Gravillex (Buraco Negro)"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Rift Strider",
+        "Andarilho do Abismo"
+      ]
+    }
+  ]
+}

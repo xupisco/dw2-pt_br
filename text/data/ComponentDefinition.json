@@ -1,0 +1,2932 @@
+{
+  "type": "ComponentDefinition",
+  "idMember": "ComponentId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Laser Cannon [S]",
+        "Canhão Laser [P]"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Ion Field Projector [S]",
+        "Projetor de Campo de Íons [P]"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Wave Bomb [M]",
+        "Bomba de Onda [M]"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Graviton Flux Projector [L]",
+        "Projetor de Fluxo de Gráviton [G]"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Plasma Torpedo [S]",
+        "Torpedo de Plasma [P]"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Seeking Missile [S]",
+        "Míssil Autoguiado [P]"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Long Range Cannon [S]",
+        "Canhão de Longo Alcance [P]"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Laser Cannon [Ftr]",
+        "Canhão Laser [Caça]"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Buckler Repeating Blaster [PD]",
+        "Metralhadora Blaster Escudeira [DP]"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Thuon Beam [M]",
+        "Feixe Thuon [M]"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Maxos Blaster [S]",
+        "Blaster Maxos [P]"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Ion Cannon [S]",
+        "Canhão de Íons [P]"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Ion Bomb [L]",
+        "Bomba de Íons [G]"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Intimidator Surge Blast [L]",
+        "Explosão Surge Intimidadora [G]"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Graviton Beam [L]",
+        "Feixe de Gráviton [G]"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Epsilon Torpedo [S]",
+        "Torpedo Épsilon [P]"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Interceptor Missile [PD]",
+        "Míssil Interceptador [DP]"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Concussion Missile [S]",
+        "Míssil de Concussão [P]"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Atomic Devastator [L]",
+        "Devastador Atômico [G]"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Point Defense Cannon [PD]",
+        "Canhão de Defesa Pontual [DP]"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Rail Gun [S]",
+        "Canhão Eletromagnético [P]"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Ion Pulse Blaster [PD]",
+        "Canhão de Pulso Iônico [DP]"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Ion Shield",
+        "Escudo Iônico"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Tractor Beam [M]",
+        "Raio Trator [M]"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Firestorm Torpedo [Ftr]",
+        "Torpedo Tempestade de Fogo [Caça]"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Lightning Missile [M]",
+        "Míssil Relâmpago [M]"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Lance Missile [L]",
+        "Míssil Lança [G]"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Heavy Rail Gun [L]",
+        "Canhão Eletromagnético Pesado [G]"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Sentinel Multi-Beam Defense [PD]",
+        "Defesa Multifeixe Sentinela [DP]"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Shatterforce Beam [M]",
+        "Feixe Força de Fragmentação [M]"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Bulwark Missile Battery [PD]",
+        "Bateria de Mísseis Baluarte [PD]"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Impact Assault Blaster [S]",
+        "Impacto Blaster de Assalto [S]"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Ion Pulse [L]",
+        "Pulso de Íons [L]"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Derasian Shock Wave [L]",
+        "Onda de Choque Derasiana [L]"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Shockwave Torpedo [M]",
+        "Torpedo de Onda de Choque [M]"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Velocity Shard [S]",
+        "Estilhaço de Velocidade [S]"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Neutron Exterminator [L]",
+        "Exterminador de Nêutrons [L]"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Eclipse Mass Driver [L]",
+        "Canhão de Massa Eclipse [L]"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Linked Point Defense Battery [PD]",
+        "Bateria de Defesa Pontual Interligada [PD]"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Phaser Lance [L]",
+        "Lança de Faser [L]"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Electromagnetic Lance [L]",
+        "Lança Eletromagnética [L]"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Annihilator Shock Mines [L]",
+        "Minas de Choque Aniquiladoras [L]"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Resonant Graviton Beam [S]",
+        "Feixe de Gráviton Ressonante [S]"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Long Range Tractor Beam [S]",
+        "Feixe Trator de Longo Alcance [S]"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "High Power Tractor Beam [S]",
+        "Feixe Trator de Alta Potência [S]"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Hail Cannon [Ftr]",
+        "Canhão de Saudação [Caça]"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Riptide Gravitic Mines [L]",
+        "Minas Gravíticas Riptide [G]"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Graviton Pulse [L]",
+        "Pulso Gravitacional [G]"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Plasma Thunderbolt [S]",
+        "Trovão de Plasma [P]"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Nova Missile [L]",
+        "Míssil Nova [G]"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Bulwark Missile Battery [S]",
+        "Bateria de Mísseis Baluarte [P]"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Aegis Missile Battery [PD]",
+        "Bateria de Mísseis Égide [DP]"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Hive Missile Battery [S]",
+        "Bateria de Mísseis Colmeia [P]"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "Hunter Missile Battery [L]",
+        "Bateria de Mísseis Caçador [G]"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Terminator Autocannon Battery [PD]",
+        "Bateria de Metralhadoras Terminator [DP]"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Forge Rail Battery [L]",
+        "Bateria de Trilhos Forja [G]"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Titan Blaster [S]",
+        "Canhão Titan [P]"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Ion Rapid Pulse Array [PD]",
+        "Matriz de Pulso Rápido de Íons [DP]"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Heavy Ion Cannon [L]",
+        "Canhão Pesado de Íons [G]"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Epsilon Torpedo [M]",
+        "Torpedo Épsilon [M]"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Guardian Defense Grid [PD]",
+        "Grade de Defesa Guardiã [PD]"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Phased Beam Array [Ftr]",
+        "Matriz de Feixe Faseado [Ftr]"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Nova Pulse Wave [L]",
+        "Onda de Pulso Nova [L]"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Quantum Shard [Ftr]",
+        "Estilhaço Quântico [Ftr]"
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Omega Beam [L]",
+        "Feixe Ômega [L]"
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Skip Drive",
+        "Propulsor de Salto"
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Transient Singularity [L]",
+        "Singularidade Transitória [L]"
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Gravitic Control Beam [S]",
+        "Feixe de Controle Gravítico [S]"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Gravity Well Generator",
+        "Gerador de Poço Gravitacional"
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Reinforcing Swarm Missiles [Ftr]",
+        "Mísseis Enxame Reforçadores [Ftr]"
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Continent Exterminator [L]",
+        "Exterminador de Continentes [L]"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Death Ray [X]",
+        "Raio da Morte [X]"
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Solar Blaster [X]",
+        "Destruidor Solar [X]"
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Quantum Burst [X]",
+        "Explosão Quântica [X]"
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Black Hole Projector [X]",
+        "Projetor de Buraco Negro [X]"
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Supernova Torpedo [X]",
+        "Torpedo de Supernova [X]"
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Replicating Swarm Battery [X]",
+        "Bateria de Enxame Replicante [X]"
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Planetary Exterminator [X]",
+        "Exterminador Planetário [X]"
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Target Tracking System",
+        "Sistema de Rastreamento de Alvos"
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Countermeasures System",
+        "Sistema de Contramedidas"
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Proximity Sensor Array",
+        "Matriz de Sensores de Proximidade"
+      ]
+    },
+    {
+      "id": 81,
+      "Name": [
+        "Basic Survey Module",
+        "Módulo de Pesquisa Básico"
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Basic Troop Compartment",
+        "Compartimento de Tropas Básico"
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Basic Passenger Compartment",
+        "Compartimento de Passageiros Básico"
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Basic Cargo Bay",
+        "Porão de Carga Básico"
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Basic Fuel Cell",
+        "Célula de Combustível Básica"
+      ]
+    },
+    {
+      "id": 86,
+      "Name": [
+        "Docking Bay",
+        "Hangar de Atracação"
+      ]
+    },
+    {
+      "id": 87,
+      "Name": [
+        "Commerce Center",
+        "Centro de Comércio"
+      ]
+    },
+    {
+      "id": 88,
+      "Name": [
+        "Basic Crew Systems",
+        "Sistemas de Tripulação Básicos"
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "Basic Medical Center",
+        "Centro Médico Básico"
+      ]
+    },
+    {
+      "id": 90,
+      "Name": [
+        "Basic Recreation Center",
+        "Centro de Recreação Básico"
+      ]
+    },
+    {
+      "id": 91,
+      "Name": [
+        "Basic Research Lab",
+        "Laboratório de Pesquisa Básico"
+      ]
+    },
+    {
+      "id": 92,
+      "Name": [
+        "Basic Command Center",
+        "Centro de Comando Básico"
+      ]
+    },
+    {
+      "id": 93,
+      "Name": [
+        "Multilock Sensors",
+        "Sensores Multibloqueio"
+      ]
+    },
+    {
+      "id": 94,
+      "Name": [
+        "ShadowGhost ECM",
+        "ECM ShadowGhost"
+      ]
+    },
+    {
+      "id": 95,
+      "Name": [
+        "Trace Scanner",
+        "Scanner de Rastreamento"
+      ]
+    },
+    {
+      "id": 96,
+      "Name": [
+        "Short Range Sensor Array",
+        "Matriz de Sensores de Curto Alcance"
+      ]
+    },
+    {
+      "id": 97,
+      "Name": [
+        "Resource Scanner",
+        "Scanner de Recursos"
+      ]
+    },
+    {
+      "id": 98,
+      "Name": [
+        "Advanced Survey Module",
+        "Módulo de Pesquisa Avançado"
+      ]
+    },
+    {
+      "id": 99,
+      "Name": [
+        "Colonization Module",
+        "Módulo de Colonização"
+      ]
+    },
+    {
+      "id": 100,
+      "Name": [
+        "Troop Compartment",
+        "Compartimento de Tropas"
+      ]
+    },
+    {
+      "id": 101,
+      "Name": [
+        "Passenger Compartment",
+        "Compartimento de Passageiros"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Cargo Bay",
+        "Baía de Carga"
+      ]
+    },
+    {
+      "id": 103,
+      "Name": [
+        "Fuel Cell",
+        "Célula de Combustível"
+      ]
+    },
+    {
+      "id": 104,
+      "Name": [
+        "Mega-Density Fuel Cell",
+        "Célula de Combustível de Mega-Densidade"
+      ]
+    },
+    {
+      "id": 105,
+      "Name": [
+        "Medical Center",
+        "Centro Médico"
+      ]
+    },
+    {
+      "id": 106,
+      "Name": [
+        "Recreation Center",
+        "Centro de Recreação"
+      ]
+    },
+    {
+      "id": 107,
+      "Name": [
+        "Research Lab",
+        "Laboratório de Pesquisa"
+      ]
+    },
+    {
+      "id": 108,
+      "Name": [
+        "Command Center",
+        "Centro de Comando"
+      ]
+    },
+    {
+      "id": 109,
+      "Name": [
+        "Trace Jammer",
+        "Bloqueador de Rastreio"
+      ]
+    },
+    {
+      "id": 110,
+      "Name": [
+        "Fleet Targeting System",
+        "Sistema de Direcionamento de Frota"
+      ]
+    },
+    {
+      "id": 111,
+      "Name": [
+        "Fleet Countermeasures System",
+        "Sistema de Contramedidas de Frota"
+      ]
+    },
+    {
+      "id": 112,
+      "Name": [
+        "Stealth Cloak",
+        "Manto de Invisibilidade"
+      ]
+    },
+    {
+      "id": 113,
+      "Name": [
+        "Long Range Sensor Array",
+        "Matriz de Sensores de Longo Alcance"
+      ]
+    },
+    {
+      "id": 114,
+      "Name": [
+        "Large Troop Compartment",
+        "Compartimento Grande de Tropas"
+      ]
+    },
+    {
+      "id": 115,
+      "Name": [
+        "Large Passenger Compartment",
+        "Compartimento Grande de Passageiros"
+      ]
+    },
+    {
+      "id": 116,
+      "Name": [
+        "Large Cargo Bay",
+        "Porão de Carga Grande"
+      ]
+    },
+    {
+      "id": 117,
+      "Name": [
+        "Large Fuel Cell",
+        "Célula de Combustível Grande"
+      ]
+    },
+    {
+      "id": 118,
+      "Name": [
+        "Small Mining Engine",
+        "Motor de Mineração Pequeno"
+      ]
+    },
+    {
+      "id": 119,
+      "Name": [
+        "Advanced Target Tracking System",
+        "Sistema Avançado de Rastreamento de Alvos"
+      ]
+    },
+    {
+      "id": 120,
+      "Name": [
+        "Advanced Countermeasures System",
+        "Sistema Avançado de Contramedidas"
+      ]
+    },
+    {
+      "id": 121,
+      "Name": [
+        "Multi-Spectrum Trace Scanner",
+        "Escâner de Rastreamento Multiespectral"
+      ]
+    },
+    {
+      "id": 122,
+      "Name": [
+        "Ultra Long Range Sensor Array",
+        "Matriz de Sensores de Ultra Longo Alcance"
+      ]
+    },
+    {
+      "id": 123,
+      "Name": [
+        "I-Space Stealth Sheath",
+        "Blindagem de Camuflagem I-Espaço"
+      ]
+    },
+    {
+      "id": 124,
+      "Name": [
+        "Multi-Spectrum Trace Jammer",
+        "Bloqueador de Rastreamento Multiespectral"
+      ]
+    },
+    {
+      "id": 125,
+      "Name": [
+        "Deep Planetary Scanner",
+        "Escâner Planetário Profundo"
+      ]
+    },
+    {
+      "id": 126,
+      "Name": [
+        "Deep Survey Module",
+        "Módulo de Pesquisa Profunda"
+      ]
+    },
+    {
+      "id": 127,
+      "Name": [
+        "Massive Troop Compartment",
+        "Compartimento Massivo de Tropas"
+      ]
+    },
+    {
+      "id": 128,
+      "Name": [
+        "Massive Passenger Compartment",
+        "Compartimento Massivo de Passageiros"
+      ]
+    },
+    {
+      "id": 129,
+      "Name": [
+        "Massive Cargo Bay",
+        "Baía de Carga Massiva"
+      ]
+    },
+    {
+      "id": 130,
+      "Name": [
+        "High Density Fuel Cell",
+        "Célula de Combustível de Alta Densidade"
+      ]
+    },
+    {
+      "id": 131,
+      "Name": [
+        "Advanced Medical Center",
+        "Centro Médico Avançado"
+      ]
+    },
+    {
+      "id": 132,
+      "Name": [
+        "Advanced Recreation Center",
+        "Centro de Recreação Avançado"
+      ]
+    },
+    {
+      "id": 133,
+      "Name": [
+        "Omni-Lock Combat System",
+        "Sistema de Combate Omni-Lock"
+      ]
+    },
+    {
+      "id": 134,
+      "Name": [
+        "I-Space Tunnel Generator",
+        "Gerador de Túnel I-Espaço"
+      ]
+    },
+    {
+      "id": 135,
+      "Name": [
+        "Void Sensors",
+        "Sensores de Vazio"
+      ]
+    },
+    {
+      "id": 136,
+      "Name": [
+        "Basic Space Reactor",
+        "Reator Espacial Básico"
+      ]
+    },
+    {
+      "id": 137,
+      "Name": [
+        "Deflection Field Generator",
+        "Gerador de Campo Defletor"
+      ]
+    },
+    {
+      "id": 138,
+      "Name": [
+        "Warp Bubble Generator",
+        "Gerador de Bolha de Dobra"
+      ]
+    },
+    {
+      "id": 139,
+      "Name": [
+        "Ion Engine",
+        "Motor de Íons"
+      ]
+    },
+    {
+      "id": 140,
+      "Name": [
+        "Directional Thruster",
+        "Propulsor Direcional"
+      ]
+    },
+    {
+      "id": 141,
+      "Name": [
+        "Large Mining Engine",
+        "Motor de Mineração Grande"
+      ]
+    },
+    {
+      "id": 142,
+      "Name": [
+        "Medium Starfighter Bay",
+        "Hangar de Caças Médio"
+      ]
+    },
+    {
+      "id": 143,
+      "Name": [
+        "Large Starfighter Bay",
+        "Hangar de Caças Grande"
+      ]
+    },
+    {
+      "id": 144,
+      "Name": [
+        "Energy Collector",
+        "Coletor de Energia"
+      ]
+    },
+    {
+      "id": 145,
+      "Name": [
+        "Novacore Reactor",
+        "Reator Novacore"
+      ]
+    },
+    {
+      "id": 146,
+      "Name": [
+        "Fission Reactor",
+        "Reator de Fissão"
+      ]
+    },
+    {
+      "id": 147,
+      "Name": [
+        "Proton Engine",
+        "Motor de Prótons"
+      ]
+    },
+    {
+      "id": 148,
+      "Name": [
+        "Omega Beam [S]",
+        "Canhão Ômega [P]"
+      ]
+    },
+    {
+      "id": 149,
+      "Name": [
+        "Assault Pod",
+        "Cápsula de Assalto"
+      ]
+    },
+    {
+      "id": 150,
+      "Name": [
+        "Standard Armor",
+        "Blindagem Padrão"
+      ]
+    },
+    {
+      "id": 151,
+      "Name": [
+        "Damage Control Unit",
+        "Unidade de Controle de Danos"
+      ]
+    },
+    {
+      "id": 152,
+      "Name": [
+        "Omega Beam [M]",
+        "Canhão Ômega [M]"
+      ]
+    },
+    {
+      "id": 153,
+      "Name": [
+        "Blocking Field Generator [PD]",
+        "Gerador de Campo de Bloqueio [PD]"
+      ]
+    },
+    {
+      "id": 154,
+      "Name": [
+        "Corvidian Shields",
+        "Escudos Corvidianos"
+      ]
+    },
+    {
+      "id": 155,
+      "Name": [
+        "Gerax HyperDrive",
+        "Hiperpropulsor Gerax"
+      ]
+    },
+    {
+      "id": 156,
+      "Name": [
+        "TurboThruster Engine",
+        "Motor TurboPropulsor"
+      ]
+    },
+    {
+      "id": 157,
+      "Name": [
+        "Quantum Engine",
+        "Motor Quântico"
+      ]
+    },
+    {
+      "id": 158,
+      "Name": [
+        "Acceleros Engine",
+        "Motor Aceleros"
+      ]
+    },
+    {
+      "id": 159,
+      "Name": [
+        "StarBurner Engine",
+        "Motor Queima-Estelar"
+      ]
+    },
+    {
+      "id": 160,
+      "Name": [
+        "Electromagnetic Wave Cannon [L]",
+        "Canhão de Ondas Eletromagnéticas [L]"
+      ]
+    },
+    {
+      "id": 161,
+      "Name": [
+        "Firestorm Torpedo [L]",
+        "Torpedo Tempestade de Fogo [L]"
+      ]
+    },
+    {
+      "id": 162,
+      "Name": [
+        "Forge Rail Battery [M]",
+        "Bateria de Trilhos Forja [M]"
+      ]
+    },
+    {
+      "id": 163,
+      "Name": [
+        "Fusion Reactor",
+        "Reator de Fusão"
+      ]
+    },
+    {
+      "id": 164,
+      "Name": [
+        "Quantum Reactor",
+        "Reator Quântico"
+      ]
+    },
+    {
+      "id": 165,
+      "Name": [
+        "Omega Beam [Ftr]",
+        "Canhão Ômega [Caça]"
+      ]
+    },
+    {
+      "id": 166,
+      "Name": [
+        "Talassos Shields",
+        "Escudos Talassos"
+      ]
+    },
+    {
+      "id": 167,
+      "Name": [
+        "Deucalios Shields",
+        "Escudos Deucálios"
+      ]
+    },
+    {
+      "id": 169,
+      "Name": [
+        "Kaldos HyperDrive",
+        "HiperPropulsor Kaldos"
+      ]
+    },
+    {
+      "id": 170,
+      "Name": [
+        "Calista-Dal HyperDrive",
+        "HiperPropulsor Calista-Dal"
+      ]
+    },
+    {
+      "id": 171,
+      "Name": [
+        "Equinox HyperDrive",
+        "HiperPropulsor Equinox"
+      ]
+    },
+    {
+      "id": 172,
+      "Name": [
+        "Vector Engine",
+        "Motor Vetor"
+      ]
+    },
+    {
+      "id": 173,
+      "Name": [
+        "Enhanced Armor",
+        "Blindagem Aprimorada"
+      ]
+    },
+    {
+      "id": 174,
+      "Name": [
+        "SF27 Organic Hull",
+        "Casco Orgânico SF27"
+      ]
+    },
+    {
+      "id": 175,
+      "Name": [
+        "Small Starfighter Bay",
+        "Hangar de Caças Pequeno"
+      ]
+    },
+    {
+      "id": 176,
+      "Name": [
+        "SF24 Repair Bots",
+        "Robôs de Reparo SF24"
+      ]
+    },
+    {
+      "id": 177,
+      "Name": [
+        "Hyperfusion Reactor",
+        "Reator Hiperfusão"
+      ]
+    },
+    {
+      "id": 178,
+      "Name": [
+        "Point Shield Generator [PD]",
+        "Gerador de Escudo Pontual [PD]"
+      ]
+    },
+    {
+      "id": 180,
+      "Name": [
+        "Hyperfusion Reactor [Ftr]",
+        "Reator Hiperfusão [Caça]"
+      ]
+    },
+    {
+      "id": 181,
+      "Name": [
+        "Heavy Ion Cannon [M]",
+        "Canhão de Íons Pesado [M]"
+      ]
+    },
+    {
+      "id": 182,
+      "Name": [
+        "Reactive Armor",
+        "Blindagem Reativa"
+      ]
+    },
+    {
+      "id": 183,
+      "Name": [
+        "Meridian Shields",
+        "Escudos Meridianos"
+      ]
+    },
+    {
+      "id": 184,
+      "Name": [
+        "Hive Missile Battery [M]",
+        "Bateria de Mísseis Colmeia [M]"
+      ]
+    },
+    {
+      "id": 185,
+      "Name": [
+        "Area Shield Recharge",
+        "Recarga de Escudo de Área"
+      ]
+    },
+    {
+      "id": 186,
+      "Name": [
+        "Ultra-Dense Armor",
+        "Blindagem Ultra-Densa"
+      ]
+    },
+    {
+      "id": 187,
+      "Name": [
+        "Zero Point Reactor",
+        "Reator de Ponto Zero"
+      ]
+    },
+    {
+      "id": 188,
+      "Name": [
+        "Absorbing Armor",
+        "Blindagem Absorvente"
+      ]
+    },
+    {
+      "id": 189,
+      "Name": [
+        "Energy To Fuel Converter",
+        "Conversor de Energia em Combustível"
+      ]
+    },
+    {
+      "id": 190,
+      "Name": [
+        "Dark Star Reactor",
+        "Reator Estrela Negra"
+      ]
+    },
+    {
+      "id": 191,
+      "Name": [
+        "Citadel Shields",
+        "Escudos Cidadela"
+      ]
+    },
+    {
+      "id": 192,
+      "Name": [
+        "Hive Missiles [Ftr]",
+        "Mísseis Colmeia [Caça]"
+      ]
+    },
+    {
+      "id": 193,
+      "Name": [
+        "Hunter Missile Battery [M]",
+        "Bateria de Mísseis Caçador [M]"
+      ]
+    },
+    {
+      "id": 194,
+      "Name": [
+        "Phased Beam Array [L]",
+        "Matriz de Feixe Faseado [L]"
+      ]
+    },
+    {
+      "id": 195,
+      "Name": [
+        "Stellar Armor",
+        "Blindagem Estelar"
+      ]
+    },
+    {
+      "id": 196,
+      "Name": [
+        "Construction Yard",
+        "Estaleiro de Construção"
+      ]
+    },
+    {
+      "id": 197,
+      "Name": [
+        "Seeking Missile [Ftr]",
+        "Míssil Rastreador [Ftr]"
+      ]
+    },
+    {
+      "id": 198,
+      "Name": [
+        "Epsilon Torpedo [Ftr]",
+        "Torpedo Épsilon [Ftr]"
+      ]
+    },
+    {
+      "id": 199,
+      "Name": [
+        "Long Range Cannon [Ftr]",
+        "Canhão de Longo Alcance [Ftr]"
+      ]
+    },
+    {
+      "id": 200,
+      "Name": [
+        "Maxos Blaster [Ftr]",
+        "Blaster Maxos [Ftr]"
+      ]
+    },
+    {
+      "id": 201,
+      "Name": [
+        "Concussion Missile [Ftr]",
+        "Míssil de Concussão [Ftr]"
+      ]
+    },
+    {
+      "id": 202,
+      "Name": [
+        "Rail Gun [Ftr]",
+        "Canhão Eletromagnético [Ftr]"
+      ]
+    },
+    {
+      "id": 203,
+      "Name": [
+        "Concussion Missile [M]",
+        "Míssil de Concussão [M]"
+      ]
+    },
+    {
+      "id": 204,
+      "Name": [
+        "Rail Gun [M]",
+        "Canhão Eletromagnético [M]"
+      ]
+    },
+    {
+      "id": 205,
+      "Name": [
+        "Ion Sheath Armor",
+        "Blindagem de Bainha de Íons"
+      ]
+    },
+    {
+      "id": 206,
+      "Name": [
+        "Ion Hardened Armor",
+        "Blindagem Reforçada com Íons"
+      ]
+    },
+    {
+      "id": 207,
+      "Name": [
+        "Standard Armor [Ftr]",
+        "Blindagem Padrão [Ftr]"
+      ]
+    },
+    {
+      "id": 208,
+      "Name": [
+        "Enhanced Armor [Ftr]",
+        "Blindagem Aprimorada [Ftr]"
+      ]
+    },
+    {
+      "id": 209,
+      "Name": [
+        "Reactive Armor [Ftr]",
+        "Blindagem Reativa [Ftr]"
+      ]
+    },
+    {
+      "id": 210,
+      "Name": [
+        "Deflection Field Generator [Ftr]",
+        "Gerador de Campo Defletor [Ftr]"
+      ]
+    },
+    {
+      "id": 211,
+      "Name": [
+        "Corvidian Shields [Ftr]",
+        "Escudos Corvidianos [Ftr]"
+      ]
+    },
+    {
+      "id": 212,
+      "Name": [
+        "Ion Engine [Ftr]",
+        "Motor de Íons [Ftr]"
+      ]
+    },
+    {
+      "id": 213,
+      "Name": [
+        "Proton Engine [Ftr]",
+        "Motor de Prótons [Ftr]"
+      ]
+    },
+    {
+      "id": 214,
+      "Name": [
+        "Basic Space Reactor [Ftr]",
+        "Reator Espacial Básico [Ftr]"
+      ]
+    },
+    {
+      "id": 215,
+      "Name": [
+        "Fission Reactor [Ftr]",
+        "Reator de Fissão [Ftr]"
+      ]
+    },
+    {
+      "id": 216,
+      "Name": [
+        "Fusion Reactor [Ftr]",
+        "Reator de Fusão [Ftr]"
+      ]
+    },
+    {
+      "id": 217,
+      "Name": [
+        "Fuel Cell [Ftr]",
+        "Célula de Combustível [Ftr]"
+      ]
+    },
+    {
+      "id": 218,
+      "Name": [
+        "Thrust Vector",
+        "Vetor de Impulso"
+      ]
+    },
+    {
+      "id": 219,
+      "Name": [
+        "Ion Pulse Blaster [Ftr]",
+        "Canhão de Pulso de Íons [Ftr]"
+      ]
+    },
+    {
+      "id": 220,
+      "Name": [
+        "Graviton Beam [Ftr]",
+        "Feixe de Gráviton [Ftr]"
+      ]
+    },
+    {
+      "id": 221,
+      "Name": [
+        "Thuon Beam [L]",
+        "Feixe de Thuon [L]"
+      ]
+    },
+    {
+      "id": 222,
+      "Name": [
+        "Maxos Blaster [M]",
+        "Canhão Maxos [M]"
+      ]
+    },
+    {
+      "id": 223,
+      "Name": [
+        "Graviton Beam [M]",
+        "Feixe de Gráviton [M]"
+      ]
+    },
+    {
+      "id": 224,
+      "Name": [
+        "Ion Cannon [M]",
+        "Canhão de Íons [M]"
+      ]
+    },
+    {
+      "id": 225,
+      "Name": [
+        "Impact Assault Blaster [M]",
+        "Canhão de Impacto de Assalto [M]"
+      ]
+    },
+    {
+      "id": 226,
+      "Name": [
+        "Phaser Cannon [S]",
+        "Canhão de Fase [S]"
+      ]
+    },
+    {
+      "id": 227,
+      "Name": [
+        "Shatterforce Beam [L]",
+        "Canhão Desintegrador [G]"
+      ]
+    },
+    {
+      "id": 228,
+      "Name": [
+        "Concussion Missile [L]",
+        "Míssil de Concussão [G]"
+      ]
+    },
+    {
+      "id": 229,
+      "Name": [
+        "Velocity Shard [M]",
+        "Estilhaço de Velocidade [M]"
+      ]
+    },
+    {
+      "id": 230,
+      "Name": [
+        "Lightning Missile [S]",
+        "Míssil Relâmpago [P]"
+      ]
+    },
+    {
+      "id": 231,
+      "Name": [
+        "Lightning Missile [Ftr]",
+        "Míssil Relâmpago [Caça]"
+      ]
+    },
+    {
+      "id": 232,
+      "Name": [
+        "Phaser Cannon [Ftr]",
+        "Canhão de Fase [Caça]"
+      ]
+    },
+    {
+      "id": 233,
+      "Name": [
+        "Impact Assault Blaster [Ftr]",
+        "Blaster de Impacto Assalto [Caça]"
+      ]
+    },
+    {
+      "id": 234,
+      "Name": [
+        "Lance Missile [M]",
+        "Míssil Lança [M]"
+      ]
+    },
+    {
+      "id": 235,
+      "Name": [
+        "Firestorm Torpedo [S]",
+        "Torpedo Tempestade de Fogo [P]"
+      ]
+    },
+    {
+      "id": 236,
+      "Name": [
+        "Firestorm Torpedo [M]",
+        "Torpedo Tempestade de Fogo [M]"
+      ]
+    },
+    {
+      "id": 237,
+      "Name": [
+        "Basic Command Module [Ftr]",
+        "Módulo de Comando Básico [Caça]"
+      ]
+    },
+    {
+      "id": 238,
+      "Name": [
+        "Ion Rapid Pulse Blaster [Ftr]",
+        "Blaster de Pulso Rápido de Íons [Caça]"
+      ]
+    },
+    {
+      "id": 239,
+      "Name": [
+        "Dealbreaker Beam [L]",
+        "Canhão Quebra-acordo [G]"
+      ]
+    },
+    {
+      "id": 240,
+      "Name": [
+        "Crew Systems",
+        "Sistemas de Tripulação"
+      ]
+    },
+    {
+      "id": 241,
+      "Name": [
+        "Starfield Generator",
+        "Gerador de Campo Estelar"
+      ]
+    },
+    {
+      "id": 242,
+      "Name": [
+        "Planetary Missile Battery",
+        "Bateria de Mísseis Planetária"
+      ]
+    },
+    {
+      "id": 243,
+      "Name": [
+        "Planetary Cannon Battery",
+        "Bateria de Canhões Planetária"
+      ]
+    },
+    {
+      "id": 244,
+      "Name": [
+        "Star Beam [Ftr]",
+        "Feixe Estelar [Caça]"
+      ]
+    },
+    {
+      "id": 245,
+      "Name": [
+        "Plasma Blaster [Ftr]",
+        "Canhão de Plasma [Caça]"
+      ]
+    },
+    {
+      "id": 246,
+      "Name": [
+        "Star Beam [S]",
+        "Feixe Estelar [P]"
+      ]
+    },
+    {
+      "id": 247,
+      "Name": [
+        "Plasma Blaster [S]",
+        "Canhão de Plasma [P]"
+      ]
+    },
+    {
+      "id": 248,
+      "Name": [
+        "Pulse Wave Cannon [S]",
+        "Canhão de Onda de Pulso [P]"
+      ]
+    },
+    {
+      "id": 249,
+      "Name": [
+        "Star Beam [M]",
+        "Feixe Estelar [M]"
+      ]
+    },
+    {
+      "id": 250,
+      "Name": [
+        "Plasma Blaster [M]",
+        "Canhão de Plasma [M]"
+      ]
+    },
+    {
+      "id": 251,
+      "Name": [
+        "Pulse Wave Cannon [M]",
+        "Canhão de Onda de Pulso [M]"
+      ]
+    },
+    {
+      "id": 252,
+      "Name": [
+        "Fusion Beam [Ftr]",
+        "Canhão de Fusão [Caça]"
+      ]
+    },
+    {
+      "id": 253,
+      "Name": [
+        "Pulse Torpedo [L]",
+        "Torpedo de Pulso [G]"
+      ]
+    },
+    {
+      "id": 254,
+      "Name": [
+        "Fusion Beam [L]",
+        "Canhão de Fusão [G]"
+      ]
+    },
+    {
+      "id": 255,
+      "Name": [
+        "Star Beam [L]",
+        "Feixe Estelar [G]"
+      ]
+    },
+    {
+      "id": 256,
+      "Name": [
+        "Fusion Beam [S]",
+        "Canhão de Fusão [P]"
+      ]
+    },
+    {
+      "id": 257,
+      "Name": [
+        "Phased Beam Array [S]",
+        "Matriz de Feixes em Fase [P]"
+      ]
+    },
+    {
+      "id": 258,
+      "Name": [
+        "Pulse Torpedo [M]",
+        "Torpedo de Pulso [M]"
+      ]
+    },
+    {
+      "id": 259,
+      "Name": [
+        "Fusion Beam [M]",
+        "Canhão de Fusão [M]"
+      ]
+    },
+    {
+      "id": 260,
+      "Name": [
+        "Phased Beam Array [M]",
+        "Matriz de Feixes em Fase [M]"
+      ]
+    },
+    {
+      "id": 261,
+      "Name": [
+        "Flux Hardened Armor",
+        "Blindagem Endurecida por Fluxo"
+      ]
+    },
+    {
+      "id": 262,
+      "Name": [
+        "Flux Sheath Armor",
+        "Blindagem de Bainha de Fluxo"
+      ]
+    },
+    {
+      "id": 263,
+      "Name": [
+        "Flux Barrier Armor",
+        "Blindagem de Barreira de Fluxo"
+      ]
+    },
+    {
+      "id": 264,
+      "Name": [
+        "Flux Hardened Armor [Ftr]",
+        "Blindagem Endurecida por Fluxo [Ftr]"
+      ]
+    },
+    {
+      "id": 265,
+      "Name": [
+        "Flux Sheath Armor [Ftr]",
+        "Blindagem de Bainha de Fluxo [Ftr]"
+      ]
+    },
+    {
+      "id": 266,
+      "Name": [
+        "Ion Sheath Armor [Ftr]",
+        "Blindagem de Bainha de Íons [Ftr]"
+      ]
+    },
+    {
+      "id": 267,
+      "Name": [
+        "Ultra-Dense Armor [Ftr]",
+        "Blindagem Ultra-Densa [Ftr]"
+      ]
+    },
+    {
+      "id": 268,
+      "Name": [
+        "Flux Barrier Armor [Ftr]",
+        "Blindagem de Barreira de Fluxo [Ftr]"
+      ]
+    },
+    {
+      "id": 269,
+      "Name": [
+        "Ion Hardened Armor [Ftr]",
+        "Blindagem Endurecida por Íons [Ftr]"
+      ]
+    },
+    {
+      "id": 270,
+      "Name": [
+        "Absorbing Armor [Ftr]",
+        "Blindagem Absorvente [Ftr]"
+      ]
+    },
+    {
+      "id": 271,
+      "Name": [
+        "Stellar Armor [Ftr]",
+        "Blindagem Estelar [Ftr]"
+      ]
+    },
+    {
+      "id": 272,
+      "Name": [
+        "Megatron Z4 Shields",
+        "Escudos Megatron Z4"
+      ]
+    },
+    {
+      "id": 273,
+      "Name": [
+        "Quantum Capacitors",
+        "Capacitores Quânticos"
+      ]
+    },
+    {
+      "id": 274,
+      "Name": [
+        "Megatron Z4 Shields [Ftr]",
+        "Escudos Megatron Z4 [Ftr]"
+      ]
+    },
+    {
+      "id": 275,
+      "Name": [
+        "Talassos Shields [Ftr]",
+        "Escudos Talassos [Ftr]"
+      ]
+    },
+    {
+      "id": 276,
+      "Name": [
+        "Deucalios Shields [Ftr]",
+        "Escudos Deucálios [Ftr]"
+      ]
+    },
+    {
+      "id": 277,
+      "Name": [
+        "Meridian Shields [Ftr]",
+        "Escudos Meridianos [Ftr]"
+      ]
+    },
+    {
+      "id": 278,
+      "Name": [
+        "Citadel Shields [Ftr]",
+        "Escudos da Cidadela [Ftr]"
+      ]
+    },
+    {
+      "id": 279,
+      "Name": [
+        "Vortex Engine",
+        "Motor Vortex"
+      ]
+    },
+    {
+      "id": 280,
+      "Name": [
+        "Infinite Flux Drive",
+        "Propulsor de Fluxo Infinito"
+      ]
+    },
+    {
+      "id": 281,
+      "Name": [
+        "Quantum Engine [Ftr]",
+        "Motor Quântico [Ftr]"
+      ]
+    },
+    {
+      "id": 282,
+      "Name": [
+        "Acceleros Engine [Ftr]",
+        "Motor Acceleros [Ftr]"
+      ]
+    },
+    {
+      "id": 283,
+      "Name": [
+        "TurboThruster Engine [Ftr]",
+        "Motor TurboPropulsor [Ftr]"
+      ]
+    },
+    {
+      "id": 284,
+      "Name": [
+        "StarBurner Engine [Ftr]",
+        "Motor Queimador de Estrelas [Ftr]"
+      ]
+    },
+    {
+      "id": 285,
+      "Name": [
+        "Vector Engine [Ftr]",
+        "Motor Vetorial [Ftr]"
+      ]
+    },
+    {
+      "id": 286,
+      "Name": [
+        "Vortex Engine [Ftr]",
+        "Motor Vortex [Ftr]"
+      ]
+    },
+    {
+      "id": 287,
+      "Name": [
+        "Infinite Flux Drive [Ftr]",
+        "Propulsor de Fluxo Infinito [Ftr]"
+      ]
+    },
+    {
+      "id": 288,
+      "Name": [
+        "Single Vector",
+        "Vetor Único"
+      ]
+    },
+    {
+      "id": 289,
+      "Name": [
+        "Multi Vector",
+        "Multi Vetor"
+      ]
+    },
+    {
+      "id": 290,
+      "Name": [
+        "Swift Vector",
+        "Vetor Rápido"
+      ]
+    },
+    {
+      "id": 291,
+      "Name": [
+        "Omni Vector",
+        "Vetor Ômega"
+      ]
+    },
+    {
+      "id": 292,
+      "Name": [
+        "Inertialess Thruster",
+        "Propulsor sem Inércia"
+      ]
+    },
+    {
+      "id": 293,
+      "Name": [
+        "Dealbreaker Beam [M]",
+        "Canhão Destruidor [M]"
+      ]
+    },
+    {
+      "id": 294,
+      "Name": [
+        "Resonant Graviton Beam [Ftr]",
+        "Canhão de Gráviton Ressonante [Caça]"
+      ]
+    },
+    {
+      "id": 295,
+      "Name": [
+        "Velocity Shard [Ftr]",
+        "Estilhaço de Velocidade [Caça]"
+      ]
+    },
+    {
+      "id": 296,
+      "Name": [
+        "Pulse Torpedo [Ftr]",
+        "Torpedo de Pulso [Caça]"
+      ]
+    },
+    {
+      "id": 297,
+      "Name": [
+        "Shockwave Torpedo [L]",
+        "Torpedo de Onda de Choque [G]"
+      ]
+    },
+    {
+      "id": 298,
+      "Name": [
+        "Hail Cannon [S]",
+        "Canhão de Granizo [P]"
+      ]
+    },
+    {
+      "id": 299,
+      "Name": [
+        "Phaser Cannon [M]",
+        "Canhão de Fase [M]"
+      ]
+    },
+    {
+      "id": 300,
+      "Name": [
+        "Resonant Graviton Beam [M]",
+        "Canhão de Gráviton Ressonante [M]"
+      ]
+    },
+    {
+      "id": 301,
+      "Name": [
+        "Heavy Rail Gun [M]",
+        "Canhão Pesado de Trilho [M]"
+      ]
+    },
+    {
+      "id": 302,
+      "Name": [
+        "Novacore Reactor [Ftr]",
+        "Reator Novacore [Caça]"
+      ]
+    },
+    {
+      "id": 303,
+      "Name": [
+        "Quantum Reactor [Ftr]",
+        "Reator Quântico [Caça]"
+      ]
+    },
+    {
+      "id": 304,
+      "Name": [
+        "Zero Point Reactor [Ftr]",
+        "Reator de Ponto Zero [Caça]"
+      ]
+    },
+    {
+      "id": 305,
+      "Name": [
+        "Dark Star Reactor [Ftr]",
+        "Reator Estrela Negra [Caça]"
+      ]
+    },
+    {
+      "id": 306,
+      "Name": [
+        "Torrent Drive",
+        "Motor Torrente"
+      ]
+    },
+    {
+      "id": 307,
+      "Name": [
+        "Wormhole Drive",
+        "Motor de Buraco de Minhoca"
+      ]
+    },
+    {
+      "id": 308,
+      "Name": [
+        "Crystal Sensors",
+        "Sensores de Cristal"
+      ]
+    },
+    {
+      "id": 309,
+      "Name": [
+        "Splinter Pods",
+        "Cápsulas Fragmentadoras"
+      ]
+    },
+    {
+      "id": 310,
+      "Name": [
+        "Integrated Command Center",
+        "Centro de Comando Integrado"
+      ]
+    },
+    {
+      "id": 311,
+      "Name": [
+        "Advanced Command Center",
+        "Centro de Comando Avançado"
+      ]
+    },
+    {
+      "id": 312,
+      "Name": [
+        "Command Module [Ftr]",
+        "Módulo de Comando [Caça]"
+      ]
+    },
+    {
+      "id": 313,
+      "Name": [
+        "Grapple Beam [S]",
+        "Feixe de Agarramento [P]"
+      ]
+    },
+    {
+      "id": 314,
+      "Name": [
+        "Planetary Gravitic Net",
+        "Rede Gravítica Planetária"
+      ]
+    },
+    {
+      "id": 315,
+      "Name": [
+        "Crystalline Beam (White Dwarf)",
+        "Feixe Cristalino (Anã Branca)"
+      ]
+    },
+    {
+      "id": 316,
+      "Name": [
+        "Crystalline Beam (Main Sequence)",
+        "Feixe Cristalino (Sequência Principal)"
+      ]
+    },
+    {
+      "id": 317,
+      "Name": [
+        "Crystalline Beam (Red Giant)",
+        "Feixe Cristalino (Gigante Vermelha)"
+      ]
+    },
+    {
+      "id": 318,
+      "Name": [
+        "Crystalline Beam (Blue Giant)",
+        "Feixe Cristalino (Gigante Azul)"
+      ]
+    },
+    {
+      "id": 319,
+      "Name": [
+        "Crystalline Beam (Super Giant)",
+        "Feixe Cristalino (Supergigante)"
+      ]
+    },
+    {
+      "id": 320,
+      "Name": [
+        "Crystalline Beam (Neutron)",
+        "Feixe Cristalino (Estrela de Nêutrons)"
+      ]
+    },
+    {
+      "id": 321,
+      "Name": [
+        "Crystalline Beam (Black Hole)",
+        "Feixe Cristalino (Buraco Negro)"
+      ]
+    },
+    {
+      "id": 322,
+      "Name": [
+        "Space Slug Gravion Pulse",
+        "Pulso Gravion da Lesma Espacial"
+      ]
+    },
+    {
+      "id": 323,
+      "Name": [
+        "Ardilus Lightning Arc",
+        "Arco Elétrico de Ardilus"
+      ]
+    },
+    {
+      "id": 324,
+      "Name": [
+        "Planetary Defense Battery",
+        "Bateria de Defesa Planetária"
+      ]
+    },
+    {
+      "id": 325,
+      "Name": [
+        "Planetary Beam Defense",
+        "Defesa Planetária por Feixe"
+      ]
+    },
+    {
+      "id": 326,
+      "Name": [
+        "Planetary Giant Ion Cannon",
+        "Canhão de Íons Gigante Planetário"
+      ]
+    },
+    {
+      "id": 327,
+      "Name": [
+        "Planetary Mine Projectors",
+        "Projetores de Minas Planetários"
+      ]
+    },
+    {
+      "id": 328,
+      "Name": [
+        "Planetary Torpedo Launcher",
+        "Lançador de Torpedos Planetário"
+      ]
+    },
+    {
+      "id": 329,
+      "Name": [
+        "Plasma Thunderbolt [L]",
+        "Trovão de Plasma [G]"
+      ]
+    },
+    {
+      "id": 330,
+      "Name": [
+        "Plasma Thunderbolt [M]",
+        "Trovão de Plasma [M]"
+      ]
+    },
+    {
+      "id": 331,
+      "Name": [
+        "Quantum Shard [L]",
+        "Estilhaço Quântico [G]"
+      ]
+    },
+    {
+      "id": 332,
+      "Name": [
+        "Quantum Shard [S]",
+        "Estilhaço Quântico [P]"
+      ]
+    },
+    {
+      "id": 333,
+      "Name": [
+        "Quantum Shard [M]",
+        "Estilhaço Quântico [M]"
+      ]
+    },
+    {
+      "id": 334,
+      "Name": [
+        "Rapid Ion Cannon [S]",
+        "Canhão de Íons Rápido [P]"
+      ]
+    },
+    {
+      "id": 335,
+      "Name": [
+        "Reinforcing Swarm Battery [L]",
+        "Bateria de Enxame Reforçada [G]"
+      ]
+    },
+    {
+      "id": 336,
+      "Name": [
+        "Reinforcing Swarm Battery [S]",
+        "Bateria de Enxame Reforçada [P]"
+      ]
+    },
+    {
+      "id": 337,
+      "Name": [
+        "Reinforcing Swarm Battery [M]",
+        "Bateria de Enxame Reforçada [M]"
+      ]
+    },
+    {
+      "id": 338,
+      "Name": [
+        "Terminator Autocannon [Ftr]",
+        "Metralhadora Automática Exterminadora [Caça]"
+      ]
+    },
+    {
+      "id": 339,
+      "Name": [
+        "Titan Blaster [M]",
+        "Canhão Titânico [M]"
+      ]
+    },
+    {
+      "id": 340,
+      "Name": [
+        "Titan Blaster [Ftr]",
+        "Canhão Titânico [Caça]"
+      ]
+    },
+    {
+      "id": 341,
+      "Name": [
+        "Dealbreaker Beam [S]",
+        "Raio Quebra-Tudo [P]"
+      ]
+    },
+    {
+      "id": 342,
+      "Name": [
+        "Pulse Torpedo [S]",
+        "Torpedo de Pulso [P]"
+      ]
+    },
+    {
+      "id": 343,
+      "Name": [
+        "Augmented Energy Collector",
+        "Coletor de Energia Aprimorado"
+      ]
+    },
+    {
+      "id": 344,
+      "Name": [
+        "Star Marine Barracks",
+        "Quartel de Fuzileiros Estelares"
+      ]
+    },
+    {
+      "id": 345,
+      "Name": [
+        "Deep Space Observatory",
+        "Observatório do Espaço Profundo"
+      ]
+    },
+    {
+      "id": 346,
+      "Name": [
+        "Remote Fuel Transfer",
+        "Transferência Remota de Combustível"
+      ]
+    },
+    {
+      "id": 347,
+      "Name": [
+        "Hive Drive",
+        "Motor Colmeia"
+      ]
+    },
+    {
+      "id": 348,
+      "Name": [
+        "Hive Engine",
+        "Propulsor Colmeia"
+      ]
+    },
+    {
+      "id": 349,
+      "Name": [
+        "Hive Engine [Ftr]",
+        "Propulsor Colmeia [Caça]"
+      ]
+    },
+    {
+      "id": 350,
+      "Name": [
+        "Heavy Armor",
+        "Blindagem Pesada"
+      ]
+    },
+    {
+      "id": 351,
+      "Name": [
+        "Heavy Armor [Ftr]",
+        "Blindagem Pesada [Caça]"
+      ]
+    },
+    {
+      "id": 352,
+      "Name": [
+        "Particle Beam [S]",
+        "Canhão de Partículas [P]"
+      ]
+    },
+    {
+      "id": 353,
+      "Name": [
+        "Particle Beam [M]",
+        "Canhão de Partículas [M]"
+      ]
+    },
+    {
+      "id": 354,
+      "Name": [
+        "Thuon Beam [S]",
+        "Raio Thuon [P]"
+      ]
+    },
+    {
+      "id": 355,
+      "Name": [
+        "Shatterforce Beam [S]",
+        "Canhão Fragmentador [P]"
+      ]
+    },
+    {
+      "id": 356,
+      "Name": [
+        "Resonant Graviton Beam [L]",
+        "Canhão de Gráviton Ressonante [G]"
+      ]
+    },
+    {
+      "id": 357,
+      "Name": [
+        "Impact Assault Blaster [L]",
+        "Impacto Blaster de Assalto [G]"
+      ]
+    },
+    {
+      "id": 358,
+      "Name": [
+        "Phaser Cannon [L]",
+        "Canhão de Fase [G]"
+      ]
+    },
+    {
+      "id": 359,
+      "Name": [
+        "Titan Blaster [L]",
+        "Blaster Titânico [G]"
+      ]
+    },
+    {
+      "id": 360,
+      "Name": [
+        "Phaser Lance [M]",
+        "Lança de Fase [M]"
+      ]
+    },
+    {
+      "id": 361,
+      "Name": [
+        "Particle Beam [Ftr]",
+        "Canhão de Partículas [Caça]"
+      ]
+    },
+    {
+      "id": 362,
+      "Name": [
+        "Thuon Beam [Ftr]",
+        "Canhão Thuon [Caça]"
+      ]
+    },
+    {
+      "id": 363,
+      "Name": [
+        "Shatterforce Beam [Ftr]",
+        "Canhão Fragmentador [Caça]"
+      ]
+    },
+    {
+      "id": 364,
+      "Name": [
+        "Basic Fuel Cell [Ftr]",
+        "Célula de Combustível Básica [Caça]"
+      ]
+    },
+    {
+      "id": 365,
+      "Name": [
+        "Mega-Density Fuel Cell [Ftr]",
+        "Célula de Combustível Mega-Densidade [Caça]"
+      ]
+    },
+    {
+      "id": 366,
+      "Name": [
+        "Large Fuel Cell [Ftr]",
+        "Célula de Combustível Grande [Caça]"
+      ]
+    },
+    {
+      "id": 367,
+      "Name": [
+        "High Density Fuel Cell [Ftr]",
+        "Célula de Combustível Alta Densidade [Caça]"
+      ]
+    },
+    {
+      "id": 369,
+      "Name": [
+        "Devastator Pulse [X]",
+        "Pulso Devastador [X]"
+      ]
+    },
+    {
+      "id": 370,
+      "Name": [
+        "Velocity Drive",
+        "Motor de Velocidade"
+      ]
+    },
+    {
+      "id": 371,
+      "Name": [
+        "Bubble Shields",
+        "Escudos de Bolha"
+      ]
+    },
+    {
+      "id": 372,
+      "Name": [
+        "Bubble Shields [Ftr]",
+        "Escudos de Bolha [Caça]"
+      ]
+    },
+    {
+      "id": 373,
+      "Name": [
+        "Hex Armor",
+        "Blindagem Hexagonal"
+      ]
+    },
+    {
+      "id": 374,
+      "Name": [
+        "Reactive Hex Armor",
+        "Blindagem Hexagonal Reativa"
+      ]
+    },
+    {
+      "id": 375,
+      "Name": [
+        "Dense Hex Armor",
+        "Blindagem Hexagonal Densa"
+      ]
+    },
+    {
+      "id": 376,
+      "Name": [
+        "Hex Armor [Ftr]",
+        "Blindagem Hexagonal [Caça]"
+      ]
+    },
+    {
+      "id": 377,
+      "Name": [
+        "Reactive Hex Armor [Ftr]",
+        "Blindagem Hexagonal Reativa [Caça]"
+      ]
+    },
+    {
+      "id": 378,
+      "Name": [
+        "Swarm Targeting",
+        "Mira de Enxame"
+      ]
+    },
+    {
+      "id": 379,
+      "Name": [
+        "Medium Hive Hangar",
+        "Hangar Colmeia Médio"
+      ]
+    },
+    {
+      "id": 380,
+      "Name": [
+        "Small Hive Hangar",
+        "Hangar Colmeia Pequeno"
+      ]
+    },
+    {
+      "id": 381,
+      "Name": [
+        "Large Hive Hangar",
+        "Hangar Colmeia Grande"
+      ]
+    },
+    {
+      "id": 382,
+      "Name": [
+        "Hail Cannon [M]",
+        "Canhão de Saudação [M]"
+      ]
+    },
+    {
+      "id": 383,
+      "Name": [
+        "Block Armor",
+        "Blindagem em Bloco"
+      ]
+    },
+    {
+      "id": 384,
+      "Name": [
+        "Reactive Block Armor",
+        "Blindagem em Bloco Reativa"
+      ]
+    },
+    {
+      "id": 385,
+      "Name": [
+        "Dense Block Armor",
+        "Blindagem em Bloco Densa"
+      ]
+    },
+    {
+      "id": 386,
+      "Name": [
+        "Block Armor [Ftr]",
+        "Blindagem em Bloco [Caça]"
+      ]
+    },
+    {
+      "id": 387,
+      "Name": [
+        "Reactive Block Armor [Ftr]",
+        "Blindagem em Bloco Reativa [Caça]"
+      ]
+    },
+    {
+      "id": 388,
+      "Name": [
+        "Dense Block Armor [Ftr]",
+        "Blindagem em Bloco Densa [Caça]"
+      ]
+    },
+    {
+      "id": 389,
+      "Name": [
+        "Psychic Shield",
+        "Escudo Psíquico"
+      ]
+    },
+    {
+      "id": 390,
+      "Name": [
+        "Shakturi Psychic Amplifier",
+        "Amplificador Psíquico Shakturi"
+      ]
+    },
+    {
+      "id": 391,
+      "Name": [
+        "Rift Beam",
+        "Canhão de Fenda"
+      ]
+    },
+    {
+      "id": 392,
+      "Name": [
+        "Shakturi Massive Colonization Module",
+        "Módulo de Colonização Massiva Shakturi"
+      ]
+    },
+    {
+      "id": 393,
+      "Name": [
+        "Inferno Torpedo [Ftr]",
+        "Torpedo Inferno [Caça]"
+      ]
+    },
+    {
+      "id": 394,
+      "Name": [
+        "Inferno Torpedo [S]",
+        "Torpedo Inferno [P]"
+      ]
+    },
+    {
+      "id": 395,
+      "Name": [
+        "Inferno Torpedo [M]",
+        "Torpedo Inferno [M]"
+      ]
+    },
+    {
+      "id": 396,
+      "Name": [
+        "Inferno Torpedo [L]",
+        "Torpedo Inferno [G]"
+      ]
+    },
+    {
+      "id": 397,
+      "Name": [
+        "Super Inferno Torpedo [X]",
+        "Super Torpedo Inferno [X]"
+      ]
+    },
+    {
+      "id": 399,
+      "Name": [
+        "Super Firestorm Torpedo [X]",
+        "Super Torpedo Tempestade de Fogo [X]"
+      ]
+    },
+    {
+      "id": 400,
+      "Name": [
+        "Dhayut Super Laser [X]",
+        "Super Laser Dhayut [X]"
+      ]
+    },
+    {
+      "id": 401,
+      "Name": [
+        "Gizurean Super Laser [X]",
+        "Super Laser Gizureano [X]"
+      ]
+    },
+    {
+      "id": 402,
+      "Name": [
+        "Super Projectile Gun [X]",
+        "Super Canhão de Projéteis [X]"
+      ]
+    },
+    {
+      "id": 403,
+      "Name": [
+        "Mortalen Super Rail Gun [X]",
+        "Super Canhão de Trilho Mortalen [X]"
+      ]
+    },
+    {
+      "id": 404,
+      "Name": [
+        "Super Ion Bomb [X]",
+        "Super Bomba de Íons [X]"
+      ]
+    },
+    {
+      "id": 405,
+      "Name": [
+        "Refugee Colonization Module",
+        "Módulo de Colonização de Refugiados"
+      ]
+    },
+    {
+      "id": 406,
+      "Name": [
+        "Robotic Troop Foundry",
+        "Fundição de Tropas Robóticas"
+      ]
+    },
+    {
+      "id": 407,
+      "Name": [
+        "Super Gravitic Pulse [X]",
+        "Super Pulso Gravítico [X]"
+      ]
+    },
+    {
+      "id": 408,
+      "Name": [
+        "Super HyperDeny GW9600",
+        "Super HiperNegação GW9600"
+      ]
+    },
+    {
+      "id": 409,
+      "Name": [
+        "Super Long Range Scanner",
+        "Super Scanner de Longo Alcance"
+      ]
+    },
+    {
+      "id": 410,
+      "Name": [
+        "Zenox Super Stealth",
+        "Super Furtividade Zenox"
+      ]
+    },
+    {
+      "id": 411,
+      "Name": [
+        "Pulse Wave Cannon [ftr]",
+        "Canhão de Onda de Pulso [cbt]"
+      ]
+    },
+    {
+      "id": 412,
+      "Name": [
+        "Pulse Wave Cannon [L]",
+        "Canhão de Onda de Pulso [G]"
+      ]
+    },
+    {
+      "id": 413,
+      "Name": [
+        "HydroCore Capacitor",
+        "Capacitor HidroNúcleo"
+      ]
+    },
+    {
+      "id": 414,
+      "Name": [
+        "Constrictor Beam [S]",
+        "Feixe Constritor [P]"
+      ]
+    },
+    {
+      "id": 415,
+      "Name": [
+        "Flux Alloy Armor",
+        "Blindagem de Liga de Fluxo"
+      ]
+    },
+    {
+      "id": 416,
+      "Name": [
+        "Flux Alloy Armor [Ftr]",
+        "Blindagem de Liga de Fluxo [Caça]"
+      ]
+    },
+    {
+      "id": 417,
+      "Name": [
+        "Extended Range Crystal Sensors",
+        "Sensores de Cristal de Alcance Estendido"
+      ]
+    },
+    {
+      "id": 418,
+      "Name": [
+        "Long Range Crystal Sensors",
+        "Sensores de Cristal de Longo Alcance"
+      ]
+    },
+    {
+      "id": 419,
+      "Name": [
+        "Super Pulse Wave Cannon [X]",
+        "Super Canhão de Onda de Pulso [X]"
+      ]
+    },
+    {
+      "id": 420,
+      "Name": [
+        "The Boom Device [X]",
+        "O Artefato Boom [X]"
+      ]
+    },
+    {
+      "id": 421,
+      "Name": [
+        "Vortex Bomb [L]",
+        "Bomba de Vórtice [L]"
+      ]
+    }
+  ]
+}

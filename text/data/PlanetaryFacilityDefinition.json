@@ -1,0 +1,986 @@
+{
+  "type": "PlanetaryFacilityDefinition",
+  "idMember": "PlanetaryFacilityDefinitionId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Planetary Missile Defense",
+        "Defesa Planetária com Mísseis"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Planetary Cannon Batteries",
+        "Baterias de Canhões Planetárias"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Planetary Beam Defense Mk2",
+        "Defesa Planetária com Feixe Mk2"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Planetary Giant Ion Cannon Mk2",
+        "Canhão de Íons Gigante Planetário Mk2"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Planetary Mine Projectors Mk2",
+        "Projetores de Minas Planetários Mk2"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Planetary Gravitic Net",
+        "Rede Gravítica Planetária"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Planetary Torpedo Launcher Mk2",
+        "Lançador de Torpedos Planetário Mk2"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Planetary Missile Defence Mk2",
+        "Defesa Planetária com Mísseis Mk2"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Planetary Cannon Batteries Mk2",
+        "Baterias de Canhões Planetárias Mk2"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Planetary Beam Defense Mk3",
+        "Defesa Planetária com Feixe Mk3"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Planetary Giant Ion Cannon Mk3",
+        "Canhão de Íons Gigante Planetário Mk3"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Planetary Mine Projectors Mk3",
+        "Projetores de Minas Planetários Mk3"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Planetary Gravitic Net Mk2",
+        "Rede Gravítica Planetária Mk2"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Planetary Torpedo Launcher Mk3",
+        "Lançador de Torpedos Planetário Mk3"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Planetary Missile Defense Mk3",
+        "Defesa Planetária com Mísseis Mk3"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Planetary Cannon Batteries Mk3",
+        "Baterias de Canhões Planetários Mk3"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Planetary Shield Generator Mk2",
+        "Gerador de Escudo Planetário Mk2"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Planetary Shield Generator Mk3",
+        "Gerador de Escudo Planetário Mk3"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Gravity Well Generator",
+        "Gerador de Poço Gravitacional"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Gravity Well Generator Mk2",
+        "Gerador de Poço Gravitacional Mk2"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Planetary Fighter Base",
+        "Base de Caças Planetária"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Planetary Fighter Base Mk2",
+        "Base de Caças Planetária Mk2"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Planetary Fighter Base Mk3",
+        "Base de Caças Planetária Mk3"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Space Traders Bazaar",
+        "Bazar de Comerciantes Espaciais"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Advanced Shipyard",
+        "Estaleiro Avançado"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Advanced Medicomplex",
+        "Medicomplexo Avançado"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Holographic Network",
+        "Rede Holográfica"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Space Traders Guild",
+        "Guilda de Comerciantes Espaciais"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "High Speed Shipyard",
+        "Estaleiro de Alta Velocidade"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Reality Adjustment Matrix",
+        "Matriz de Ajuste da Realidade"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Space Commerce Nexus",
+        "Nexo de Comércio Espacial"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Koloros Medical Academy",
+        "Academia Médica Koloros"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Bakuras Shipyard Complex",
+        "Complexo de Estaleiros Bakuras"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Holographic Universe",
+        "Universo Holográfico"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Galactic Mining Center",
+        "Centro de Mineração Galáctica"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Galactic Command Center",
+        "Centro de Comando Galáctico"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Galactic Tourism Mega-Park",
+        "Megaparque de Turismo Galáctico"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Galactic Diplomatic Center",
+        "Centro Diplomático Galáctico"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Planetary Administration Center",
+        "Centro Administrativo Planetário"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Espionage Academy",
+        "Academia de Espionagem"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Science Academy",
+        "Academia de Ciências"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Military Academy",
+        "Academia Militar"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Planetary Administration Complex",
+        "Complexo Administrativo Planetário"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Planetary Administration District",
+        "Distrito Administrativo Planetário"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Planetary Administration Metropolis",
+        "Metrópole Administrativa Planetária"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Galactic Administration Megalopolis",
+        "Megalópole da Administração Galáctica"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Galactic Command Network",
+        "Rede de Comando Galáctico"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Enhanced Terraforming Facility",
+        "Instalação de Terraformação Aprimorada"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Advanced Terraforming Facility",
+        "Instalação de Terraformação Avançada"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Complete Terraforming Facility",
+        "Instalação de Terraformação Completa"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "High Tech Academy",
+        "Academia de Alta Tecnologia"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Weapons Academy",
+        "Academia de Armamentos"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Energy Academy",
+        "Academia de Energia"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "Industrial Academy",
+        "Academia Industrial"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Construction Academy",
+        "Academia de Construção"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Ruslan Technology Installation",
+        "Instalação Tecnológica Ruslan"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Casidor Weapons Facility",
+        "Instalação de Armamentos Casidor"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Vortigen Energy Complex",
+        "Complexo Energético Vortigen"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Danula Engineering Center",
+        "Centro de Engenharia Danula"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Forbard Construction Zone",
+        "Zona de Construção Forbard"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Galactic Science Center",
+        "Centro de Ciência Galáctica"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Armor Barracks",
+        "Quartel de Blindados"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Robotic Troop Foundry",
+        "Fundição de Tropas Robóticas"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Troop Cloning Facility",
+        "Instalação de Clonagem de Tropas"
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Special Operations Barracks",
+        "Quartel de Operações Especiais"
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Synthetic Troop Foundry",
+        "Fundição de Tropas Sintéticas"
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Chimera Cloning Facility",
+        "Instalação de Clonagem Quimera"
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Titan Manufacturing Center",
+        "Centro de Manufatura Titã"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Planetary Defense Center",
+        "Centro de Defesa Planetária"
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Planetary Bastion Mk2",
+        "Bastião Planetário Mk2"
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Merkidor Planetary Fortress",
+        "Fortaleza Planetária Merkidor"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Buried Ancient Starship",
+        "Nave Estelar Ancestral Enterrada"
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Great Hall of Haako",
+        "Grande Salão de Haako"
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Galactic Archives",
+        "Arquivos Galácticos"
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Deep Space Observatory",
+        "Observatório do Espaço Profundo"
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Deep Space Observatory",
+        "Observatório do Espaço Profundo"
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Deep Space Observatory",
+        "Observatório do Espaço Profundo"
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Limited Terraforming Facility",
+        "Instalação Limitada de Terraformação"
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Terraforming Facility",
+        "Instalação de Terraformação"
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Buried Ancient Battleship",
+        "Nave de Batalha Ancestral Enterrada"
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Buried Ancient Research Station",
+        "Estação de Pesquisa Ancestral Enterrada"
+      ]
+    },
+    {
+      "id": 81,
+      "Name": [
+        "Ancient Shipyard",
+        "Estaleiro Ancestral"
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Ancient Ackdarian Research Base",
+        "Base de Pesquisa Ackdariana Ancestral"
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Ruined Fortress",
+        "Fortaleza em Ruínas"
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Ancient Boskaran Warrens",
+        "Tocas Boskaranas Ancestrais"
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Ancient Troop Training Facility",
+        "Instalação Ancestral de Treinamento de Tropas"
+      ]
+    },
+    {
+      "id": 86,
+      "Name": [
+        "Ancient Troop Training Facility",
+        "Instalação Ancestral de Treinamento de Tropas"
+      ]
+    },
+    {
+      "id": 87,
+      "Name": [
+        "Enslavement Control Facility",
+        "Instalação de Controle de Escravidão"
+      ]
+    },
+    {
+      "id": 88,
+      "Name": [
+        "Terminal Operations Center",
+        "Centro de Operações Terminais"
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "Limited Biome Shaping Facility",
+        "Instalação Limitada de Modelagem de Bioma"
+      ]
+    },
+    {
+      "id": 90,
+      "Name": [
+        "Biome Shaping Facility",
+        "Instalação de Modelagem de Bioma"
+      ]
+    },
+    {
+      "id": 91,
+      "Name": [
+        "Enhanced Biome Shaping Facility",
+        "Instalação Aprimorada de Modelagem de Bioma"
+      ]
+    },
+    {
+      "id": 92,
+      "Name": [
+        "Advanced Biome Shaping Facility",
+        "Instalação Avançada de Modelagem de Bioma"
+      ]
+    },
+    {
+      "id": 93,
+      "Name": [
+        "Complete Biome Shaping Facility",
+        "Instalação Completa de Modelagem de Bioma"
+      ]
+    },
+    {
+      "id": 94,
+      "Name": [
+        "Planetary Palace",
+        "Palácio Planetário"
+      ]
+    },
+    {
+      "id": 95,
+      "Name": [
+        "Enigma Maze",
+        "Labirinto Enigma"
+      ]
+    },
+    {
+      "id": 96,
+      "Name": [
+        "Transcendence Hub",
+        "Núcleo da Transcendência"
+      ]
+    },
+    {
+      "id": 97,
+      "Name": [
+        "Ancient Guardian Vault",
+        "Cofre do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 98,
+      "Name": [
+        "Ancient Puzzle Park",
+        "Parque dos Enigmas Ancestrais"
+      ]
+    },
+    {
+      "id": 99,
+      "Name": [
+        "Ancient Quameno Research Base",
+        "Base de Pesquisa Ancestral Quameno"
+      ]
+    },
+    {
+      "id": 100,
+      "Name": [
+        "Hive Fighter Base",
+        "Base de Caças Colmeia"
+      ]
+    },
+    {
+      "id": 101,
+      "Name": [
+        "Hive Fighter Base Mk2",
+        "Base de Caças Colmeia Mk2"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Hive Fighter Base Mk3",
+        "Base de Caças Colmeia Mk3"
+      ]
+    },
+    {
+      "id": 103,
+      "Name": [
+        "Hive Fighter Base Mk4",
+        "Base de Caças Colmeia Mk4"
+      ]
+    },
+    {
+      "id": 104,
+      "Name": [
+        "Ancient Guardian Vault",
+        "Cofre do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 105,
+      "Name": [
+        "Ancient Guardian Vault",
+        "Cofre do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 106,
+      "Name": [
+        "Ancient Guardian Vault",
+        "Cofre do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 107,
+      "Name": [
+        "Crashed Shakturi Ship",
+        "Nave Shakturi Destruída"
+      ]
+    },
+    {
+      "id": 108,
+      "Name": [
+        "Foundation for Galactic Cooperation",
+        "Fundação para a Cooperação Galáctica"
+      ]
+    },
+    {
+      "id": 109,
+      "Name": [
+        "Gizurean Degenerates Burrows",
+        "Tocas dos Degenerados Gizureanos"
+      ]
+    },
+    {
+      "id": 110,
+      "Name": [
+        "Genetic Studies Academy",
+        "Academia de Estudos Genéticos"
+      ]
+    },
+    {
+      "id": 111,
+      "Name": [
+        "Biowarfare Complex",
+        "Complexo de Bioguerra"
+      ]
+    },
+    {
+      "id": 112,
+      "Name": [
+        "Ruined Generic Vault",
+        "Abrigo Genérico em Ruínas"
+      ]
+    },
+    {
+      "id": 113,
+      "Name": [
+        "The Vault of Concealment",
+        "Câmara do Ocultamento"
+      ]
+    },
+    {
+      "id": 114,
+      "Name": [
+        "Vault of Creation",
+        "Câmara da Criação"
+      ]
+    },
+    {
+      "id": 115,
+      "Name": [
+        "Vault of Aggression",
+        "Câmara da Agressão"
+      ]
+    },
+    {
+      "id": 116,
+      "Name": [
+        "Vault of the Shakturi Mind",
+        "Câmara da Mente Shakturi"
+      ]
+    },
+    {
+      "id": 117,
+      "Name": [
+        "Shakturi Biowarfare Archive",
+        "Arquivo de Bioguerra Shakturi"
+      ]
+    },
+    {
+      "id": 118,
+      "Name": [
+        "Shakturi Genetic Engineering Archive",
+        "Arquivo de Engenharia Genética Shakturi"
+      ]
+    },
+    {
+      "id": 119,
+      "Name": [
+        "Shakturi Psychic Defense Archive",
+        "Arquivo de Defesa Psíquica Shakturi"
+      ]
+    },
+    {
+      "id": 120,
+      "Name": [
+        "Psychic Academy",
+        "Academia Psíquica"
+      ]
+    },
+    {
+      "id": 121,
+      "Name": [
+        "Shakturi Archive Defense",
+        "Defesa de Arquivos Shakturi"
+      ]
+    },
+    {
+      "id": 122,
+      "Name": [
+        "Rift Strider Breeding Facility",
+        "Instalação de Reprodução de Andarilhos das Fendas"
+      ]
+    },
+    {
+      "id": 123,
+      "Name": [
+        "Planetary Beam Defense",
+        "Defesa Planetária por Feixe"
+      ]
+    },
+    {
+      "id": 124,
+      "Name": [
+        "Planetary Giant Ion Cannon",
+        "Canhão de Íons Gigante Planetário"
+      ]
+    },
+    {
+      "id": 125,
+      "Name": [
+        "Planetary Mine Projectors",
+        "Projetores de Minas Planetários"
+      ]
+    },
+    {
+      "id": 126,
+      "Name": [
+        "Planetary Torpedo Launcher",
+        "Lançador de Torpedos Planetário"
+      ]
+    },
+    {
+      "id": 127,
+      "Name": [
+        "Planetary Shield Generator",
+        "Gerador de Escudo Planetário"
+      ]
+    },
+    {
+      "id": 128,
+      "Name": [
+        "Planetary Bastion",
+        "Bastião Planetário"
+      ]
+    },
+    {
+      "id": 129,
+      "Name": [
+        "Collection of Great Things",
+        "Coleção de Grandes Coisas"
+      ]
+    },
+    {
+      "id": 130,
+      "Name": [
+        "Intergalactic Welcome Center",
+        "Centro de Boas-Vindas Intergaláctico"
+      ]
+    },
+    {
+      "id": 131,
+      "Name": [
+        "Defensive Caverns",
+        "Cavernas Defensivas"
+      ]
+    },
+    {
+      "id": 132,
+      "Name": [
+        "Megatron Shield Generator",
+        "Gerador de Escudo Megatron"
+      ]
+    },
+    {
+      "id": 133,
+      "Name": [
+        "Megatron Shield Generator Mk2",
+        "Gerador de Escudo Megatron Mk2"
+      ]
+    },
+    {
+      "id": 134,
+      "Name": [
+        "Megatron Shield Generator Mk3",
+        "Gerador de Escudo Megatron Mk3"
+      ]
+    },
+    {
+      "id": 135,
+      "Name": [
+        "Core-Linked Weapons Mega Lab",
+        "Megalaboratório de Armas Vinculadas ao Núcleo"
+      ]
+    },
+    {
+      "id": 136,
+      "Name": [
+        "Ancient Shakturi Advance Ship",
+        "Nave Avançada Ancestral Shakturi"
+      ]
+    },
+    {
+      "id": 137,
+      "Name": [
+        "Ancient Crashed Ship",
+        "Nave Ancestral Destruída"
+      ]
+    },
+    {
+      "id": 138,
+      "Name": [
+        "Glaciomatter Study Centre",
+        "Centro de Estudos de Glaciomatéria"
+      ]
+    },
+    {
+      "id": 32760,
+      "Name": [
+        "Shakturi Beacon",
+        "Farol Shakturi"
+      ]
+    }
+  ]
+}

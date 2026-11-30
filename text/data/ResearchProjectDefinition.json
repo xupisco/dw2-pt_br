@@ -1,0 +1,7209 @@
+{
+  "type": "ResearchProjectDefinition",
+  "idMember": "ResearchProjectId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Early Beam Weapons",
+        "Armamentos de Feixe Iniciais"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Early Ion Weapons",
+        "Armamentos de Íons Iniciais"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Early Area Weapons",
+        "Armamentos de Área Iniciais"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Early Torpedo Weapons",
+        "Armamentos de Torpedo Iniciais"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Missile Weapons",
+        "Armamentos de Mísseis"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Kinetic Weapons",
+        "Armamentos Cinéticos"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Ground Combat",
+        "Combate Terrestre"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Pulsed Wave Weapons",
+        "Armas de Ondas Pulsadas"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Constant Beam Weapons",
+        "Armamentos de Feixe Contínuo"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Pulsed Blast Weapons",
+        "Armamentos de Explosão Pulsada"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Ion Weapons",
+        "Armamentos de Íons"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Heavy Ion Weapons",
+        "Armamentos de Íons Pesados"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Area Weapons",
+        "Armamentos de Área"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Gravitic Weapons",
+        "Armamentos Gravíticos"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Energy Torpedo Weapons",
+        "Armamentos de Torpedo de Energia"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Defense Missiles",
+        "Mísseis de Defesa"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Enhanced Missiles",
+        "Mísseis Aprimorados"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Bombardment Weapons",
+        "Armas de Bombardeio"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Basic Point Defense",
+        "Defesa Pontual Básica"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Rail Gun Weaponry",
+        "Armamento de Canhão Eletromagnético"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Enhanced Colonization",
+        "Colonização Aprimorada"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Shock Forces",
+        "Forças de Choque"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Robotic Troops",
+        "Tropas Robóticas"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Genetic Replication",
+        "Replicação Genética"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Improved Assault Tactics",
+        "Táticas de Assalto Aprimoradas"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Improved Defense Tactics",
+        "Táticas de Defesa Aprimoradas"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Zero-G Combat",
+        "Combate em Gravidade Zero"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Improved Logistics",
+        "Logística Aprimorada"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Efficient Point Defense",
+        "Defesa Pontual Eficiente"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Efficient Beam Weapons",
+        "Armas de Feixe Eficientes"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Efficient Blasters",
+        "Blasters Eficientes"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Ion Point Defense",
+        "Defesa Pontual de Íons"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Electromagnetic Defenses",
+        "Defesas Eletromagnéticas"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Enhanced Area Weapons",
+        "Armas de Área Aprimoradas"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Enhanced Gravitic Beams",
+        "Feixes Gravíticos Aprimorados"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Tractor Beams",
+        "Feixes Trator"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Devastating Plasma Charge",
+        "Carga de Plasma Devastadora"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Enhanced Torpedoes",
+        "Torpedos Aprimorados"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Improved Defense Missiles",
+        "Mísseis de Defesa Aprimorados"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Fast Missiles",
+        "Mísseis Rápidos"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Improved Missiles",
+        "Mísseis Aprimorados"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Heavy Missiles",
+        "Mísseis Pesados"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Enhanced Bombardment",
+        "Bombardeio Aprimorado"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Enhanced Point Defense",
+        "Defesa Pontual Aprimorada"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Rapid Fire Projectiles",
+        "Projéteis de Disparo Rápido"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Accelerated Projectiles",
+        "Projéteis Acelerados"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Battlefield Sabotage",
+        "Sabotagem em Campo de Batalha"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Planetary Defense Units",
+        "Unidades de Defesa Planetária"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Enhanced Wave Weapons",
+        "Armas de Ondas Aprimoradas"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Rapid Point Defense",
+        "Defesa Rápida Pontual"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Long Range Beams",
+        "Feixes de Longo Alcance"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Phased Energy",
+        "Energia em Fase"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Advanced Blasters",
+        "Blasters Avançados"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "High Power Blasters",
+        "Blasters de Alta Potência"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Advanced Ion Weapons",
+        "Armas de Íons Avançadas"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Construction Specialization",
+        "Especialização em Construção"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Enhanced Ion Projection",
+        "Projeção de Íons Aprimorada"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Advanced Area Weapons",
+        "Armas de Área Avançadas"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Advanced Tractor Beams",
+        "Feixes Tratores Avançados"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "High Energy Cohesion",
+        "Coesão de Alta Energia"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Advanced Torpedoes",
+        "Torpedos Avançados"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Fast Energy Propulsion",
+        "Propulsão de Energia Rápida"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Advanced Defense Missiles",
+        "Mísseis de Defesa Avançados"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Swarm Missiles",
+        "Mísseis Enxame"
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Advanced Missiles",
+        "Mísseis Avançados"
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Reinforced Missiles",
+        "Mísseis Reforçados"
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Massive Missile Weapons",
+        "Armas de Mísseis Massivos"
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Advanced Bombardment",
+        "Bombardeio Avançado"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Annihilating Bombardment",
+        "Bombardeio Aniquilador"
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Mass Drivers",
+        "Propulsores de Massa"
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Dual Phase Point Defense",
+        "Defesa Pontual de Fase Dupla"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Projectile Batteries",
+        "Baterias de Projéteis"
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Ultra Dense Projectiles",
+        "Projéteis Ultra-Densos"
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Massive Rail Guns",
+        "Canhões Eletromagnéticos Massivos"
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Advanced Shock Forces",
+        "Forças de Choque Avançadas"
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Improved Robotics",
+        "Robótica Aprimorada"
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Advanced Genetics",
+        "Genética Avançada"
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Advanced Assault Tactics",
+        "Táticas de Assalto Avançadas"
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Advanced Defense Tactics",
+        "Táticas de Defesa Avançadas"
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Single Layer Planetary Defenses",
+        "Defesas Planetárias de Camada Única"
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Heavy Installations",
+        "Instalações Pesadas"
+      ]
+    },
+    {
+      "id": 81,
+      "Name": [
+        "Shipboard Marines",
+        "Fuzileiros Navais Embarcados"
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Ship Defense Systems",
+        "Sistemas de Defesa de Naves"
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Enhanced Battlefield Medicine",
+        "Medicina de Campo Aprimorada"
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Accurate Multi-Tracking",
+        "Rastreamento Múltiplo Preciso"
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Advanced Beam Focusing",
+        "Focalização de Feixe Avançada"
+      ]
+    },
+    {
+      "id": 86,
+      "Name": [
+        "Phaser Intensification",
+        "Intensificação de Phaser"
+      ]
+    },
+    {
+      "id": 87,
+      "Name": [
+        "Phaser Focusing",
+        "Focalização de Phaser"
+      ]
+    },
+    {
+      "id": 88,
+      "Name": [
+        "Advanced Fleet Targeting",
+        "Direcionamento de Frota Avançado"
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "Electromagnetic Beams",
+        "Feixes Eletromagnéticos"
+      ]
+    },
+    {
+      "id": 90,
+      "Name": [
+        "Multi-Dimensional Holograms",
+        "Hologramas Multidimensionais"
+      ]
+    },
+    {
+      "id": 91,
+      "Name": [
+        "Energy Mine Projectors",
+        "Projetores de Minas de Energia"
+      ]
+    },
+    {
+      "id": 92,
+      "Name": [
+        "Gravitic Resonance",
+        "Ressonância Gravítica"
+      ]
+    },
+    {
+      "id": 93,
+      "Name": [
+        "Long Range Tractor Beams",
+        "Feixes Tratores de Longo Alcance"
+      ]
+    },
+    {
+      "id": 94,
+      "Name": [
+        "High Power Tractor Beams",
+        "Feixes Tratores de Alta Potência"
+      ]
+    },
+    {
+      "id": 95,
+      "Name": [
+        "Plasma Focusing",
+        "Focalização de Plasma"
+      ]
+    },
+    {
+      "id": 96,
+      "Name": [
+        "High Power Discharge",
+        "Descarga de Alta Potência"
+      ]
+    },
+    {
+      "id": 97,
+      "Name": [
+        "Total Energy Acceleration",
+        "Aceleração de Energia Total"
+      ]
+    },
+    {
+      "id": 98,
+      "Name": [
+        "Swarm Missile Batteries",
+        "Baterias de Mísseis Enxame"
+      ]
+    },
+    {
+      "id": 99,
+      "Name": [
+        "Heavy Missile Batteries",
+        "Baterias de Mísseis Pesados"
+      ]
+    },
+    {
+      "id": 100,
+      "Name": [
+        "Multi Phase Point Defense",
+        "Defesa Pontual Multifásica"
+      ]
+    },
+    {
+      "id": 101,
+      "Name": [
+        "Advanced Turret Automation",
+        "Automação Avançada de Torre"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Massive Projectile Batteries",
+        "Baterias de Projéteis Massivos"
+      ]
+    },
+    {
+      "id": 103,
+      "Name": [
+        "Hyper Accelerated Projectiles",
+        "Projéteis Hiperacelerados"
+      ]
+    },
+    {
+      "id": 104,
+      "Name": [
+        "Special Operations",
+        "Operações Especiais"
+      ]
+    },
+    {
+      "id": 105,
+      "Name": [
+        "Advanced Logistics",
+        "Logística Avançada"
+      ]
+    },
+    {
+      "id": 106,
+      "Name": [
+        "Advanced Wave Weapons",
+        "Armas de Ondas Avançadas"
+      ]
+    },
+    {
+      "id": 107,
+      "Name": [
+        "Massive Energy Beams",
+        "Feixes de Energia Massivos"
+      ]
+    },
+    {
+      "id": 108,
+      "Name": [
+        "High Intensity Beams",
+        "Feixes de Alta Intensidade"
+      ]
+    },
+    {
+      "id": 109,
+      "Name": [
+        "Phaser Optimization",
+        "Otimização de Phasers"
+      ]
+    },
+    {
+      "id": 110,
+      "Name": [
+        "Devastating Energy Release",
+        "Liberação Devastadora de Energia"
+      ]
+    },
+    {
+      "id": 111,
+      "Name": [
+        "Advanced EMP Blast",
+        "Explosão Avançada de EMP"
+      ]
+    },
+    {
+      "id": 112,
+      "Name": [
+        "Advanced Ion Blasts",
+        "Explosões Avançadas de Íons"
+      ]
+    },
+    {
+      "id": 113,
+      "Name": [
+        "Massive Ion Weapons",
+        "Armas Iônicas Massivas"
+      ]
+    },
+    {
+      "id": 114,
+      "Name": [
+        "Devastating Area Effects",
+        "Efeitos de Área Devastadores"
+      ]
+    },
+    {
+      "id": 115,
+      "Name": [
+        "Massive Area Weapons",
+        "Armas de Área Massivas"
+      ]
+    },
+    {
+      "id": 116,
+      "Name": [
+        "Gravitic Mine Projectors",
+        "Projetores de Minas Gravíticas"
+      ]
+    },
+    {
+      "id": 117,
+      "Name": [
+        "Advanced Gravitic Resonance",
+        "Ressonância Gravítica Avançada"
+      ]
+    },
+    {
+      "id": 118,
+      "Name": [
+        "Gravitic Distortion Field",
+        "Campo de Distorção Gravítica"
+      ]
+    },
+    {
+      "id": 119,
+      "Name": [
+        "Advanced Gravitic Stretching",
+        "Estiramento Gravítico Avançado"
+      ]
+    },
+    {
+      "id": 120,
+      "Name": [
+        "Advanced Gravitic Warping",
+        "Distorção Gravítica Avançada"
+      ]
+    },
+    {
+      "id": 121,
+      "Name": [
+        "Massive Gravitic Control",
+        "Controle Gravítico Massivo"
+      ]
+    },
+    {
+      "id": 122,
+      "Name": [
+        "Intense Energy Vortices",
+        "Vórtices Energéticos Intensos"
+      ]
+    },
+    {
+      "id": 123,
+      "Name": [
+        "Superior Torpedo Guidance",
+        "Guiamento Avançado de Torpedos"
+      ]
+    },
+    {
+      "id": 124,
+      "Name": [
+        "Smooth Energy Streams",
+        "Fluxos de Energia Estáveis"
+      ]
+    },
+    {
+      "id": 125,
+      "Name": [
+        "Massive Torpedo Weapons",
+        "Armamentos de Torpedos Pesados"
+      ]
+    },
+    {
+      "id": 126,
+      "Name": [
+        "High Energy Payload",
+        "Ogiva de Alta Energia"
+      ]
+    },
+    {
+      "id": 127,
+      "Name": [
+        "Predictive Missile Defense",
+        "Defesa Antimíssil Preditiva"
+      ]
+    },
+    {
+      "id": 128,
+      "Name": [
+        "Missile Defense Network",
+        "Rede de Defesa Antimíssil"
+      ]
+    },
+    {
+      "id": 129,
+      "Name": [
+        "High Capacity Batteries",
+        "Baterias de Alta Capacidade"
+      ]
+    },
+    {
+      "id": 130,
+      "Name": [
+        "Heavy Missile Swarms",
+        "Enxames de Mísseis Pesados"
+      ]
+    },
+    {
+      "id": 131,
+      "Name": [
+        "Integrated Missile Defenses",
+        "Defesas Antimíssil Integradas"
+      ]
+    },
+    {
+      "id": 132,
+      "Name": [
+        "Severe Radiation Blast",
+        "Explosão de Radiação Severa"
+      ]
+    },
+    {
+      "id": 133,
+      "Name": [
+        "Superheavy Mass Drivers",
+        "Propulsores de Massa Superpesados"
+      ]
+    },
+    {
+      "id": 134,
+      "Name": [
+        "Terminal Point Defense",
+        "Defesa Terminal Pontual"
+      ]
+    },
+    {
+      "id": 135,
+      "Name": [
+        "Advanced Adaptive Projectiles",
+        "Projéteis Adaptativos Avançados"
+      ]
+    },
+    {
+      "id": 136,
+      "Name": [
+        "Rail Gun Defense Network",
+        "Rede de Defesa por Canhão Eletromagnético"
+      ]
+    },
+    {
+      "id": 137,
+      "Name": [
+        "Heavy Shock Forces",
+        "Forças de Choque Pesadas"
+      ]
+    },
+    {
+      "id": 138,
+      "Name": [
+        "Basic Synthetics",
+        "Sintéticos Básicos"
+      ]
+    },
+    {
+      "id": 139,
+      "Name": [
+        "Basic Chimeras",
+        "Quimeras Básicas"
+      ]
+    },
+    {
+      "id": 140,
+      "Name": [
+        "Superior Assault Tactics",
+        "Táticas de Assalto Superiores"
+      ]
+    },
+    {
+      "id": 141,
+      "Name": [
+        "Superior Defense Tactics",
+        "Táticas de Defesa Superiores"
+      ]
+    },
+    {
+      "id": 142,
+      "Name": [
+        "Multi Layer Planetary Defenses",
+        "Defesas Planetárias em Múltiplas Camadas"
+      ]
+    },
+    {
+      "id": 143,
+      "Name": [
+        "Integrated Installations",
+        "Instalações Integradas"
+      ]
+    },
+    {
+      "id": 144,
+      "Name": [
+        "Assault Marines",
+        "Fuzileiros de Assalto"
+      ]
+    },
+    {
+      "id": 145,
+      "Name": [
+        "Ship Defense Network",
+        "Rede de Defesa de Naves"
+      ]
+    },
+    {
+      "id": 146,
+      "Name": [
+        "Advanced Battlefield Medicine",
+        "Medicina de Campo Avançada"
+      ]
+    },
+    {
+      "id": 147,
+      "Name": [
+        "Advanced Phaser Capacitors",
+        "Capacitores de Phaser Avançados"
+      ]
+    },
+    {
+      "id": 148,
+      "Name": [
+        "Pulse Power Optimization",
+        "Otimização de Energia de Pulso"
+      ]
+    },
+    {
+      "id": 149,
+      "Name": [
+        "Advanced EM Beams",
+        "Feixes Eletromagnéticos Avançados"
+      ]
+    },
+    {
+      "id": 150,
+      "Name": [
+        "Superior Ion Point Defense",
+        "Defesa Pontual de Íons Superior"
+      ]
+    },
+    {
+      "id": 151,
+      "Name": [
+        "Superior Ion Weapons",
+        "Armas de Íons Superiores"
+      ]
+    },
+    {
+      "id": 152,
+      "Name": [
+        "Detonation Optimization",
+        "Otimização de Detonação"
+      ]
+    },
+    {
+      "id": 153,
+      "Name": [
+        "Gravitic Distortion Zone",
+        "Zona de Distorção Gravítica"
+      ]
+    },
+    {
+      "id": 154,
+      "Name": [
+        "Extreme Energy Charging",
+        "Carregamento de Energia Extremo"
+      ]
+    },
+    {
+      "id": 155,
+      "Name": [
+        "Hyper Predictive Guidance",
+        "Guiamento Hiper Preditivo"
+      ]
+    },
+    {
+      "id": 156,
+      "Name": [
+        "Hyper Efficient Containment",
+        "Contenção Hiper Eficiente"
+      ]
+    },
+    {
+      "id": 157,
+      "Name": [
+        "Decoy Swarms",
+        "Enxames de Iscas"
+      ]
+    },
+    {
+      "id": 158,
+      "Name": [
+        "Advanced Missile Swarms",
+        "Enxames de Mísseis Avançados"
+      ]
+    },
+    {
+      "id": 159,
+      "Name": [
+        "Synchronized Fire",
+        "Fogo Sincronizado"
+      ]
+    },
+    {
+      "id": 160,
+      "Name": [
+        "Stealth Operations",
+        "Operações de Furtividade"
+      ]
+    },
+    {
+      "id": 161,
+      "Name": [
+        "Superior Wave Weapons",
+        "Armas de Ondas Superiores"
+      ]
+    },
+    {
+      "id": 162,
+      "Name": [
+        "Superior Point Defense",
+        "Defesa Pontual Superior"
+      ]
+    },
+    {
+      "id": 163,
+      "Name": [
+        "Core-Linked Energy Beams",
+        "Feixes de Energia Ligados ao Núcleo"
+      ]
+    },
+    {
+      "id": 164,
+      "Name": [
+        "Superior Phased Beams",
+        "Feixes de Fase Superiores"
+      ]
+    },
+    {
+      "id": 165,
+      "Name": [
+        "Superior Pulse Intensification",
+        "Intensificação de Pulso Superior"
+      ]
+    },
+    {
+      "id": 166,
+      "Name": [
+        "Extreme Ion Weapons",
+        "Armas de Íons Extremas"
+      ]
+    },
+    {
+      "id": 167,
+      "Name": [
+        "Superior EMP Defenses",
+        "Defesas EMP Superiores"
+      ]
+    },
+    {
+      "id": 168,
+      "Name": [
+        "Overwhelming Ion Blasts",
+        "Explosões de Íons Avassaladoras"
+      ]
+    },
+    {
+      "id": 169,
+      "Name": [
+        "Core-Linked Ion Weapons",
+        "Armas Iônicas Ligadas ao Núcleo"
+      ]
+    },
+    {
+      "id": 170,
+      "Name": [
+        "Superior Energy Surge",
+        "Surto Energético Superior"
+      ]
+    },
+    {
+      "id": 171,
+      "Name": [
+        "Area Pattern Optimization",
+        "Otimização de Padrão de Área"
+      ]
+    },
+    {
+      "id": 172,
+      "Name": [
+        "Core-Linked Area Weapons",
+        "Armas de Área Ligadas ao Núcleo"
+      ]
+    },
+    {
+      "id": 173,
+      "Name": [
+        "Improved Wave Field",
+        "Campo de Ondas Aprimorado"
+      ]
+    },
+    {
+      "id": 174,
+      "Name": [
+        "Superior Gravitic Resonance",
+        "Ressonância Gravítica Superior"
+      ]
+    },
+    {
+      "id": 175,
+      "Name": [
+        "Intense Gravitic Stretching",
+        "Estiramento Gravítico Intenso"
+      ]
+    },
+    {
+      "id": 176,
+      "Name": [
+        "Intense Gravitic Warping",
+        "Distorção Gravítica Intensa"
+      ]
+    },
+    {
+      "id": 177,
+      "Name": [
+        "Core-Linked Gravitic Control",
+        "Controle Gravítico Ligado ao Núcleo"
+      ]
+    },
+    {
+      "id": 178,
+      "Name": [
+        "Resonant Plasma Pulse",
+        "Pulso de Plasma Ressonante"
+      ]
+    },
+    {
+      "id": 179,
+      "Name": [
+        "Dimensional Plasma Physics",
+        "Física de Plasma Dimensional"
+      ]
+    },
+    {
+      "id": 180,
+      "Name": [
+        "Core-Linked Torpedo Weapons",
+        "Armas de Torpedo Ligadas ao Núcleo"
+      ]
+    },
+    {
+      "id": 181,
+      "Name": [
+        "Extreme Energy Warheads",
+        "Ogivas de Energia Extrema"
+      ]
+    },
+    {
+      "id": 182,
+      "Name": [
+        "Impenetrable Missile Defense",
+        "Defesa de Mísseis Impenetrável"
+      ]
+    },
+    {
+      "id": 183,
+      "Name": [
+        "Superior Missile Defense Network",
+        "Rede de Defesa de Mísseis Superior"
+      ]
+    },
+    {
+      "id": 184,
+      "Name": [
+        "Fortified Missile Defenses",
+        "Defesas de Mísseis Fortificadas"
+      ]
+    },
+    {
+      "id": 185,
+      "Name": [
+        "Total Destruction",
+        "Destruição Total"
+      ]
+    },
+    {
+      "id": 186,
+      "Name": [
+        "Extreme Mass Drivers",
+        "Propulsores de Massa Extremos"
+      ]
+    },
+    {
+      "id": 187,
+      "Name": [
+        "Superior Kinetic Point Defense",
+        "Defesa Pontual Cinética Superior"
+      ]
+    },
+    {
+      "id": 188,
+      "Name": [
+        "Extreme Projectile Batteries",
+        "Baterias de Projéteis Extremas"
+      ]
+    },
+    {
+      "id": 189,
+      "Name": [
+        "Fortified Rail Gun Defenses",
+        "Defesas de Canhão Eletromagnético Fortificadas"
+      ]
+    },
+    {
+      "id": 190,
+      "Name": [
+        "Super Heavy Shock Forces",
+        "Forças de Choque Superpesadas"
+      ]
+    },
+    {
+      "id": 191,
+      "Name": [
+        "Advanced Synthetics",
+        "Sintéticos Avançados"
+      ]
+    },
+    {
+      "id": 192,
+      "Name": [
+        "Advanced Chimeras",
+        "Quimeras Avançadas"
+      ]
+    },
+    {
+      "id": 193,
+      "Name": [
+        "Assault Supremacy",
+        "Supremacia de Assalto"
+      ]
+    },
+    {
+      "id": 194,
+      "Name": [
+        "Elite Operatives",
+        "Operativos de Elite"
+      ]
+    },
+    {
+      "id": 195,
+      "Name": [
+        "Defense Supremacy",
+        "Supremacia Defensiva"
+      ]
+    },
+    {
+      "id": 196,
+      "Name": [
+        "Orbital Defense Network",
+        "Rede de Defesa Orbital"
+      ]
+    },
+    {
+      "id": 197,
+      "Name": [
+        "Core-Linked Installations",
+        "Instalações Vinculadas ao Núcleo"
+      ]
+    },
+    {
+      "id": 198,
+      "Name": [
+        "Armored Assault Marines",
+        "Fuzileiros de Assalto Blindados"
+      ]
+    },
+    {
+      "id": 199,
+      "Name": [
+        "Superior Logistics",
+        "Logística Superior"
+      ]
+    },
+    {
+      "id": 200,
+      "Name": [
+        "Superior Battlefield Medicine",
+        "Medicina de Campo Superior"
+      ]
+    },
+    {
+      "id": 201,
+      "Name": [
+        "Extreme Point Defense",
+        "Defesa Pontual Extrema"
+      ]
+    },
+    {
+      "id": 202,
+      "Name": [
+        "Extreme Phased Energy",
+        "Energia de Fase Extrema"
+      ]
+    },
+    {
+      "id": 203,
+      "Name": [
+        "Beam Superflow",
+        "Superfluxo de Feixe"
+      ]
+    },
+    {
+      "id": 204,
+      "Name": [
+        "EM Wave Projection",
+        "Projeção de Ondas Eletromagnéticas"
+      ]
+    },
+    {
+      "id": 205,
+      "Name": [
+        "Extreme Energy Surge",
+        "Surto Energético Extremo"
+      ]
+    },
+    {
+      "id": 206,
+      "Name": [
+        "Gravitic Singularity Creation",
+        "Criação de Singularidade Gravítica"
+      ]
+    },
+    {
+      "id": 207,
+      "Name": [
+        "Extreme Gravitic Control",
+        "Controle Gravítico Extremo"
+      ]
+    },
+    {
+      "id": 208,
+      "Name": [
+        "Extreme Plasma Charge",
+        "Carga de Plasma Extremo"
+      ]
+    },
+    {
+      "id": 209,
+      "Name": [
+        "Intense Plasma Eruptions",
+        "Erupções de Plasma Intensas"
+      ]
+    },
+    {
+      "id": 210,
+      "Name": [
+        "Self-Repairing Swarms",
+        "Enxames Autorreparáveis"
+      ]
+    },
+    {
+      "id": 211,
+      "Name": [
+        "Complete Extermination",
+        "Extermínio Total"
+      ]
+    },
+    {
+      "id": 212,
+      "Name": [
+        "Massive Assault Forces",
+        "Forças de Assalto Massivas"
+      ]
+    },
+    {
+      "id": 213,
+      "Name": [
+        "Improved PD Accuracy",
+        "Precisão Aprimorada da Defesa Pontual"
+      ]
+    },
+    {
+      "id": 214,
+      "Name": [
+        "Improved PD Range",
+        "Alcance Aprimorado da Defesa Pontual"
+      ]
+    },
+    {
+      "id": 215,
+      "Name": [
+        "Improved PD Rate of Fire",
+        "Taxa de Disparo de PD Aprimorada"
+      ]
+    },
+    {
+      "id": 216,
+      "Name": [
+        "Reduced EM Energy Cost",
+        "Custo de Energia EM Reduzido"
+      ]
+    },
+    {
+      "id": 217,
+      "Name": [
+        "Improved EM Range",
+        "Alcance EM Aprimorado"
+      ]
+    },
+    {
+      "id": 218,
+      "Name": [
+        "Improved EM Damage",
+        "Dano EM Aprimorado"
+      ]
+    },
+    {
+      "id": 219,
+      "Name": [
+        "Increased Nova Area",
+        "Área de Nova Aumentada"
+      ]
+    },
+    {
+      "id": 220,
+      "Name": [
+        "Improved Nova Damage",
+        "Dano de Nova Aprimorado"
+      ]
+    },
+    {
+      "id": 221,
+      "Name": [
+        "Reduced Nova Energy Cost",
+        "Custo de Energia de Nova Reduzido"
+      ]
+    },
+    {
+      "id": 222,
+      "Name": [
+        "Increased Singularity Area",
+        "Área de Singularidade Aumentada"
+      ]
+    },
+    {
+      "id": 223,
+      "Name": [
+        "Improved Singularity Damage",
+        "Dano de Singularidade Aprimorado"
+      ]
+    },
+    {
+      "id": 224,
+      "Name": [
+        "Increased Singularity Force",
+        "Força de Singularidade Aumentada"
+      ]
+    },
+    {
+      "id": 225,
+      "Name": [
+        "Increased Control Range",
+        "Alcance de Controle Aumentado"
+      ]
+    },
+    {
+      "id": 226,
+      "Name": [
+        "Reduced Control Energy Cost",
+        "Custo de Energia de Controle Reduzido"
+      ]
+    },
+    {
+      "id": 227,
+      "Name": [
+        "Increased Control Force",
+        "Força de Controle Aumentada"
+      ]
+    },
+    {
+      "id": 228,
+      "Name": [
+        "Increased Dealbreaker Range",
+        "Alcance de Dealbreaker Aumentado"
+      ]
+    },
+    {
+      "id": 229,
+      "Name": [
+        "Improved Torpedo Damage",
+        "Dano de Torpedo Aprimorado"
+      ]
+    },
+    {
+      "id": 230,
+      "Name": [
+        "Reduced Torpedo Energy Cost",
+        "Custo de Energia de Torpedo Reduzido"
+      ]
+    },
+    {
+      "id": 231,
+      "Name": [
+        "Increased Torpedo Range",
+        "Alcance de Torpedo Aumentado"
+      ]
+    },
+    {
+      "id": 232,
+      "Name": [
+        "Improved Missile Damage",
+        "Dano de Mísseis Aprimorado"
+      ]
+    },
+    {
+      "id": 233,
+      "Name": [
+        "Improved Missile Rate of Fire",
+        "Taxa de Disparo de Mísseis Aprimorada"
+      ]
+    },
+    {
+      "id": 234,
+      "Name": [
+        "Improved Population Damage",
+        "Dano à População Aprimorado"
+      ]
+    },
+    {
+      "id": 235,
+      "Name": [
+        "Improved Military Damage",
+        "Dano Militar Aprimorado"
+      ]
+    },
+    {
+      "id": 236,
+      "Name": [
+        "Reduced Planetary Quality Loss",
+        "Redução da Perda de Qualidade Planetária"
+      ]
+    },
+    {
+      "id": 237,
+      "Name": [
+        "Improved Projectile Rate of Fire",
+        "Taxa de Disparo de Projéteis Aprimorada"
+      ]
+    },
+    {
+      "id": 238,
+      "Name": [
+        "Improved Projectile Damage",
+        "Dano de Projéteis Aprimorado"
+      ]
+    },
+    {
+      "id": 239,
+      "Name": [
+        "Reduced Projectile Energy Cost",
+        "Custo de Energia de Projéteis Reduzido"
+      ]
+    },
+    {
+      "id": 240,
+      "Name": [
+        "Improved Attack",
+        "Ataque Aprimorado"
+      ]
+    },
+    {
+      "id": 241,
+      "Name": [
+        "Improved Defense",
+        "Defesa Aprimorada"
+      ]
+    },
+    {
+      "id": 242,
+      "Name": [
+        "Super Array",
+        "Super Matriz"
+      ]
+    },
+    {
+      "id": 243,
+      "Name": [
+        "Super Blaster",
+        "Super Canhão"
+      ]
+    },
+    {
+      "id": 244,
+      "Name": [
+        "Super Ion Blast",
+        "Super Rajada de Íons"
+      ]
+    },
+    {
+      "id": 245,
+      "Name": [
+        "Super Area Blast",
+        "Super Explosão em Área"
+      ]
+    },
+    {
+      "id": 246,
+      "Name": [
+        "Super Singularity",
+        "Super Singularidade"
+      ]
+    },
+    {
+      "id": 248,
+      "Name": [
+        "Super Missiles",
+        "Super Mísseis"
+      ]
+    },
+    {
+      "id": 249,
+      "Name": [
+        "Super Exterminator",
+        "Super Exterminador"
+      ]
+    },
+    {
+      "id": 250,
+      "Name": [
+        "Space Reactors",
+        "Reatores Espaciais"
+      ]
+    },
+    {
+      "id": 251,
+      "Name": [
+        "Early Energy Deflectors",
+        "Defletores de Energia Básicos"
+      ]
+    },
+    {
+      "id": 252,
+      "Name": [
+        "Early Warp Field Experiments",
+        "Experimentos Preliminares de Campo de Dobra"
+      ]
+    },
+    {
+      "id": 253,
+      "Name": [
+        "Starship Engines",
+        "Motores de Naves Estelares"
+      ]
+    },
+    {
+      "id": 254,
+      "Name": [
+        "Starship Maneuvering",
+        "Manobras de Naves Estelares"
+      ]
+    },
+    {
+      "id": 255,
+      "Name": [
+        "Basic Orbital Assembly",
+        "Montagem Orbital Básica"
+      ]
+    },
+    {
+      "id": 256,
+      "Name": [
+        "Basic Mining",
+        "Mineração Básica"
+      ]
+    },
+    {
+      "id": 257,
+      "Name": [
+        "Basic Energy Collection",
+        "Coleta de Energia Básica"
+      ]
+    },
+    {
+      "id": 258,
+      "Name": [
+        "Fusion Ignition",
+        "Ignição por Fusão"
+      ]
+    },
+    {
+      "id": 259,
+      "Name": [
+        "Advanced Nuclear Fission",
+        "Fissão Nuclear Avançada"
+      ]
+    },
+    {
+      "id": 260,
+      "Name": [
+        "Advanced Deflectors",
+        "Defletores Avançados"
+      ]
+    },
+    {
+      "id": 261,
+      "Name": [
+        "Stable Warp Fields",
+        "Campos de Dobra Estáveis"
+      ]
+    },
+    {
+      "id": 262,
+      "Name": [
+        "Proton Ionization",
+        "Ionização de Prótons"
+      ]
+    },
+    {
+      "id": 263,
+      "Name": [
+        "Enhanced Maneuvering",
+        "Manobrabilidade Aprimorada"
+      ]
+    },
+    {
+      "id": 264,
+      "Name": [
+        "Ship Boarding",
+        "Abordagem de Naves"
+      ]
+    },
+    {
+      "id": 265,
+      "Name": [
+        "Star Fighters",
+        "Caças Estelares"
+      ]
+    },
+    {
+      "id": 266,
+      "Name": [
+        "Armor Plating",
+        "Blindagem"
+      ]
+    },
+    {
+      "id": 267,
+      "Name": [
+        "Space Construction",
+        "Construção Espacial"
+      ]
+    },
+    {
+      "id": 268,
+      "Name": [
+        "Improved Escorts",
+        "Escoltas Aprimoradas"
+      ]
+    },
+    {
+      "id": 269,
+      "Name": [
+        "Deep Space Damage Control",
+        "Controle de Danos no Espaço Profundo"
+      ]
+    },
+    {
+      "id": 270,
+      "Name": [
+        "Nuclear Supercharging",
+        "Supercarregamento Nuclear"
+      ]
+    },
+    {
+      "id": 271,
+      "Name": [
+        "Ultrafast Shield Recharging",
+        "Recarga Ultrarrápida de Escudos"
+      ]
+    },
+    {
+      "id": 272,
+      "Name": [
+        "Point Deflectors",
+        "Defletores Pontuais"
+      ]
+    },
+    {
+      "id": 273,
+      "Name": [
+        "Ablative Energy Shields",
+        "Escudos de Energia Ablativos"
+      ]
+    },
+    {
+      "id": 274,
+      "Name": [
+        "HyperDrive Technology",
+        "Tecnologia de Hiperpropulsão"
+      ]
+    },
+    {
+      "id": 275,
+      "Name": [
+        "Ultra Efficient Engines",
+        "Motores Ultraeficientes"
+      ]
+    },
+    {
+      "id": 276,
+      "Name": [
+        "Efficient Energy Conversion",
+        "Conversão Eficiente de Energia"
+      ]
+    },
+    {
+      "id": 277,
+      "Name": [
+        "Enhanced Engines",
+        "Motores Aprimorados"
+      ]
+    },
+    {
+      "id": 278,
+      "Name": [
+        "High Volume Thrust",
+        "Propulsão de Alto Volume"
+      ]
+    },
+    {
+      "id": 279,
+      "Name": [
+        "Maximum Thrust Engines",
+        "Motores de Impulso Máximo"
+      ]
+    },
+    {
+      "id": 280,
+      "Name": [
+        "Efficient Maneuvering",
+        "Manobras Eficientes"
+      ]
+    },
+    {
+      "id": 281,
+      "Name": [
+        "Increased Maneuverability",
+        "Maior Manobrabilidade"
+      ]
+    },
+    {
+      "id": 282,
+      "Name": [
+        "Swift Acceleration",
+        "Aceleração Rápida"
+      ]
+    },
+    {
+      "id": 283,
+      "Name": [
+        "Light Interceptors",
+        "Interceptadores Leves"
+      ]
+    },
+    {
+      "id": 284,
+      "Name": [
+        "Light Attack Fighters",
+        "Caças de Ataque Leves"
+      ]
+    },
+    {
+      "id": 285,
+      "Name": [
+        "Attack Shuttles",
+        "Lançadeiras de Ataque"
+      ]
+    },
+    {
+      "id": 286,
+      "Name": [
+        "Light Bombers",
+        "Bombardeiros Leves"
+      ]
+    },
+    {
+      "id": 287,
+      "Name": [
+        "Improved Frigates",
+        "Fragatas Aprimoradas"
+      ]
+    },
+    {
+      "id": 288,
+      "Name": [
+        "Enhanced Construction",
+        "Construção Aprimorada"
+      ]
+    },
+    {
+      "id": 289,
+      "Name": [
+        "Advanced Damage Control",
+        "Controle de Danos Avançado"
+      ]
+    },
+    {
+      "id": 290,
+      "Name": [
+        "Fast Mining",
+        "Mineração Rápida"
+      ]
+    },
+    {
+      "id": 291,
+      "Name": [
+        "Enhanced Energy Collection",
+        "Coleta de Energia Aprimorada"
+      ]
+    },
+    {
+      "id": 292,
+      "Name": [
+        "Enhanced Fusion Reactions",
+        "Reações de Fusão Aprimoradas"
+      ]
+    },
+    {
+      "id": 293,
+      "Name": [
+        "Fusion Balance",
+        "Equilíbrio de Fusão"
+      ]
+    },
+    {
+      "id": 294,
+      "Name": [
+        "Rapid Energy Surge",
+        "Surto Rápido de Energia"
+      ]
+    },
+    {
+      "id": 295,
+      "Name": [
+        "Focused Shields",
+        "Escudos Focalizados"
+      ]
+    },
+    {
+      "id": 296,
+      "Name": [
+        "Massive Shield Projection",
+        "Projeção Maciça de Escudos"
+      ]
+    },
+    {
+      "id": 297,
+      "Name": [
+        "Refined HyperJump Theory",
+        "Teoria de HiperSalto Refinada"
+      ]
+    },
+    {
+      "id": 298,
+      "Name": [
+        "Advanced HyperDrives",
+        "HiperMotores Avançados"
+      ]
+    },
+    {
+      "id": 299,
+      "Name": [
+        "Advanced Engines",
+        "Motores Avançados"
+      ]
+    },
+    {
+      "id": 300,
+      "Name": [
+        "Omni-Directional Thrust",
+        "Impulso Omnidirecional"
+      ]
+    },
+    {
+      "id": 301,
+      "Name": [
+        "Synchronized Vectors",
+        "Vetores Sincronizados"
+      ]
+    },
+    {
+      "id": 302,
+      "Name": [
+        "Superior Maneuvering",
+        "Manobrabilidade Superior"
+      ]
+    },
+    {
+      "id": 303,
+      "Name": [
+        "Resilient Assault Pods",
+        "Cápsulas de Assalto Resilientes"
+      ]
+    },
+    {
+      "id": 304,
+      "Name": [
+        "Long Range Interceptors",
+        "Interceptadores de Longo Alcance"
+      ]
+    },
+    {
+      "id": 305,
+      "Name": [
+        "Strike Fighters",
+        "Caças de Ataque"
+      ]
+    },
+    {
+      "id": 306,
+      "Name": [
+        "Strike Bombers",
+        "Bombardeiros de Ataque"
+      ]
+    },
+    {
+      "id": 307,
+      "Name": [
+        "Planetary Aerospace Force",
+        "Força Aeroespacial Planetária"
+      ]
+    },
+    {
+      "id": 308,
+      "Name": [
+        "Resistant Nano-Alloys",
+        "Nano-ligas Resistentes"
+      ]
+    },
+    {
+      "id": 309,
+      "Name": [
+        "Dedicated Carriers",
+        "Porta-Naves Dedicados"
+      ]
+    },
+    {
+      "id": 310,
+      "Name": [
+        "Rapid Assembly",
+        "Montagem Rápida"
+      ]
+    },
+    {
+      "id": 311,
+      "Name": [
+        "Capital Ships",
+        "Naves Capitais"
+      ]
+    },
+    {
+      "id": 312,
+      "Name": [
+        "Improved Cruisers",
+        "Cruzadores Aprimorados"
+      ]
+    },
+    {
+      "id": 313,
+      "Name": [
+        "Accelerated Construction",
+        "Construção Acelerada"
+      ]
+    },
+    {
+      "id": 314,
+      "Name": [
+        "Advanced Robotic Repairs",
+        "Reparos Robóticos Avançados"
+      ]
+    },
+    {
+      "id": 315,
+      "Name": [
+        "Multiple Beam Weapons",
+        "Armas de Feixe Múltiplo"
+      ]
+    },
+    {
+      "id": 316,
+      "Name": [
+        "Hybrid Plasma Weapons",
+        "Armas Híbridas de Plasma"
+      ]
+    },
+    {
+      "id": 317,
+      "Name": [
+        "Extended Gravitic Weapons",
+        "Armas Gravíticas de Alcance Estendido"
+      ]
+    },
+    {
+      "id": 318,
+      "Name": [
+        "Improved Star Beams",
+        "Feixes Estelares Aprimorados"
+      ]
+    },
+    {
+      "id": 319,
+      "Name": [
+        "Focused Fusion Projection",
+        "Projeção de Fusão Focalizada"
+      ]
+    },
+    {
+      "id": 320,
+      "Name": [
+        "Rapid Plasma Recharge",
+        "Recarga Rápida de Plasma"
+      ]
+    },
+    {
+      "id": 321,
+      "Name": [
+        "EMP Blast Projection",
+        "Projeção de Explosão EMP"
+      ]
+    },
+    {
+      "id": 322,
+      "Name": [
+        "Extended Range Tractor Beams",
+        "Feixes Tratores de Alcance Estendido"
+      ]
+    },
+    {
+      "id": 323,
+      "Name": [
+        "Enhanced Gravitic Control",
+        "Controle Gravítico Aprimorado"
+      ]
+    },
+    {
+      "id": 324,
+      "Name": [
+        "Advanced Containment",
+        "Contenção Avançada"
+      ]
+    },
+    {
+      "id": 325,
+      "Name": [
+        "Long Range Point Defense",
+        "Defesa Pontual de Longo Alcance"
+      ]
+    },
+    {
+      "id": 326,
+      "Name": [
+        "Synchronized Energy Output",
+        "Saída de Energia Sincronizada"
+      ]
+    },
+    {
+      "id": 327,
+      "Name": [
+        "Advanced Ion Point Defense",
+        "Defesa Pontual de Íons Avançada"
+      ]
+    },
+    {
+      "id": 328,
+      "Name": [
+        "Advanced EMP Defenses",
+        "Defesas Avançadas contra EMP"
+      ]
+    },
+    {
+      "id": 329,
+      "Name": [
+        "Rapid Energy Recharge",
+        "Recarga Rápida de Energia"
+      ]
+    },
+    {
+      "id": 330,
+      "Name": [
+        "Regenerating Hull Splinters",
+        "Estilhaços de Casco Regenerativos"
+      ]
+    },
+    {
+      "id": 331,
+      "Name": [
+        "Fusion Physics",
+        "Física de Fusão"
+      ]
+    },
+    {
+      "id": 332,
+      "Name": [
+        "Fission Mastery",
+        "Domínio da Fissão"
+      ]
+    },
+    {
+      "id": 333,
+      "Name": [
+        "Quantum Exploitation",
+        "Exploração Quântica"
+      ]
+    },
+    {
+      "id": 334,
+      "Name": [
+        "Quantum Energy Storage",
+        "Armazenamento de Energia Quântica"
+      ]
+    },
+    {
+      "id": 335,
+      "Name": [
+        "Advanced Point Deflectors",
+        "Defletores Pontuais Avançados"
+      ]
+    },
+    {
+      "id": 336,
+      "Name": [
+        "Accelerated Shield Recharge",
+        "Recarga Acelerada de Escudos"
+      ]
+    },
+    {
+      "id": 337,
+      "Name": [
+        "Enhanced Shields",
+        "Escudos Aprimorados"
+      ]
+    },
+    {
+      "id": 338,
+      "Name": [
+        "Intensified Shield Strength",
+        "Intensificação da Força dos Escudos"
+      ]
+    },
+    {
+      "id": 339,
+      "Name": [
+        "HyperJump Inhibiting",
+        "Inibição de HiperSalto"
+      ]
+    },
+    {
+      "id": 340,
+      "Name": [
+        "Fast Jump HyperDrives",
+        "HiperMotores de Salto Rápido"
+      ]
+    },
+    {
+      "id": 341,
+      "Name": [
+        "Enhanced HyperDrives",
+        "HiperMotores Aprimorados"
+      ]
+    },
+    {
+      "id": 342,
+      "Name": [
+        "Efficient HyperDrives",
+        "HiperMotores Eficientes"
+      ]
+    },
+    {
+      "id": 343,
+      "Name": [
+        "High Speed HyperDrives",
+        "HiperMotores de Alta Velocidade"
+      ]
+    },
+    {
+      "id": 344,
+      "Name": [
+        "Advanced Proton Ionization",
+        "Ionização Avançada de Prótons"
+      ]
+    },
+    {
+      "id": 345,
+      "Name": [
+        "Hybrid Thrusters",
+        "Propulsores Híbridos"
+      ]
+    },
+    {
+      "id": 346,
+      "Name": [
+        "Coordinated Maneuvering",
+        "Manobras Coordenadas"
+      ]
+    },
+    {
+      "id": 347,
+      "Name": [
+        "Advanced Maneuvering",
+        "Manobras Avançadas"
+      ]
+    },
+    {
+      "id": 348,
+      "Name": [
+        "High Speed Maneuvering",
+        "Manobras de Alta Velocidade"
+      ]
+    },
+    {
+      "id": 349,
+      "Name": [
+        "Long Range Assault Pods",
+        "Cápsulas de Assalto de Longo Alcance"
+      ]
+    },
+    {
+      "id": 350,
+      "Name": [
+        "Tactical Interceptors",
+        "Interceptadores Táticos"
+      ]
+    },
+    {
+      "id": 351,
+      "Name": [
+        "Fast Interceptors",
+        "Interceptadores Rápidos"
+      ]
+    },
+    {
+      "id": 352,
+      "Name": [
+        "Attack Fighters",
+        "Caças de Ataque"
+      ]
+    },
+    {
+      "id": 353,
+      "Name": [
+        "Fast Bombers",
+        "Bombardeiros Rápidos"
+      ]
+    },
+    {
+      "id": 354,
+      "Name": [
+        "Medium Bombers",
+        "Bombardeiros Médios"
+      ]
+    },
+    {
+      "id": 355,
+      "Name": [
+        "Orbital Escape Launchers",
+        "Lançadores de Escape Orbital"
+      ]
+    },
+    {
+      "id": 356,
+      "Name": [
+        "High Density Alloys",
+        "Ligas de Alta Densidade"
+      ]
+    },
+    {
+      "id": 357,
+      "Name": [
+        "Flux Hardened Armor",
+        "Blindagem Endurecida por Fluxo"
+      ]
+    },
+    {
+      "id": 358,
+      "Name": [
+        "Component Pre-Fabrication",
+        "Pré-Fabricação de Componentes"
+      ]
+    },
+    {
+      "id": 359,
+      "Name": [
+        "Improved Destroyers",
+        "Destróieres Aprimorados"
+      ]
+    },
+    {
+      "id": 360,
+      "Name": [
+        "Rapid Hull Regeneration",
+        "Regeneração Rápida de Casco"
+      ]
+    },
+    {
+      "id": 361,
+      "Name": [
+        "Advanced Fusion Physics",
+        "Física de Fusão Avançada"
+      ]
+    },
+    {
+      "id": 362,
+      "Name": [
+        "Quantum Microutilization",
+        "Microutilização Quântica"
+      ]
+    },
+    {
+      "id": 363,
+      "Name": [
+        "Capacitor Overloading",
+        "Sobrecarga de Capacitores"
+      ]
+    },
+    {
+      "id": 364,
+      "Name": [
+        "High Energy Capacitors",
+        "Capacitores de Alta Energia"
+      ]
+    },
+    {
+      "id": 365,
+      "Name": [
+        "Shield Reinforcement",
+        "Reforço de Escudos"
+      ]
+    },
+    {
+      "id": 366,
+      "Name": [
+        "High Storage Capacitors",
+        "Capacitores de Alta Capacidade"
+      ]
+    },
+    {
+      "id": 367,
+      "Name": [
+        "Advanced Jump Stalling",
+        "Atraso de Salto Avançado"
+      ]
+    },
+    {
+      "id": 368,
+      "Name": [
+        "Accelerated HyperJump",
+        "HiperSalto Acelerado"
+      ]
+    },
+    {
+      "id": 369,
+      "Name": [
+        "Jump Sequence Optimization",
+        "Otimização de Sequência de Salto"
+      ]
+    },
+    {
+      "id": 370,
+      "Name": [
+        "Increased Jump Efficiency",
+        "Eficiência de Salto Aumentada"
+      ]
+    },
+    {
+      "id": 371,
+      "Name": [
+        "Hyper Slipstreaming",
+        "Hiperdeslizamento"
+      ]
+    },
+    {
+      "id": 372,
+      "Name": [
+        "Contained Energy Conversion",
+        "Conversão de Energia Contida"
+      ]
+    },
+    {
+      "id": 373,
+      "Name": [
+        "Pure Energy Conversion",
+        "Conversão de Energia Pura"
+      ]
+    },
+    {
+      "id": 374,
+      "Name": [
+        "Optimized Thrust Output",
+        "Saída de Impulso Otimizada"
+      ]
+    },
+    {
+      "id": 375,
+      "Name": [
+        "Synchronized Thrust",
+        "Impulso Sincronizado"
+      ]
+    },
+    {
+      "id": 376,
+      "Name": [
+        "Immediate Acceleration",
+        "Aceleração Imediata"
+      ]
+    },
+    {
+      "id": 377,
+      "Name": [
+        "Fast Splinter Expulsion",
+        "Expulsão Rápida de Estilhaços"
+      ]
+    },
+    {
+      "id": 378,
+      "Name": [
+        "Improved Interceptors",
+        "Interceptadores Aprimorados"
+      ]
+    },
+    {
+      "id": 379,
+      "Name": [
+        "Advanced Star Fighters",
+        "Caças Estelares Avançados"
+      ]
+    },
+    {
+      "id": 380,
+      "Name": [
+        "Large Scale Construction",
+        "Construção em Larga Escala"
+      ]
+    },
+    {
+      "id": 381,
+      "Name": [
+        "Robotic Repairs",
+        "Reparos Robóticos"
+      ]
+    },
+    {
+      "id": 382,
+      "Name": [
+        "Self-Optimizing Extractors",
+        "Extratores Auto-Otimizáveis"
+      ]
+    },
+    {
+      "id": 383,
+      "Name": [
+        "High Power Receptors",
+        "Receptores de Alta Potência"
+      ]
+    },
+    {
+      "id": 384,
+      "Name": [
+        "Basic Target Tracking",
+        "Rastreamento Básico de Alvos"
+      ]
+    },
+    {
+      "id": 385,
+      "Name": [
+        "Basic Countermeasures",
+        "Contramedidas Básicas"
+      ]
+    },
+    {
+      "id": 386,
+      "Name": [
+        "Basic Sensors",
+        "Sensores Básicos"
+      ]
+    },
+    {
+      "id": 387,
+      "Name": [
+        "Basic Exploration",
+        "Exploração Básica"
+      ]
+    },
+    {
+      "id": 388,
+      "Name": [
+        "Basic Transport Systems",
+        "Sistemas de Transporte Básicos"
+      ]
+    },
+    {
+      "id": 389,
+      "Name": [
+        "Basic Storage Systems",
+        "Sistemas de Armazenamento Básicos"
+      ]
+    },
+    {
+      "id": 390,
+      "Name": [
+        "Basic Docking Bay",
+        "Hangar Básico"
+      ]
+    },
+    {
+      "id": 391,
+      "Name": [
+        "Basic Space Commerce",
+        "Comércio Espacial Básico"
+      ]
+    },
+    {
+      "id": 392,
+      "Name": [
+        "Basic Crew Systems",
+        "Sistemas de Tripulação Básicos"
+      ]
+    },
+    {
+      "id": 393,
+      "Name": [
+        "Basic Medical Systems",
+        "Sistemas Médicos Básicos"
+      ]
+    },
+    {
+      "id": 394,
+      "Name": [
+        "Basic Recreation Systems",
+        "Sistemas de Recreação Básicos"
+      ]
+    },
+    {
+      "id": 395,
+      "Name": [
+        "Basic Space Research",
+        "Pesquisa Espacial Básica"
+      ]
+    },
+    {
+      "id": 396,
+      "Name": [
+        "Space Command",
+        "Comando Espacial"
+      ]
+    },
+    {
+      "id": 397,
+      "Name": [
+        "Multi-Target Management",
+        "Gerenciamento de Múltiplos Alvos"
+      ]
+    },
+    {
+      "id": 398,
+      "Name": [
+        "Improved Target Tracking",
+        "Rastreamento de Alvos Aprimorado"
+      ]
+    },
+    {
+      "id": 399,
+      "Name": [
+        "Improved Countermeasures",
+        "Contramedidas Aprimoradas"
+      ]
+    },
+    {
+      "id": 400,
+      "Name": [
+        "Holographic Projection",
+        "Projeção Holográfica"
+      ]
+    },
+    {
+      "id": 401,
+      "Name": [
+        "Warped Light Field",
+        "Campo de Luz Distorcida"
+      ]
+    },
+    {
+      "id": 402,
+      "Name": [
+        "Penetrating Scanners",
+        "Escâneres Penetrantes"
+      ]
+    },
+    {
+      "id": 403,
+      "Name": [
+        "Improved Sensors",
+        "Sensores Aprimorados"
+      ]
+    },
+    {
+      "id": 404,
+      "Name": [
+        "Crystal Sensors",
+        "Sensores de Cristal"
+      ]
+    },
+    {
+      "id": 405,
+      "Name": [
+        "Exploration Scanners",
+        "Escâneres de Exploração"
+      ]
+    },
+    {
+      "id": 406,
+      "Name": [
+        "Planetary Exploration",
+        "Exploração Planetária"
+      ]
+    },
+    {
+      "id": 407,
+      "Name": [
+        "Basic Colonization",
+        "Colonização Básica"
+      ]
+    },
+    {
+      "id": 408,
+      "Name": [
+        "Transport Systems",
+        "Sistemas de Transporte"
+      ]
+    },
+    {
+      "id": 409,
+      "Name": [
+        "Storage Systems",
+        "Sistemas de Armazenamento"
+      ]
+    },
+    {
+      "id": 410,
+      "Name": [
+        "Compressed Fuel Storage",
+        "Armazenamento de Combustível Comprimido"
+      ]
+    },
+    {
+      "id": 411,
+      "Name": [
+        "Crew Systems",
+        "Sistemas de Tripulação"
+      ]
+    },
+    {
+      "id": 412,
+      "Name": [
+        "Medical Systems",
+        "Sistemas Médicos"
+      ]
+    },
+    {
+      "id": 413,
+      "Name": [
+        "Recreation Systems",
+        "Sistemas de Recreação"
+      ]
+    },
+    {
+      "id": 414,
+      "Name": [
+        "Research Labs",
+        "Laboratórios de Pesquisa"
+      ]
+    },
+    {
+      "id": 415,
+      "Name": [
+        "Coordinated Control",
+        "Controle Coordenado"
+      ]
+    },
+    {
+      "id": 416,
+      "Name": [
+        "Enhanced Target Tracking",
+        "Rastreamento de Alvos Aprimorado"
+      ]
+    },
+    {
+      "id": 417,
+      "Name": [
+        "Enhanced Countermeasures",
+        "Contramedidas Aprimoradas"
+      ]
+    },
+    {
+      "id": 418,
+      "Name": [
+        "Scanner Jamming",
+        "Interferência em Scanners"
+      ]
+    },
+    {
+      "id": 419,
+      "Name": [
+        "Enhanced Sensors",
+        "Sensores Aprimorados"
+      ]
+    },
+    {
+      "id": 420,
+      "Name": [
+        "Improved Colonization",
+        "Colonização Aprimorada"
+      ]
+    },
+    {
+      "id": 421,
+      "Name": [
+        "Enhanced Transport",
+        "Transporte Aprimorado"
+      ]
+    },
+    {
+      "id": 422,
+      "Name": [
+        "Enhanced Storage",
+        "Armazenamento Aprimorado"
+      ]
+    },
+    {
+      "id": 423,
+      "Name": [
+        "Coordinated Docking",
+        "Atracação Coordenada"
+      ]
+    },
+    {
+      "id": 424,
+      "Name": [
+        "Enhanced Commerce Center",
+        "Centro Comercial Aprimorado"
+      ]
+    },
+    {
+      "id": 425,
+      "Name": [
+        "Planetary Governance",
+        "Governança Planetária"
+      ]
+    },
+    {
+      "id": 426,
+      "Name": [
+        "Advanced Multi-Tracking",
+        "Rastreamento Múltiplo Avançado"
+      ]
+    },
+    {
+      "id": 427,
+      "Name": [
+        "Fleet Targeting",
+        "Direcionamento de Frota"
+      ]
+    },
+    {
+      "id": 428,
+      "Name": [
+        "Fleet Countermeasures",
+        "Contramedidas de Frota"
+      ]
+    },
+    {
+      "id": 429,
+      "Name": [
+        "Advanced Holograms",
+        "Hologramas Avançados"
+      ]
+    },
+    {
+      "id": 430,
+      "Name": [
+        "Enhanced Light Warping",
+        "Dobra Leve Aprimorada"
+      ]
+    },
+    {
+      "id": 431,
+      "Name": [
+        "Stealth",
+        "Furtividade"
+      ]
+    },
+    {
+      "id": 432,
+      "Name": [
+        "Enhanced Scanning",
+        "Escaneamento Aprimorado"
+      ]
+    },
+    {
+      "id": 433,
+      "Name": [
+        "Long Range Sensors",
+        "Sensores de Longo Alcance"
+      ]
+    },
+    {
+      "id": 434,
+      "Name": [
+        "Enhanced Resource Scanning",
+        "Escaneamento Aprimorado de Recursos"
+      ]
+    },
+    {
+      "id": 435,
+      "Name": [
+        "Multi-Team Exploration",
+        "Exploração Multiequipe"
+      ]
+    },
+    {
+      "id": 436,
+      "Name": [
+        "Continental Colonization",
+        "Colonização Continental"
+      ]
+    },
+    {
+      "id": 437,
+      "Name": [
+        "Temperate Colonization",
+        "Colonização Temperada"
+      ]
+    },
+    {
+      "id": 438,
+      "Name": [
+        "Water Colonization",
+        "Colonização Aquática"
+      ]
+    },
+    {
+      "id": 439,
+      "Name": [
+        "Desert Colonization",
+        "Colonização Desértica"
+      ]
+    },
+    {
+      "id": 440,
+      "Name": [
+        "Ice Colonization",
+        "Colonização Glacial"
+      ]
+    },
+    {
+      "id": 441,
+      "Name": [
+        "Volcanic Colonization",
+        "Colonização Vulcânica"
+      ]
+    },
+    {
+      "id": 442,
+      "Name": [
+        "Large Scale Troop Transport",
+        "Transporte de Tropas em Larga Escala"
+      ]
+    },
+    {
+      "id": 443,
+      "Name": [
+        "Large Scale Passenger Transport",
+        "Transporte de Passageiros em Larga Escala"
+      ]
+    },
+    {
+      "id": 444,
+      "Name": [
+        "Large Cargo Storage",
+        "Armazenamento de Carga Grande"
+      ]
+    },
+    {
+      "id": 445,
+      "Name": [
+        "Large Fuel Storage",
+        "Armazenamento de Combustível Grande"
+      ]
+    },
+    {
+      "id": 446,
+      "Name": [
+        "Dense Fuel Storage",
+        "Armazenamento Denso de Combustível"
+      ]
+    },
+    {
+      "id": 447,
+      "Name": [
+        "Open Trade Network",
+        "Rede de Comércio Aberta"
+      ]
+    },
+    {
+      "id": 448,
+      "Name": [
+        "Enhanced Crew Systems",
+        "Sistemas Aprimorados de Tripulação"
+      ]
+    },
+    {
+      "id": 449,
+      "Name": [
+        "Enhanced Medical Systems",
+        "Sistemas Médicos Aprimorados"
+      ]
+    },
+    {
+      "id": 450,
+      "Name": [
+        "Holographic Entertainment",
+        "Entretenimento Holográfico"
+      ]
+    },
+    {
+      "id": 451,
+      "Name": [
+        "Structured Research",
+        "Pesquisa Estruturada"
+      ]
+    },
+    {
+      "id": 452,
+      "Name": [
+        "Officer Training",
+        "Treinamento de Oficiais"
+      ]
+    },
+    {
+      "id": 453,
+      "Name": [
+        "System Governance",
+        "Governança de Sistemas"
+      ]
+    },
+    {
+      "id": 454,
+      "Name": [
+        "Advanced Target Tracking",
+        "Rastreamento Avançado de Alvos"
+      ]
+    },
+    {
+      "id": 455,
+      "Name": [
+        "Advanced Countermeasures",
+        "Contramedidas Avançadas"
+      ]
+    },
+    {
+      "id": 456,
+      "Name": [
+        "Enhanced Jamming",
+        "Interferência Aprimorada"
+      ]
+    },
+    {
+      "id": 457,
+      "Name": [
+        "Advanced Sensors",
+        "Sensores Avançados"
+      ]
+    },
+    {
+      "id": 458,
+      "Name": [
+        "High Volume Cargo Transfer",
+        "Transferência de Carga em Alto Volume"
+      ]
+    },
+    {
+      "id": 459,
+      "Name": [
+        "Efficient Transactions",
+        "Transações Eficientes"
+      ]
+    },
+    {
+      "id": 460,
+      "Name": [
+        "Biological Workshops",
+        "Oficinas Biológicas"
+      ]
+    },
+    {
+      "id": 461,
+      "Name": [
+        "Networked Entertainment",
+        "Entretenimento em Rede"
+      ]
+    },
+    {
+      "id": 462,
+      "Name": [
+        "High Tech Specialization",
+        "Especialização em Alta Tecnologia"
+      ]
+    },
+    {
+      "id": 463,
+      "Name": [
+        "Weapons Specialization",
+        "Especialização em Armamentos"
+      ]
+    },
+    {
+      "id": 464,
+      "Name": [
+        "Energy Specialization",
+        "Especialização em Energia"
+      ]
+    },
+    {
+      "id": 465,
+      "Name": [
+        "Industrial Specialization",
+        "Especialização Industrial"
+      ]
+    },
+    {
+      "id": 466,
+      "Name": [
+        "Enhanced Stealth",
+        "Furtividade Aprimorada"
+      ]
+    },
+    {
+      "id": 467,
+      "Name": [
+        "Rapid Resource Scanning",
+        "Escaneamento Rápido de Recursos"
+      ]
+    },
+    {
+      "id": 468,
+      "Name": [
+        "Comprehensive Exploration",
+        "Exploração Abrangente"
+      ]
+    },
+    {
+      "id": 469,
+      "Name": [
+        "Advanced Troop Transport",
+        "Transporte Avançado de Tropas"
+      ]
+    },
+    {
+      "id": 470,
+      "Name": [
+        "Advanced Passenger Transport",
+        "Transporte Avançado de Passageiros"
+      ]
+    },
+    {
+      "id": 471,
+      "Name": [
+        "Advanced Cargo Storage",
+        "Armazenamento Avançado de Carga"
+      ]
+    },
+    {
+      "id": 472,
+      "Name": [
+        "Advanced Fuel Storage",
+        "Armazenamento Avançado de Combustível"
+      ]
+    },
+    {
+      "id": 473,
+      "Name": [
+        "Super Dense Fuel Storage",
+        "Armazenamento de Combustível Superdenso"
+      ]
+    },
+    {
+      "id": 474,
+      "Name": [
+        "Unlimited Trade",
+        "Comércio Ilimitado"
+      ]
+    },
+    {
+      "id": 475,
+      "Name": [
+        "Advanced Crew Systems",
+        "Sistemas Avançados de Tripulação"
+      ]
+    },
+    {
+      "id": 476,
+      "Name": [
+        "Advanced Medical Systems",
+        "Sistemas Médicos Avançados"
+      ]
+    },
+    {
+      "id": 477,
+      "Name": [
+        "Holographic Reality",
+        "Realidade Holográfica"
+      ]
+    },
+    {
+      "id": 478,
+      "Name": [
+        "Enhanced Research",
+        "Pesquisa Aprimorada"
+      ]
+    },
+    {
+      "id": 479,
+      "Name": [
+        "High Tech Mega-Labs",
+        "Megalaboratórios de Alta Tecnologia"
+      ]
+    },
+    {
+      "id": 480,
+      "Name": [
+        "Weapons Mega-Labs",
+        "Megalaboratórios de Armamentos"
+      ]
+    },
+    {
+      "id": 481,
+      "Name": [
+        "Energy Mega Labs",
+        "Megalaboratórios de Energia"
+      ]
+    },
+    {
+      "id": 482,
+      "Name": [
+        "Industrial Mega Labs",
+        "Megalaboratórios Industriais"
+      ]
+    },
+    {
+      "id": 483,
+      "Name": [
+        "Construction Mega Labs",
+        "Megalaboratórios de Construção"
+      ]
+    },
+    {
+      "id": 484,
+      "Name": [
+        "Skilled Command",
+        "Comando Habilidoso"
+      ]
+    },
+    {
+      "id": 485,
+      "Name": [
+        "Sector Governance",
+        "Governança de Setor"
+      ]
+    },
+    {
+      "id": 486,
+      "Name": [
+        "Advanced Fusion Weapons",
+        "Armas de Fusão Avançadas"
+      ]
+    },
+    {
+      "id": 487,
+      "Name": [
+        "Advanced Star Beams",
+        "Feixes Estelares Avançados"
+      ]
+    },
+    {
+      "id": 488,
+      "Name": [
+        "Advanced Plasma Weapons",
+        "Armas de Plasma Avançadas"
+      ]
+    },
+    {
+      "id": 489,
+      "Name": [
+        "Enhanced Grapple Beams",
+        "Feixes de Agarramento Aprimorados"
+      ]
+    },
+    {
+      "id": 490,
+      "Name": [
+        "Advanced Gravitic Modulation",
+        "Modulação Gravítica Avançada"
+      ]
+    },
+    {
+      "id": 491,
+      "Name": [
+        "Intense Fusion Reactions",
+        "Reações de Fusão Intensas"
+      ]
+    },
+    {
+      "id": 492,
+      "Name": [
+        "Advanced Attack Shuttles",
+        "Ônibus de Ataque Avançados"
+      ]
+    },
+    {
+      "id": 493,
+      "Name": [
+        "Enhanced Hardened Armor",
+        "Blindagem Reforçada Aprimorada"
+      ]
+    },
+    {
+      "id": 494,
+      "Name": [
+        "Resilient Hull Regeneration",
+        "Regeneração Resiliente de Casco"
+      ]
+    },
+    {
+      "id": 495,
+      "Name": [
+        "Fusion Cycle Secrets",
+        "Segredos do Ciclo de Fusão"
+      ]
+    },
+    {
+      "id": 496,
+      "Name": [
+        "Hyperfusion Intensification",
+        "Intensificação de Hiperfusão"
+      ]
+    },
+    {
+      "id": 497,
+      "Name": [
+        "Quantum Mastery",
+        "Domínio Quântico"
+      ]
+    },
+    {
+      "id": 498,
+      "Name": [
+        "Pure Energy Discharge",
+        "Descarga de Energia Pura"
+      ]
+    },
+    {
+      "id": 499,
+      "Name": [
+        "Reinforced Point Shields",
+        "Escudos Pontuais Reforçados"
+      ]
+    },
+    {
+      "id": 500,
+      "Name": [
+        "Multiphase Capacitors",
+        "Capacitores Multifásicos"
+      ]
+    },
+    {
+      "id": 501,
+      "Name": [
+        "Advanced Shields",
+        "Escudos Avançados"
+      ]
+    },
+    {
+      "id": 502,
+      "Name": [
+        "Dense Energy Banks",
+        "Baterias de Energia Densa"
+      ]
+    },
+    {
+      "id": 503,
+      "Name": [
+        "Long Range Jump Blocking",
+        "Bloqueio de Salto de Longo Alcance"
+      ]
+    },
+    {
+      "id": 504,
+      "Name": [
+        "Instant Jump Initiation",
+        "Iniciação Instantânea de Salto"
+      ]
+    },
+    {
+      "id": 505,
+      "Name": [
+        "Jump Energy Feedback",
+        "Retroalimentação de Energia de Salto"
+      ]
+    },
+    {
+      "id": 506,
+      "Name": [
+        "Hyperflow Dynamics",
+        "Dinâmica de Hiperfluxo"
+      ]
+    },
+    {
+      "id": 507,
+      "Name": [
+        "Energy Bubble Overloading",
+        "Sobrecarga de Bolha de Energia"
+      ]
+    },
+    {
+      "id": 508,
+      "Name": [
+        "Optimized Engine Efficiency",
+        "Eficiência Otimizada de Motor"
+      ]
+    },
+    {
+      "id": 509,
+      "Name": [
+        "Full Thrust Overload",
+        "Sobrecarga de Impulso Total"
+      ]
+    },
+    {
+      "id": 510,
+      "Name": [
+        "Immediate Maneuvering",
+        "Manobrabilidade Imediata"
+      ]
+    },
+    {
+      "id": 511,
+      "Name": [
+        "Improved Splinter Integrity",
+        "Integridade Aprimorada de Estilhaços"
+      ]
+    },
+    {
+      "id": 512,
+      "Name": [
+        "Advanced Interceptors",
+        "Interceptadores Avançados"
+      ]
+    },
+    {
+      "id": 513,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": 514,
+      "Name": [
+        "Fleet Carriers",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": 515,
+      "Name": [
+        "Mega Scale Construction",
+        "Construção em Megaescala"
+      ]
+    },
+    {
+      "id": 516,
+      "Name": [
+        "Fleet Command Ships",
+        "Navios de Comando de Frota"
+      ]
+    },
+    {
+      "id": 517,
+      "Name": [
+        "Advanced Cruisers",
+        "Cruzadores Avançados"
+      ]
+    },
+    {
+      "id": 518,
+      "Name": [
+        "High Power Extractors",
+        "Extratores de Alta Potência"
+      ]
+    },
+    {
+      "id": 519,
+      "Name": [
+        "Total Energy Absorption",
+        "Absorção Total de Energia"
+      ]
+    },
+    {
+      "id": 520,
+      "Name": [
+        "Superior Target Tracking",
+        "Rastreamento de Alvos Superior"
+      ]
+    },
+    {
+      "id": 521,
+      "Name": [
+        "Superior Countermeasures",
+        "Contramedidas Superiores"
+      ]
+    },
+    {
+      "id": 522,
+      "Name": [
+        "Advanced Scanning",
+        "Escaneamento Avançado"
+      ]
+    },
+    {
+      "id": 523,
+      "Name": [
+        "Deep Space Arrays",
+        "Matrizes de Espaço Profundo"
+      ]
+    },
+    {
+      "id": 524,
+      "Name": [
+        "Improved Habitability",
+        "Habitabilidade Aprimorada"
+      ]
+    },
+    {
+      "id": 525,
+      "Name": [
+        "Automated Cargo Systems",
+        "Sistemas de Carga Automatizados"
+      ]
+    },
+    {
+      "id": 526,
+      "Name": [
+        "Virtual Reality",
+        "Realidade Virtual"
+      ]
+    },
+    {
+      "id": 527,
+      "Name": [
+        "Regional Governance",
+        "Governança Regional"
+      ]
+    },
+    {
+      "id": 528,
+      "Name": [
+        "Advanced Grapple Beams",
+        "Feixes de Agarramento Avançados"
+      ]
+    },
+    {
+      "id": 529,
+      "Name": [
+        "Superior Gravitic Modulation",
+        "Modulação Gravítica Superior"
+      ]
+    },
+    {
+      "id": 530,
+      "Name": [
+        "Zero Fusion Threshhold",
+        "Limiar Zero de Fusão"
+      ]
+    },
+    {
+      "id": 531,
+      "Name": [
+        "Hyperfusion Equilibrium",
+        "Equilíbrio de Hiperfusão"
+      ]
+    },
+    {
+      "id": 532,
+      "Name": [
+        "Instant Energy Surge",
+        "Surto Instantâneo de Energia"
+      ]
+    },
+    {
+      "id": 533,
+      "Name": [
+        "Remote Shield Recharging",
+        "Recarga Remota de Escudos"
+      ]
+    },
+    {
+      "id": 534,
+      "Name": [
+        "Shield Multipliers",
+        "Multiplicadores de Escudos"
+      ]
+    },
+    {
+      "id": 535,
+      "Name": [
+        "Discovered Old Friends",
+        "Velhos Amigos Descobertos"
+      ]
+    },
+    {
+      "id": 536,
+      "Name": [
+        "Global Shield Reinforcement",
+        "Reforço Global de Escudos"
+      ]
+    },
+    {
+      "id": 537,
+      "Name": [
+        "Total HyperJump Disruption",
+        "Interrupção Total de HiperSalto"
+      ]
+    },
+    {
+      "id": 538,
+      "Name": [
+        "Superior HyperJump Disruption",
+        "Interrupção Superior de HiperSalto"
+      ]
+    },
+    {
+      "id": 539,
+      "Name": [
+        "Hyperspace Pathslicing",
+        "Fatiamento de Rotas do Hiperespaço"
+      ]
+    },
+    {
+      "id": 540,
+      "Name": [
+        "Harmonized Thrust",
+        "Impulso Harmonizado"
+      ]
+    },
+    {
+      "id": 541,
+      "Name": [
+        "Intense Thrust",
+        "Impulso Intenso"
+      ]
+    },
+    {
+      "id": 542,
+      "Name": [
+        "Unified Thrust",
+        "Impulso Unificado"
+      ]
+    },
+    {
+      "id": 543,
+      "Name": [
+        "Instant Maneuvering",
+        "Manobra Instantânea"
+      ]
+    },
+    {
+      "id": 544,
+      "Name": [
+        "Instant Acceleration",
+        "Aceleração Instantânea"
+      ]
+    },
+    {
+      "id": 545,
+      "Name": [
+        "Advanced Assault Pods",
+        "Cápsulas de Assalto Avançadas"
+      ]
+    },
+    {
+      "id": 546,
+      "Name": [
+        "Splinter Swarms",
+        "Enxames de Estilhaços"
+      ]
+    },
+    {
+      "id": 547,
+      "Name": [
+        "Superior Interceptors",
+        "Interceptadores Superiores"
+      ]
+    },
+    {
+      "id": 548,
+      "Name": [
+        "Space Superiority Fighters",
+        "Caças de Superioridade Espacial"
+      ]
+    },
+    {
+      "id": 549,
+      "Name": [
+        "Superior Attack Shuttles",
+        "Ataques de Lançadeiras Superiores"
+      ]
+    },
+    {
+      "id": 550,
+      "Name": [
+        "Massive Fighter Bases",
+        "Bases de Caças Massivas"
+      ]
+    },
+    {
+      "id": 551,
+      "Name": [
+        "Indestructible Compounds",
+        "Compostos Indestrutíveis"
+      ]
+    },
+    {
+      "id": 552,
+      "Name": [
+        "Superior Hardened Armor",
+        "Blindagem Reforçada Superior"
+      ]
+    },
+    {
+      "id": 553,
+      "Name": [
+        "Mega Carriers",
+        "Megaporta-Aviões"
+      ]
+    },
+    {
+      "id": 554,
+      "Name": [
+        "Automated Module Manufacturing",
+        "Fabricação Automatizada de Módulos"
+      ]
+    },
+    {
+      "id": 555,
+      "Name": [
+        "Mega Capital Ships",
+        "Meganaves Capitais"
+      ]
+    },
+    {
+      "id": 556,
+      "Name": [
+        "Immediate Hull Regeneration",
+        "Regeneração Imediata de Casco"
+      ]
+    },
+    {
+      "id": 557,
+      "Name": [
+        "Seamless Multi-Tracking",
+        "Rastreamento Multialvo Contínuo"
+      ]
+    },
+    {
+      "id": 558,
+      "Name": [
+        "Superior Fleet Targeting",
+        "Direcionamento de Frota Superior"
+      ]
+    },
+    {
+      "id": 559,
+      "Name": [
+        "Superior Fleet Countermeasures",
+        "Contramedidas Superiores de Frota"
+      ]
+    },
+    {
+      "id": 560,
+      "Name": [
+        "Superior Hologram Manipulation",
+        "Manipulação Superior de Hologramas"
+      ]
+    },
+    {
+      "id": 561,
+      "Name": [
+        "Advanced Stealth",
+        "Furtividade Avançada"
+      ]
+    },
+    {
+      "id": 562,
+      "Name": [
+        "Superior Jamming",
+        "Interferência Superior"
+      ]
+    },
+    {
+      "id": 563,
+      "Name": [
+        "Advanced Arrays",
+        "Matrizes Avançadas"
+      ]
+    },
+    {
+      "id": 564,
+      "Name": [
+        "Planetary Resource Secrets",
+        "Segredos de Recursos Planetários"
+      ]
+    },
+    {
+      "id": 565,
+      "Name": [
+        "Planetary Quality Secrets",
+        "Segredos de Qualidade Planetária"
+      ]
+    },
+    {
+      "id": 566,
+      "Name": [
+        "Advanced Habitability",
+        "Habitabilidade Avançada"
+      ]
+    },
+    {
+      "id": 567,
+      "Name": [
+        "Ultimate Troop Transport",
+        "Transporte Supremo de Tropas"
+      ]
+    },
+    {
+      "id": 568,
+      "Name": [
+        "Luxury Passenger Transport",
+        "Transporte de Passageiros de Luxo"
+      ]
+    },
+    {
+      "id": 569,
+      "Name": [
+        "Optimized Cargo Storage",
+        "Armazenamento de Carga Otimizado"
+      ]
+    },
+    {
+      "id": 570,
+      "Name": [
+        "Optimized Fuel Storage",
+        "Armazenamento de Combustível Otimizado"
+      ]
+    },
+    {
+      "id": 571,
+      "Name": [
+        "Ultra Dense Fuel Storage",
+        "Armazenamento de Combustível Ultra Denso"
+      ]
+    },
+    {
+      "id": 572,
+      "Name": [
+        "Advanced Commerce",
+        "Comércio Avançado"
+      ]
+    },
+    {
+      "id": 573,
+      "Name": [
+        "Luxury Crew Environment",
+        "Ambiente de Tripulação de Luxo"
+      ]
+    },
+    {
+      "id": 574,
+      "Name": [
+        "Genetic Rewiring",
+        "Reengenharia Genética"
+      ]
+    },
+    {
+      "id": 575,
+      "Name": [
+        "Reality Replacement",
+        "Substituição da Realidade"
+      ]
+    },
+    {
+      "id": 576,
+      "Name": [
+        "Advanced Research",
+        "Pesquisa Avançada"
+      ]
+    },
+    {
+      "id": 577,
+      "Name": [
+        "Superior Command",
+        "Comando Superior"
+      ]
+    },
+    {
+      "id": 578,
+      "Name": [
+        "Zero Point Energy",
+        "Energia do Ponto Zero"
+      ]
+    },
+    {
+      "id": 579,
+      "Name": [
+        "Self-Regenerating Energy Fields",
+        "Campos de Energia Autorregenerativos"
+      ]
+    },
+    {
+      "id": 580,
+      "Name": [
+        "Superior Recharge Power",
+        "Recarga de Energia Superior"
+      ]
+    },
+    {
+      "id": 581,
+      "Name": [
+        "Self-Reinforcing Shields",
+        "Escudos Autorreforçados"
+      ]
+    },
+    {
+      "id": 582,
+      "Name": [
+        "Unified Hyperspace Theory",
+        "Teoria Unificada do Hiperespaço"
+      ]
+    },
+    {
+      "id": 583,
+      "Name": [
+        "Zero Loss Energy Conversion",
+        "Conversão de Energia sem Perdas"
+      ]
+    },
+    {
+      "id": 584,
+      "Name": [
+        "Resonant Thrust Output",
+        "Saída de Impulso Ressonante"
+      ]
+    },
+    {
+      "id": 585,
+      "Name": [
+        "Inertia Cancellation",
+        "Cancelamento de Inércia"
+      ]
+    },
+    {
+      "id": 586,
+      "Name": [
+        "Swarming Assault Pods",
+        "Cápsulas de Assalto em Enxame"
+      ]
+    },
+    {
+      "id": 587,
+      "Name": [
+        "Advanced Superiority Fighters",
+        "Caças de Superioridade Avançados"
+      ]
+    },
+    {
+      "id": 588,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": 589,
+      "Name": [
+        "Impervious Compounds",
+        "Compostos Impenetráveis"
+      ]
+    },
+    {
+      "id": 590,
+      "Name": [
+        "Colossal Construction",
+        "Construção Colossal"
+      ]
+    },
+    {
+      "id": 591,
+      "Name": [
+        "Advanced Energy Secrets",
+        "Segredos Energéticos Avançados"
+      ]
+    },
+    {
+      "id": 592,
+      "Name": [
+        "Optimal Targeting",
+        "Pontaria Ótima"
+      ]
+    },
+    {
+      "id": 593,
+      "Name": [
+        "Optimal Countermeasures",
+        "Contramedidas Ótimas"
+      ]
+    },
+    {
+      "id": 594,
+      "Name": [
+        "Perfect Stealth",
+        "Furtividade Perfeita"
+      ]
+    },
+    {
+      "id": 595,
+      "Name": [
+        "Superior Arrays",
+        "Matrizes Superiores"
+      ]
+    },
+    {
+      "id": 596,
+      "Name": [
+        "Superior Habitability",
+        "Habitabilidade Superior"
+      ]
+    },
+    {
+      "id": 597,
+      "Name": [
+        "Genetic Mastery",
+        "Domínio Genético"
+      ]
+    },
+    {
+      "id": 598,
+      "Name": [
+        "Total Immersion",
+        "Imersão Total"
+      ]
+    },
+    {
+      "id": 599,
+      "Name": [
+        "Superior Research",
+        "Pesquisa Superior"
+      ]
+    },
+    {
+      "id": 600,
+      "Name": [
+        "Galactic Governance",
+        "Governança Galáctica"
+      ]
+    },
+    {
+      "id": 601,
+      "Name": [
+        "Super Reactor",
+        "Super Reator"
+      ]
+    },
+    {
+      "id": 602,
+      "Name": [
+        "Super Shields",
+        "Super Escudos"
+      ]
+    },
+    {
+      "id": 603,
+      "Name": [
+        "Super Drive",
+        "Super Propulsor"
+      ]
+    },
+    {
+      "id": 604,
+      "Name": [
+        "Super Engine",
+        "Motor Supremo"
+      ]
+    },
+    {
+      "id": 605,
+      "Name": [
+        "Super Maneuvering",
+        "Manobrabilidade Suprema"
+      ]
+    },
+    {
+      "id": 606,
+      "Name": [
+        "Super Armor",
+        "Blindagem Suprema"
+      ]
+    },
+    {
+      "id": 607,
+      "Name": [
+        "Shakturi Biowarfare Archive",
+        "Arquivo de Bioguerra Shakturi"
+      ]
+    },
+    {
+      "id": 608,
+      "Name": [
+        "Super Combat Systems",
+        "Sistemas de Combate Supremos"
+      ]
+    },
+    {
+      "id": 609,
+      "Name": [
+        "Super Stealth",
+        "Furtividade Suprema"
+      ]
+    },
+    {
+      "id": 610,
+      "Name": [
+        "Super Sensors",
+        "Sensores Supremos"
+      ]
+    },
+    {
+      "id": 611,
+      "Name": [
+        "Super Colonization",
+        "Colonização Suprema"
+      ]
+    },
+    {
+      "id": 612,
+      "Name": [
+        "Improved Beam Damage",
+        "Dano Aprimorado de Feixe"
+      ]
+    },
+    {
+      "id": 613,
+      "Name": [
+        "Reduced Beam Energy Cost",
+        "Custo de Energia Reduzido de Feixe"
+      ]
+    },
+    {
+      "id": 614,
+      "Name": [
+        "Improved Beam Range",
+        "Alcance Aprimorado de Feixe"
+      ]
+    },
+    {
+      "id": 615,
+      "Name": [
+        "Increased Missile Range",
+        "Alcance Aumentado de Mísseis"
+      ]
+    },
+    {
+      "id": 616,
+      "Name": [
+        "Reduced Reactor Size",
+        "Tamanho Reduzido do Reator"
+      ]
+    },
+    {
+      "id": 617,
+      "Name": [
+        "Improved Reactor Energy Output",
+        "Saída de Energia Aprimorada do Reator"
+      ]
+    },
+    {
+      "id": 618,
+      "Name": [
+        "Improved Reactor Storage Capacity",
+        "Capacidade de Armazenamento Aprimorada do Reator"
+      ]
+    },
+    {
+      "id": 619,
+      "Name": [
+        "Reduced Shield Size",
+        "Tamanho Reduzido de Escudo"
+      ]
+    },
+    {
+      "id": 620,
+      "Name": [
+        "Improved Shield Strength",
+        "Resistência Aprimorada de Escudos"
+      ]
+    },
+    {
+      "id": 621,
+      "Name": [
+        "Improved Shield Recharge",
+        "Recarga Aprimorada de Escudos"
+      ]
+    },
+    {
+      "id": 622,
+      "Name": [
+        "Improved Hyperdrive Speed",
+        "Velocidade Aprimorada do Hiperpropulsor"
+      ]
+    },
+    {
+      "id": 623,
+      "Name": [
+        "Reduced Hyperdrive Energy Usage",
+        "Redução do Consumo de Energia do Hiperpropulsor"
+      ]
+    },
+    {
+      "id": 624,
+      "Name": [
+        "Reduced Hyperdrive Size",
+        "Redução do Tamanho do Hiperpropulsor"
+      ]
+    },
+    {
+      "id": 625,
+      "Name": [
+        "Improved Engine Thrust",
+        "Impulso Aprimorado dos Motores"
+      ]
+    },
+    {
+      "id": 626,
+      "Name": [
+        "Reduced Engine Energy Usage",
+        "Redução do Consumo de Energia dos Motores"
+      ]
+    },
+    {
+      "id": 627,
+      "Name": [
+        "Reduced Engine Size",
+        "Redução do Tamanho dos Motores"
+      ]
+    },
+    {
+      "id": 628,
+      "Name": [
+        "Improved Vector Thrust",
+        "Impulso Vetorial Aprimorado"
+      ]
+    },
+    {
+      "id": 629,
+      "Name": [
+        "Reduced Vector Energy Usage",
+        "Redução do Consumo de Energia do Impulso Vetorial"
+      ]
+    },
+    {
+      "id": 630,
+      "Name": [
+        "Reduced Vector Size",
+        "Redução do Tamanho do Impulso Vetorial"
+      ]
+    },
+    {
+      "id": 631,
+      "Name": [
+        "Assault Strength",
+        "Força de Abordagem"
+      ]
+    },
+    {
+      "id": 632,
+      "Name": [
+        "Boarding Range",
+        "Alcance de Abordagem"
+      ]
+    },
+    {
+      "id": 633,
+      "Name": [
+        "Improved Assault Pod Speed",
+        "Velocidade Aprimorada das Cápsulas de Abordagem"
+      ]
+    },
+    {
+      "id": 634,
+      "Name": [
+        "Improved Fighter Speed",
+        "Velocidade Aprimorada de Caças"
+      ]
+    },
+    {
+      "id": 635,
+      "Name": [
+        "Turn Rate",
+        "Taxa de Giro"
+      ]
+    },
+    {
+      "id": 636,
+      "Name": [
+        "Targeting",
+        "Mira"
+      ]
+    },
+    {
+      "id": 637,
+      "Name": [
+        "Improved Bomber Speed",
+        "Velocidade Aprimorada de Bombardeiros"
+      ]
+    },
+    {
+      "id": 638,
+      "Name": [
+        "Shields/Armor",
+        "Escudos/Blindagem"
+      ]
+    },
+    {
+      "id": 639,
+      "Name": [
+        "Countermeasures",
+        "Contramedidas"
+      ]
+    },
+    {
+      "id": 640,
+      "Name": [
+        "Improved Rating",
+        "Classificação Aprimorada"
+      ]
+    },
+    {
+      "id": 641,
+      "Name": [
+        "Improved Reactive Rating",
+        "Classificação Reativa Aprimorada"
+      ]
+    },
+    {
+      "id": 642,
+      "Name": [
+        "Improved Construction Speed (Construction Yard)",
+        "Velocidade de Construção Aprimorada (Estaleiro de Construção)"
+      ]
+    },
+    {
+      "id": 643,
+      "Name": [
+        "Improved Plant Capacity (Construction Yard)",
+        "Capacidade de Produção Aprimorada (Estaleiro de Construção)"
+      ]
+    },
+    {
+      "id": 644,
+      "Name": [
+        "Improved Ship/Base Max Size (Dreadnaught/Fleet Carrier)",
+        "Tamanho Máximo Aprimorado de Naves/Bases (Encouraçado/Porta-Aviões de Frota)"
+      ]
+    },
+    {
+      "id": 645,
+      "Name": [
+        "Reduced Energy to Fuel Size",
+        "Redução de Energia para Tamanho de Combustível"
+      ]
+    },
+    {
+      "id": 646,
+      "Name": [
+        "Improved Fuel Production",
+        "Produção de Combustível Aprimorada"
+      ]
+    },
+    {
+      "id": 647,
+      "Name": [
+        "Improved Targeting",
+        "Mira Aprimorada"
+      ]
+    },
+    {
+      "id": 648,
+      "Name": [
+        "Augmented Countermeasures",
+        "Contramedidas Aumentadas"
+      ]
+    },
+    {
+      "id": 649,
+      "Name": [
+        "Reduced Stealth Energy Cost",
+        "Custo de Energia Reduzido para Furtividade"
+      ]
+    },
+    {
+      "id": 650,
+      "Name": [
+        "Improved Stealth Rating",
+        "Melhoria em Furtividade"
+      ]
+    },
+    {
+      "id": 651,
+      "Name": [
+        "Reduced Stealth Size",
+        "Redução de Tamanho para Furtividade"
+      ]
+    },
+    {
+      "id": 652,
+      "Name": [
+        "Improved Sensor Range",
+        "Alcance Aprimorado de Sensores"
+      ]
+    },
+    {
+      "id": 653,
+      "Name": [
+        "Improved Sensor Power",
+        "Potência Aprimorada de Sensores"
+      ]
+    },
+    {
+      "id": 654,
+      "Name": [
+        "Improved Growth",
+        "Crescimento Aprimorado"
+      ]
+    },
+    {
+      "id": 655,
+      "Name": [
+        "Improved Planetary Repair",
+        "Reparo Planetário Aprimorado"
+      ]
+    },
+    {
+      "id": 656,
+      "Name": [
+        "Improved Terraforming Rate",
+        "Taxa de Terraformação Aprimorada"
+      ]
+    },
+    {
+      "id": 657,
+      "Name": [
+        "Advanced Construction",
+        "Construção Avançada"
+      ]
+    },
+    {
+      "id": 658,
+      "Name": [
+        "Perfect Commerce",
+        "Comércio Perfeito"
+      ]
+    },
+    {
+      "id": 659,
+      "Name": [
+        "Component Replication",
+        "Replicação de Componentes"
+      ]
+    },
+    {
+      "id": 660,
+      "Name": [
+        "Perfect Command",
+        "Comando Perfeito"
+      ]
+    },
+    {
+      "id": 661,
+      "Name": [
+        "Reinforced Construction",
+        "Construção Reforçada"
+      ]
+    },
+    {
+      "id": 662,
+      "Name": [
+        "Impregnable Construction",
+        "Construção Impenetrável"
+      ]
+    },
+    {
+      "id": 663,
+      "Name": [
+        "Archival Facilities",
+        "Instalações de Arquivo"
+      ]
+    },
+    {
+      "id": 664,
+      "Name": [
+        "Advanced Mining Research",
+        "Pesquisa em Mineração Avançada"
+      ]
+    },
+    {
+      "id": 665,
+      "Name": [
+        "Mega-Park Tourism",
+        "Turismo em Mega-Parques"
+      ]
+    },
+    {
+      "id": 666,
+      "Name": [
+        "Combined Military Command",
+        "Comando Militar Combinado"
+      ]
+    },
+    {
+      "id": 667,
+      "Name": [
+        "Galactic Diplomacy",
+        "Diplomacia Galáctica"
+      ]
+    },
+    {
+      "id": 668,
+      "Name": [
+        "Advanced Point Defense",
+        "Defesa Pontual Avançada"
+      ]
+    },
+    {
+      "id": 669,
+      "Name": [
+        "Advanced Fleet Countermeasures",
+        "Contramedidas Avançadas para Frotas"
+      ]
+    },
+    {
+      "id": 670,
+      "Name": [
+        "Expanded Civilian Ships",
+        "Naves Civis Expandidas"
+      ]
+    },
+    {
+      "id": 671,
+      "Name": [
+        "Enhanced Civilian Ships",
+        "Naves Civis Aprimoradas"
+      ]
+    },
+    {
+      "id": 672,
+      "Name": [
+        "Large Civilian Ships",
+        "Naves Civis Grandes"
+      ]
+    },
+    {
+      "id": 673,
+      "Name": [
+        "Long Range Civilian Ships",
+        "Naves Civis de Longo Alcance"
+      ]
+    },
+    {
+      "id": 674,
+      "Name": [
+        "Basic Space Stations",
+        "Estações Espaciais Básicas"
+      ]
+    },
+    {
+      "id": 675,
+      "Name": [
+        "Expanded Space Stations",
+        "Estações Espaciais Expandidas"
+      ]
+    },
+    {
+      "id": 676,
+      "Name": [
+        "Monitoring Stations",
+        "Estações de Monitoramento"
+      ]
+    },
+    {
+      "id": 677,
+      "Name": [
+        "Defensive Bases",
+        "Bases Defensivas"
+      ]
+    },
+    {
+      "id": 678,
+      "Name": [
+        "Improved Defensive Bases",
+        "Bases Defensivas Aprimoradas"
+      ]
+    },
+    {
+      "id": 679,
+      "Name": [
+        "Basic Military Starships",
+        "Naves Estelares Militares Básicas"
+      ]
+    },
+    {
+      "id": 680,
+      "Name": [
+        "System Patrol Starships",
+        "Naves Patrulheiras de Sistema"
+      ]
+    },
+    {
+      "id": 681,
+      "Name": [
+        "Interstellar Destroyers",
+        "Destróieres Interestelares"
+      ]
+    },
+    {
+      "id": 682,
+      "Name": [
+        "Multi-Role Starships",
+        "Naves Estelares Multifuncionais"
+      ]
+    },
+    {
+      "id": 683,
+      "Name": [
+        "Basic Troop Transports",
+        "Transportes de Tropas Básicos"
+      ]
+    },
+    {
+      "id": 684,
+      "Name": [
+        "Expanded Troop Transports",
+        "Transportes de Tropas Expandidos"
+      ]
+    },
+    {
+      "id": 685,
+      "Name": [
+        "Large Troop Transports",
+        "Transportes de Tropas Grandes"
+      ]
+    },
+    {
+      "id": 686,
+      "Name": [
+        "Basic Civilian Ships",
+        "Naves Civis Básicas"
+      ]
+    },
+    {
+      "id": 687,
+      "Name": [
+        "Layered Armor",
+        "Blindagem em Camadas"
+      ]
+    },
+    {
+      "id": 688,
+      "Name": [
+        "Basic Diplomacy: Human Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Humanas"
+      ]
+    },
+    {
+      "id": 689,
+      "Name": [
+        "Effective Diplomacy: Human Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Humanos"
+      ]
+    },
+    {
+      "id": 690,
+      "Name": [
+        "Advanced Diplomacy: Human History and Traditions",
+        "Diplomacia Avançada: História e Tradições Humanas"
+      ]
+    },
+    {
+      "id": 691,
+      "Name": [
+        "Complete Diplomacy: Human Immersion",
+        "Diplomacia Completa: Imersão Humana"
+      ]
+    },
+    {
+      "id": 692,
+      "Name": [
+        "Basic Diplomacy: Ackdarian Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Ackdarianas"
+      ]
+    },
+    {
+      "id": 693,
+      "Name": [
+        "Effective Diplomacy: Ackdarian Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Ackdarianos"
+      ]
+    },
+    {
+      "id": 694,
+      "Name": [
+        "Advanced Diplomacy: Ackdarian History and Traditions",
+        "Diplomacia Avançada: História e Tradições Ackdarianas"
+      ]
+    },
+    {
+      "id": 695,
+      "Name": [
+        "Complete Diplomacy: Ackdarian Immersion",
+        "Diplomacia Completa: Imersão Ackdariana"
+      ]
+    },
+    {
+      "id": 696,
+      "Name": [
+        "Basic Diplomacy: Teekan Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Teekanas"
+      ]
+    },
+    {
+      "id": 697,
+      "Name": [
+        "Effective Diplomacy: Teekan Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Teekanos"
+      ]
+    },
+    {
+      "id": 698,
+      "Name": [
+        "Advanced Diplomacy: Teekan History and Traditions",
+        "Diplomacia Avançada: História e Tradições Teekanas"
+      ]
+    },
+    {
+      "id": 699,
+      "Name": [
+        "Complete Diplomacy: Teekan Immersion",
+        "Diplomacia Completa: Imersão Teekan"
+      ]
+    },
+    {
+      "id": 700,
+      "Name": [
+        "Basic Diplomacy: Haakonish Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Haakonish"
+      ]
+    },
+    {
+      "id": 701,
+      "Name": [
+        "Effective Diplomacy: Haakonish Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Haakonish"
+      ]
+    },
+    {
+      "id": 702,
+      "Name": [
+        "Advanced Diplomacy: Haakonish History and Traditions",
+        "Diplomacia Avançada: História e Tradições Haakonish"
+      ]
+    },
+    {
+      "id": 703,
+      "Name": [
+        "Complete Diplomacy: Haakonish Immersion",
+        "Diplomacia Completa: Imersão Haakonish"
+      ]
+    },
+    {
+      "id": 704,
+      "Name": [
+        "Basic Diplomacy: Mortalen Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Mortalen"
+      ]
+    },
+    {
+      "id": 705,
+      "Name": [
+        "Effective Diplomacy: Mortalen Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Mortalen"
+      ]
+    },
+    {
+      "id": 706,
+      "Name": [
+        "Advanced Diplomacy: Mortalen History and Traditions",
+        "Diplomacia Avançada: História e Tradições Mortalen"
+      ]
+    },
+    {
+      "id": 707,
+      "Name": [
+        "Complete Diplomacy: Mortalen Immersion",
+        "Diplomacia Completa: Imersão Mortalen"
+      ]
+    },
+    {
+      "id": 708,
+      "Name": [
+        "Basic Diplomacy: Ikkuro Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Ikkuro"
+      ]
+    },
+    {
+      "id": 709,
+      "Name": [
+        "Effective Diplomacy: Ikkuro Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Ikkuro"
+      ]
+    },
+    {
+      "id": 710,
+      "Name": [
+        "Advanced Diplomacy: Ikkuro History and Traditions",
+        "Diplomacia Avançada: História e Tradições Ikkuro"
+      ]
+    },
+    {
+      "id": 711,
+      "Name": [
+        "Complete Diplomacy: Ikkuro Immersion",
+        "Diplomacia Completa: Imersão Ikkuro"
+      ]
+    },
+    {
+      "id": 712,
+      "Name": [
+        "Basic Diplomacy: Boskara Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Boskara"
+      ]
+    },
+    {
+      "id": 713,
+      "Name": [
+        "Effective Diplomacy: Boskara Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Boskara"
+      ]
+    },
+    {
+      "id": 714,
+      "Name": [
+        "Advanced Diplomacy: Boskara History and Traditions",
+        "Diplomacia Avançada: História e Tradições Boskara"
+      ]
+    },
+    {
+      "id": 715,
+      "Name": [
+        "Complete Diplomacy: Boskara Immersion",
+        "Diplomacia Completa: Imersão Boskara"
+      ]
+    },
+    {
+      "id": 716,
+      "Name": [
+        "Basic Diplomacy: Zenox Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Zenox"
+      ]
+    },
+    {
+      "id": 717,
+      "Name": [
+        "Effective Diplomacy: Zenox Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Zenox"
+      ]
+    },
+    {
+      "id": 718,
+      "Name": [
+        "Advanced Diplomacy: Zenox History and Traditions",
+        "Diplomacia Avançada: História e Tradições Zenox"
+      ]
+    },
+    {
+      "id": 719,
+      "Name": [
+        "Complete Diplomacy: Zenox Immersion",
+        "Diplomacia Completa: Imersão Zenox"
+      ]
+    },
+    {
+      "id": 720,
+      "Name": [
+        "Basic Diplomacy: Wekkarus Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Wekkarus"
+      ]
+    },
+    {
+      "id": 721,
+      "Name": [
+        "Effective Diplomacy: Wekkarus Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Wekkarus"
+      ]
+    },
+    {
+      "id": 722,
+      "Name": [
+        "Advanced Diplomacy: Wekkarus History and Traditions",
+        "Diplomacia Avançada: História e Tradições Wekkarus"
+      ]
+    },
+    {
+      "id": 723,
+      "Name": [
+        "Complete Diplomacy: Wekkarus Immersion",
+        "Diplomacia Completa: Imersão Wekkarus"
+      ]
+    },
+    {
+      "id": 724,
+      "Name": [
+        "Basic Diplomacy: Atuuk Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Atuuk"
+      ]
+    },
+    {
+      "id": 725,
+      "Name": [
+        "Effective Diplomacy: Atuuk Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Atuuk"
+      ]
+    },
+    {
+      "id": 726,
+      "Name": [
+        "Advanced Diplomacy: Atuuk History and Traditions",
+        "Diplomacia Avançada: História e Tradições Atuuk"
+      ]
+    },
+    {
+      "id": 727,
+      "Name": [
+        "Complete Diplomacy: Atuuk Immersion",
+        "Diplomacia Completa: Imersão Atuuk"
+      ]
+    },
+    {
+      "id": 728,
+      "Name": [
+        "Basic Diplomacy: Dhayut Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Dhayut"
+      ]
+    },
+    {
+      "id": 729,
+      "Name": [
+        "Effective Diplomacy: Dhayut Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Dhayut"
+      ]
+    },
+    {
+      "id": 730,
+      "Name": [
+        "Advanced Diplomacy: Dhayut History and Traditions",
+        "Diplomacia Avançada: História e Tradições Dhayut"
+      ]
+    },
+    {
+      "id": 731,
+      "Name": [
+        "Complete Diplomacy: Dhayut Immersion",
+        "Diplomacia Completa: Imersão Dhayut"
+      ]
+    },
+    {
+      "id": 732,
+      "Name": [
+        "Basic Diplomacy: Gizurean Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Gizureanas"
+      ]
+    },
+    {
+      "id": 733,
+      "Name": [
+        "Effective Diplomacy: Gizurean Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Gizureanos"
+      ]
+    },
+    {
+      "id": 734,
+      "Name": [
+        "Advanced Diplomacy: Gizurean History and Traditions",
+        "Diplomacia Avançada: História e Tradições Gizureanas"
+      ]
+    },
+    {
+      "id": 735,
+      "Name": [
+        "Complete Diplomacy: Gizurean Immersion",
+        "Diplomacia Completa: Imersão Gizureana"
+      ]
+    },
+    {
+      "id": 736,
+      "Name": [
+        "Basic Diplomacy: Ketarov Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Ketarovas"
+      ]
+    },
+    {
+      "id": 737,
+      "Name": [
+        "Effective Diplomacy: Ketarov Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Ketarov"
+      ]
+    },
+    {
+      "id": 738,
+      "Name": [
+        "Advanced Diplomacy: Ketarov History and Traditions",
+        "Diplomacia Avançada: História e Tradições Ketarov"
+      ]
+    },
+    {
+      "id": 739,
+      "Name": [
+        "Complete Diplomacy: Ketarov Immersion",
+        "Diplomacia Completa: Imersão Ketarov"
+      ]
+    },
+    {
+      "id": 740,
+      "Name": [
+        "Basic Diplomacy: Kiadian Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Kiadianas"
+      ]
+    },
+    {
+      "id": 741,
+      "Name": [
+        "Effective Diplomacy: Kiadian Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Kiadianos"
+      ]
+    },
+    {
+      "id": 742,
+      "Name": [
+        "Advanced Diplomacy: Kiadian History and Traditions",
+        "Diplomacia Avançada: História e Tradições Kiadianas"
+      ]
+    },
+    {
+      "id": 743,
+      "Name": [
+        "Complete Diplomacy: Kiadian Immersion",
+        "Diplomacia Completa: Imersão Kiadiana"
+      ]
+    },
+    {
+      "id": 744,
+      "Name": [
+        "Basic Diplomacy: Naxxilian Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Naxxilianas"
+      ]
+    },
+    {
+      "id": 745,
+      "Name": [
+        "Effective Diplomacy: Naxxilian Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Naxxilianos"
+      ]
+    },
+    {
+      "id": 746,
+      "Name": [
+        "Advanced Diplomacy: Naxxilian History and Traditions",
+        "Diplomacia Avançada: História e Tradições Naxxilianas"
+      ]
+    },
+    {
+      "id": 747,
+      "Name": [
+        "Complete Diplomacy: Naxxilian Immersion",
+        "Diplomacia Completa: Imersão Naxxiliana"
+      ]
+    },
+    {
+      "id": 748,
+      "Name": [
+        "Basic Diplomacy: Quameno Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Quamenas"
+      ]
+    },
+    {
+      "id": 749,
+      "Name": [
+        "Effective Diplomacy: Quameno Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Quamenos"
+      ]
+    },
+    {
+      "id": 750,
+      "Name": [
+        "Advanced Diplomacy: Quameno History and Traditions",
+        "Diplomacia Avançada: História e Tradições Quamenas"
+      ]
+    },
+    {
+      "id": 751,
+      "Name": [
+        "Complete Diplomacy: Quameno Immersion",
+        "Diplomacia Completa: Imersão Quamena"
+      ]
+    },
+    {
+      "id": 752,
+      "Name": [
+        "Basic Diplomacy: Securan Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Securanas"
+      ]
+    },
+    {
+      "id": 753,
+      "Name": [
+        "Effective Diplomacy: Securan Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Securanos"
+      ]
+    },
+    {
+      "id": 754,
+      "Name": [
+        "Advanced Diplomacy: Securan History and Traditions",
+        "Diplomacia Avançada: História e Tradições Securanas"
+      ]
+    },
+    {
+      "id": 755,
+      "Name": [
+        "Complete Diplomacy: Securan Immersion",
+        "Diplomacia Completa: Imersão Securana"
+      ]
+    },
+    {
+      "id": 756,
+      "Name": [
+        "Basic Diplomacy: Shandar Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Shandares"
+      ]
+    },
+    {
+      "id": 757,
+      "Name": [
+        "Effective Diplomacy: Shandar Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Shandares"
+      ]
+    },
+    {
+      "id": 758,
+      "Name": [
+        "Advanced Diplomacy: Shandar History and Traditions",
+        "Diplomacia Avançada: História e Tradições Shandares"
+      ]
+    },
+    {
+      "id": 759,
+      "Name": [
+        "Complete Diplomacy: Shandar Immersion",
+        "Diplomacia Completa: Imersão Shandar"
+      ]
+    },
+    {
+      "id": 760,
+      "Name": [
+        "Basic Diplomacy: Sluken Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Sluken"
+      ]
+    },
+    {
+      "id": 761,
+      "Name": [
+        "Effective Diplomacy: Sluken Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Sluken"
+      ]
+    },
+    {
+      "id": 762,
+      "Name": [
+        "Advanced Diplomacy: Sluken History and Traditions",
+        "Diplomacia Avançada: História e Tradições Sluken"
+      ]
+    },
+    {
+      "id": 763,
+      "Name": [
+        "Complete Diplomacy: Sluken Immersion",
+        "Diplomacia Completa: Imersão Sluken"
+      ]
+    },
+    {
+      "id": 764,
+      "Name": [
+        "Basic Diplomacy: Ugnari Language and Expressions",
+        "Diplomacia Básica: Língua e Expressões Ugnari"
+      ]
+    },
+    {
+      "id": 765,
+      "Name": [
+        "Effective Diplomacy: Ugnari Culture and Customs",
+        "Diplomacia Eficaz: Cultura e Costumes Ugnari"
+      ]
+    },
+    {
+      "id": 766,
+      "Name": [
+        "Advanced Diplomacy: Ugnari History and Traditions",
+        "Diplomacia Avançada: História e Tradições Ugnari"
+      ]
+    },
+    {
+      "id": 767,
+      "Name": [
+        "Complete Diplomacy: Ugnari Immersion",
+        "Diplomacia Completa: Imersão Ugnari"
+      ]
+    },
+    {
+      "id": 768,
+      "Name": [
+        "Early Pulse Weapons",
+        "Armas de Pulso Iniciais"
+      ]
+    },
+    {
+      "id": 769,
+      "Name": [
+        "Perfect Pulse Containment",
+        "Contenção de Pulso Perfeita"
+      ]
+    },
+    {
+      "id": 770,
+      "Name": [
+        "Augmented Point Defense",
+        "Defesa Pontual Aprimorada"
+      ]
+    },
+    {
+      "id": 771,
+      "Name": [
+        "Superior Plasma Weapons",
+        "Armas de Plasma Superiores"
+      ]
+    },
+    {
+      "id": 772,
+      "Name": [
+        "Area Point Defense",
+        "Defesa Pontual de Área"
+      ]
+    },
+    {
+      "id": 773,
+      "Name": [
+        "Accurate Point Defense",
+        "Defesa Pontual Precisa"
+      ]
+    },
+    {
+      "id": 774,
+      "Name": [
+        "Improved Fusion Weapons",
+        "Armas de Fusão Aprimoradas"
+      ]
+    },
+    {
+      "id": 775,
+      "Name": [
+        "Reduced Beam/Blaster Energy Cost",
+        "Custo de Energia Reduzido para Feixes/Blasters"
+      ]
+    },
+    {
+      "id": 776,
+      "Name": [
+        "Improved Beam/Blaster Range",
+        "Alcance Aprimorado de Feixes/Blasters"
+      ]
+    },
+    {
+      "id": 777,
+      "Name": [
+        "Improved Beam/Blaster ROF",
+        "Taxa de Disparo Aprimorada de Feixes/Blasters"
+      ]
+    },
+    {
+      "id": 778,
+      "Name": [
+        "Mysterious Plague",
+        "Praga Misteriosa"
+      ]
+    },
+    {
+      "id": 779,
+      "Name": [
+        "Improved Continental Colonization",
+        "Colonização Continental Aprimorada"
+      ]
+    },
+    {
+      "id": 780,
+      "Name": [
+        "Improved Temperate Colonization",
+        "Colonização Temperada Aprimorada"
+      ]
+    },
+    {
+      "id": 781,
+      "Name": [
+        "Improved Water Colonization",
+        "Colonização Aprimorada de Planetas Aquáticos"
+      ]
+    },
+    {
+      "id": 782,
+      "Name": [
+        "Improved Desert Colonization",
+        "Colonização Aprimorada de Planetas Desérticos"
+      ]
+    },
+    {
+      "id": 783,
+      "Name": [
+        "Improved Ice Colonization",
+        "Colonização Aprimorada de Planetas Gelados"
+      ]
+    },
+    {
+      "id": 784,
+      "Name": [
+        "Improved Volcanic Colonization",
+        "Colonização Aprimorada de Planetas Vulcânicos"
+      ]
+    },
+    {
+      "id": 785,
+      "Name": [
+        "Marsh Colonization",
+        "Colonização de Planetas Pantanais"
+      ]
+    },
+    {
+      "id": 786,
+      "Name": [
+        "Improved Marsh Colonization",
+        "Colonização Aprimorada de Planetas Pantanais"
+      ]
+    },
+    {
+      "id": 787,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": 788,
+      "Name": [
+        "Super Beams",
+        "Superfeixes"
+      ]
+    },
+    {
+      "id": 789,
+      "Name": [
+        "Enhanced Slavery",
+        "Escravidão Aprimorada"
+      ]
+    },
+    {
+      "id": 790,
+      "Name": [
+        "Terminal Operations",
+        "Operações Terminais"
+      ]
+    },
+    {
+      "id": 791,
+      "Name": [
+        "Improved Colonization",
+        "Colonização Aprimorada"
+      ]
+    },
+    {
+      "id": 792,
+      "Name": [
+        "Enhanced Colonization",
+        "Colonização Avançada"
+      ]
+    },
+    {
+      "id": 793,
+      "Name": [
+        "Improved Habitability",
+        "Habitabilidade Aprimorada"
+      ]
+    },
+    {
+      "id": 794,
+      "Name": [
+        "Advanced Habitability",
+        "Habitabilidade Avançada"
+      ]
+    },
+    {
+      "id": 795,
+      "Name": [
+        "Superior Habitability",
+        "Habitabilidade Superior"
+      ]
+    },
+    {
+      "id": 796,
+      "Name": [
+        "Pulse Jump Theory",
+        "Teoria do Salto por Pulso"
+      ]
+    },
+    {
+      "id": 797,
+      "Name": [
+        "Advanced Pulse Jump Drives",
+        "Motores de Salto por Pulso Avançados"
+      ]
+    },
+    {
+      "id": 798,
+      "Name": [
+        "Superior Pulse Jump Drives",
+        "Motores de Salto por Pulso Superiores"
+      ]
+    },
+    {
+      "id": 799,
+      "Name": [
+        "Unified Pulse Jump Theory",
+        "Teoria Unificada do Salto por Pulso"
+      ]
+    },
+    {
+      "id": 800,
+      "Name": [
+        "Continental Harmonious Development",
+        "Desenvolvimento Harmonioso Continental"
+      ]
+    },
+    {
+      "id": 801,
+      "Name": [
+        "Forest Harmonious Development",
+        "Desenvolvimento Harmonioso de Florestas"
+      ]
+    },
+    {
+      "id": 802,
+      "Name": [
+        "Grasslands Harmonious Development",
+        "Desenvolvimento Harmonioso de Campos"
+      ]
+    },
+    {
+      "id": 803,
+      "Name": [
+        "Deep Ocean Harmonious Development",
+        "Desenvolvimento Harmonioso de Mares Profundos"
+      ]
+    },
+    {
+      "id": 804,
+      "Name": [
+        "Ocean Harmonious Development",
+        "Desenvolvimento Harmonioso Oceânico"
+      ]
+    },
+    {
+      "id": 805,
+      "Name": [
+        "Mangrove Forest Harmonious Development",
+        "Desenvolvimento Harmonioso de Manguezais"
+      ]
+    },
+    {
+      "id": 806,
+      "Name": [
+        "Marshy Swamp Harmonious Development",
+        "Desenvolvimento Harmonioso de Pântanos Lamacentos"
+      ]
+    },
+    {
+      "id": 807,
+      "Name": [
+        "Sandy Desert Harmonious Development",
+        "Desenvolvimento Harmonioso de Desertos Arenosos"
+      ]
+    },
+    {
+      "id": 808,
+      "Name": [
+        "Rocky Desert Harmonious Development",
+        "Desenvolvimento Harmonioso de Desertos Rochosos"
+      ]
+    },
+    {
+      "id": 809,
+      "Name": [
+        "Desert Savanna Harmonious Development",
+        "Desenvolvimento Harmonioso de Savanas Desérticas"
+      ]
+    },
+    {
+      "id": 810,
+      "Name": [
+        "Ice Harmonious Development",
+        "Desenvolvimento Harmonioso de Gelo"
+      ]
+    },
+    {
+      "id": 811,
+      "Name": [
+        "Frozen Ice Harmonious Development",
+        "Desenvolvimento Harmonioso de Gelo Congelado"
+      ]
+    },
+    {
+      "id": 812,
+      "Name": [
+        "Ice Tundra Harmonious Development",
+        "Desenvolvimento Harmonioso de Tundra Gelada"
+      ]
+    },
+    {
+      "id": 813,
+      "Name": [
+        "Volcanic Harmonious Development",
+        "Desenvolvimento Harmonioso Vulcânico"
+      ]
+    },
+    {
+      "id": 814,
+      "Name": [
+        "Carbonaceous Harmonious Development",
+        "Desenvolvimento Harmônico Carbonáceo"
+      ]
+    },
+    {
+      "id": 815,
+      "Name": [
+        "Sulphur Volcanic Harmonious Development",
+        "Desenvolvimento Harmonioso de Vulcões de Enxofre"
+      ]
+    },
+    {
+      "id": 816,
+      "Name": [
+        "Planetary Palace",
+        "Palácio Planetário"
+      ]
+    },
+    {
+      "id": 817,
+      "Name": [
+        "Hard Energy Experiments",
+        "Experimentos de Energia Dura"
+      ]
+    },
+    {
+      "id": 818,
+      "Name": [
+        "Hardened Shields",
+        "Escudos Endurecidos"
+      ]
+    },
+    {
+      "id": 819,
+      "Name": [
+        "Reinforced Hard Shields",
+        "Escudos Duros Reforçados"
+      ]
+    },
+    {
+      "id": 820,
+      "Name": [
+        "Impenetrable Shields",
+        "Escudos Impenetráveis"
+      ]
+    },
+    {
+      "id": 821,
+      "Name": [
+        "Tests of Merit",
+        "Testes de Mérito"
+      ]
+    },
+    {
+      "id": 822,
+      "Name": [
+        "Transcendence",
+        "Transcendência"
+      ]
+    },
+    {
+      "id": 823,
+      "Name": [
+        "Ancient Guardian Vault Investigations",
+        "Investigações do Cofre do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 824,
+      "Name": [
+        "Basic Vault Systems",
+        "Sistemas de Cofres Básicos"
+      ]
+    },
+    {
+      "id": 825,
+      "Name": [
+        "Basic Vault Structures",
+        "Estruturas de Cofres Básicas"
+      ]
+    },
+    {
+      "id": 826,
+      "Name": [
+        "Puzzle Pirate Culture Research",
+        "Pesquisa Cultural dos Piratas Enigmáticos"
+      ]
+    },
+    {
+      "id": 827,
+      "Name": [
+        "Shakturi Design and Behaviour",
+        "Design e Comportamento Shakturi"
+      ]
+    },
+    {
+      "id": 828,
+      "Name": [
+        "Cure Degenerate Gizureans",
+        "Cura para Gizureanos Degenerados"
+      ]
+    },
+    {
+      "id": 829,
+      "Name": [
+        "Interlaced Armor",
+        "Blindagem Entrelaçada"
+      ]
+    },
+    {
+      "id": 830,
+      "Name": [
+        "Enhanced Interlaced Armor",
+        "Blindagem Entrelaçada Aprimorada"
+      ]
+    },
+    {
+      "id": 831,
+      "Name": [
+        "Resistant Interlaced Armor",
+        "Blindagem Entrelaçada Resistente"
+      ]
+    },
+    {
+      "id": 832,
+      "Name": [
+        "Multi-Layered Interlaced Armor",
+        "Blindagem Entrelaçada Multicamadas"
+      ]
+    },
+    {
+      "id": 833,
+      "Name": [
+        "Networked Targeting System",
+        "Sistema de Mira em Rede"
+      ]
+    },
+    {
+      "id": 834,
+      "Name": [
+        "Enhanced Network Targeting System",
+        "Sistema de Mira em Rede Aprimorado"
+      ]
+    },
+    {
+      "id": 835,
+      "Name": [
+        "Advanced Network Targeting System ",
+        "Sistema de Mira em Rede Avançado "
+      ]
+    },
+    {
+      "id": 836,
+      "Name": [
+        "Integrated Network Targeting System",
+        "Sistema de Mira em Rede Integrado"
+      ]
+    },
+    {
+      "id": 837,
+      "Name": [
+        "Hive Star Fighters",
+        "Caças Colmeia"
+      ]
+    },
+    {
+      "id": 838,
+      "Name": [
+        "Medium Hive Fighters",
+        "Caças Colmeia Médios"
+      ]
+    },
+    {
+      "id": 839,
+      "Name": [
+        "Large Hive Fighters",
+        "Caças Colmeia Grandes"
+      ]
+    },
+    {
+      "id": 840,
+      "Name": [
+        "Advanced Hive Fighters",
+        "Caças Colmeia Avançados"
+      ]
+    },
+    {
+      "id": 841,
+      "Name": [
+        "Orbital Hive Defense",
+        "Defesa Orbital Colmeia"
+      ]
+    },
+    {
+      "id": 842,
+      "Name": [
+        "Improved Orbital Defense",
+        "Defesa Orbital Aprimorada"
+      ]
+    },
+    {
+      "id": 843,
+      "Name": [
+        "Large Hive Fighter Bases",
+        "Grandes Bases de Caças Colmeia"
+      ]
+    },
+    {
+      "id": 844,
+      "Name": [
+        "Massive Hive Fighter Bases",
+        "Bases de Caças Colmeia Gigantes"
+      ]
+    },
+    {
+      "id": 845,
+      "Name": [
+        "Cure Shakturi Psionic Virus",
+        "Cura do Vírus Psiónico Shakturi"
+      ]
+    },
+    {
+      "id": 846,
+      "Name": [
+        "Restore Gizurean Hive Mind",
+        "Restaurar a Mente Coletiva Gizureana"
+      ]
+    },
+    {
+      "id": 847,
+      "Name": [
+        "Study Degenerate Gizureans",
+        "Estudar Gizureanos Degenerados"
+      ]
+    },
+    {
+      "id": 848,
+      "Name": [
+        "Ancient Guardian Civics",
+        "Civismo do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 849,
+      "Name": [
+        "Ancient Guardian Political Economy",
+        "Economia Política do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 850,
+      "Name": [
+        "Ancient Guardian Medical Ethics",
+        "Ética Médica do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 851,
+      "Name": [
+        "Ancient Guardian Medical Praxis",
+        "Práxis Médica do Guardião Ancestral"
+      ]
+    },
+    {
+      "id": 852,
+      "Name": [
+        "Ancient Guardian Tactics",
+        "Táticas dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 853,
+      "Name": [
+        "Ancient Guardian Strategy",
+        "Estratégia dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 854,
+      "Name": [
+        "Ancient Guardian Leadership Theory",
+        "Teoria de Liderança dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 855,
+      "Name": [
+        "Ancient Guardian Leadership Observations",
+        "Observações sobre Liderança dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 856,
+      "Name": [
+        "Ancient Guardian Mechanical Theory",
+        "Teoria Mecânica dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 857,
+      "Name": [
+        "Ancient Guardian Hyperdrive Theory",
+        "Teoria de Hiperpropulsão dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 858,
+      "Name": [
+        "Ancient Guardian Energy Sources",
+        "Fontes de Energia dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 859,
+      "Name": [
+        "Ancient Guardian Energy Technology",
+        "Tecnologia Energética dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 860,
+      "Name": [
+        "Ancient Guardian Diplomatic History",
+        "História Diplomática dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 861,
+      "Name": [
+        "Ancient Guardian Diplomatic Theory",
+        "Teoria Diplomática dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 862,
+      "Name": [
+        "Ancient Guardian Defensive Tactics",
+        "Táticas Defensivas dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 863,
+      "Name": [
+        "Ancient Guardian Defensive Structures",
+        "Estruturas Defensivas dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 864,
+      "Name": [
+        "Ancient Guardian Propulsion",
+        "Propulsão dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 865,
+      "Name": [
+        "Ancient Guardian Engineering",
+        "Engenharia dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 866,
+      "Name": [
+        "Ancient Guardian Ship Design",
+        "Design de Naves dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 867,
+      "Name": [
+        "Ancient Guardian Engine Design",
+        "Projeto de Motor dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 868,
+      "Name": [
+        "Ancient Guardian Urban Planning",
+        "Planejamento Urbano dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 869,
+      "Name": [
+        "Ancient Guardian Population Management",
+        "Gestão Populacional dos Guardiões Ancestrais"
+      ]
+    },
+    {
+      "id": 870,
+      "Name": [
+        "Foundation for Galactic Cooperation",
+        "Fundação para Cooperação Galáctica"
+      ]
+    },
+    {
+      "id": 871,
+      "Name": [
+        "Fast Turrets",
+        "Torretas Rápidas"
+      ]
+    },
+    {
+      "id": 872,
+      "Name": [
+        "Area Missile Defense",
+        "Defesa Antimíssil de Área"
+      ]
+    },
+    {
+      "id": 873,
+      "Name": [
+        "Tough Interceptors",
+        "Interceptadores Resistentes"
+      ]
+    },
+    {
+      "id": 874,
+      "Name": [
+        "Rapid Coherent Containment",
+        "Contenção Coerente Rápida"
+      ]
+    },
+    {
+      "id": 875,
+      "Name": [
+        "Block Armor",
+        "Blindagem em Bloco"
+      ]
+    },
+    {
+      "id": 876,
+      "Name": [
+        "Enhanced Block Armor",
+        "Blindagem em Bloco Aprimorada"
+      ]
+    },
+    {
+      "id": 877,
+      "Name": [
+        "Resistant Block Armor",
+        "Blindagem em Bloco Resistente"
+      ]
+    },
+    {
+      "id": 878,
+      "Name": [
+        "Multi-Layered Block Armor",
+        "Blindagem em Bloco Multicamadas"
+      ]
+    },
+    {
+      "id": 879,
+      "Name": [
+        "Psychic Energy Manipulation",
+        "Manipulação de Energia Psíquica"
+      ]
+    },
+    {
+      "id": 880,
+      "Name": [
+        "Psychic Activation",
+        "Ativação Psíquica"
+      ]
+    },
+    {
+      "id": 881,
+      "Name": [
+        "Psychic Agents",
+        "Agentes Psíquicos"
+      ]
+    },
+    {
+      "id": 882,
+      "Name": [
+        "Advanced Psychic Agents",
+        "Agentes Psíquicos Avançados"
+      ]
+    },
+    {
+      "id": 883,
+      "Name": [
+        "Psychic Control Mastery",
+        "Domínio do Controle Psíquico"
+      ]
+    },
+    {
+      "id": 884,
+      "Name": [
+        "Psychic Ambassadors",
+        "Embaixadores Psíquicos"
+      ]
+    },
+    {
+      "id": 885,
+      "Name": [
+        "Advanced Psychic Influence",
+        "Influência Psíquica Avançada"
+      ]
+    },
+    {
+      "id": 886,
+      "Name": [
+        "Psychic Influence Mastery",
+        "Domínio da Influência Psíquica"
+      ]
+    },
+    {
+      "id": 887,
+      "Name": [
+        "Psychic Training",
+        "Treinamento Psíquico"
+      ]
+    },
+    {
+      "id": 888,
+      "Name": [
+        "Psychic Amplifiers",
+        "Amplificadores Psíquicos"
+      ]
+    },
+    {
+      "id": 889,
+      "Name": [
+        "Advanced Amplifiers",
+        "Amplificadores Avançados"
+      ]
+    },
+    {
+      "id": 890,
+      "Name": [
+        "Ultimate Amplifiers",
+        "Amplificadores Supremos"
+      ]
+    },
+    {
+      "id": 891,
+      "Name": [
+        "Psychic Disruption",
+        "Disrupção Psíquica"
+      ]
+    },
+    {
+      "id": 892,
+      "Name": [
+        "Mind Shields",
+        "Escudos Mentais"
+      ]
+    },
+    {
+      "id": 893,
+      "Name": [
+        "Area Mind Shields",
+        "Escudos Mentais de Área"
+      ]
+    },
+    {
+      "id": 894,
+      "Name": [
+        "Psychic Feedback Devices",
+        "Dispositivos de Retroalimentação Psíquica"
+      ]
+    },
+    {
+      "id": 895,
+      "Name": [
+        "Psychic Resistance Training",
+        "Treinamento de Resistência Psíquica"
+      ]
+    },
+    {
+      "id": 896,
+      "Name": [
+        "Psychic Influence Detection",
+        "Detecção de Influência Psíquica"
+      ]
+    },
+    {
+      "id": 897,
+      "Name": [
+        "Psychic Influence Reversal",
+        "Reversão de Influência Psíquica"
+      ]
+    },
+    {
+      "id": 898,
+      "Name": [
+        "Psychic Disruption Mastery",
+        "Domínio da Disrupção Psíquica"
+      ]
+    },
+    {
+      "id": 899,
+      "Name": [
+        "Psychic Defense Fields",
+        "Campos de Defesa Psíquica"
+      ]
+    },
+    {
+      "id": 900,
+      "Name": [
+        "Advanced Psychic Defense Fields",
+        "Campos Avançados de Defesa Psíquica"
+      ]
+    },
+    {
+      "id": 901,
+      "Name": [
+        "Effective Psychic Suppression",
+        "Supressão Psíquica Eficaz"
+      ]
+    },
+    {
+      "id": 902,
+      "Name": [
+        "Genetic Engineering",
+        "Engenharia Genética"
+      ]
+    },
+    {
+      "id": 903,
+      "Name": [
+        "Interstellar Biology Studies",
+        "Estudos de Biologia Interestelar"
+      ]
+    },
+    {
+      "id": 904,
+      "Name": [
+        "Rift Strider Studies",
+        "Estudos sobre Andarilhos das Fendas"
+      ]
+    },
+    {
+      "id": 905,
+      "Name": [
+        "Advanced Rift Strider Studies",
+        "Estudos Avançados sobre Andarilhos das Fendas"
+      ]
+    },
+    {
+      "id": 906,
+      "Name": [
+        "Rift Strider Mastery",
+        "Domínio dos Andarilhos das Fendas"
+      ]
+    },
+    {
+      "id": 907,
+      "Name": [
+        "Gravillex Studies",
+        "Estudos de Gravilex"
+      ]
+    },
+    {
+      "id": 908,
+      "Name": [
+        "Advanced Gravillex Studies",
+        "Estudos Avançados de Gravilex"
+      ]
+    },
+    {
+      "id": 909,
+      "Name": [
+        "Gravillex Mastery",
+        "Domínio de Gravilex"
+      ]
+    },
+    {
+      "id": 910,
+      "Name": [
+        "Ardilus Studies",
+        "Estudos de Ardilus"
+      ]
+    },
+    {
+      "id": 911,
+      "Name": [
+        "Advanced Ardilus Studies",
+        "Estudos Avançados de Ardilus"
+      ]
+    },
+    {
+      "id": 912,
+      "Name": [
+        "Ardilus Mastery",
+        "Domínio de Ardilus"
+      ]
+    },
+    {
+      "id": 913,
+      "Name": [
+        "Vordikar Studies",
+        "Estudos de Vordikar"
+      ]
+    },
+    {
+      "id": 914,
+      "Name": [
+        "Advanced Vordikar Studies",
+        "Estudos Avançados de Vordikar"
+      ]
+    },
+    {
+      "id": 915,
+      "Name": [
+        "Vordikar Mastery",
+        "Domínio de Vordikar"
+      ]
+    },
+    {
+      "id": 916,
+      "Name": [
+        "Rift Strider Studies",
+        "Estudos de Navegante de Fenda"
+      ]
+    },
+    {
+      "id": 917,
+      "Name": [
+        "Advanced Rift Strider Studies",
+        "Estudos Avançados de Navegante de Fenda"
+      ]
+    },
+    {
+      "id": 918,
+      "Name": [
+        "Rift Strider Mastery",
+        "Domínio de Navegante de Fenda"
+      ]
+    },
+    {
+      "id": 919,
+      "Name": [
+        "Gravillex Studies",
+        "Estudos de Gravilex"
+      ]
+    },
+    {
+      "id": 920,
+      "Name": [
+        "Improved Construction",
+        "Construção Aprimorada"
+      ]
+    },
+    {
+      "id": 921,
+      "Name": [
+        "Secure Caves",
+        "Cavernas Seguras"
+      ]
+    },
+    {
+      "id": 922,
+      "Name": [
+        "Ardilus Studies",
+        "Estudos de Ardilus"
+      ]
+    },
+    {
+      "id": 923,
+      "Name": [
+        "Great Things Exhibit",
+        "Exposição de Grandes Feitos"
+      ]
+    },
+    {
+      "id": 924,
+      "Name": [
+        "Welcoming New Friends",
+        "Recebendo Novos Amigos"
+      ]
+    },
+    {
+      "id": 925,
+      "Name": [
+        "Plasma Overloading",
+        "Sobrecarga de Plasma"
+      ]
+    },
+    {
+      "id": 926,
+      "Name": [
+        "Long Range Crystal Sensors",
+        "Sensores de Cristal de Longo Alcance"
+      ]
+    },
+    {
+      "id": 927,
+      "Name": [
+        "Advanced Crystal Sensors",
+        "Sensores de Cristal Avançados"
+      ]
+    },
+    {
+      "id": 928,
+      "Name": [
+        "Creature Engineering",
+        "Engenharia de Criaturas"
+      ]
+    },
+    {
+      "id": 929,
+      "Name": [
+        "Planetary Species Enhancements",
+        "Aprimoramentos Planetários de Espécies"
+      ]
+    },
+    {
+      "id": 930,
+      "Name": [
+        "Enhanced Troops",
+        "Tropas Aprimoradas"
+      ]
+    },
+    {
+      "id": 931,
+      "Name": [
+        "Environment Resistant Troops",
+        "Tropas Resistentes a Ambientes"
+      ]
+    },
+    {
+      "id": 932,
+      "Name": [
+        "Self-Sufficient Troops",
+        "Tropas Autossuficientes"
+      ]
+    },
+    {
+      "id": 933,
+      "Name": [
+        "Super Soldiers",
+        "Super Soldados"
+      ]
+    },
+    {
+      "id": 934,
+      "Name": [
+        "Enhanced Crew",
+        "Tripulação Aprimorada"
+      ]
+    },
+    {
+      "id": 935,
+      "Name": [
+        "Radiation Resistant Crew",
+        "Tripulação Resistente à Radiação"
+      ]
+    },
+    {
+      "id": 936,
+      "Name": [
+        "Self-Sufficient Crew",
+        "Tripulação Autossuficiente"
+      ]
+    },
+    {
+      "id": 937,
+      "Name": [
+        "Natural Spacers",
+        "Naturais do Espaço"
+      ]
+    },
+    {
+      "id": 938,
+      "Name": [
+        "Enhanced Leaders",
+        "Líderes Aprimorados"
+      ]
+    },
+    {
+      "id": 939,
+      "Name": [
+        "Heroic Leaders",
+        "Líderes Heroicos"
+      ]
+    },
+    {
+      "id": 940,
+      "Name": [
+        "Legendary Leaders",
+        "Líderes Lendários"
+      ]
+    },
+    {
+      "id": 941,
+      "Name": [
+        "Epic Leaders",
+        "Líderes Épicos"
+      ]
+    },
+    {
+      "id": 942,
+      "Name": [
+        "Enhanced Population",
+        "População Aprimorada"
+      ]
+    },
+    {
+      "id": 943,
+      "Name": [
+        "Advanced Population",
+        "População Avançada"
+      ]
+    },
+    {
+      "id": 944,
+      "Name": [
+        "Legendary Population",
+        "População Lendária"
+      ]
+    },
+    {
+      "id": 945,
+      "Name": [
+        "Optimal Population",
+        "População Ótima"
+      ]
+    },
+    {
+      "id": 946,
+      "Name": [
+        "Biowarfare",
+        "Bioguerra"
+      ]
+    },
+    {
+      "id": 947,
+      "Name": [
+        "Shakturi Psi Virus",
+        "Vírus Psi Shakturi"
+      ]
+    },
+    {
+      "id": 948,
+      "Name": [
+        "Shakturi Enhanced Psi Virus",
+        "Vírus Psi Aprimorado Shakturi"
+      ]
+    },
+    {
+      "id": 949,
+      "Name": [
+        "Shakturi Advanced Psi Virus",
+        "Vírus Psi Avançado Shakturi"
+      ]
+    },
+    {
+      "id": 950,
+      "Name": [
+        "Shakturi Ultimate Psi Virus",
+        "Vírus Psi Supremo Shakturi"
+      ]
+    },
+    {
+      "id": 951,
+      "Name": [
+        "Hekretos Fever Deployment",
+        "Implantação da Febre Hekretos"
+      ]
+    },
+    {
+      "id": 952,
+      "Name": [
+        "Dekara Virus Deployment",
+        "Implantação do Vírus Dekara"
+      ]
+    },
+    {
+      "id": 953,
+      "Name": [
+        "Genetic Scrambling Syndrome Deployment",
+        "Implantação da Síndrome de Desequilíbrio Genético"
+      ]
+    },
+    {
+      "id": 954,
+      "Name": [
+        "Merturov Plague Deployment",
+        "Implantação da Praga Merturov"
+      ]
+    },
+    {
+      "id": 955,
+      "Name": [
+        "Shakturi Genetic Engineering Archive",
+        "Arquivo de Engenharia Genética Shakturi"
+      ]
+    },
+    {
+      "id": 956,
+      "Name": [
+        "Experimental Xaraktor Virus",
+        "Vírus Xaraktor Experimental"
+      ]
+    },
+    {
+      "id": 957,
+      "Name": [
+        "Improved Xaraktor Virus",
+        "Vírus Xaraktor Aprimorado"
+      ]
+    },
+    {
+      "id": 958,
+      "Name": [
+        "Optimized Xaraktor Virus",
+        "Vírus Xaraktor Otimizado"
+      ]
+    },
+    {
+      "id": 959,
+      "Name": [
+        "Plague Creation",
+        "Criação de Praga"
+      ]
+    },
+    {
+      "id": 960,
+      "Name": [
+        "Plague Curing",
+        "Cura de Praga"
+      ]
+    },
+    {
+      "id": 961,
+      "Name": [
+        "Shakturi Psionic Virus",
+        "Vírus Psiónico Shakturi"
+      ]
+    },
+    {
+      "id": 962,
+      "Name": [
+        "Enhanced Psionic Virus",
+        "Vírus Psiónico Aprimorado"
+      ]
+    },
+    {
+      "id": 963,
+      "Name": [
+        "Advanced Psionic Virus",
+        "Vírus Psiónico Avançado"
+      ]
+    },
+    {
+      "id": 964,
+      "Name": [
+        "Ultimate Psionic Virus",
+        "Vírus Psiónico Definitivo"
+      ]
+    },
+    {
+      "id": 965,
+      "Name": [
+        "Hekretos Fever Cure",
+        "Cura para a Febre Hekretos"
+      ]
+    },
+    {
+      "id": 966,
+      "Name": [
+        "Dekara Virus Cure",
+        "Cura para o Vírus Dekara"
+      ]
+    },
+    {
+      "id": 967,
+      "Name": [
+        "Genetic Scrambling Syndrome Cure",
+        "Cura para a Síndrome de Embaralhamento Genético"
+      ]
+    },
+    {
+      "id": 968,
+      "Name": [
+        "Merturov Plague Cure",
+        "Cura para a Praga Merturov"
+      ]
+    },
+    {
+      "id": 969,
+      "Name": [
+        "Crystal Sensor Arrays",
+        "Matrizes de Sensores de Cristal"
+      ]
+    },
+    {
+      "id": 970,
+      "Name": [
+        "Compressed Energy Stream",
+        "Fluxo de Energia Comprimido"
+      ]
+    },
+    {
+      "id": 971,
+      "Name": [
+        "Investigate Magnetic Pulses",
+        "Investigar Pulsos Magnéticos"
+      ]
+    },
+    {
+      "id": 972,
+      "Name": [
+        "Study Shakturi Beacon",
+        "Estudar Farol Shakturi"
+      ]
+    },
+    {
+      "id": 973,
+      "Name": [
+        "Destroy Shakturi Beacon",
+        "Destruir Farol Shakturi"
+      ]
+    },
+    {
+      "id": 974,
+      "Name": [
+        "Unlock Vault of Concealment",
+        "Destrancar Cofre do Ocultamento"
+      ]
+    },
+    {
+      "id": 975,
+      "Name": [
+        "Unlock Vault of Creation",
+        "Destrancar Cofre da Criação"
+      ]
+    },
+    {
+      "id": 976,
+      "Name": [
+        "Unlock Vault of Aggression",
+        "Destrancar Cofre da Agressão"
+      ]
+    },
+    {
+      "id": 977,
+      "Name": [
+        "Unlock Vault of the Shakturi Mind",
+        "Destrancar Cofre da Mente Shakturi"
+      ]
+    },
+    {
+      "id": 978,
+      "Name": [
+        "Wormhole Theory",
+        "Teoria dos Buracos de Minhoca"
+      ]
+    },
+    {
+      "id": 979,
+      "Name": [
+        "Advanced Wormhole Drives",
+        "Motores de Buraco de Minhoca Avançados"
+      ]
+    },
+    {
+      "id": 980,
+      "Name": [
+        "Superior Wormhole Drives",
+        "Motores de Buraco de Minhoca Superiores"
+      ]
+    },
+    {
+      "id": 981,
+      "Name": [
+        "Unified Wormhole Theory",
+        "Teoria Unificada do Buraco de Minhoca"
+      ]
+    },
+    {
+      "id": 982,
+      "Name": [
+        "Shakturi Psychic Archive",
+        "Arquivo Psíquico Shakturi"
+      ]
+    },
+    {
+      "id": 983,
+      "Name": [
+        "Paranormal Studies",
+        "Estudos Paranormais"
+      ]
+    },
+    {
+      "id": 984,
+      "Name": [
+        "Psychic Energy Detection",
+        "Detecção de Energia Psíquica"
+      ]
+    },
+    {
+      "id": 985,
+      "Name": [
+        "Genetic Mapping",
+        "Mapeamento Genético"
+      ]
+    },
+    {
+      "id": 986,
+      "Name": [
+        "Genetic Investigations",
+        "Investigações Genéticas"
+      ]
+    },
+    {
+      "id": 987,
+      "Name": [
+        "Xenobiological Studies",
+        "Estudos Xenobiológicos"
+      ]
+    },
+    {
+      "id": 988,
+      "Name": [
+        "Xenobiological Investigations",
+        "Investigações Xenobiológicas"
+      ]
+    },
+    {
+      "id": 989,
+      "Name": [
+        "Plasma Super Weapons",
+        "Superarmas de Plasma"
+      ]
+    },
+    {
+      "id": 990,
+      "Name": [
+        "Planet Destroyer Ships",
+        "Naves Destruidoras de Planetas"
+      ]
+    },
+    {
+      "id": 991,
+      "Name": [
+        "Beam Super Weapons",
+        "Superarmas de Feixe"
+      ]
+    },
+    {
+      "id": 992,
+      "Name": [
+        "Plasma Super Weapons",
+        "Superarmas de Plasma"
+      ]
+    },
+    {
+      "id": 993,
+      "Name": [
+        "Beam Super Weapons",
+        "Superarmas de Feixe"
+      ]
+    },
+    {
+      "id": 994,
+      "Name": [
+        "Beam Super Weapons",
+        "Superarmas de Feixe"
+      ]
+    },
+    {
+      "id": 995,
+      "Name": [
+        "Projectile Super Weapons",
+        "Armas Superprojetis"
+      ]
+    },
+    {
+      "id": 996,
+      "Name": [
+        "Projectile Super Weapons",
+        "Armas Superprojetis"
+      ]
+    },
+    {
+      "id": 997,
+      "Name": [
+        "Ion Super Weapons",
+        "Superarmas de Íons"
+      ]
+    },
+    {
+      "id": 998,
+      "Name": [
+        "Planetary Energy Weapons",
+        "Armas de Energia Planetárias"
+      ]
+    },
+    {
+      "id": 999,
+      "Name": [
+        "Planetary Ion Weapons",
+        "Armas de Íons Planetárias"
+      ]
+    },
+    {
+      "id": 1000,
+      "Name": [
+        "Planetary Area Weapons",
+        "Armas de Área Planetárias"
+      ]
+    },
+    {
+      "id": 1001,
+      "Name": [
+        "Planetary Torpedo Weapons",
+        "Armas de Torpedo Planetárias"
+      ]
+    },
+    {
+      "id": 1002,
+      "Name": [
+        "Planetary Shields",
+        "Escudos Planetários"
+      ]
+    },
+    {
+      "id": 1003,
+      "Name": [
+        "Quameno Troop Foundry",
+        "Fundição de Tropas Quameno"
+      ]
+    },
+    {
+      "id": 1004,
+      "Name": [
+        "Haakonish Gravitic Pulse",
+        "Pulso Gravítico Haakonish"
+      ]
+    },
+    {
+      "id": 1005,
+      "Name": [
+        "Haakonish Super HyperDeny",
+        "Super-Hipernegação Haakonish"
+      ]
+    },
+    {
+      "id": 1006,
+      "Name": [
+        "Zenox Super Long Range Scanners",
+        "Superescâneres de Longo Alcance Zenox"
+      ]
+    },
+    {
+      "id": 1007,
+      "Name": [
+        "Zenox Super Stealth",
+        "Superfurtividade Zenox"
+      ]
+    },
+    {
+      "id": 1008,
+      "Name": [
+        "Liquid Energy Storage",
+        "Armazenamento de Energia Líquida"
+      ]
+    },
+    {
+      "id": 1009,
+      "Name": [
+        "High Pressure Energy Storage",
+        "Armazenamento de Energia de Alta Pressão"
+      ]
+    },
+    {
+      "id": 1010,
+      "Name": [
+        "Quantum Energy Extraction",
+        "Extração Quântica de Energia"
+      ]
+    },
+    {
+      "id": 1011,
+      "Name": [
+        "Restrictive Tractor Beams",
+        "Feixes Tratores Restritivos"
+      ]
+    },
+    {
+      "id": 1012,
+      "Name": [
+        "Heavy Duty Tractor Beams",
+        "Feixes Tratores de Alta Resistência"
+      ]
+    },
+    {
+      "id": 1013,
+      "Name": [
+        "Immobilizing Tractor Beams",
+        "Feixes Tratores Imobilizadores"
+      ]
+    },
+    {
+      "id": 1014,
+      "Name": [
+        "Reinforced Planetary Shields",
+        "Escudos Planetários Reforçados"
+      ]
+    },
+    {
+      "id": 1015,
+      "Name": [
+        "Strong Planetary Shields",
+        "Escudos Planetários Fortes"
+      ]
+    },
+    {
+      "id": 1016,
+      "Name": [
+        "Hardened Planetary Shields",
+        "Escudos Planetários Endurecidos"
+      ]
+    },
+    {
+      "id": 1017,
+      "Name": [
+        "Sweeping Beam Weapons",
+        "Armas de Feixe Varredor"
+      ]
+    },
+    {
+      "id": 1018,
+      "Name": [
+        "Flux Alloy Armor",
+        "Blindagem de Liga de Fluxo"
+      ]
+    },
+    {
+      "id": 1019,
+      "Name": [
+        "Planetary Core Experiments",
+        "Experimentos com Núcleo Planetário"
+      ]
+    },
+    {
+      "id": 1020,
+      "Name": [
+        "Pulse Wave Super Weapons",
+        "Superarmas de Onda de Pulso"
+      ]
+    },
+    {
+      "id": 1021,
+      "Name": [
+        "Super Demolition Weapons",
+        "Superarmas de Demolição"
+      ]
+    },
+    {
+      "id": 1022,
+      "Name": [
+        "Mega Dense Fuel Storage",
+        "Armazenamento de Combustível Mega Denso"
+      ]
+    },
+    {
+      "id": 1023,
+      "Name": [
+        "Gravitic Currents",
+        "Correntes Gravíticas"
+      ]
+    },
+    {
+      "id": 1024,
+      "Name": [
+        "Gravitic Vorticies",
+        "Vórtices Gravíticos"
+      ]
+    },
+    {
+      "id": 1025,
+      "Name": [
+        "Improved Dealbreaker Damage",
+        "Dano Aprimorado do Dealbreaker"
+      ]
+    },
+    {
+      "id": 1026,
+      "Name": [
+        "Advanced Light Warping",
+        "Dobra Leve Avançada"
+      ]
+    },
+    {
+      "id": 1027,
+      "Name": [
+        "Superior Light Warping",
+        "Dobra Leve Superior"
+      ]
+    },
+    {
+      "id": 1028,
+      "Name": [
+        "Optimal Light Warping",
+        "Dobra Leve Ótima"
+      ]
+    },
+    {
+      "id": 1029,
+      "Name": [
+        "Augmented Countermeasures",
+        "Contramedidas Aumentadas"
+      ]
+    }
+  ]
+}

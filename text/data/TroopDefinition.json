@@ -1,0 +1,608 @@
+{
+  "type": "TroopDefinition",
+  "idMember": "TroopDefinitionId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Battle Robot Brigade",
+        "Brigada de Robôs de Batalha"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Synthetics Brigade",
+        "Brigada de Sintéticos"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Strike Trooper Brigade",
+        "Brigada de Tropas de Choque"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Heavy Armor Brigade",
+        "Brigada de Blindados Pesados"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Aerospace Defense Brigade",
+        "Brigada de Defesa Aeroespacial"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Special Forces Group",
+        "Grupo de Forças Especiais"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Titan Company",
+        "Companhia Titã"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Trapper Group",
+        "Grupo de Caçadores"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Armored Destroyer Group",
+        "Grupo de Destruidores Blindados"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Defense Group",
+        "Grupo de Defesa"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Hunting Group",
+        "Grupo de Caça"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Mobile Fortress",
+        "Fortaleza Móvel"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Battlematon Brigade",
+        "Brigada de Battlematons"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Gravity Brigade",
+        "Brigada de Gravidade"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Interceptor Brigade",
+        "Brigada de Interceptadores"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Reconaissance Brigade",
+        "Brigada de Reconhecimento"
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "Battle Mech Company",
+        "Companhia de Mechas de Batalha"
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "Conqueror Force",
+        "Força Conquistadora"
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "Armored Conqueror Force",
+        "Força Conquistadora Blindada"
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "Repulser Force",
+        "Força Repulsora"
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Commando Force",
+        "Força de Comandos"
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Assault Titan Force",
+        "Força Titã de Assalto"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Executioner Hive",
+        "Colmeia Carrasco"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Vanguard Hive",
+        "Colmeia Vanguarda"
+      ]
+    },
+    {
+      "id": 24,
+      "Name": [
+        "Defense Hive",
+        "Colmeia de Defesa"
+      ]
+    },
+    {
+      "id": 25,
+      "Name": [
+        "Hidden Hive",
+        "Colmeia Oculta"
+      ]
+    },
+    {
+      "id": 26,
+      "Name": [
+        "Juggernaut Cluster",
+        "Agrupamento Juggernaut"
+      ]
+    },
+    {
+      "id": 27,
+      "Name": [
+        "Defender Brigade",
+        "Brigada de Defesa"
+      ]
+    },
+    {
+      "id": 28,
+      "Name": [
+        "Armored Brigade",
+        "Brigada Blindada"
+      ]
+    },
+    {
+      "id": 29,
+      "Name": [
+        "Interceptor Force",
+        "Força de Interceptadores"
+      ]
+    },
+    {
+      "id": 30,
+      "Name": [
+        "Special Operations Force",
+        "Força de Operações Especiais"
+      ]
+    },
+    {
+      "id": 31,
+      "Name": [
+        "Mobile Titan Force",
+        "Força Móvel Titã"
+      ]
+    },
+    {
+      "id": 32,
+      "Name": [
+        "Robo-Guard Force",
+        "Força Robo-Guarda"
+      ]
+    },
+    {
+      "id": 33,
+      "Name": [
+        "Robo-Mech Force",
+        "Força Robo-Mecânica"
+      ]
+    },
+    {
+      "id": 34,
+      "Name": [
+        "Robo-Battery Group",
+        "Grupo Robo-Bateria"
+      ]
+    },
+    {
+      "id": 35,
+      "Name": [
+        "Robo-Commando Force",
+        "Força Robo-Comando"
+      ]
+    },
+    {
+      "id": 36,
+      "Name": [
+        "Robo-Titan Group",
+        "Grupo Robo-Titã"
+      ]
+    },
+    {
+      "id": 37,
+      "Name": [
+        "Sentinel Force",
+        "Força Sentinela"
+      ]
+    },
+    {
+      "id": 38,
+      "Name": [
+        "Bio-Armor Force",
+        "Força Bio-Armadura"
+      ]
+    },
+    {
+      "id": 39,
+      "Name": [
+        "Landing Repulser Group",
+        "Grupo de Repulsores de Desembarque"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Adaptive Commando Group",
+        "Grupo de Comandos Adaptativos"
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Living Elemental",
+        "Elemental Vivo"
+      ]
+    },
+    {
+      "id": 42,
+      "Name": [
+        "Guardian Brigade",
+        "Brigada Guardiã"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Hunting Party",
+        "Grupo de Caça"
+      ]
+    },
+    {
+      "id": 44,
+      "Name": [
+        "Mercenary Brigade",
+        "Brigada Mercenária"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "War Swarm",
+        "Enxame de Guerra"
+      ]
+    },
+    {
+      "id": 46,
+      "Name": [
+        "Battle Group",
+        "Grupo de Batalha"
+      ]
+    },
+    {
+      "id": 47,
+      "Name": [
+        "Battle Trooper Brigade",
+        "Brigada de Tropas de Combate"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Fighting Clan",
+        "Clã Guerreiro"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "BattleMech Brigade",
+        "Brigada de BattleMechs"
+      ]
+    },
+    {
+      "id": 50,
+      "Name": [
+        "Scout Group",
+        "Grupo de Batedores"
+      ]
+    },
+    {
+      "id": 51,
+      "Name": [
+        "Protector Force",
+        "Força Protetora"
+      ]
+    },
+    {
+      "id": 52,
+      "Name": [
+        "Terminator Brigade",
+        "Brigada Terminator"
+      ]
+    },
+    {
+      "id": 53,
+      "Name": [
+        "WarBot Brigade",
+        "Brigada de WarBots"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Slayer Swarm",
+        "Enxame Matador"
+      ]
+    },
+    {
+      "id": 55,
+      "Name": [
+        "Mech Guardians",
+        "Guardiões Mecânicos"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Octomech Brigade",
+        "Brigada Octomec"
+      ]
+    },
+    {
+      "id": 57,
+      "Name": [
+        "Orbital Web Group",
+        "Grupo Orbital Teia"
+      ]
+    },
+    {
+      "id": 58,
+      "Name": [
+        "Ambush Group",
+        "Grupo de Emboscada"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Octo-Titan",
+        "Octo-Titã"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Behemoth Armored Force",
+        "Força Blindada Beemote"
+      ]
+    },
+    {
+      "id": 61,
+      "Name": [
+        "Interceptor Force",
+        "Força de Interceptadores"
+      ]
+    },
+    {
+      "id": 62,
+      "Name": [
+        "Demolition Force",
+        "Força de Demolição"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Hunter Company",
+        "Companhia de Caçadores"
+      ]
+    },
+    {
+      "id": 64,
+      "Name": [
+        "Battlepod Swarm",
+        "Enxame de Cápsulas de Batalha"
+      ]
+    },
+    {
+      "id": 65,
+      "Name": [
+        "Exo Defense Swarm",
+        "Enxame de Defesa Exoesquelética"
+      ]
+    },
+    {
+      "id": 66,
+      "Name": [
+        "Infiltration Swarm",
+        "Enxame de Infiltração"
+      ]
+    },
+    {
+      "id": 67,
+      "Name": [
+        "Swarm Carrier",
+        "Nave-Mãe de Enxames"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Armored Slayer Swarm",
+        "Enxame Matador Blindado"
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Defender Swarm",
+        "Enxame Defensor"
+      ]
+    },
+    {
+      "id": 70,
+      "Name": [
+        "Assassin Swarm",
+        "Enxame Assassino"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Doom Walkers",
+        "Caminhantes da Perdição"
+      ]
+    },
+    {
+      "id": 72,
+      "Name": [
+        "Swarm Militia",
+        "Milícia do Enxame"
+      ]
+    },
+    {
+      "id": 73,
+      "Name": [
+        "Manta Tank Fever",
+        "Tanque Manta Febril"
+      ]
+    },
+    {
+      "id": 74,
+      "Name": [
+        "Angler Defense Pod",
+        "Cápsula de Defesa Peixe-Angler"
+      ]
+    },
+    {
+      "id": 75,
+      "Name": [
+        "Darkhul Hunter Team",
+        "Equipe de Caçadores Darkhul"
+      ]
+    },
+    {
+      "id": 76,
+      "Name": [
+        "Bound Darkhul",
+        "Darkhul Aprisionado"
+      ]
+    },
+    {
+      "id": 77,
+      "Name": [
+        "Battle Roller Troop",
+        "Tropa de Rolos de Batalha"
+      ]
+    },
+    {
+      "id": 78,
+      "Name": [
+        "Sky Defender Force",
+        "Força Defensora dos Céus"
+      ]
+    },
+    {
+      "id": 79,
+      "Name": [
+        "Elite Hunter Team",
+        "Equipe de Caçadores de Elite"
+      ]
+    },
+    {
+      "id": 80,
+      "Name": [
+        "Megalumpher",
+        "Megalumfante"
+      ]
+    },
+    {
+      "id": 32700,
+      "Name": [
+        "Feudalism Militia",
+        "Milícia Feudal"
+      ]
+    },
+    {
+      "id": 32764,
+      "Name": [
+        "Hive Raider",
+        "Invasor da Colmeia"
+      ]
+    },
+    {
+      "id": 32765,
+      "Name": [
+        "Standard Raider",
+        "Invasor Padrão"
+      ]
+    },
+    {
+      "id": 32766,
+      "Name": [
+        "Standard Militia",
+        "Milícia Padrão"
+      ]
+    },
+    {
+      "id": 32767,
+      "Name": [
+        "Standard Infantry",
+        "Infantaria Padrão"
+      ]
+    }
+  ]
+}
