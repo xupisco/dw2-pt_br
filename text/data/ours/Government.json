@@ -1,0 +1,61 @@
+{
+  "type": "Government",
+  "idMember": "GovernmentId",
+  "items": [
+    {
+      "id": 2,
+      "FeatureExplanations#0": [
+        "[HL]Enterprising Spirit:[/HL] chance of a periodic random positive event that temporarily improves Research, Diplomacy, Espionage or the Military.\\nOccurs approximately once every 10 years on average",
+        "[HL]Espírito Empreendedor:[/HL] chance de um evento positivo aleatório que melhora temporariamente a Pesquisa, a Diplomacia, a Espionagem ou as Forças Armadas.\\nOcorre em média uma vez a cada 10 anos"
+      ]
+    },
+    {
+      "id": 3,
+      "FeatureExplanations#0": [
+        "[HL]Upgraded Militia:[/HL] defending militia troops are much stronger than usual, providing better defense against invaders. When one of your colonies is conquered, any rebellion against the invaders will also produce stronger militia troops as they attempt to return to your empire",
+        "[HL]Milícia Aprimorada:[/HL] as tropas de milícia que defendem suas colônias são muito mais fortes que o normal, oferecendo melhor defesa contra invasores. Quando uma de suas colônias é conquistada, qualquer rebelião contra os invasores também produz milícias mais fortes, na tentativa de voltar ao seu império"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Feudal Obligation:[/HL] doubled Troop Recruitment Rate for 2 years after a war starts",
+        "[HL]Obrigação Feudal:[/HL] Taxa de Recrutamento de Tropas dobrada por 2 anos depois que uma guerra começa"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Privateer Navy:[/HL] Nobles within your empire will fund construction and operation of a small number of Escorts to defend civilian shipping. These ships are funded from your private economy (purchase and maintenance). They cannot be manually controlled",
+        "[HL]Marinha Corsária:[/HL] os nobres do seu império financiam a construção e a operação de um pequeno número de Escoltas para defender a navegação civil. Essas naves são pagas pela sua economia privada (compra e manutenção) e não podem ser controladas manualmente"
+      ]
+    },
+    {
+      "id": 4,
+      "FeatureExplanations#0": [
+        "[HL]Flag Ship:[/HL] can designate one military ship as your empire Flag ship. Flag ships have +10% Targeting, Countermeasures, Ship Maneuvering, Ship Speed and Damage Control. When your Flag ship destroys an enemy military ship of equal or greater size your empire receives a one-year happiness bonus. When your Flag ship is destroyed your empire receives a one-year happiness penalty. To assign a military ship as your Flag ship, right-click the ship for a popup menu option",
+        "[HL]Nave-Almirante:[/HL] você pode designar uma nave militar como a Nave-Almirante do seu império. Ela tem +10% de Mira, Contramedidas, Manobrabilidade, Velocidade e Controle de Danos. Quando sua Nave-Almirante destrói uma nave militar inimiga de tamanho igual ou maior, seu império recebe um bônus de felicidade por um ano. Quando ela é destruída, seu império recebe uma penalidade de felicidade por um ano. Para designar uma nave militar como Nave-Almirante, clique nela com o botão direito e escolha a opção no menu"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Always Justified:[/HL] all wars you declare are always considered justified by your population, thus slowing the growth rate of war weariness",
+        "[HL]Sempre Justificado:[/HL] sua população considera justificadas todas as guerras que você declara, o que torna mais lento o crescimento da fadiga de guerra"
+      ]
+    },
+    {
+      "id": 5,
+      "FeatureExplanations#0": [
+        "[HL]War World:[/HL] can manually initiate a temporary War World event at one of your colonies for +100% boosts to Troop Recruitment, Ship Construction and Facility Construction, but with reduced colony happiness. War World lasts for two years and costs 20,000 credits to initiate",
+        "[HL]Mundo de Guerra:[/HL] você pode iniciar manualmente um evento temporário de Mundo de Guerra em uma de suas colônias, com +100% de Recrutamento de Tropas, Construção de Naves e Construção de Instalações, mas com menos felicidade na colônia. O Mundo de Guerra dura dois anos e custa 20.000 créditos para iniciar"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Reassuring Security:[/HL] high troop presence at your colonies adds up to +5 happiness. This colony approval factor starts when you have at least half the expected troop levels to defend the colony. Check the colony approval factors in the Selection Panel for details",
+        "[HL]Segurança Tranquilizadora:[/HL] uma grande presença de tropas nas suas colônias dá até +5 de felicidade. Esse fator de aprovação começa a valer quando a colônia tem pelo menos metade das tropas esperadas para defendê-la. Veja os fatores de aprovação da colônia no Painel de Seleção para mais detalhes"
+      ]
+    },
+    {
+      "id": 7,
+      "FeatureExplanations#0": [
+        "[HL]Intuitive Jumps:[/HL] Hyperjump accuracy doubled when exiting a jump at a location where your empire has an established presence (colony or base)",
+        "[HL]Saltos Intuitivos:[/HL] precisão do hipersalto dobrada ao sair de um salto em um local onde seu império já tem presença (colônia ou base)"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]War Hive:[/HL] Population growth rate increases by +50% during war time",
+        "[HL]Colmeia de Guerra:[/HL] a taxa de crescimento populacional aumenta +50% em tempos de guerra"
+      ]
+    }
+  ]
+}

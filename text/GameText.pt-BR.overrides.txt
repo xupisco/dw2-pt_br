@@ -10,6 +10,17 @@ Development		;Desenvolv.
 Corruption Losses		;Corrupção
 Gross Tax Revenue		;Impostos Brutos
 Net Tax Revenue		;Impostos Líquidos
+Tax Rate		;Impostos
+Private Cashflow		;Fluxo Privado
+Unused Excess		;Excedente Livre
+ExpenseType ShipMaintenance		;Manut. de Naves e Bases
+ExpenseType ShipMaintenance Short		;Manut. de Naves
+ExpenseType TroopMaintenance		;Manut. de Tropas
+ExpenseType FacilityMaintenance		;Manut. de Instalações
+ExpenseType ColonyGrowthFunding		;Cresc. Colonial
+IncomeType PrivateColonyRevenue		;Receita Colonial Privada
+ExpenseType PrivateShipMaintenance		;Manut. de Naves Privadas
+ExpenseType PrivateShipBuilding		;Constr. de Naves Privadas
 
 GameTaskType Short InitiateCrashResearch		;Iniciar Pesquisa Acelerada
 
@@ -42,7 +53,101 @@ Select Ship Hull with Components Explanation		;Gera um projeto de nave com os me
 Message SubType ShipDocked		;Nave Atracada
 Message SubType ShadowNetThreatEmpires		;ShadowNet: Impérios Ameaçadores
 Message SubType ShadowNetOffers		;ShadowNet: Ofertas
-X idle Fleets		;{0} frotas ociosas
+X idle Fleets		;Frotas ociosas: {0}
 Right-click to initiate Crash Research program for X credits		;Clique com o botão direito para iniciar um programa de pesquisa acelerada por {0} créditos
 Basic Tour		;Tour Básico
 Includes X Militia		;inclui {0} de milícia
+War Weariness		;Fadiga de Guerra
+BonusType WarWearinessReduction		;Redução da Fadiga de Guerra
+War Weariness Positive Explanation OTHER		;Declarações de guerra injustificadas contra {0} aumentaram a determinação de sua população, resultando em um nível líquido positivo de fadiga de guerra
+
+Medium Spaceport		;Porto Esp. Médio
+Large Spaceport		;Porto Esp. Grande
+
+Fuel Tanker		;Nave-Tanque
+Fuel Tankers		;Naves-Tanque
+GameTaskType Short FleetSignalFuelTankers		;Reabastecer com Naves-Tanque
+Waiting for fuel tanker		;Aguardando nave-tanque
+Waiting for Fuel Tankers		;Aguardando Naves-Tanque
+Note that this excludes fleet Fuel Tankers		;Observe que isso exclui as Naves-Tanque da frota, que são atualizadas separadamente
+Refuel from Fuel Tankers		;Reabastecer com Naves-Tanque
+No fuel tankers in fleet		;Nenhuma nave-tanque na frota
+Fleet must be idle to request Tanker refuelling		;A frota deve estar inativa para solicitar reabastecimento por Nave-Tanque
+No Fuel Tankers are currently available		;Nenhuma Nave-Tanque está disponível no momento
+Fleet Fuel Tanker Explanation Manual		;Esta Nave-Tanque da Frota está [HL]controlada manualmente[/HL]. Ela irá [B]se mover com a frota[/B].\nVocê deve direcionar manualmente esta nave para minerar ou carregar combustível.\nTambém é possível reabastecer manualmente as naves da frota, individualmente ou usando o comando 'Reabastecer com Naves-Tanque' da frota
+Fleet Fuel Tanker Explanation Automated		;Esta Nave-Tanque da Frota está [HL]automatizada[/HL]. Embora designada para a frota, ela irá [B]operar de forma independente para minerar ou carregar combustível[/B].\nTambém reabastecerá automaticamente a frota conforme necessário.\nObserve que você também pode usar o comando 'Reabastecer com Naves-Tanque' da frota para iniciar o reabastecimento
+Refugee Fleet Situation Introduction		;[BAD]Cruéis invasores alienígenas nos forçaram a fugir de nosso mundo natal, e estamos em fuga![/BAD]\n\nVocê não possui colônias. Em vez disso, começa com uma pequena frota de naves, incluindo algumas naves militares, algumas naves-tanque, algumas naves de exploração e sua única Nave-Colônia. Seu objetivo é estabelecer um novo mundo natal, depois escolher um novo governo e fazer a transição para o jogo normal.\n\n[B]Mas para onde iremos?[/B]\n\nMitos antigos registram uma época no passado distante em que um grupo do nosso povo foi exilado, deixando nosso mundo natal para trás e viajando longe através das estrelas para estabelecer seu próprio novo mundo. Com o tempo, o contato com eles foi perdido. [HL]Será que podemos encontrá-los novamente e unir forças?[/HL]\n\n[B]Temos várias pistas sobre sua localização na galáxia. Devemos viajar para essas coordenadas (marcadas em nosso mapa) e investigar.[/B] Talvez acabemos encontrando nossos irmãos há muito perdidos e nos reunindo a eles novamente.\n\nAlternativamente, se não conseguirmos encontrá-los, também podemos estabelecer uma nova colônia por conta própria. Temos uma enorme Nave-Colônia contendo toda a população restante de nossa facção. Podemos usá-la para estabelecer nosso novo mundo natal. Devemos procurar cuidadosamente por um planeta adequado para nossa raça. É essencial proteger nossa Nave-Colônia. Se a perdermos, perdemos tudo.\n\nUma vez que estabelecermos nosso novo mundo natal, selecionaremos um novo governo e faremos a transição para um império normal, com todos os recursos habituais: pesquisa, construção, mineração e mais colonização. Se não selecionarmos manualmente um novo governo em 2-3 meses, um governo padrão será automaticamente escolhido para nós
+
+GameTaskType SetEmpireFlagShip		;Definir {0} como Nave-Almirante do império
+GameTaskType Short SetEmpireFlagShip		;Definir Nave-Almirante do Império
+Empire Flag Ship		;Nave-Almirante do Império
+Already flag ship for empire		;Já é a nave-almirante do império
+Only military ships can be the empire Flag ship		;Apenas naves militares podem ser a nave-almirante do império
+Destroy Shakturi Flag Ship		;Destruir Nave-Almirante Shakturi
+ShakturiMissionIntro_DestroyShakturiFlagship		;Criaturas vivas, uma oportunidade notável se apresenta.\n\nOs Shakturi colocam pessoal e pesquisas significativos a bordo de suas naves-almirante. Destruí-la será um golpe monumental para o inimigo, um que prejudicará sua capacidade de continuar seu ataque.\n\nNós os instamos a reunir suas forças e [HL]destruir a nave-almirante Shakturi '{0}'[/HL]. Deem um golpe pela liberdade galáctica!
+
+Population in FACTION		;População em {0}
+Prevent Colonization With Secondary Races		;Impedir Colonização com Raças Secundárias
+PolicyExplanation PreventColonizationWithSecondaryRaces		;Define se raças não dominantes são usadas para colonizar novos mundos desabitados.\n\nCom isso, apenas a sua primeira raça, a principal, coloniza novos mundos: outras raças obtidas de colônias independentes ou por migração não fundam novas colônias.\n\nIsso limita os mundos disponíveis para colonização aos adequados para a sua raça dominante e, portanto, reduz a diversidade da sua população.
+Default Diplomatic Strategy for Independent Colonies		;Estratégia Diplomática Padrão para Colônias Independentes
+PolicyExplanation IndependentColonyDefaultDiplomaticStrategy		;A estratégia diplomática padrão para colônias independentes quando a relação está automatizada. Deixar como 'Sem Padrão' faz a lógica de diplomacia escolher uma estratégia adequada para cada colônia (quando a Diplomacia está automatizada). Só vale ao jogar como um império comum (não pirata).
+DiplomaticStrategy No Default		;Sem Padrão
+Default Diplomatic Strategy for Pirates		;Estratégia Diplomática Padrão para Piratas
+PolicyExplanation PirateFactionDefaultDiplomaticStrategy		;A estratégia diplomática padrão para piratas quando a relação está automatizada. Deixar como 'Sem Padrão' faz a lógica de diplomacia escolher uma estratégia adequada para cada facção pirata (quando a Diplomacia está automatizada). Só vale ao jogar como um império comum (não pirata).\n\nDefinir como 'Conquistar' torna hostis todas as relações com piratas. [HL]Isso inclui cancelar quaisquer outros tratados (Proteção, Não Agressão etc.)[/HL]. Assim fica mais difícil para os piratas estacionarem perto das suas colônias para espalhar influência nelas.
+DiplomaticStrategy NoPreference		;Sem Preferência
+Known Influenced Colonies		;Colônias Influenciadas Conhecidas
+Known Influenced Population		;População Influenciada Conhecida
+Known Colony Crime Revenue		;Receita Criminal Conhecida
+Ransom		;Resgate
+
+BonusType ConstructionSpeedAllShips		;Veloc. Constr. de Naves
+BonusType ConstructionSpeedCivilian		;Veloc. Constr. Naves Civis
+BonusType ConstructionSpeedMilitary		;Veloc. Constr. Naves Militares
+BonusType ConstructionSpeedColonyShip		;Veloc. Constr. Naves Coloniais
+BonusType ConstructionSpeedFacility		;Veloc. Constr. Instalações
+BonusType ShipMaintenanceAll		;Economia Manut. Naves
+BonusType ShipMaintenanceCivilian		;Economia Manut. Naves Civis
+BonusType ShipMaintenanceMilitary		;Economia Manut. Naves Militares
+BonusType ShipMaintenanceBases		;Economia Manut. Bases
+BonusType TroopMaintenance		;Economia Manut. Tropas
+
+Build Cost		;Custo
+Ship Count		;Quantidade
+Date Created		;Criado em
+Auto Design		;Atualiz. de Casco
+Mark Selected As Active		;Marcar como Ativos
+Mark Selected As Obsolete		;Marcar como Obsoletos
+Mark Selected As Auto Retrofit		;Marcar como\nRetrofit Automático
+Mark Selected As Manual Retrofit		;Marcar como\nRetrofit Manual
+Mark Selected As Auto Hull Upgrade		;Marcar como\nAtualização Auto. de Casco
+Mark Selected As Manual Hull Upgrade		;Marcar como\nAtualização Manual de Casco
+
+Cockpit Mode		;Modo Cabine
+Cockpit GamePad Settings		;Controle no Modo Cabine
+CockpitTaskType HeadingLeft		;Rumo - Esquerda
+CockpitTaskType HeadingRight		;Rumo - Direita
+CockpitTaskType PitchUp		;Arfagem - Cima
+CockpitTaskType PitchDown		;Arfagem - Baixo
+CockpitTaskType RollLeft		;Rolagem - Esquerda
+CockpitTaskType RollRight		;Rolagem - Direita
+CockpitTaskType Accelerate		;Acelerar
+CockpitTaskType Decelerate		;Desacelerar
+CockpitTaskType MaximumSpeed		;Velocidade Máxima
+CockpitTaskType MinimumSpeed		;Velocidade Mínima
+CockpitTaskType FirePrimaryWeapon		;Disparar Arma Primária
+CockpitTaskType FireSecondaryWeapon		;Disparar Arma Secundária
+CockpitTaskType CycleNextTarget		;Próximo Alvo Hostil no Local
+CockpitTaskType CyclePreviousTarget		;Alvo Hostil Anterior no Local
+CockpitTaskType CycleNextItem		;Próximo Item no Local
+CockpitTaskType CyclePreviousItem		;Item Anterior no Local
+CockpitTaskType AutoFireAtTarget		;Disparo Automático no Alvo
+Cockpit Mode Manual Control Explanation		;Esta nave já está cumprindo uma missão ({0})\nPara controlar uma nave manualmente no Modo Cabine, cancele a missão dela primeiro
+TerritoryFlagStatus		;Bandeiras de Território
+Settings Explanation TerritoryFlagStatus		;Define quando as bandeiras de território dos impérios aparecem no mapa da galáxia com zoom afastado: sempre, nunca ou só com a sobreposição de Diplomacia ativa.
+TerritoryFlagStatus On		;Sempre, com zoom afastado
+TerritoryFlagStatus Diplomacy Overlay		;Com a sobreposição de Diplomacia ativa
+TerritoryFlagStatus Off		;Nunca
+Lone Pirate Relations		;Relações com Piratas Solitários
+Shadowport Relations		;Relações com Portos Sombrios
+Cycle Lone Pirate View Mode		;Alternar Visão de Pirata Solitário
+Lone Pirates only		;Só Piratas Solitários

@@ -181,7 +181,7 @@
       "id": 24,
       "Name": [
         "Small Fuel Tanker",
-        "Pequeno Tanque de Combustível"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -594,14 +594,14 @@
       "id": 82,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
       "id": 83,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -972,7 +972,7 @@
       "id": 131,
       "Name": [
         "Small Fuel Tanker",
-        "Pequeno Tanque de Combustível"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -1112,7 +1112,7 @@
       "id": 151,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -1378,7 +1378,7 @@
       "id": 186,
       "Name": [
         "Small Fuel Tanker",
-        "Pequeno Petroleiro"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -1518,7 +1518,7 @@
       "id": 206,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -1924,7 +1924,7 @@
       "id": 261,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -4698,7 +4698,7 @@
       "id": 594,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -4908,7 +4908,7 @@
       "id": 609,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -5601,7 +5601,7 @@
       "id": 659,
       "Name": [
         "Small Fuel Tanker",
-        "Petroleiro Pequeno"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -5811,7 +5811,7 @@
       "id": 674,
       "Name": [
         "Small Fuel Tanker",
-        "Pequeno Petroleiro"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -5874,7 +5874,7 @@
       "id": 679,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -6077,7 +6077,7 @@
       "id": 694,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -6805,28 +6805,28 @@
       "id": 764,
       "Name": [
         "Medium Fuel Tanker",
-        "Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
       "id": 765,
       "Name": [
         "Medium Fuel Tanker",
-        "Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
       "id": 766,
       "Name": [
         "Medium Fuel Tanker",
-        "Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
       "id": 767,
       "Name": [
         "Medium Fuel Tanker",
-        "Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
@@ -7085,7 +7085,7 @@
       "id": 805,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -7673,7 +7673,7 @@
       "id": 890,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -8016,7 +8016,7 @@
       "id": 939,
       "Name": [
         "Medium Fuel Tanker",
-        "Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
@@ -8142,7 +8142,7 @@
       "id": 957,
       "Name": [
         "Small Fuel Tanker",
-        "Pequeno Tanque de Combustível"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -8275,7 +8275,7 @@
       "id": 977,
       "Name": [
         "Medium Fuel Tanker",
-        "Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
@@ -8737,7 +8737,7 @@
       "id": 1043,
       "Name": [
         "Small Fuel Tanker",
-        "Navio-Tanque de Combustível Pequeno"
+        "Nave-Tanque Pequena"
       ]
     },
     {
@@ -8793,7 +8793,7 @@
       "id": 1052,
       "Name": [
         "Medium Fuel Tanker",
-        "Navio-Tanque de Combustível Médio"
+        "Nave-Tanque Média"
       ]
     },
     {
@@ -8877,7 +8877,7 @@
       "id": 1064,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -9437,7 +9437,7 @@
       "id": 1150,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -10134,7 +10134,7 @@
       "id": 1250,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {
@@ -10729,7 +10729,7 @@
       "id": 1336,
       "Name": [
         "Large Fuel Tanker",
-        "Petroleiro Grande"
+        "Nave-Tanque Grande"
       ]
     },
     {

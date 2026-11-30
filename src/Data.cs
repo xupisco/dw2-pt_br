@@ -39,13 +39,18 @@ internal static class Data
             Log.Error("Data folder not found: " + folder);
             return;
         }
-        foreach (string path in Directory.GetFiles(folder, "*.json"))
+        // text\data\*.json are generated from the upstream translation; text\data\ours\*.json are ours. Same type: merged.
+        foreach (string path in Directory.GetFiles(folder, "*.json", SearchOption.AllDirectories).OrderBy(p => p.Length).ThenBy(p => p))
         {
             try
             {
                 using var doc = JsonDocument.Parse(File.ReadAllText(path));
                 var root = doc.RootElement;
-                var kind = new Kind { Type = root.GetProperty("type").GetString(), IdMember = root.GetProperty("idMember").GetString() };
+                string typeName = root.GetProperty("type").GetString();
+                if (!kinds.TryGetValue(typeName, out var kind))
+                {
+                    kind = new Kind { Type = typeName, IdMember = root.GetProperty("idMember").GetString() };
+                }
                 int entries = 0;
                 foreach (var item in root.GetProperty("items").EnumerateArray())
                 {
@@ -68,7 +73,7 @@ internal static class Data
                     }
                 }
                 kinds[kind.Type] = kind;
-                Log.Info($"Data {kind.Type}: {entries} texts");
+                Log.Info($"Data {kind.Type}: {entries} texts from {Path.GetRelativePath(folder, path)}");
             }
             catch (Exception e)
             {
@@ -181,8 +186,26 @@ internal static class Data
         }
         foreach (var (fieldName, values) in fields)
         {
-            var get = Getter(type, fieldName);
-            var set = Setter(type, fieldName);
+            // "FeatureExplanations#1": the second string of a list field.
+            Func<object, object> get;
+            Action<object, object> set;
+            int hash = fieldName.IndexOf('#');
+            if (hash > 0)
+            {
+                var getList = Getter(type, fieldName.Substring(0, hash));
+                int index = int.Parse(fieldName.Substring(hash + 1));
+                if (getList == null)
+                {
+                    continue;
+                }
+                get = o => getList(o) is IList l && index < l.Count ? l[index] : null;
+                set = (o, v) => ((IList)getList(o))[index] = v;
+            }
+            else
+            {
+                get = Getter(type, fieldName);
+                set = Setter(type, fieldName);
+            }
             if (get == null || set == null)
             {
                 continue;

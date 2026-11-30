@@ -11,7 +11,7 @@ New-Item -ItemType Directory -Force $outDir | Out-Null
 
 # Item element -> the fields we translate. Left out on purpose:
 #   Race.Name (race names name files: dialog\human.txt, policy\Human.xml, ShipHulls_Human.xml),
-#   GameEvent / CharacterRoom / templates (other data refers to them by name).
+#   GameEvent / CharacterRoom (other data refers to them by name).
 $fields = @{
     ComponentDefinition           = @('Name')
     ResearchProjectDefinition     = @('Name')
@@ -27,6 +27,8 @@ $fields = @{
     SpaceItemDefinition           = @('Name', 'Description')
     FixedStructureDefinition      = @('Name')
     ColonyEventDefinition         = @('Name', 'Description')
+    FleetTemplate                 = @('Name')   # by FleetTemplateId; nothing refers to them by name
+    ArmyTemplate                  = @('Name')   # by ArmyTemplateId
 }
 
 function Load-Xml($path) { $x = New-Object xml; $x.Load($path); $x }
@@ -36,6 +38,15 @@ function Child($node, $name) { Children $node | Where-Object { $_.get_LocalName(
 # Our corrections to the upstream Portuguese (regex -> replacement), applied to every value.
 $fixes = [ordered]@{
     '\[Cça?\]' = '[Caça]'   # [Ftr] (fighter): upstream wrote [Cça] and [Cç]
+    # Fuel Tanker: upstream mixed Petroleiro and Navio-Tanque; we use Nave-Tanque (feminine, like the other ship classes)
+    'Navio-Tanque de Combustível Médio' = 'Nave-Tanque Média'
+    'Navio-Tanque de Combustível Pequeno' = 'Nave-Tanque Pequena'
+    'Tanque de Combustível Médio' = 'Nave-Tanque Média'
+    'Pequeno Tanque de Combustível' = 'Nave-Tanque Pequena'
+    'Pequeno Petroleiro' = 'Nave-Tanque Pequena'
+    'Petroleiro Pequeno' = 'Nave-Tanque Pequena'
+    'Petroleiro Grande'  = 'Nave-Tanque Grande'
+    'Petroleiro'         = 'Nave-Tanque'
 }
 function Fix([string]$s) { foreach ($k in $fixes.Keys) { $s = $s -creplace $k, $fixes[$k] }; $s }
 function N([string]$s) { if ($null -eq $s) { $s } else { $s.Replace("`r`n", "`n").Replace("`r", "`n") } }

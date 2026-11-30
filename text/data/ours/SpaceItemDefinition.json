@@ -1,0 +1,13 @@
+{
+  "type": "SpaceItemDefinition",
+  "idMember": "SpaceItemDefinitionId",
+  "items": [
+    { "id": 58, "Name": [ "Abandoned Cruiser", "Cruzador Abandonado" ] },
+    { "id": 59, "Name": [ "Abandoned Cruiser", "Cruzador Abandonado" ] },
+    { "id": 60, "Name": [ "Abandoned Cruiser", "Cruzador Abandonado" ] },
+    { "id": 61, "Name": [ "Abandoned Frigate", "Fragata Abandonada" ] },
+    { "id": 62, "Name": [ "Abandoned Destroyer", "Destroyer Abandonado" ] },
+    { "id": 63, "Name": [ "Abandoned Troop Transport", "Transporte de Tropas Abandonado" ] },
+    { "id": 64, "Name": [ "Abandoned Battleship", "Encouraçado Abandonado" ] }
+  ]
+}

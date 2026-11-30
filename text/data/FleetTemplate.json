@@ -1,0 +1,118 @@
+{
+  "type": "FleetTemplate",
+  "idMember": "FleetTemplateId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Attack Fleet - Escorts",
+        "Frota de Ataque - Escoltas"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Attack Fleet",
+        "Frota de Ataque"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Raiding Force - Escorts",
+        "Força de Incursão - Escoltas"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Raiding Force",
+        "Força de Incursão"
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Defense Fleet - Escorts",
+        "Frota de Defesa - Escoltas"
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Defense Fleet",
+        "Frota de Defesa"
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "Invasion Fleet",
+        "Frota de Invasão"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Attack Fleet - Escorts",
+        "Frota de Ataque - Escoltas"
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "Attack Fleet",
+        "Frota de Ataque"
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Raiding Force - Escorts",
+        "Força de Incursão - Escoltas"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Raiding Force",
+        "Força de Incursão"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Defense Fleet - Escorts",
+        "Frota de Defesa - Escoltas"
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Defense Fleet",
+        "Frota de Defesa"
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "Invasion Fleet",
+        "Frota de Invasão"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Pirate Fleet",
+        "Frota Pirata"
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "Pirate Raiders",
+        "Piratas Incursores"
+      ]
+    }
+  ]
+}

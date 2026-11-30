@@ -1,0 +1,34 @@
+{
+  "type": "ArmyTemplate",
+  "idMember": "ArmyTemplateId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Invasion Army",
+        "Exército de Invasão"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Standard Colony Defense Army",
+        "Exército Padrão de Defesa Colonial"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Major Colony Defense Army",
+        "Exército Principal de Defesa Colonial"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Border Colony Defense Army",
+        "Exército de Defesa de Fronteira Colonial"
+      ]
+    }
+  ]
+}

@@ -59,13 +59,27 @@ com crédito no README e na Workshop.
     `WeaponInterceptComponentTargetingBonus`, `WeaponInterceptEnergyPerShot`, `WeaponInterceptFireRate`.
 - [x] 0.0.3: `text\GameText.pt-BR.overrides.txt` (nosso, aplicado por cima do texto dele): 12 rótulos curtos
   (tooltip de componente, tela da colônia), "Iniciar Pesquisa de Naufrágio" → "Pesquisa Acelerada" (erro dele),
-  as 33 chaves que faltaram no log. `[Cça]`/`[Cç]` → `[Caça]` no gerador (`$fixes`). (2026-11-30) Instalada, não testada.
+  as 33 chaves que faltaram no log. `[Cça]`/`[Cç]` → `[Caça]` no gerador (`$fixes`). (2026-11-30) Testada pelo
+  Leandro com as marcas desligadas (`ptbr.json` apagado): painéis da colônia, economia, financiamento,
+  personagens, recursos, modelos de frota e projetos revisados caso a caso.
+- [x] 0.0.4 (2026-11-30): revisão dos painéis (144 entradas no arquivo de ajustes).
+  - Formas curtas: "Manut." (despesas e bônus), "Veloc. Constr." (bônus), "Porto Esp. Pequeno/Médio/Grande",
+    Impostos, Fluxo Privado, Excedente Livre, Custo, Quantidade, Criado em, Atualiz. de Casco,
+    "Marcar como…" nos botões de Projetos, "Frotas ociosas: {0}" (o jogo não tem plural).
+  - Termos unificados: **Nave-Tanque** (ele misturava Petroleiro, Navio-Tanque, Tanque de Combustível; 14 textos
+    e 29 cascos, regra no gerador), **Nave-Almirante** para Flag Ship (ele misturava Capitânia/Almirante/
+    Bandeira; "Nave Capital" confundiria com Capital Ship), **Fadiga de Guerra**.
+  - Mantidos: Destroyer, [P]/[M]/[G], Desgaste→Fadiga só, Contra-Inteligência (Contraespionagem não ganha espaço).
+  - Novos dados: características especiais dos governos (`FeatureExplanations`, lista de textos; o mod agora
+    traduz `Campo#índice`), em `text\data\ours\` (nosso, não gerado); 7 itens abandonados; modelos de frota e
+    exército (por id, nada os referencia pelo nome).
+  - Chaves novas do jogo: políticas (raças secundárias, estratégia padrão), Modo Cabine, bandeiras de território,
+    relações com piratas solitários. *Overlay* = "Sobreposição", como no texto dele.
 - [ ] Ordem "Continental Planeta" (tipo + "Planeta" montado no código).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
-- [ ] Glossário de termos (revisão do Leandro).
-- [ ] Completar as 630 chaves e revisar as que mudaram em inglês desde o snapshot dele (`reference\upstream\GameText.en.txt`).
-- [ ] XMLs por id: componentes, pesquisas, eventos, raças, governos, instalações, recursos.
-- [ ] Galactopédia, diálogos, tour, dicas.
+- [ ] Completar as ~600 chaves restantes (o modo Pirata Solitário inteiro é novo e está em inglês) e revisar as que
+  mudaram em inglês desde o snapshot dele (`reference\upstream\GameText.en.txt`).
+- [ ] Galactopédia, diálogos, tour, dicas de carregamento (`data\Hints.txt`).
 - [ ] Overview em pt-BR (idioma do launcher: chave `Language` nas opções).
 - [ ] README em inglês, `mod.json` final, repo no GitHub, Workshop.
