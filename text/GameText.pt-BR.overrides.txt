@@ -114,7 +114,7 @@ BonusType TroopMaintenance		;Economia Manut. Tropas
 Build Cost		;Custo
 Ship Count		;Quantidade
 Date Created		;Criado em
-Auto Design		;Atualiz. de Casco
+Auto Design		;Atualização
 Mark Selected As Active		;Marcar como Ativos
 Mark Selected As Obsolete		;Marcar como Obsoletos
 Mark Selected As Auto Retrofit		;Marcar como\nRetrofit Automático
