@@ -11,7 +11,8 @@ New-Item -ItemType Directory -Force $outDir | Out-Null
 
 # Item element -> the fields we translate. Left out on purpose:
 #   Race.Name (race names name files: dialog\human.txt, policy\Human.xml, ShipHulls_Human.xml),
-#   GameEvent / CharacterRoom (other data refers to them by name).
+#   GameEvent.Name / GeneratedItemName / CharacterRoom (other data refers to them by name).
+#   GameEvents are keyed by their English Name (they have no id); their shown texts are translated.
 $fields = @{
     ComponentDefinition           = @('Name')
     ResearchProjectDefinition     = @('Name')
@@ -29,7 +30,12 @@ $fields = @{
     ColonyEventDefinition         = @('Name', 'Description')
     FleetTemplate                 = @('Name')   # by FleetTemplateId; nothing refers to them by name
     ArmyTemplate                  = @('Name')   # by ArmyTemplateId
+    GameEvent                     = @('Title', 'Description')
 }
+# Items with no numeric id: the member that identifies them (never translated).
+$idOverride = @{ GameEvent = 'Name' }
+# Lists of sub-items whose fields are shown: list -> fields; written as "List#index.Field".
+$nested = @{ GameEvent = @{ TriggerActions = @('MessageTitle', 'Description', 'ChoiceButtonText'); PlacementActions = @('MessageTitle', 'Description', 'ChoiceButtonText') } }
 
 function Load-Xml($path) { $x = New-Object xml; $x.Load($path); $x }
 function Children($node) { @($node.ChildNodes | Where-Object NodeType -eq 'Element') }
@@ -48,9 +54,27 @@ $fixes = [ordered]@{
     'Petroleiro Grande'  = 'Nave-Tanque Grande'
     'Petroleiro'         = 'Nave-Tanque'
     'Escâneres' = 'Scanners'; '(?-i)escâneres' = 'scanners'; 'Escâner' = 'Scanner'; '(?-i)escâner' = 'scanner'
-    'acordos de corso' = 'Contratos de Pirataria'; 'Chefe Saqueador' = 'Chefe Incursor'; 'Saqueadores' = 'Incursores'; 'saqueiam colônias' = 'fazem incursões em colônias'   # Raid = Incursão
+    'Sendero dos Antigos' = 'Senda dos Antigos'; 'acordos de corso' = 'Contratos de Pirataria'; 'Chefe Saqueador' = 'Chefe Incursor'; 'Saqueadores' = 'Incursores'; 'saqueiam colônias' = 'fazem incursões em colônias'   # Raid = Incursão
 }
 function Fix([string]$s) { foreach ($k in $fixes.Keys) { $s = $s -creplace $k, $fixes[$k] }; $s }
+function IdOf($item, $type) {
+    if ($idOverride.ContainsKey($type)) { $n = Child $item $idOverride[$type]; if ($n) { return , @($idOverride[$type], $n.InnerText) }; return $null }
+    $n = Children $item | Where-Object { $_.get_LocalName() -like '*Id' } | Select-Object -First 1
+    if ($n) { , @($n.get_LocalName(), $n.InnerText) } else { $null }
+}
+function FieldNodes($item, $type) {
+    $r = [ordered]@{}
+    foreach ($f in $fields[$type]) { $n = Child $item $f; if ($n) { $r[$f] = $n } }
+    if ($nested.ContainsKey($type)) {
+        foreach ($list in $nested[$type].Keys) {
+            $ln = Child $item $list
+            if (-not $ln) { continue }
+            $subs = @(Children $ln)
+            for ($j = 0; $j -lt $subs.Count; $j++) { foreach ($f in $nested[$type][$list]) { $n = Child $subs[$j] $f; if ($n) { $r["$list#$j.$f"] = $n } } }
+        }
+    }
+    $r
+}
 function N([string]$s) { if ($null -eq $s) { $s } else { $s.Replace("`r`n", "`n").Replace("`r", "`n") } }
 
 # The game's own English, per item type and id, from the installed data folder (base game; DLC files only if installed).
@@ -60,13 +84,14 @@ foreach ($file in Get-ChildItem (Join-Path $GameDir 'data') -Filter *.xml) {
     foreach ($item in Children $x.DocumentElement) {
         $type = $item.get_LocalName()
         if (-not $fields.ContainsKey($type)) { continue }
-        $idNode = Children $item | Where-Object { $_.get_LocalName() -like '*Id' } | Select-Object -First 1
-        if (-not $idNode) { continue }
-        foreach ($f in $fields[$type]) {
-            $n = Child $item $f
+        $idPair = IdOf $item $type
+        if (-not $idPair) { continue }
+        $nodes = FieldNodes $item $type
+        foreach ($f in $nodes.Keys) {
+            $n = $nodes[$f]
             # Ids repeat across files (ShipHulls_<race>.xml reuses ShipHulls.xml ids), so keep every English value.
             if ($n) {
-                $k = "$type|$($idNode.InnerText)|$f"
+                $k = "$type|$($idPair[1])|$f"
                 if (-not $current.ContainsKey($k)) { $current[$k] = [System.Collections.Generic.HashSet[string]]::new() }
                 [void]$current[$k].Add((N $n.InnerText))
             }
@@ -90,16 +115,19 @@ foreach ($en in Get-ChildItem (Join-Path $Upstream 'en') -Filter *.xml) {
     for ($i = 0; $i -lt $ie.Count; $i++) {
         $type = $ie[$i].get_LocalName()
         if (-not $fields.ContainsKey($type)) { continue }
-        $idName = (Children $ie[$i] | Where-Object { $_.get_LocalName() -like '*Id' } | Select-Object -First 1)
-        if (-not $idName) { continue }
-        $idMember = $idName.get_LocalName()
-        $id = $idName.InnerText
-        $idPt = (Child $ip[$i] $idMember).InnerText
-        if ($idPt -ne $id) { Write-Warning "${base} item ${i}: id $id vs $idPt; skipped"; continue }
+        $idPair = IdOf $ie[$i] $type
+        if (-not $idPair) { continue }
+        $idMember = $idPair[0]
+        $id = $idPair[1]
+        if (-not $idOverride.ContainsKey($type)) {
+            $idPt = (Child $ip[$i] $idMember).InnerText
+            if ($idPt -ne $id) { Write-Warning "${base} item ${i}: id $id vs $idPt; skipped"; continue }
+        }
         if (-not $byType.ContainsKey($type)) { $byType[$type] = [ordered]@{ type = $type; idMember = $idMember; items = [System.Collections.Generic.List[object]]::new() } }
-        $entry = [ordered]@{ id = [int]$id }
-        foreach ($f in $fields[$type]) {
-            $ne = Child $ie[$i] $f; $np = Child $ip[$i] $f
+        $entry = [ordered]@{ id = $(if ($idOverride.ContainsKey($type)) { $id } else { [int]$id }) }
+        $enNodes = FieldNodes $ie[$i] $type; $ptNodes = FieldNodes $ip[$i] $type
+        foreach ($f in $enNodes.Keys) {
+            $ne = $enNodes[$f]; $np = $ptNodes[$f]
             if (-not $ne -or -not $np) { continue }
             $e = N $ne.InnerText; $p = Fix (N $np.InnerText)
             # The game writes line breaks as a literal \n; the upstream Portuguese sometimes has real ones instead.
@@ -124,5 +152,6 @@ foreach ($t in $byType.Values) {
 }
 Write-Host "`nFields (type field state: count):"
 $report.GetEnumerator() | Sort-Object Name | ForEach-Object { "  {0}: {1}" -f $_.Name, $_.Value }
+
 
 

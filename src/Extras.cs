@@ -153,7 +153,13 @@ internal static class Extras
                 topic.Text = topic.Text != null && topic.Text.Contains("\r\n") ? article.Replace("\n", "\r\n") : article;
                 texts++;
             }
-            if (topic.Title != null && titles.TryGetValue(topic.Title, out string pt))
+            // Star and planet types: the game titles them "<type> <category>" ("Anã Branca Estrela").
+            if (topic.RelatedItem is OrbType orbType && OrbNames.Lookup(orbType.Category.ToString(), orbType.OrbTypeId) is { } orbTitle && topic.Title != orbTitle)
+            {
+                topic.Title = orbTitle;
+                names++;
+            }
+            else if (topic.Title != null && titles.TryGetValue(topic.Title, out string pt))
             {
                 topic.Title = pt;
                 names++;

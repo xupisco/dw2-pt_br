@@ -39,6 +39,10 @@ internal static class OrbNames
         Log.Info($"Orb type texts: {table.Count}");
     }
 
+    /// <summary>The full Portuguese text for a type in a category (Star, Planet, Moon, Asteroid), or null.</summary>
+    public static string Lookup(string category, int typeId) =>
+        table.TryGetValue((category, typeId), out string text) ? text : null;
+
     public static void Install(Harmony harmony) =>
         harmony.Patch(AccessTools.Method(typeof(TextHelper), nameof(TextHelper.ResolveOrbTypeDescription), new[] { typeof(Orb) }),
             postfix: new HarmonyMethod(typeof(OrbNames), nameof(Postfix)));

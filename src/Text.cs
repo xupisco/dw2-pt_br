@@ -14,6 +14,7 @@ internal static class Text
 {
     private static readonly FieldInfo textField = AccessTools.Field(typeof(TextResolver), "_Text");
     private static Dictionary<string, string> translation = new();
+    private static HashSet<string> ownTexts = new();
     private static readonly ConcurrentDictionary<string, byte> missing = new();
 
     /// <summary>Reads the files in order; a later file's entries win (the upstream text, then our overrides).</summary>
@@ -40,6 +41,7 @@ internal static class Text
             Log.Info($"Text {Path.GetFileName(path)}: {parsed.Count} entries ({replaced} replace earlier ones)");
         }
         translation = merged;
+        ownTexts = new HashSet<string>(merged.Values);
         DescribeGameText("at start");
         ApplyToGame("at start");
     }
@@ -96,6 +98,14 @@ internal static class Text
         if (translation.TryGetValue(tag, out string pt))
         {
             __result = Core.Mark ? "^" + pt : pt;
+            return;
+        }
+        // Some game code looks up a text it already looked up: the Galactopedia's category headings are
+        // GetText(GetText("Game Concepts")). In English that lands on a key whose text is the key itself; in
+        // Portuguese "Conceitos do Jogo" is no key at all, so the game would show "KEY NOT FOUND".
+        if (ownTexts.Contains(tag) && (__result == null || __result.StartsWith("KEY NOT FOUND", StringComparison.Ordinal)))
+        {
+            __result = tag;
             return;
         }
         if (missing.TryAdd(tag, 0))

@@ -230,12 +230,12 @@ Abandoned		;Abandonado
 Abandoned Ship		;Nave Abandonada
 Abandoned Base		;Base Abandonada
 Design		;Projeto
-Fuel		;Combustível
+Fuel		;Combust.
 Energy		;Energia
 Shields		;Escudos
-Speed		;Velocidade
+Speed		;Veloc.
 Weapons		;Armas
-Health		;Integridade
+Health		;HP
 Max DPS		;DPS Máx.
 Range		;Alcance
 Avg DPS		;DPS Médio
@@ -247,8 +247,8 @@ Docked		;Atracados
 Awaiting Construction		;Aguardando Construção
 Onboard		;A bordo
 Components		;Componentes
-destroyed		;destruídos
-disabled		;desativados
+Destroyed		;Destruídos
+Disabled		;Inativos
 All components normal		;Todos os componentes normais
 Fleet		;Frota
 
@@ -1173,7 +1173,7 @@ BonusType Scenery		;Cenário
 BonusType RaidIncome		;Renda de Incursões
 BonusType ScanEvasion		;Evasão de Varredura
 BonusType ScanFocusing		;Foco de Varredura
-BonusType PlanetaryFacilityMaintenance		;Economia na Manutenção de Instalações
+BonusType PlanetaryFacilityMaintenance		;Economia Manut. Instalações
 BonusType PlagueCuring		;Cura de Praga
 BonusType PlagueContainment		;Contenção de Praga
 
@@ -1482,7 +1482,7 @@ Bay Type, Category, Family, Size		;Tipo de Compartimento, Categoria, Família, T
 Crew		;Tripulação
 Highest Tech Level		;Nível Tecnológico Máximo
 Lowest Tech Level		;Nível Tecnológico Mínimo
-damaged		;danificado
+Damaged		;Avariados
 Peak Weapons Energy Usage		;Uso Máximo de Energia das Armas
 Maximum Engine Energy Usage		;Uso Máximo de Energia dos Motores
 Standard		;Padrão

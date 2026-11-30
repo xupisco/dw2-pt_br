@@ -2,6 +2,9 @@
   "type": "Government",
   "idMember": "GovernmentId",
   "items": [
+    { "id": null, "Name": [ "Pirate Raider", "Pirata Incursor" ] },
+    { "id": null, "Name": [ "Zombie Hive", "Colmeia Zumbi" ] },
+    { "id": null, "Name": [ "Ancient Mortalen Planet Destroyer", "Destruidor de Planetas Mortalen Ancestral" ] },
     {
       "id": 2,
       "FeatureExplanations#0": [

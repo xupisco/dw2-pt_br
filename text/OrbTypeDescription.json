@@ -1,5 +1,27 @@
 {
   "_comment": "The game writes a planet or moon type as '<type> <Planet|Moon>' (TextHelper.ResolveOrbTypeDescription). Portuguese puts the noun first and the adjective agrees with it (Lua is feminine): OrbTypeId -> full text. Types missing here get the noun moved to the front.",
+  "Star": {
+    "0": "Estrela da Sequência Principal",
+    "1": "Gigante Vermelha",
+    "2": "Supergigante",
+    "3": "Anã Branca",
+    "4": "Anã Vermelha",
+    "5": "Estrela de Nêutrons",
+    "6": "Buraco Negro",
+    "28": "Gigante Azul"
+  },
+  "Asteroid": {
+    "16": "Asteroide Rochoso",
+    "31": "Asteroide de Gelo",
+    "32": "Asteroide Metálico",
+    "33": "Fragmento de Planeta Destruído",
+    "34": "Fragmento de Planeta Destruído",
+    "35": "Fragmento de Planeta Destruído",
+    "36": "Fragmento de Planeta Destruído",
+    "37": "Fragmento de Planeta Destruído",
+    "38": "Fragmento de Planeta Destruído",
+    "39": "Asteroide de Planeta Destruído"
+  },
   "Planet": {
     "7": "Planeta Continental",
     "8": "Planeta Pantanoso",

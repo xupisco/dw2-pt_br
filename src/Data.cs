@@ -21,11 +21,12 @@ internal static class Data
         public string Type;
         public string IdMember;
         /// <summary>id -> field -> English -> Portuguese</summary>
-        public readonly Dictionary<int, Dictionary<string, Dictionary<string, string>>> Forward = new();
+        public readonly Dictionary<string, Dictionary<string, Dictionary<string, string>>> Forward = new();
         /// <summary>id -> field -> Portuguese -> English</summary>
-        public readonly Dictionary<int, Dictionary<string, Dictionary<string, string>>> Back = new();
+        public readonly Dictionary<string, Dictionary<string, Dictionary<string, string>>> Back = new();
     }
 
+    private const string AnyId = "*";
     private static readonly Dictionary<string, Kind> kinds = new();
     private static readonly Dictionary<(Type, string), Func<object, object>> getters = new();
     private static readonly Dictionary<(Type, string), Action<object, object>> setters = new();
@@ -54,7 +55,9 @@ internal static class Data
                 int entries = 0;
                 foreach (var item in root.GetProperty("items").EnumerateArray())
                 {
-                    int id = item.GetProperty("id").GetInt32();
+                    // "id": null matches any id by the English alone (items the game creates in code, with no XML).
+                    var idElement = item.GetProperty("id");
+                    string id = idElement.ValueKind switch { JsonValueKind.Number => idElement.GetRawText(), JsonValueKind.String => idElement.GetString(), _ => AnyId };
                     foreach (var p in item.EnumerateObject())
                     {
                         if (p.Name == "id" || p.Value.ValueKind != JsonValueKind.Array || p.Value.GetArrayLength() != 2)
@@ -177,10 +180,10 @@ internal static class Data
         {
             return;
         }
-        int id = Convert.ToInt32(idValue);
+        string id = Convert.ToString(idValue, System.Globalization.CultureInfo.InvariantCulture);
         var map = forward ? kind.Forward : kind.Back;
         var reverse = forward ? kind.Back : kind.Forward;
-        if (!map.TryGetValue(id, out var fields))
+        if (!map.TryGetValue(id, out var fields) && !map.TryGetValue(AnyId, out fields))
         {
             return;
         }
@@ -189,8 +192,23 @@ internal static class Data
             // "FeatureExplanations#1": the second string of a list field.
             Func<object, object> get;
             Action<object, object> set;
+            // "TriggerActions#1.Description": a field of the second item of a list field.
             int hash = fieldName.IndexOf('#');
-            if (hash > 0)
+            int dot = hash > 0 ? fieldName.IndexOf('.', hash) : -1;
+            if (hash > 0 && dot > hash)
+            {
+                var getList = Getter(type, fieldName.Substring(0, hash));
+                int index = int.Parse(fieldName.Substring(hash + 1, dot - hash - 1));
+                string member = fieldName.Substring(dot + 1);
+                if (getList == null)
+                {
+                    continue;
+                }
+                object Sub(object o) => getList(o) is IList l && index < l.Count ? l[index] : null;
+                get = o => Sub(o) is { } s ? Getter(s.GetType(), member)?.Invoke(s) : null;
+                set = (o, v) => { if (Sub(o) is { } s) { Setter(s.GetType(), member)?.Invoke(s, v); } };
+            }
+            else if (hash > 0)
             {
                 var getList = Getter(type, fieldName.Substring(0, hash));
                 int index = int.Parse(fieldName.Substring(hash + 1));
@@ -283,7 +301,7 @@ internal static class Data
         return s;
     }
 
-    private static void Add(Dictionary<int, Dictionary<string, Dictionary<string, string>>> map, int id, string field, string from, string to)
+    private static void Add(Dictionary<string, Dictionary<string, Dictionary<string, string>>> map, string id, string field, string from, string to)
     {
         if (!map.TryGetValue(id, out var fields))
         {

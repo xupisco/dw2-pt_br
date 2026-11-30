@@ -90,6 +90,12 @@ com crédito no README e na Workshop.
     `text\OrbTypeDescription.json` (concordância de Lua). Falta confirmar no jogo que é esse o método.
   - `Return` = Devolver (prisioneiro); `ptbr.json` `"watch": ["Return"]` registra no log quem mais usa a chave.
   - Dados: `\n` real da tradução dele trocado pelo `\n` literal do jogo.
+  - No jogo (0.0.5): "Gigante Gasoso Planeta" → "Planeta Gigante Gasoso" pelo `ResolveOrbTypeDescription`.
+    **confirmado**. `Return` só pedido por `CharacterPanel` (botão de devolver personagem). **confirmado**
+- [x] 0.0.6 (2026-11-30): Galactopédia (105 artigos + títulos; busca por título traduzida), dicas
+  (`Galaxy.HintText`), diálogos das raças (`DialogSystem.LoadFile`), tour (86 passos); 111 frases sem
+  "um(a)/o(a)"; Conselheiro, "{0}: {1}" na automação. Instalada; falta testar no jogo.
+- [ ] Revisar Galactopédia, diálogos e tour com o glossário (textos ainda são os dele).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
 - [ ] Completar as ~600 chaves restantes (o modo Pirata Solitário inteiro é novo e está em inglês) e revisar as que
