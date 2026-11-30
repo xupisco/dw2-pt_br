@@ -4351,10 +4351,10 @@ EMPIRE rejects TREATY		;{0} rejeita {1}
 We requested from EMPIRE		;Solicitamos de {0}
 We offered		;Oferecemos
 EMPIRE offers us a trade deal		;{0} nos oferece um acordo comercial
-EMPIRE offers us some info		;{0} oferece para nos vender algumas informações secretas
+EMPIRE offers us some info		;{0} se oferece para nos vender algumas informações secretas
 EMPIRE offers us a gift		;{0} nos oferece um presente
 EMPIRE offers		;[FACTION]{0}[/FACTION] oferece
-EMPIRE requests from us		;[FACTION]{0}[/FACTION] faz um pedido a nós
+EMPIRE requests from us		;[FACTION]{0}[/FACTION] nos pede
 We accept this deal		;Aceitamos este acordo
 We reject this deal		;Rejeitamos este acordo
 We reject your gift		;Rejeitamos seu presente
