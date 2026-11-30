@@ -106,6 +106,10 @@ com crédito no README e na Workshop.
     invertida de volta).
   - Picket = Vanguarda também nas explicações; "Propulsor sem Inércia Experimental"; "Projeto de Naves/Motores
     dos Guardiões".
+- [x] 0.0.9 (2026-11-30): nomes de casco da tabela `tools\hull-names.json` (101 nomes; substantivo primeiro,
+  tamanho concordando; eram 177 variações); "Planeta Continental" também onde o jogo monta a frase ao desenhar
+  (prefixo nos 38 métodos de texto do `DrawingHelper`) **confirmado**; Paisagem (Scenery), Autodestruir (Scuttle),
+  Obras (`Building`, só usado pelo `DrawPostScene`) **confirmado**, Escassez, "se oferece para nos vender"/"pede".
 - [ ] Revisar eventos das DLCs e o tour (ficaram para depois, por prioridade).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
