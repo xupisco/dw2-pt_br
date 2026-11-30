@@ -48,14 +48,6 @@
     },
     {
       "id": "A Place That Had Visitors (Atuuk)",
-      "TriggerActions#0.MessageTitle": [
-        "Our Friends Were Here!",
-        "Nossos Amigos Estiveram Aqui!"
-      ],
-      "TriggerActions#0.Description": [
-        "This is unexpected. We've poked around the ruins and found that some of the structures here resemble the technology given to us by the Long-Ago Friends. That's good!\n\nUnfortunately, the Long-Ago Friends must have been concerned about bad people doing bad things, because the ruins are heavily mined. That's bad!",
-        "Isso é inesperado. Investigamos as ruínas e descobrimos que algumas das estruturas aqui se assemelham à tecnologia dada a nós pelos Amigos de Outrora. Isso é bom!\n\nInfelizmente, os Amigos de Outrora devem ter se preocupado com pessoas más fazendo coisas ruins, porque as ruínas estão fortemente minadas. Isso é ruim!"
-      ],
       "PlacementActions#0.MessageTitle": [
         "We Found Something!",
         "Encontramos Algo!"
@@ -63,6 +55,14 @@
       "PlacementActions#0.Description": [
         "This is a delightful surprise! Here in our system, so close to our own home, we've found ruins. Someone built something on this world a long time ago. There might be interesting things here. We should take a look!",
         "Que surpresa deliciosa! Aqui em nosso sistema, tão perto de nossa própria casa, encontramos ruínas. Alguém construiu algo neste mundo há muito tempo. Pode haver coisas interessantes aqui. Devíamos dar uma olhada!"
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "Our Friends Were Here!",
+        "Nossos Amigos Estiveram Aqui!"
+      ],
+      "TriggerActions#0.Description": [
+        "This is unexpected. We've poked around the ruins and found that some of the structures here resemble the technology given to us by the Long-Ago Friends. That's good!\n\nUnfortunately, the Long-Ago Friends must have been concerned about bad people doing bad things, because the ruins are heavily mined. That's bad!",
+        "Isso é inesperado. Investigamos as ruínas e descobrimos que algumas das estruturas aqui se assemelham à tecnologia dada a nós pelos Amigos de Outrora. Isso é bom!\n\nInfelizmente, os Amigos de Outrora devem ter se preocupado com pessoas más fazendo coisas ruins, porque as ruínas estão fortemente minadas. Isso é ruim!"
       ]
     },
     {
@@ -531,14 +531,6 @@
     },
     {
       "id": "Alien Research Station (Gizurean)",
-      "TriggerActions#0.MessageTitle": [
-        "Unpleasant Things!",
-        "Coisas Desagradáveis!"
-      ],
-      "TriggerActions#0.Description": [
-        "There are things on this world. Living things that are not Gizurean. They are unfamiliar, but something about them suggests they might be delicious. We will have to report back. \n\nThey move to and fro making noises that resemble language, and yet no one from our world can understand them, so maybe not language after all. The creatures work strange devices, possibly machines, though we do not recognize them, so also possibly junk. \n\nBefore killing and eating these creatures, should we study them and their maybe-machines? Doing so will distract us from other important projects, such as growing stronger. It might be better simply to devour them.",
-        "Há coisas neste mundo. Seres vivos que não são Gizureanos. Eles são desconhecidos, mas algo neles sugere que podem ser deliciosos. Teremos que reportar de volta.\n\nEles se movem de um lado para o outro fazendo barulhos que se assemelham a uma linguagem, mas ninguém do nosso mundo consegue entendê-los, então talvez não seja linguagem afinal. As criaturas operam dispositivos estranhos, possivelmente máquinas, embora não os reconheçamos, então também podem ser lixo.\n\nAntes de matar e comer essas criaturas, devemos estudá-las e suas possíveis máquinas? Fazer isso nos distrairá de outros projetos importantes, como nos tornarmos mais fortes. Talvez seja melhor simplesmente devorá-los."
-      ],
       "PlacementActions#1.MessageTitle": [
         "Something Strange",
         "Algo Estranho"
@@ -546,6 +538,14 @@
       "PlacementActions#1.Description": [
         "Something strange is happening on this world. Inexplicable activity. We should learn more before we travel to the surface and consume everything of value.",
         "Algo estranho está acontecendo neste mundo. Atividade inexplicável. Devemos aprender mais antes de viajar à superfície e consumir tudo de valor."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "Unpleasant Things!",
+        "Coisas Desagradáveis!"
+      ],
+      "TriggerActions#0.Description": [
+        "There are things on this world. Living things that are not Gizurean. They are unfamiliar, but something about them suggests they might be delicious. We will have to report back. \n\nThey move to and fro making noises that resemble language, and yet no one from our world can understand them, so maybe not language after all. The creatures work strange devices, possibly machines, though we do not recognize them, so also possibly junk. \n\nBefore killing and eating these creatures, should we study them and their maybe-machines? Doing so will distract us from other important projects, such as growing stronger. It might be better simply to devour them.",
+        "Há coisas neste mundo. Seres vivos que não são Gizureanos. Eles são desconhecidos, mas algo neles sugere que podem ser deliciosos. Teremos que reportar de volta.\n\nEles se movem de um lado para o outro fazendo barulhos que se assemelham a uma linguagem, mas ninguém do nosso mundo consegue entendê-los, então talvez não seja linguagem afinal. As criaturas operam dispositivos estranhos, possivelmente máquinas, embora não os reconheçamos, então também podem ser lixo.\n\nAntes de matar e comer essas criaturas, devemos estudá-las e suas possíveis máquinas? Fazer isso nos distrairá de outros projetos importantes, como nos tornarmos mais fortes. Talvez seja melhor simplesmente devorá-los."
       ]
     },
     {
@@ -860,14 +860,6 @@
     },
     {
       "id": "Ancient Clone Planet Chain (Mortalen)",
-      "TriggerActions#0.MessageTitle": [
-        "Investigation Results",
-        "Resultados da Investigação"
-      ],
-      "TriggerActions#0.Description": [
-        "We have made a discovery both interesting and troubling. Further exploration has revealed that this planet was once dedicated to the creation of highly modified Mortalen clone troops. The many remains suggest many battles were once fought between the ancient Mortalen and some of the clones.\n\nA small number of stasis pods are still functioning at the facility, and enhanced Mortalen clones seem to be alive within. If these clones were conscious in the past, they could provide important information about the ancient Mortalen Empire. Yet some clones appear to have made war against their creators, suggesting the clones could be dangerous.\n\nShould we dissect the clones, or bring their pods to a colony and attempt to revive them there?",
-        "Fizemos uma descoberta tanto interessante quanto preocupante. Explorações adicionais revelaram que este planeta já foi dedicado à criação de tropas clônicas Mortalen altamente modificadas. Os muitos restos sugerem que muitas batalhas foram travadas entre os antigos Mortalen e alguns dos clones.\n\nUm pequeno número de câmaras de estase ainda funciona na instalação, e clones Mortalen aprimorados parecem estar vivos dentro delas. Se esses clones estavam conscientes no passado, poderiam fornecer informações importantes sobre o antigo Império Mortalen. No entanto, alguns clones parecem ter feito guerra contra seus criadores, sugerindo que eles podem ser perigosos.\n\nDevemos dissecar os clones ou levar suas câmaras para uma colônia e tentar reanimá-los lá?"
-      ],
       "PlacementActions#0.MessageTitle": [
         "A Cloning Facility",
         "Uma Instalação de Clonagem"
@@ -875,6 +867,14 @@
       "PlacementActions#0.Description": [
         "On this world we have discovered what appear to be the ruins of an ancient Mortalen cloning facility. Should we investigate?",
         "Neste mundo, descobrimos o que parecem ser as ruínas de uma antiga instalação de clonagem Mortalen. Devemos investigar?"
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "Investigation Results",
+        "Resultados da Investigação"
+      ],
+      "TriggerActions#0.Description": [
+        "We have made a discovery both interesting and troubling. Further exploration has revealed that this planet was once dedicated to the creation of highly modified Mortalen clone troops. The many remains suggest many battles were once fought between the ancient Mortalen and some of the clones.\n\nA small number of stasis pods are still functioning at the facility, and enhanced Mortalen clones seem to be alive within. If these clones were conscious in the past, they could provide important information about the ancient Mortalen Empire. Yet some clones appear to have made war against their creators, suggesting the clones could be dangerous.\n\nShould we dissect the clones, or bring their pods to a colony and attempt to revive them there?",
+        "Fizemos uma descoberta tanto interessante quanto preocupante. Explorações adicionais revelaram que este planeta já foi dedicado à criação de tropas clônicas Mortalen altamente modificadas. Os muitos restos sugerem que muitas batalhas foram travadas entre os antigos Mortalen e alguns dos clones.\n\nUm pequeno número de câmaras de estase ainda funciona na instalação, e clones Mortalen aprimorados parecem estar vivos dentro delas. Se esses clones estavam conscientes no passado, poderiam fornecer informações importantes sobre o antigo Império Mortalen. No entanto, alguns clones parecem ter feito guerra contra seus criadores, sugerindo que eles podem ser perigosos.\n\nDevemos dissecar os clones ou levar suas câmaras para uma colônia e tentar reanimá-los lá?"
       ]
     },
     {
@@ -1623,14 +1623,6 @@
     },
     {
       "id": "Anniversary Event (Human)",
-      "TriggerActions#0.MessageTitle": [
-        "An Anniversary Celebration",
-        "Uma Celebração de Aniversário"
-      ],
-      "TriggerActions#0.Description": [
-        "Our exploration team has begun to comb through the ruins on the planet's surface. They have determined that this facility dates back over fifteen hundred years. We are having some trouble deciphering the ancient language, but there are clear indications that this was a research facility, perhaps one of the very first built by the ancient Humans after they learned to travel beyond their home system.\n\nEvidence suggests the ancient Humans had recently discovered Hexodorium, and this facility was dedicated to understanding its properties and applications. This was a major project, and there were hundreds, possibly thousands, of people living in the complex.\n\nUnderstanding what happened to the research complex will take a great deal of work and involve extremely precise excavation. If we do not wish to learn about the past, however, we can instead send a massive energy pulse into the ruins to clear the way to the Hexodorium. It will allow us to harvest the remaining stores, though it will likely destroy most of what remains of the facility.",
-        "Nossa equipe de exploração começou a vasculhar as ruínas na superfície do planeta. Eles determinaram que esta instalação remonta a mais de mil e quinhentos anos. Estamos tendo algumas dificuldades para decifrar a língua antiga, mas há indicações claras de que este era um centro de pesquisa, talvez um dos primeiros construídos pelos antigos Humanos depois que aprenderam a viajar além de seu sistema natal.\n\nEvidências sugerem que os antigos Humanos haviam recentemente descoberto o Hexodorium, e esta instalação era dedicada a entender suas propriedades e aplicações. Era um grande projeto, e havia centenas, possivelmente milhares, de pessoas vivendo no complexo.\n\nCompreender o que aconteceu com o centro de pesquisa exigirá muito trabalho e envolverá escavações extremamente precisas. Se não desejarmos aprender sobre o passado, no entanto, podemos enviar um pulso massivo de energia para as ruínas para abrir caminho até o Hexodorium. Isso nos permitirá coletar os estoques restantes, embora provavelmente destrua a maior parte do que resta da instalação."
-      ],
       "PlacementActions#1.MessageTitle": [
         "An Anniversary Celebration",
         "Uma Celebração de Aniversário"
@@ -1638,6 +1630,14 @@
       "PlacementActions#1.Description": [
         "One of our ships, whose captain has been celebrating 25 years of service in our fleet, has discovered something of potential significance: an incredibly ancient domed complex on this world's surface. Our scientists can't be certain just how old these structures are, but initial scans suggest they were ancient even at the time of the Great Cataclysm. This may be worth investigating further.",
         "Uma de nossas naves, cujo capitão está celebrando 25 anos de serviço em nossa frota, descobriu algo de potencial importância: um complexo abobadado incrivelmente antigo na superfície deste mundo. Nossos cientistas não têm certeza de quão velhas são essas estruturas, mas varreduras iniciais sugerem que já eram antigas na época do Grande Cataclismo. Isso pode valer uma investigação mais aprofundada."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "An Anniversary Celebration",
+        "Uma Celebração de Aniversário"
+      ],
+      "TriggerActions#0.Description": [
+        "Our exploration team has begun to comb through the ruins on the planet's surface. They have determined that this facility dates back over fifteen hundred years. We are having some trouble deciphering the ancient language, but there are clear indications that this was a research facility, perhaps one of the very first built by the ancient Humans after they learned to travel beyond their home system.\n\nEvidence suggests the ancient Humans had recently discovered Hexodorium, and this facility was dedicated to understanding its properties and applications. This was a major project, and there were hundreds, possibly thousands, of people living in the complex.\n\nUnderstanding what happened to the research complex will take a great deal of work and involve extremely precise excavation. If we do not wish to learn about the past, however, we can instead send a massive energy pulse into the ruins to clear the way to the Hexodorium. It will allow us to harvest the remaining stores, though it will likely destroy most of what remains of the facility.",
+        "Nossa equipe de exploração começou a vasculhar as ruínas na superfície do planeta. Eles determinaram que esta instalação remonta a mais de mil e quinhentos anos. Estamos tendo algumas dificuldades para decifrar a língua antiga, mas há indicações claras de que este era um centro de pesquisa, talvez um dos primeiros construídos pelos antigos Humanos depois que aprenderam a viajar além de seu sistema natal.\n\nEvidências sugerem que os antigos Humanos haviam recentemente descoberto o Hexodorium, e esta instalação era dedicada a entender suas propriedades e aplicações. Era um grande projeto, e havia centenas, possivelmente milhares, de pessoas vivendo no complexo.\n\nCompreender o que aconteceu com o centro de pesquisa exigirá muito trabalho e envolverá escavações extremamente precisas. Se não desejarmos aprender sobre o passado, no entanto, podemos enviar um pulso massivo de energia para as ruínas para abrir caminho até o Hexodorium. Isso nos permitirá coletar os estoques restantes, embora provavelmente destrua a maior parte do que resta da instalação."
       ]
     },
     {
@@ -3004,14 +3004,6 @@
     },
     {
       "id": "Damaged Mortalen Fortress (Mortalen)",
-      "TriggerActions#0.MessageTitle": [
-        "An Ancient Battle",
-        "Uma Batalha Ancestral"
-      ],
-      "TriggerActions#0.Description": [
-        "It is much as we thought. On the surface we have found evidence of a fierce ground battle in which Mortalens gloriously held out against we believe to be a much larger force of insectoid aliens. All evidence points to an impossible battle, and yet our ancestors fought as only Mortalens can, to the last soldier, pursuing the dream of victory and the glory of combat. It is an honor to witness the remnants of such bravery.\n\nAnd yet there is also much that puzzles us. The planetary buildings of the era were destroyed around the time of the battle, but not by the battle itself. There is evidence of planet-wide seismic activity. This raises interesting questions. Perhaps we will discover answers on other worlds.\n\nWe have also found a badly damaged Planetary Bastion facility, which we can study to unlock its secrets. Doing so will aid us in our weapons research.",
-        "É exatamente como pensávamos. Na superfície, encontramos evidências de uma feroz batalha terrestre na qual os Mortalens resistiram gloriosamente contra o que acreditamos ser uma força muito maior de alienígenas insetoides. Todas as evidências apontam para uma batalha impossível, e ainda assim nossos ancestrais lutaram como só os Mortalens sabem, até o último soldado, buscando o sonho da vitória e a glória do combate. É uma honra testemunhar os vestígios de tamanha bravura.\n\nNo entanto, há também muito que nos intriga. As construções planetárias da época foram destruídas na mesma época da batalha, mas não pela batalha em si. Há evidências de atividade sísmica em todo o planeta. Isso levanta questões interessantes. Talvez encontremos respostas em outros mundos.\n\nTambém encontramos uma instalação de Bastião Planetário gravemente danificada, que podemos estudar para desvendar seus segredos. Fazer isso nos ajudará em nossa pesquisa de armas."
-      ],
       "PlacementActions#0.MessageTitle": [
         "Ancient Bombardment",
         "Bombardeio Ancestral"
@@ -3019,6 +3011,14 @@
       "PlacementActions#0.Description": [
         "We have discovered a colonizable planet, one that bears the scars of battle! Preliminary surveys show signs of ancient bombardment and massive destruction. Surface ruins appear to be of Mortalen design, which suggest our ancestors fought bravely here. We must investigate and learn more.",
         "Descobrimos um planeta colonizável, um que carrega as cicatrizes de uma batalha! Pesquisas preliminares mostram sinais de um bombardeio ancestral e destruição massiva. Ruínas na superfície parecem ser de projeto Mortalen, o que sugere que nossos ancestrais lutaram bravamente aqui. Devemos investigar e aprender mais."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "An Ancient Battle",
+        "Uma Batalha Ancestral"
+      ],
+      "TriggerActions#0.Description": [
+        "It is much as we thought. On the surface we have found evidence of a fierce ground battle in which Mortalens gloriously held out against we believe to be a much larger force of insectoid aliens. All evidence points to an impossible battle, and yet our ancestors fought as only Mortalens can, to the last soldier, pursuing the dream of victory and the glory of combat. It is an honor to witness the remnants of such bravery.\n\nAnd yet there is also much that puzzles us. The planetary buildings of the era were destroyed around the time of the battle, but not by the battle itself. There is evidence of planet-wide seismic activity. This raises interesting questions. Perhaps we will discover answers on other worlds.\n\nWe have also found a badly damaged Planetary Bastion facility, which we can study to unlock its secrets. Doing so will aid us in our weapons research.",
+        "É exatamente como pensávamos. Na superfície, encontramos evidências de uma feroz batalha terrestre na qual os Mortalens resistiram gloriosamente contra o que acreditamos ser uma força muito maior de alienígenas insetoides. Todas as evidências apontam para uma batalha impossível, e ainda assim nossos ancestrais lutaram como só os Mortalens sabem, até o último soldado, buscando o sonho da vitória e a glória do combate. É uma honra testemunhar os vestígios de tamanha bravura.\n\nNo entanto, há também muito que nos intriga. As construções planetárias da época foram destruídas na mesma época da batalha, mas não pela batalha em si. Há evidências de atividade sísmica em todo o planeta. Isso levanta questões interessantes. Talvez encontremos respostas em outros mundos.\n\nTambém encontramos uma instalação de Bastião Planetário gravemente danificada, que podemos estudar para desvendar seus segredos. Fazer isso nos ajudará em nossa pesquisa de armas."
       ]
     },
     {
@@ -3451,6 +3451,10 @@
     },
     {
       "id": "Destroyed Ancient Guardian Vault (Quameno)",
+      "PlacementActions#1.Description": [
+        "Here, so close to our own shores, we have found something most puzzling. It appears to be the remnants of a research facility, clearly of Quameno design. Surely this was built before the Cataclysm and by our own ancestors. Even as they were desperate to preserve the Quameno from extinction, they invested time and resources into constructing a research base. A mystery indeed! We must know what was so important.",
+        "Aqui, tão perto de nossas próprias praias, encontramos algo muito intrigante. Parecem ser os restos de uma instalação de pesquisa, claramente de design Quameno. Certamente foi construída antes do Cataclismo e por nossos próprios ancestrais. Mesmo enquanto lutavam desesperadamente para preservar os Quameno da extinção, investiram tempo e recursos na construção de uma base de pesquisa. Um mistério, de fato! Precisamos saber o que era tão importante."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Investigation Results",
         "Resultados da Investigação"
@@ -3458,10 +3462,6 @@
       "TriggerActions#0.Description": [
         "We did not expect to discover such wonders near the shores of our homeworld! Our ancestors were not drawn to this system by the promise of settling on {16}, but rather to establish this research facility. It was a mere coincidence that there was a nearby habitable world upon which they could take shelter.",
         "Não esperávamos descobrir tais maravilhas tão perto das praias de nosso mundo natal! Nossos ancestrais não foram atraídos para este sistema pela promessa de colonizar {16}, mas sim para estabelecer esta instalação de pesquisa. Foi mera coincidência haver um mundo habitável próximo onde pudessem se abrigar."
-      ],
-      "PlacementActions#1.Description": [
-        "Here, so close to our own shores, we have found something most puzzling. It appears to be the remnants of a research facility, clearly of Quameno design. Surely this was built before the Cataclysm and by our own ancestors. Even as they were desperate to preserve the Quameno from extinction, they invested time and resources into constructing a research base. A mystery indeed! We must know what was so important.",
-        "Aqui, tão perto de nossas próprias praias, encontramos algo muito intrigante. Parecem ser os restos de uma instalação de pesquisa, claramente de design Quameno. Certamente foi construída antes do Cataclismo e por nossos próprios ancestrais. Mesmo enquanto lutavam desesperadamente para preservar os Quameno da extinção, investiram tempo e recursos na construção de uma base de pesquisa. Um mistério, de fato! Precisamos saber o que era tão importante."
       ]
     },
     {
@@ -3488,6 +3488,14 @@
     },
     {
       "id": "Destroyed Boskara Troop Transport (Mortalen)",
+      "PlacementActions#0.MessageTitle": [
+        "Alien Troop Transport",
+        "Transportador de Tropas Alienígena"
+      ],
+      "PlacementActions#0.Description": [
+        "We have discovered what appears to be a crashed alien troop transport. It would be wise to investigate the planet further for signs of potential enemies.",
+        "Descobrimos o que parece ser um transportador de tropas alienígena acidentado. Seria prudente investigar o planeta mais a fundo em busca de sinais de possíveis inimigos."
+      ],
       "TriggerActions#0.MessageTitle": [
         "An Underground Colony",
         "Uma Colônia Subterrânea"
@@ -3499,14 +3507,6 @@
       "TriggerActions#1.Description": [
         "Ancient History",
         "História Ancestral"
-      ],
-      "PlacementActions#0.MessageTitle": [
-        "Alien Troop Transport",
-        "Transportador de Tropas Alienígena"
-      ],
-      "PlacementActions#0.Description": [
-        "We have discovered what appears to be a crashed alien troop transport. It would be wise to investigate the planet further for signs of potential enemies.",
-        "Descobrimos o que parece ser um transportador de tropas alienígena acidentado. Seria prudente investigar o planeta mais a fundo em busca de sinais de possíveis inimigos."
       ]
     },
     {
@@ -8679,6 +8679,10 @@
     },
     {
       "id": "Main Storyline Shakturi Entry Point",
+      "PlacementActions#4.Description": [
+        "A highly unusual location inside a spectacular gravitic storm.\n\nThe entire system is engulfed in dangerous gravity tears that can inflict heavy damage on ships without sufficient protection.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nThe extraordinary gravitic effects make this location a highly tempting research target, with enormous research bonuses here.\n\nThis appears to be the original entry point for the ancient Shakturi when they arrived in our galaxy so long ago. The dangerous gravitic effects certainly match what we know about their destructive Wormhole Drives...",
+        "Uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nTodo o sistema está envolto em rasgos gravitacionais perigosos que podem infligir danos pesados a naves sem proteção suficiente.\n\nAlém disso, há enxames de perigosos Gravillex por perto – eles parecem atraídos pela energia gravitacional extradimensional.\n\nOs extraordinários efeitos gravitacionais tornam esta localização um alvo de pesquisa altamente tentador, com enormes bônus de pesquisa aqui.\n\nEste parece ser o ponto de entrada original dos antigos Shakturi quando chegaram à nossa galáxia há tanto tempo. Os perigosos efeitos gravitacionais certamente correspondem ao que sabemos sobre seus destrutivos Motores de Buraco de Minhoca..."
+      ],
       "TriggerActions#0.MessageTitle": [
         "High Intensity Gravitic Storm Encountered",
         "Tempestade Gravitacional de Alta Intensidade Encontrada"
@@ -8686,10 +8690,6 @@
       "TriggerActions#0.Description": [
         "We have discovered a highly unusual location inside a spectacular gravitic storm.\n\nThe epicenter of the intense gravitic effects appears to be {0} in the {1} system. The entire {1} system is engulfed in dangerous gravity tears that can inflict heavy damage on ships without sufficient protection.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nThe extraordinary gravitic effects make {0} a highly tempting research target, with enormous research bonuses at the location.\n\nCould this be the original entry point for the ancient Shakturi when they arrived in our galaxy so long ago? It would certainly match what we know about their destructive Wormhole Drives...",
         "Descobrimos uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nO epicentro dos intensos efeitos gravitacionais parece ser {0} no sistema {1}. Todo o sistema {1} está envolto em rasgos gravitacionais perigosos que podem infligir danos pesados a naves sem proteção suficiente.\n\nAlém disso, há enxames de perigosos Gravillex por perto – eles parecem atraídos pela energia gravitacional extradimensional.\n\nOs extraordinários efeitos gravitacionais tornam {0} um alvo de pesquisa altamente tentador, com enormes bônus de pesquisa no local.\n\nPoderia ser este o ponto de entrada original dos antigos Shakturi quando chegaram à nossa galáxia há tanto tempo? Certamente corresponderia ao que sabemos sobre seus destrutivos Motores de Buraco de Minhoca..."
-      ],
-      "PlacementActions#4.Description": [
-        "A highly unusual location inside a spectacular gravitic storm.\n\nThe entire system is engulfed in dangerous gravity tears that can inflict heavy damage on ships without sufficient protection.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nThe extraordinary gravitic effects make this location a highly tempting research target, with enormous research bonuses here.\n\nThis appears to be the original entry point for the ancient Shakturi when they arrived in our galaxy so long ago. The dangerous gravitic effects certainly match what we know about their destructive Wormhole Drives...",
-        "Uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nTodo o sistema está envolto em rasgos gravitacionais perigosos que podem infligir danos pesados a naves sem proteção suficiente.\n\nAlém disso, há enxames de perigosos Gravillex por perto – eles parecem atraídos pela energia gravitacional extradimensional.\n\nOs extraordinários efeitos gravitacionais tornam esta localização um alvo de pesquisa altamente tentador, com enormes bônus de pesquisa aqui.\n\nEste parece ser o ponto de entrada original dos antigos Shakturi quando chegaram à nossa galáxia há tanto tempo. Os perigosos efeitos gravitacionais certamente correspondem ao que sabemos sobre seus destrutivos Motores de Buraco de Minhoca..."
       ]
     },
     {
@@ -8913,35 +8913,35 @@
     },
     {
       "id": "MainStory_DebrisFields_Ancient_ShakturiDebris_1",
-      "TriggerActions#0.MessageTitle": [
-        "Unknown Debris Field Encountered",
-        "Campo de Detritos Desconhecido Encontrado"
-      ],
       "PlacementActions#1.Description": [
         "We have come across a message while salvaging a damaged computer core.\n        \nThe message describes a vast attack plan involving dozens of fleets. While in hyperspace jumping towards their final attack target, the ship progressively lost contact with all of their allied fleets.\n\nThe final entry is a panicked description of a colossal wall of energy approaching the ship in hyperspace...",
         "Encontramos uma mensagem enquanto recuperávamos um núcleo de computador danificado.\n        \nA mensagem descreve um vasto plano de ataque envolvendo dezenas de frotas. Enquanto estavam no hiperespaço saltando em direção ao seu alvo final de ataque, a nave perdeu progressivamente o contato com todas as suas frotas aliadas.\n\nA última entrada é uma descrição apavorada de uma colossal parede de energia se aproximando da nave no hiperespaço..."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "Unknown Debris Field Encountered",
+        "Campo de Detritos Desconhecido Encontrado"
       ]
     },
     {
       "id": "MainStory_DebrisFields_Ancient_ShakturiDebris_2",
-      "TriggerActions#0.MessageTitle": [
-        "Unknown Debris Field Encountered",
-        "Campo de Detritos Desconhecido Encontrado"
-      ],
       "PlacementActions#1.Description": [
         "We have come across a message while salvaging a damaged computer core.\n        \nThe message describes a vast attack plan involving dozens of fleets. While in hyperspace jumping towards their final attack target, the ship progressively lost contact with all of their allied fleets.\n\nThe final entry is a panicked description of a colossal wall of energy approaching the ship in hyperspace...",
         "Encontramos uma mensagem enquanto recuperávamos um núcleo de computador danificado.\n        \nA mensagem descreve um vasto plano de ataque envolvendo dezenas de frotas. Enquanto estavam no hiperespaço saltando em direção ao seu alvo final de ataque, a nave perdeu progressivamente o contato com todas as suas frotas aliadas.\n\nA última entrada é uma descrição apavorada de uma colossal parede de energia se aproximando da nave no hiperespaço..."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "Unknown Debris Field Encountered",
+        "Campo de Detritos Desconhecido Encontrado"
       ]
     },
     {
       "id": "MainStory_DebrisFields_Ancient_ShakturiDebris_3",
-      "TriggerActions#0.MessageTitle": [
-        "Unknown Debris Field Encountered",
-        "Campo de Detritos Desconhecido Encontrado"
-      ],
       "PlacementActions#1.Description": [
         "We have come across a message while salvaging a damaged computer core.\n\nThe message describes a vast attack plan involving dozens of fleets. While in hyperspace jumping towards their final attack target, the ship progressively lost contact with all of their allied fleets.\n\nThe final entry is a panicked description of a colossal wall of energy approaching the ship in hyperspace...",
         "Encontramos uma mensagem enquanto recuperávamos um núcleo de computador danificado.\n\nA mensagem descreve um vasto plano de ataque envolvendo dezenas de frotas. Enquanto estavam no hiperespaço saltando em direção ao seu alvo final de ataque, a nave perdeu progressivamente o contato com todas as suas frotas aliadas.\n\nA última entrada é uma descrição apavorada de uma colossal parede de energia se aproximando da nave no hiperespaço..."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "Unknown Debris Field Encountered",
+        "Campo de Detritos Desconhecido Encontrado"
       ]
     },
     {
@@ -8953,6 +8953,10 @@
     },
     {
       "id": "MainStory_GraviticLocations_1",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa neste local, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste lugar."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravitacionais Estranhas Encontradas"
@@ -8960,14 +8964,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravitacionais localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa neste local, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste lugar."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_10",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos pesados em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Estranhas Fissuras Gravíticas Encontradas"
@@ -8975,14 +8979,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos pesados em naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos pesados em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_11",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos pesados em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Estranhas Fissuras Gravíticas Encontradas"
@@ -8990,14 +8994,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos pesados em naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos pesados em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_12",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa neste local, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste lugar."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravitacionais Estranhas Encontradas"
@@ -9005,14 +9009,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravitacionais localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa neste local, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste lugar."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_2",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa neste local, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste lugar."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravitacionais Estranhas Encontradas"
@@ -9020,14 +9024,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravitacionais localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa neste local, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste lugar."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_3",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9035,14 +9039,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_4",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9050,14 +9054,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_5",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área persiste com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9065,14 +9069,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas decaem lentamente com o tempo, mas toda a área persiste com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área persiste com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_6",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área persiste com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9080,14 +9084,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravitacionais localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente ao redor de {0}. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves em naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área persiste com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_7",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9095,14 +9099,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravitacionais localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente ao redor de {0}. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves em naves sem blindagem e defesas de íons adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_8",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9110,14 +9114,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravitacionais localizadas.\n\nEssas fissuras de energia gravitacional aparecem aleatoriamente no local. Elas decaem lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves em naves sem blindagem e defesas de íons adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
       ]
     },
     {
       "id": "MainStory_GraviticLocations_9",
+      "PlacementActions#4.Description": [
+        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Strange Gravitic Fissures Encountered",
         "Fissuras Gravíticas Estranhas Encontradas"
@@ -9125,14 +9129,14 @@
       "TriggerActions#0.Description": [
         "We have discovered strange localized gravitic fissures at {0} in the {1} system.\n\nThese gravitic energy fissures appear randomly around {0}. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station here to unlock the mysteries behind this location.",
         "Descobrimos estranhas fissuras gravíticas localizadas em {0}, no sistema {1}.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente ao redor de {0}. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa aqui para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This location has strange localized gravitic fissures.\n\nThese gravitic energy fissures appear randomly at the location. They slowly decay over time, but the entire area persists with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nFurther research here might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este local possui estranhas fissuras gravíticas localizadas.\n\nEssas fissuras de energia gravítica aparecem aleatoriamente no local. Elas se deterioram lentamente com o tempo, mas toda a área permanece com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nPesquisas adicionais aqui podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
       ]
     },
     {
       "id": "MainStory_GraviticStorms_1",
+      "PlacementActions#4.Description": [
+        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Este é um local altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nGrandes fissuras de energia gravitacional aparecem aleatoriamente por todo o sistema. Elas se deterioram lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de perigosos Gravillex por perto – eles parecem ser atraídos pela energia gravitacional extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Powerful Gravitic Storm Encountered",
         "Poderosa Tempestade Gravitacional Encontrada"
@@ -9140,14 +9144,14 @@
       "TriggerActions#0.Description": [
         "We have discovered a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the {1} system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses. The epicenter of the intense gravitic effects appears to be {0}.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station there to unlock the mysteries behind this location.",
         "Descobrimos um local altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nGrandes fissuras de energia gravitacional aparecem aleatoriamente por todo o sistema {1}. Elas se deterioram lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas. O epicentro dos intensos efeitos gravitacionais parece ser {0}.\n\nAlém disso, há enxames de perigosos Gravillex por perto – eles parecem ser atraídos pela energia gravitacional extradimensional.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa lá para desvendar os mistérios por trás deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Este é um local altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nGrandes fissuras de energia gravitacional aparecem aleatoriamente por todo o sistema. Elas se deterioram lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de perigosos Gravillex por perto – eles parecem ser atraídos pela energia gravitacional extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios por trás deste local."
       ]
     },
     {
       "id": "MainStory_GraviticStorms_2",
+      "PlacementActions#4.Description": [
+        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Esta é uma localização altamente incomum dentro de uma espetacular tempestade gravítica.\n\nFissuras enormes de energia gravítica aparecem aleatoriamente por todo o sistema. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de perigosos Gravillex por perto — eles parecem atraídos pela energia gravítica extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Powerful Gravitic Storm Encountered",
         "Tempestade Gravítica Poderosa Encontrada"
@@ -9155,14 +9159,14 @@
       "TriggerActions#0.Description": [
         "We have discovered a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the {1} system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses. The epicenter of the intense gravitic effects appears to be {0}.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station there to unlock the mysteries behind this location.",
         "Descobrimos uma localização altamente incomum dentro de uma espetacular tempestade gravítica.\n\nFissuras enormes de energia gravítica aparecem aleatoriamente por todo o sistema {1}. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas. O epicentro dos intensos efeitos gravíticos parece ser {0}.\n\nAlém disso, há enxames de perigosos Gravillex por perto — eles parecem atraídos pela energia gravítica extradimensional.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa lá para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Esta é uma localização altamente incomum dentro de uma espetacular tempestade gravítica.\n\nFissuras enormes de energia gravítica aparecem aleatoriamente por todo o sistema. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de perigosos Gravillex por perto — eles parecem atraídos pela energia gravítica extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
       ]
     },
     {
       "id": "MainStory_GraviticStorms_3",
+      "PlacementActions#4.Description": [
+        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Esta é uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nFissuras gigantes de energia gravitacional aparecem aleatoriamente por todo o sistema. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de perigosos Gravillex por perto — eles parecem atraídos pela energia gravitacional extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste lugar."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Powerful Gravitic Storm Encountered",
         "Tempestade Gravitacional Poderosa Encontrada"
@@ -9170,14 +9174,14 @@
       "TriggerActions#0.Description": [
         "We have discovered a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the {1} system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses. The epicenter of the intense gravitic effects appears to be {0}.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station there to unlock the mysteries behind this location.",
         "Descobrimos uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nFissuras gigantes de energia gravitacional aparecem aleatoriamente por todo o sistema {1}. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas. O epicentro dos intensos efeitos gravitacionais parece ser {0}.\n\nAlém disso, há enxames de perigosos Gravillex por perto — eles parecem atraídos pela energia gravitacional extradimensional.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa lá para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Esta é uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nFissuras gigantes de energia gravitacional aparecem aleatoriamente por todo o sistema. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece estar vazando de outra dimensão. Elas podem infligir danos pesados a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de perigosos Gravillex por perto — eles parecem atraídos pela energia gravitacional extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste lugar."
       ]
     },
     {
       "id": "MainStory_GraviticStorms_4",
+      "PlacementActions#4.Description": [
+        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
+        "Esta é uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nEnormes fissuras de energia gravitacional aparecem aleatoriamente por todo o sistema. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de Gravillex perigosos nas proximidades — eles parecem atraídos pela energia gravitacional extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Powerful Gravitic Storm Encountered",
         "Tempestade Gravítica Poderosa Encontrada"
@@ -9185,10 +9189,6 @@
       "TriggerActions#0.Description": [
         "We have discovered a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the {1} system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses. The epicenter of the intense gravitic effects appears to be {0}.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nWhat causes these fissures? Further research might reveal more information. {0} has large research bonuses, so we should build a research station there to unlock the mysteries behind this location.",
         "Descobrimos uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nEnormes fissuras de energia gravitacional aparecem aleatoriamente por todo o sistema {1}. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas. O epicentro dos intensos efeitos gravitacionais parece ser {0}.\n\nAlém disso, há enxames de Gravillex perigosos nas proximidades — eles parecem atraídos pela energia gravitacional extradimensional.\n\nO que causa essas fissuras? Pesquisas adicionais podem revelar mais informações. {0} possui grandes bônus de pesquisa, então devemos construir uma estação de pesquisa lá para desvendar os mistérios deste local."
-      ],
-      "PlacementActions#4.Description": [
-        "This is a highly unusual location inside a spectacular gravitic storm.\n\nHuge gravitic energy fissures appear randomly throughout the system. They slowly decay over time, but the entire area pulses with these dangerous ruptures. The energy from them appears to be leaking through from another dimension. They can inflict heavy damage on ships without adequate armor and ion defenses.\n\nIn addition there are swarms of dangerous Gravillex nearby - they seem drawn to the extra-dimensional gravitic energy.\n\nFurther research at this location might reveal more information about what causes these fissures. There are large research bonuses here, so we should build a research station to unlock the mysteries behind this location.",
-        "Esta é uma localização altamente incomum dentro de uma espetacular tempestade gravitacional.\n\nEnormes fissuras de energia gravitacional aparecem aleatoriamente por todo o sistema. Elas decaem lentamente com o tempo, mas toda a área pulsa com essas rupturas perigosas. A energia delas parece vazar de outra dimensão. Elas podem infligir danos graves a naves sem blindagem e defesas iônicas adequadas.\n\nAlém disso, há enxames de Gravillex perigosos nas proximidades — eles parecem atraídos pela energia gravitacional extradimensional.\n\nPesquisas adicionais neste local podem revelar mais informações sobre o que causa essas fissuras. Há grandes bônus de pesquisa aqui, então devemos construir uma estação de pesquisa para desvendar os mistérios deste local."
       ]
     },
     {
@@ -10672,6 +10672,10 @@
     },
     {
       "id": "Remnant of an Alliance (Wekkarus)",
+      "PlacementActions#0.Description": [
+        "This world contains the ruined remnants of a military base of Wekkarus design. We should investigate further.",
+        "Este mundo contém os restos arruinados de uma base militar de projeto Wekkarus. Devemos investigar mais a fundo."
+      ],
       "TriggerActions#0.MessageTitle": [
         "A Surprising Alliance",
         "Uma Aliança Surpreendente"
@@ -10679,10 +10683,6 @@
       "TriggerActions#0.Description": [
         "We have sent an exploratory team to the destroyed base. The interior was littered with the husks of many Wekkarus whose spirits have abandoned their physical form. It appears that a great and terrible battle took place here centuries ago, likely during the Shakturi War.\n\nWe are surprised and confused to see many remains of Ackdarians side by side with the Wekkarus. There is no doubt that the two species fought together and died together.\n\nAlways we have believed that, in the times before the Cataclysm, Ackdarians and Wekkarus disliked one another. The two species were not necessarily bitter enemies, but they were certainly rivals.",
         "Enviamos uma equipe exploratória para a base destruída. O interior estava repleto de carcaças de muitos Wekkarus cujos espíritos abandonaram suas formas físicas. Parece que uma grande e terrível batalha ocorreu aqui séculos atrás, provavelmente durante a Guerra Shakturi.\n\nFicamos surpresos e confusos ao ver muitos restos de Ackdarianos lado a lado com os Wekkarus. Não há dúvida de que as duas espécies lutaram juntas e morreram juntas.\n\nSempre acreditamos que, nos tempos anteriores ao Cataclismo, Ackdarianos e Wekkarus não se gostavam. As duas espécies não eram necessariamente inimigas ferrenhas, mas certamente eram rivais."
-      ],
-      "PlacementActions#0.Description": [
-        "This world contains the ruined remnants of a military base of Wekkarus design. We should investigate further.",
-        "Este mundo contém os restos arruinados de uma base militar de projeto Wekkarus. Devemos investigar mais a fundo."
       ]
     },
     {
@@ -10975,14 +10975,6 @@
     },
     {
       "id": "Ruined Generic Vault 1",
-      "TriggerActions#0.MessageTitle": [
-        "A Ruined Vault",
-        "Um Abrigo em Ruínas"
-      ],
-      "TriggerActions#0.Description": [
-        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
-        "Que desperdício terrível! Dentro deste Abrigo, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos juntar os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
-      ],
       "PlacementActions#0.MessageTitle": [
         "A Ruined Vault",
         "Um Abrigo em Ruínas"
@@ -10990,10 +10982,26 @@
       "PlacementActions#0.Description": [
         "We have found the shattered remains of what was once an Ancient Guardian secret Vault. It appears to have been discovered and destroyed long ago. We cannot know if this happened during the Ancient Shakturi war or if marauders plundered it in the dark ages that followed. Its secrets are lost forever, though we may yet learn something by examining ruins more carefully.",
         "Encontramos os restos destruídos do que um dia foi um Abrigo secreto dos Guardiões Ancestrais. Parece ter sido descoberto e destruído há muito tempo. Não podemos saber se isso aconteceu durante a guerra dos Shakturi Ancestrais ou se saqueadores o pilharam nas eras sombrias que se seguiram. Seus segredos estão perdidos para sempre, embora ainda possamos aprender algo examinando as ruínas com mais cuidado."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "A Ruined Vault",
+        "Um Abrigo em Ruínas"
+      ],
+      "TriggerActions#0.Description": [
+        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
+        "Que desperdício terrível! Dentro deste Abrigo, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos juntar os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
       ]
     },
     {
       "id": "Ruined Generic Vault 2",
+      "PlacementActions#0.MessageTitle": [
+        "A Ruined Vault",
+        "Um Abrigo em Ruínas"
+      ],
+      "PlacementActions#0.Description": [
+        "We have found the shattered remains of what was once an Ancient Guardian secret Vault. It appears to have been discovered and destroyed long ago. We cannot know if this happened during the Ancient Shakturi war or if marauders plundered it in the dark ages that followed. Its secrets are lost forever, though we may yet learn something by examining ruins more carefully.",
+        "Encontramos os restos destruídos do que um dia foi um Abrigo secreto dos Guardiões Ancestrais. Parece ter sido descoberto e destruído há muito tempo. Não podemos saber se isso aconteceu durante a guerra dos Shakturi Ancestrais ou se saqueadores o pilharam nas eras sombrias que se seguiram. Seus segredos estão perdidos para sempre, embora ainda possamos aprender algo examinando as ruínas com mais cuidado."
+      ],
       "TriggerActions#0.MessageTitle": [
         "A Ruined Vault",
         "Um Abrigo em Ruínas"
@@ -11001,26 +11009,10 @@
       "TriggerActions#0.Description": [
         "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
         "Que desperdício terrível! Dentro deste Abrigo, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos juntar os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
-      ],
-      "PlacementActions#0.MessageTitle": [
-        "A Ruined Vault",
-        "Um Abrigo em Ruínas"
-      ],
-      "PlacementActions#0.Description": [
-        "We have found the shattered remains of what was once an Ancient Guardian secret Vault. It appears to have been discovered and destroyed long ago. We cannot know if this happened during the Ancient Shakturi war or if marauders plundered it in the dark ages that followed. Its secrets are lost forever, though we may yet learn something by examining ruins more carefully.",
-        "Encontramos os restos destruídos do que um dia foi um Abrigo secreto dos Guardiões Ancestrais. Parece ter sido descoberto e destruído há muito tempo. Não podemos saber se isso aconteceu durante a guerra dos Shakturi Ancestrais ou se saqueadores o pilharam nas eras sombrias que se seguiram. Seus segredos estão perdidos para sempre, embora ainda possamos aprender algo examinando as ruínas com mais cuidado."
       ]
     },
     {
       "id": "Ruined Generic Vault 3",
-      "TriggerActions#0.MessageTitle": [
-        "A Ruined Vault",
-        "Um Cofre Arruinado"
-      ],
-      "TriggerActions#0.Description": [
-        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
-        "Que desperdício terrível! Dentro deste Cofre, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos reunir os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
-      ],
       "PlacementActions#0.MessageTitle": [
         "A Ruined Vault",
         "Um Abrigo em Ruínas"
@@ -11028,18 +11020,18 @@
       "PlacementActions#0.Description": [
         "We have found the shattered remains of what was once an Ancient Guardian secret Vault. It appears to have been discovered and destroyed long ago. We cannot know if this happened during the Ancient Shakturi war or if marauders plundered it in the dark ages that followed. Its secrets are lost forever, though we may yet learn something by examining ruins more carefully.",
         "Encontramos os restos destruídos do que um dia foi um Abrigo secreto dos Guardiões Ancestrais. Parece ter sido descoberto e destruído há muito tempo. Não podemos saber se isso aconteceu durante a guerra dos Shakturi Ancestrais ou se saqueadores o pilharam nas eras sombrias que se seguiram. Seus segredos estão perdidos para sempre, embora ainda possamos aprender algo examinando as ruínas com mais cuidado."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "A Ruined Vault",
+        "Um Cofre Arruinado"
+      ],
+      "TriggerActions#0.Description": [
+        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
+        "Que desperdício terrível! Dentro deste Cofre, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos reunir os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
       ]
     },
     {
       "id": "Ruined Generic Vault 4",
-      "TriggerActions#0.MessageTitle": [
-        "A Ruined Vault",
-        "Um Cofre Arruinado"
-      ],
-      "TriggerActions#0.Description": [
-        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
-        "Que desperdício terrível! Dentro deste Cofre, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos reunir os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
-      ],
       "PlacementActions#0.MessageTitle": [
         "A Ruined Vault",
         "Um Cofre Arruinado"
@@ -11047,18 +11039,18 @@
       "PlacementActions#0.Description": [
         "We have found the shattered remains of what was once an Ancient Guardian secret Vault. It appears to have been discovered and destroyed long ago. We cannot know if this happened during the Ancient Shakturi war or if marauders plundered it in the dark ages that followed. Its secrets are lost forever, though we may yet learn something by examining ruins more carefully.",
         "Encontramos os restos destroçados do que já foi um Cofre secreto dos Guardiões Ancestrais. Parece ter sido descoberto e destruído há muito tempo. Não podemos saber se isso aconteceu durante a guerra dos Shakturi Ancestrais ou se saqueadores o pilharam nas eras sombrias que se seguiram. Seus segredos estão perdidos para sempre, embora ainda possamos aprender algo examinando as ruínas com mais cuidado."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "A Ruined Vault",
+        "Um Cofre Arruinado"
+      ],
+      "TriggerActions#0.Description": [
+        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
+        "Que desperdício terrível! Dentro deste Cofre, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos reunir os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
       ]
     },
     {
       "id": "Ruined Generic Vault 5",
-      "TriggerActions#0.MessageTitle": [
-        "A Ruined Vault",
-        "Um Cofre Arruinado"
-      ],
-      "TriggerActions#0.Description": [
-        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
-        "Que desperdício terrível! Dentro deste Cofre, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos reunir os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
-      ],
       "PlacementActions#0.MessageTitle": [
         "A Ruined Vault",
         "Um Cofre Arruinado"
@@ -11066,6 +11058,14 @@
       "PlacementActions#0.Description": [
         "We have found the shattered remains of what was once an Ancient Guardian secret Vault. It appears to have been discovered and destroyed long ago. We cannot know if this happened during the Ancient Shakturi war or if marauders plundered it in the dark ages that followed. Its secrets are lost forever, though we may yet learn something by examining ruins more carefully.",
         "Encontramos os restos destroçados do que já foi um Cofre secreto dos Guardiões Ancestrais. Parece ter sido descoberto e destruído há muito tempo. Não podemos saber se isso aconteceu durante a guerra dos Shakturi Ancestrais ou se saqueadores o pilharam nas eras sombrias que se seguiram. Seus segredos estão perdidos para sempre, embora ainda possamos aprender algo examinando as ruínas com mais cuidado."
+      ],
+      "TriggerActions#0.MessageTitle": [
+        "A Ruined Vault",
+        "Um Cofre Arruinado"
+      ],
+      "TriggerActions#0.Description": [
+        "A terrible waste! Within this Vault we have discovered the ruined remains of what we believe was a research archive from the ancient galaxy. We will attempt to piece together the fragments of broken data crystals in the hopes of learning something of value.",
+        "Que desperdício terrível! Dentro deste Cofre, descobrimos os restos arruinados do que acreditamos ter sido um arquivo de pesquisa da galáxia antiga. Tentaremos reunir os fragmentos de cristais de dados quebrados na esperança de aprender algo de valor."
       ]
     },
     {
@@ -12845,6 +12845,10 @@
     },
     {
       "id": "The Deep Ocean Museum (Wekkarus)",
+      "PlacementActions#1.Description": [
+        "We've discovered a deep ocean world with a Wekkarus facility below. We should investigate further.",
+        "Descobrimos um mundo de oceano profundo com uma instalação Wekkarus abaixo. Devemos investigar mais a fundo."
+      ],
       "TriggerActions#0.MessageTitle": [
         "The Museum of the Generations",
         "O Museu das Gerações"
@@ -12852,10 +12856,6 @@
       "TriggerActions#0.Description": [
         "On the ocean floor of this world is a Wekkarus remnant of the time before the Shakturi War: The Museum of the Generations. We are not entirely certain what the museum is meant to preserve. Our team is attempting to learn more.",
         "No fundo do oceano deste mundo, há um remanescente Wekkarus da época anterior à Guerra Shakturi: O Museu das Gerações. Não temos certeza absoluta do que o museu pretende preservar. Nossa equipe está tentando descobrir mais."
-      ],
-      "PlacementActions#1.Description": [
-        "We've discovered a deep ocean world with a Wekkarus facility below. We should investigate further.",
-        "Descobrimos um mundo de oceano profundo com uma instalação Wekkarus abaixo. Devemos investigar mais a fundo."
       ]
     },
     {
@@ -12948,6 +12948,10 @@
     },
     {
       "id": "The Insane Librarian (Wekkarus)",
+      "PlacementActions#0.Description": [
+        "We have discovered what appears to be a structure of Wekkarus design on the world below. We should survey further and discover what secrets this place conceals.",
+        "Descobrimos o que parece ser uma estrutura de projeto Wekkarus no planeta abaixo. Devemos investigar mais a fundo e descobrir quais segredos este lugar esconde."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Something Remains",
         "Algo Permanece"
@@ -12955,10 +12959,6 @@
       "TriggerActions#0.Description": [
         "Our survey team has determined that there is, indeed, a Wekkarus structure on the world below. We are detecting signs of limited activity and will now send a team to investigate.",
         "Nossa equipe de pesquisa determinou que, de fato, existe uma estrutura Wekkarus no planeta abaixo. Detectamos sinais de atividade limitada e enviaremos uma equipe para investigar."
-      ],
-      "PlacementActions#0.Description": [
-        "We have discovered what appears to be a structure of Wekkarus design on the world below. We should survey further and discover what secrets this place conceals.",
-        "Descobrimos o que parece ser uma estrutura de projeto Wekkarus no planeta abaixo. Devemos investigar mais a fundo e descobrir quais segredos este lugar esconde."
       ]
     },
     {
@@ -13117,6 +13117,10 @@
     },
     {
       "id": "The Lost Outpost (Wekkarus)",
+      "PlacementActions#0.Description": [
+        "This world contains the ruins of an ancient outpost. Initial scans reveal that it is almost certainly of Wekkarus design, belonging to one of the lost generations. We should survey the planet more thoroughly so we might commune with the Wekkarus whose spirits surely remain in this place.",
+        "Este mundo contém as ruínas de um antigo posto avançado. Varreduras iniciais revelam que ele é quase certamente de projeto Wekkarus, pertencente a uma das gerações perdidas. Devemos examinar o planeta mais detalhadamente para que possamos nos comunicar com os espíritos dos Wekkarus que certamente permanecem neste lugar."
+      ],
       "TriggerActions#0.MessageTitle": [
         "Remnants of a Previous Generation",
         "Vestígios de uma Geração Anterior"
@@ -13124,10 +13128,6 @@
       "TriggerActions#0.Description": [
         "As we suspected, this world housed an industrial outpost of the ancient Wekkarus. It was mainly used as a storage facility for nearby asteroid mining operations, which we believe was long ago destroyed.\n\nWe have uncovered some fragmented communication logs, which offer us a link to those who lived and labored here. It appears that those ancient Wekkarus knew something of the lost Artifacts of Origin.",
         "Como suspeitávamos, este mundo abrigava um posto industrial dos antigos Wekkarus. Ele era usado principalmente como instalação de armazenamento para operações de mineração de asteroides próximas, que acreditamos ter sido destruída há muito tempo.\n\nDescobrimos alguns registros de comunicação fragmentados, que nos oferecem um elo com aqueles que viveram e trabalharam aqui. Parece que esses antigos Wekkarus sabiam algo sobre os Artefatos de Origem perdidos."
-      ],
-      "PlacementActions#0.Description": [
-        "This world contains the ruins of an ancient outpost. Initial scans reveal that it is almost certainly of Wekkarus design, belonging to one of the lost generations. We should survey the planet more thoroughly so we might commune with the Wekkarus whose spirits surely remain in this place.",
-        "Este mundo contém as ruínas de um antigo posto avançado. Varreduras iniciais revelam que ele é quase certamente de projeto Wekkarus, pertencente a uma das gerações perdidas. Devemos examinar o planeta mais detalhadamente para que possamos nos comunicar com os espíritos dos Wekkarus que certamente permanecem neste lugar."
       ]
     },
     {

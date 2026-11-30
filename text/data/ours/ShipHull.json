@@ -1,0 +1,713 @@
+{
+  "type": "ShipHull",
+  "idMember": "ShipHullId",
+  "items": [
+    {
+      "id": null,
+      "Name": [
+        "Advanced Interceptor",
+        "Interceptador Avançado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Army Transport",
+        "Transporte de Exército"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Assault Bomber",
+        "Bombardeiro de Assalto"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Attack Fighter",
+        "Caça de Ataque"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Basic Bomber",
+        "Bombardeiro Básico"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Basic Fighter",
+        "Caça Básico"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Battlecruiser",
+        "Cruzador de Batalha"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Battleship",
+        "Encouraçado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Carrier",
+        "Porta-Naves"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Colony Ship",
+        "Nave Colonial"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Command Cruiser",
+        "Cruzador de Comando"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Cruiser",
+        "Cruzador"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Drone Bomber",
+        "Bombardeiro Drone"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Drone Fighter",
+        "Caça Drone"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Escort",
+        "Escolta"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Expedition Transport",
+        "Transporte de Expedição"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Exploration Cruiser",
+        "Cruzador de Exploração"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fast Cruiser",
+        "Cruzador Rápido"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fast Destroyer",
+        "Destroyer Rápido"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fast Frigate",
+        "Fragata Rápida"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fleet Carrier",
+        "Porta-Naves de Frota"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fleet Command Cruiser",
+        "Cruzador de Comando de Frota"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fleet Destroyer",
+        "Destroyer de Frota"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Fleet Frigate",
+        "Fragata de Frota"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Frigate",
+        "Fragata"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Gyrfalcon Interceptor",
+        "Interceptador Gerifalte"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Battleship",
+        "Encouraçado Pesado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Bomber",
+        "Bombardeiro Pesado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Carrier",
+        "Porta-Naves Pesado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Cruiser",
+        "Cruzador Pesado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Destroyer",
+        "Destroyer Pesado"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Escort",
+        "Escolta Pesada"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Heavy Frigate",
+        "Fragata Pesada"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Hive Carrier",
+        "Porta-Naves da Colmeia"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Hive Destroyer",
+        "Destroyer da Colmeia"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Hive Frigate",
+        "Fragata da Colmeia"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Hive Menace",
+        "Ameaça da Colmeia"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Colony Ship",
+        "Nave Colonial Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Construction Ship",
+        "Nave de Construção Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Exploration Ship",
+        "Nave de Exploração Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Freighter",
+        "Cargueiro Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Fuel Tanker",
+        "Nave-Tanque Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Mining Ship",
+        "Nave Mineradora Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Mining Station",
+        "Estação de Mineração Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Passenger Ship",
+        "Nave de Passageiros Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Space Port",
+        "Porto Espacial Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Large Troop Transport",
+        "Transporte de Tropas Grande"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Light Attack Fighter",
+        "Caça de Ataque Leve"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Light Bomber",
+        "Bombardeiro Leve"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Light Carrier",
+        "Porta-Naves Leve"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Light Cruiser",
+        "Cruzador Leve"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Light Interceptor",
+        "Interceptador Leve"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Long Range Cruiser",
+        "Cruzador de Longo Alcance"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Massive Colony Ship",
+        "Nave Colonial Colossal"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Massive Troop Transport",
+        "Transporte de Tropas Colossal"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Bomber",
+        "Bombardeiro Médio"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Colony Ship",
+        "Nave Colonial Média"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Construction Ship",
+        "Nave de Construção Média"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Exploration Ship",
+        "Nave de Exploração Média"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Freighter",
+        "Cargueiro Médio"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Fuel Tanker",
+        "Nave-Tanque Média"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Mining Ship",
+        "Nave Mineradora Média"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Passenger Ship",
+        "Nave de Passageiros Média"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Space Port",
+        "Porto Espacial Médio"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Space Port v2",
+        "Porto Espacial Médio v2"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Medium Troop Transport",
+        "Transporte de Tropas Médio"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Monitoring Station",
+        "Estação de Monitoramento"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Patrol Cruiser",
+        "Cruzador de Patrulha"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Patrol Escort",
+        "Escolta de Patrulha"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Planet Destroyer",
+        "Destruidor de Planetas"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Quameno Droid Factory",
+        "Fábrica de Droides Quameno"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Research Station",
+        "Estação de Pesquisa"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Resort Station",
+        "Estação de Lazer"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Sector Space Port",
+        "Porto Espacial de Setor"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Shakturi Planet Destroyer",
+        "Destruidor de Planetas Shakturi"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Skip Fighter",
+        "Caça Saltador"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Colony Ship",
+        "Nave Colonial Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Construction Ship",
+        "Nave de Construção Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Exploration Ship",
+        "Nave de Exploração Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Freighter",
+        "Cargueiro Pequeno"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Fuel Tanker",
+        "Nave-Tanque Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Mining Ship",
+        "Nave Mineradora Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Mining Station",
+        "Estação de Mineração Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Passenger Ship",
+        "Nave de Passageiros Pequena"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Space Port",
+        "Porto Espacial Pequeno"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Space Port v2",
+        "Porto Espacial Pequeno v2"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Space Port v3",
+        "Porto Espacial Pequeno v3"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Small Troop Transport",
+        "Transporte de Tropas Pequeno"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Space Bastion",
+        "Bastião Espacial"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Space Bastion v2",
+        "Bastião Espacial v2"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Strike Bomber",
+        "Bombardeiro de Investida"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Strike Fighter",
+        "Caça de Investida"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Superiority Fighter",
+        "Caça de Superioridade"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Superiority Fighter v2",
+        "Caça de Superioridade v2"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Tactical Interceptor",
+        "Interceptador Tático"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Teekan Salvage Platform",
+        "Plataforma de Recuperação Teekan"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "Wave Bomber",
+        "Bombardeiro de Ondas"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "World Ship",
+        "Nave-Mundo"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "ZimZip Attack Shuttle",
+        "Lançadeira de Ataque ZimZip"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "ZimZip Attack Shuttle v2",
+        "Lançadeira de Ataque ZimZip v2"
+      ]
+    },
+    {
+      "id": null,
+      "Name": [
+        "ZimZip Attack Shuttle v3",
+        "Lançadeira de Ataque ZimZip v3"
+      ]
+    }
+  ]
+}

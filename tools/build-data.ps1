@@ -101,6 +101,8 @@ foreach ($file in Get-ChildItem (Join-Path $GameDir 'data') -Filter *.xml) {
 }
 Write-Host "Game English: $($current.Count) fields"
 
+$hullNames = @{}
+foreach ($prop in (Get-Content (Join-Path $PSScriptRoot 'hull-names.json') -Raw | ConvertFrom-Json).PSObject.Properties) { if (-not $prop.Name.StartsWith('_')) { $hullNames[$prop.Name] = $prop.Value } }
 $byType = @{}
 $report = [ordered]@{}
 $seen = [System.Collections.Generic.HashSet[string]]::new()
@@ -133,6 +135,8 @@ foreach ($en in Get-ChildItem (Join-Path $Upstream 'en') -Filter *.xml) {
             $e = N $ne.InnerText; $p = Fix (N $np.InnerText)
             # The game writes line breaks as a literal \n; the upstream Portuguese sometimes has real ones instead.
             if ($e.Contains('\n') -and $p.Contains("`n")) { $p = $p.Replace("`n", '\n') }
+            # Hull names: our own table (tools\hull-names.json), consistent with the role names.
+            if ($type -eq 'ShipHull' -and $f -eq 'Name' -and $hullNames.ContainsKey($e)) { $p = $hullNames[$e] }
             if ([string]::IsNullOrWhiteSpace($e) -or $e -ceq $p) { continue }
             if (-not $seen.Add("$type|$id|$f|$e")) { continue }   # same item repeated in another file
             $key = "$type|$id|$f"
