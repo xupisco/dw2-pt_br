@@ -1714,7 +1714,7 @@ Cargo		;Carga
 Resource		;Recurso
 Stock		;Estoque
 Resources Below Stock		;Recursos Abaixo do Estoque
-Resource Shortages		;Escassez de Recursos
+Resource Shortages		;Escassez
 Reserved		;Reservado
 Other Empires		;Outros Impérios
 Reserved Abbreviation		;Resv.
