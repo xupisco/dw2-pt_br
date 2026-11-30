@@ -3,7 +3,7 @@ Colônias são os mundos povoados do seu império. Elas são o elemento crítico
 As colônias fornecem renda tributária para financiar seu governo. No entanto, elas levam tempo para crescer, então concentre suas defesas (tropas e naves) em suas colônias bem estabelecidas. Essas colônias centrais são a chave para seu crescimento inicial.
 
 [H3]Colonizando novos mundos[/H3]
-Para criar novas colônias, você deve construir naves colonizadoras e enviá-las para reivindicar planetas para seu império. Quando uma nova colônia é estabelecida, a nave colonizadora é consumida e desaparece.
+Para criar novas colônias, você deve construir naves coloniais e enviá-las para reivindicar planetas para seu império. Quando uma nova colônia é estabelecida, a nave colonial é consumida e desaparece.
 
 Colônias geralmente só podem ser estabelecidas em sistemas que não fazem parte do território de outro império.
 
@@ -46,7 +46,7 @@ Há outro bônus importante em direcionar colônias independentes para coloniza�
 [H3]Colonizando Mundos Independentes[/H3]
 A maioria das colônias independentes não aceitará a colonização a menos que você tenha construído uma amizade com elas primeiro.
 
-Você pode melhorar as relações com colônias independentes formando tratados comerciais e oferecendo presentes. Eventualmente, elas podem se aproximar de você o suficiente para estender um convite para colonizar. Nesse ponto, você pode enviar uma Nave de Colônia para o planeta e colonizá-lo, integrando o mundo ao seu império.
+Você pode melhorar as relações com colônias independentes formando tratados comerciais e oferecendo presentes. Com o tempo, elas podem se aproximar de você o suficiente para estender um convite para colonizar. Nesse ponto, você pode enviar uma Nave Colonial para o planeta e colonizá-lo, integrando o mundo ao seu império.
 
 [H3]Invadindo Mundos Independentes[/H3]
 Infelizmente, algumas espécies podem ser tão hostis que nunca aceitarão bem sua diplomacia.

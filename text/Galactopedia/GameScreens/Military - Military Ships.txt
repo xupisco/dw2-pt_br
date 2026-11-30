@@ -23,7 +23,7 @@ Passar o cursor sobre um item da lista exibe um resumo detalhado em um painel à
 [H3]Status de Automação[/H3]
 O pequeno botão à direita permite alterar o status de automação da nave. Assim, você pode controlar a nave manualmente ou automatizá-la completamente, permitindo que ela escolha suas próprias missões.
 
-Ou você pode definir uma automação mais específica, onde a nave só atribuirá missões de escolta, guarda, patrulha ou ataque.
+Ou você pode definir uma automação mais específica, onde a nave só atribuirá missões de escolta, guarda, patrulha ou incursão.
 
 [H3]Configurações Táticas[/H3]
 Cada nave possui uma série completa de configurações táticas que ajustam seu funcionamento. Abra a tela de configurações táticas selecionando a nave e clicando no botão 'Definir Táticas', localizado no canto direito abaixo do Painel de Seleção.

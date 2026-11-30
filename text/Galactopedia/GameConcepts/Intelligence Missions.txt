@@ -8,23 +8,23 @@ Espiões ficam mais habilidosos a cada missão bem-sucedida. Quanto mais habilid
 Por outro lado, basta uma missão fracassada para seu espião ser morto ou capturado, então escolha suas missões com sabedoria.
 
 [H3]Contra-Inteligência[/H3]
-A contra-inteligência também é crucial para proteger seu império. Você pode designar espiões para impedir missões de inteligência inimigas – eles buscarão ativamente espiões e sabotadores e relatarão qualquer descoberta. A contra-inteligência usa a habilidade de Contraespionagem.
+A contra-inteligência também é crucial para proteger seu império. Você pode designar espiões para impedir missões de inteligência inimigas – eles buscarão ativamente espiões e sabotadores e relatarão qualquer descoberta a você. A contra-inteligência usa a habilidade de Contraespionagem.
 
 [H3]Repercussões Diplomáticas[/H3]
-Cuidado com as consequências negativas de missões de inteligência mal executadas – se outro império descobrir suas ações contra ele, isso reduzirá drasticamente a estima que têm pelo seu império e pode até levar à guerra.
+Cuidado com as consequências negativas de missões de inteligência mal executadas – se outro império descobrir suas ações contra ele, isso reduzirá drasticamente a estima que ele tem pelo seu império e pode até levar à guerra.
 
 [H2]Tipos Padrão de Missões[/H2]
 Os seguintes tipos de missões de inteligência estão disponíveis para todas as raças e governos.
 
 [H3]Sabotar Construção[/H3]
-Danos a naves em construção em um espaçoporto ou colônia. Habilidades Usadas: Sabotagem
+Danifica naves em construção em um porto espacial ou colônia. Habilidades Usadas: Sabotagem
 
 [H3]Destruir Base[/H3]
 Destruir uma base inimiga específica. A base alvo deve ser conhecida pelo seu império.
 
 Bases maiores são mais difíceis de destruir. Habilidades Usadas: Sabotagem
 
-[H3]Roubar Mapa Territorial[/H3]
+[H3]Roubar Mapa de Território[/H3]
 Rouba o mapa territorial de outro império, revelando todos os sistemas colonizados daquele império. Habilidades Usadas: Espionagem
 
 [H3]Roubar Mapa de Operações[/H3]
@@ -52,7 +52,7 @@ Líderes são especialmente difíceis de assassinar. Embaixadores e Governadores
 [H3]Infiltrado[/H3]
 Infiltre-se em um império, fornecendo inteligência contínua sobre seu Mapa Galáctico e Mapa de Operações, ou seja, você poderá ver todas as suas naves, bases e colônias.
 
-Esse tipo de missão é contínuo – ou seja, se for bem-sucedida, seu agente permanecerá infiltrado no império-alvo até que você cancele a missão ou seu agente seja detectado pelo outro império. Habilidades Utilizadas: Furtividade
+Esse tipo de missão é contínuo – ou seja, se for bem-sucedida, seu agente permanecerá infiltrado no império-alvo até que você cancele a missão ou seu agente seja detectado pelo outro império. Habilidades Utilizadas: Camuflagem
  
 [H2]Outros Tipos de Missão[/H2]
 A maioria das raças e governos tem acesso aos tipos de missão padrão acima. No entanto, algumas raças ou governos também podem fornecer acesso às seguintes missões adicionais.
@@ -71,6 +71,6 @@ A base-alvo deve ser conhecida pelo seu império. Ela também deve estar em seu 
 Bases maiores são mais difíceis de capturar. Habilidades Utilizadas: Sabotagem
 
 [H3]Estabilização Interna[/H3]
-Reduz a inquietação interna causada por dissidentes dentro do seu próprio império. Isso é particularmente útil em tempos de guerra, quando o cansaço de guerra está alto.
+Reduz a inquietação interna causada por dissidentes dentro do seu próprio império. Isso é particularmente útil em tempos de guerra, quando sua fadiga de guerra está alta.
 
-Quando bem-sucedida, seu império terá redução no cansaço de guerra e na corrupção por 2 anos. Habilidades Utilizadas: Contraespionagem
+Quando bem-sucedida, seu império terá redução na fadiga de guerra e na corrupção por 2 anos. Habilidades Utilizadas: Contraespionagem

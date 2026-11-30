@@ -1,6 +1,6 @@
-Piratas são facções fora da lei que vivem inteiramente no espaço, em naves ou bases. Eles não possuem colônias. Os piratas são geralmente hostis e agressivos. Eles atacam e saqueiam, tomando o que desejam.
+Piratas são facções fora da lei que vivem inteiramente no espaço, em naves ou bases. Eles não possuem colônias. Os piratas são geralmente hostis e agressivos. Eles fazem incursões e pilham, tomando o que desejam.
 
-No entanto, você pode melhorar as relações com os piratas aceitando acordos de 'proteção' ou oferecendo presentes. Alternativamente, você pode simplesmente fortalecer suas forças e eliminá-los.
+No entanto, você pode melhorar as relações com os piratas aceitando acordos de 'proteção' ou oferecendo presentes. Como alternativa, você pode simplesmente fortalecer suas forças e eliminá-los.
 
 [H3]Lista de Facções Piratas[/H3]
 Esta tela lista todas as suas relações com facções piratas. Verifique as várias opções de ordenação e filtro no topo do painel.

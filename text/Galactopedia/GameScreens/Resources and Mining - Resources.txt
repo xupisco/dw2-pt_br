@@ -2,7 +2,7 @@ Recursos são as matérias-primas encontradas em planetas, luas e asteroides. Po
 
 Você pode minerar esses recursos, extraindo-os para uso em seu império.
 
-Alguns recursos são usados na construção de novas naves e bases. Outros recursos são usados para aumentar o desenvolvimento de suas colônias – esses são recursos de luxo. E um recurso (Cáslon) é usado como combustível universal para reatores.
+Alguns recursos são usados na construção de novas naves e bases. Outros recursos são usados para aumentar o desenvolvimento de suas colônias – esses são recursos de luxo. E um recurso (Caslon) é usado como combustível universal para reatores.
 
 [H3]Lista de Recursos[/H3]
 Esta tela lista todos os recursos da galáxia.

@@ -3,16 +3,16 @@
 [H3]Saindo da Pesquisa[/H3]
 No topo está o botão Sair da Pesquisa. Clique neste botão para fechar a tela de Pesquisa e retornar ao jogo.
 
-[H3]Projetos Simultâneos Máximos[/H3]
+[H3]Máximo de Projetos Simultâneos[/H3]
 Abaixo está uma explicação sobre o número máximo de projetos de pesquisa simultâneos. Passe o cursor sobre essa explicação para mais detalhes.
 
-[H3]Zoom In/Out[/H3]
-À direita estão os botões Ampliar e Reduzir, que permitem ver mais ou menos dos projetos disponíveis.
+[H3]Aproximar/Afastar[/H3]
+À direita estão os botões Aproximar e Afastar, que permitem ver mais ou menos dos projetos disponíveis.
 
 [H3]Botões de Salto[/H3]
 Em seguida estão os botões de Salto. Clicar em um desses botões permite mover imediatamente a visualização para a primeira linha de projetos daquela categoria.
 
-Por exemplo, clicar no botão de salto 'Tecnologia de Hiperespaço' moverá imediatamente a visualização para mostrar os projetos de hiperpropulsão no topo da tela.
+Por exemplo, clicar no botão de salto 'Tecnologia de Hiperespaço' moverá imediatamente a visualização para mostrar os projetos de hiperpropulsores no topo da tela.
 
 [H3]Filtrando Projetos[/H3]
 Abaixo está uma lista suspensa que permite filtrar os projetos exibidos. Isso permite que você se concentre exclusivamente em uma categoria. Claro, isso também significa que você não poderá ver os outros projetos. Portanto, lembre-se de voltar para 'Todos os Projetos'.

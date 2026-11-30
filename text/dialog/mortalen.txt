@@ -17,7 +17,7 @@ DEAL_REJECT    ;Recusamos. Esta proposta não nos interessa
 SWAP_MAPS  ;Que tipo de mapa gostaria de trocar?
 
 WAR_END_ACCEPT    ;Concordamos, esta guerra deve acabar. Estamos recuando nossas forças
-WAR_END_REJECT    ;Os fracos almejam a paz. Os fortes avançam rumo à vitória.\n\nNossa guerra contra vocês continuará
+WAR_END_REJECT    ;Os fracos almejam a paz. Os fortes avançam rumo à vitória.\n\nNossa guerra contra você continuará
 
 TREATY_ACCEPT   ;Aceitamos sua oferta de {0}
 TREATY_REJECT   ;Não, não estamos interessados em {0} no momento

@@ -1,4 +1,4 @@
-As populações em cada uma de suas colônias têm uma opinião sobre você como governante. Você deve ter cuidado para manter a aprovação da maioria da população, ou eles podem se inclinar à rebelião ou até mesmo deixar seu império.
+As populações em cada uma de suas colônias têm uma opinião sobre você como governante. Você deve ter cuidado para manter a aprovação da maioria da população, ou ela pode se inclinar à rebelião ou até mesmo deixar seu império.
 
 Você deve tentar manter a aprovação da colônia em 5 ou mais. Qualquer valor abaixo desse nível corre o risco de rebelião caso ocorra uma mudança repentina na felicidade, como por um desastre natural ou uma missão de inteligência inimiga.
  
@@ -12,12 +12,12 @@ Diversos fatores podem influenciar sua aprovação em cada colônia:
 Pode haver circunstâncias especiais que reduzem a taxa de aprovação em colônias específicas:
 [ULI]Planetas recentemente conquistados estão insatisfeitos[/ULI]
 [ULI]Colônias com populações mal assimiladas são menos felizes[/ULI]
-[ULI]Ataques piratas recentes contra uma colônia aumentam a insatisfação[/ULI]
+[ULI]Incursões piratas recentes contra uma colônia aumentam a insatisfação[/ULI]
 [ULI]Guerra com um império da mesma raça de uma colônia – se você estiver em guerra com um império, e algumas de suas colônias tiverem a mesma raça dominante desse império, isso reduzirá sua taxa de aprovação nessas colônias[/ULI]
 [ULI]Baixa qualidade do planeta – se o planeta ou lua tiver baixa qualidade (naturalmente ou devido a bombardeios inimigos), os cidadãos da colônia ficarão insatisfeitos[/ULI]
 
 Outros fatores têm impacto em todas as colônias do seu império:
-[ULI]Desgaste de guerra – se você estiver envolvido em guerras contra outros impérios – especialmente por um período prolongado – então sua taxa de aprovação cairá entre todos os cidadãos em seu império[/ULI]
+[ULI]Fadiga de guerra – se você estiver envolvido em guerras contra outros impérios – especialmente por um período prolongado – então sua taxa de aprovação cairá entre todos os cidadãos em seu império[/ULI]
 [ULI]Má reputação – algumas raças alienígenas podem ficar bastante preocupadas se seu império tiver uma má reputação, reduzindo sua taxa de aprovação[/ULI]
 
 Esforce-se para manter uma alta taxa de aprovação garantindo que suas colônias tenham altos níveis de desenvolvimento. Isso é alcançado assegurando as rotas comerciais de e para suas colônias, para que recursos de luxo possam chegar a elas com segurança.
@@ -25,7 +25,7 @@ Esforce-se para manter uma alta taxa de aprovação garantindo que suas colônia
 Além disso, tome cuidado para não aumentar muito os impostos – geralmente é uma boa ideia permitir que os impostos das colônias sejam controlados automaticamente (configuração padrão nas Opções do Jogo).
 
 [H3]População Máxima[/H3]
-As populações das colônias eventualmente atingem um limite natural, momento em que nenhum crescimento populacional adicional ocorrerá. Esse limite é determinado por dois fatores:
+Com o tempo, as populações das colônias atingem um limite natural, momento em que nenhum crescimento populacional adicional ocorrerá. Esse limite é determinado por dois fatores:
 [ULI]Adequação do planeta para a população: maior adequação aumenta o nível máximo de população[/ULI]
 [ULI]Tamanho do mundo: mundos maiores permitem níveis máximos de população mais altos[/ULI]
 

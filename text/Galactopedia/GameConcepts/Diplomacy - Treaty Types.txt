@@ -56,9 +56,9 @@ Iniciar um tratado de pesquisa requer que o proponente tenha um [WARN]embaixador
 
 [H3]Compartilhamento de Inteligência[/H3]
 Os dois impérios concordam em compartilhar dados de inteligência entre si. Isso significa que os resultados das seguintes missões de espionagem são compartilhados com o outro império:
-[ULI]Roubo de Mapa Territorial[/ULI]
-[ULI]Roubo de Mapa Galáctico[/ULI]
-[ULI]Roubo de Mapa de Operações[/ULI]
+[ULI]Roubar Mapa de Território[/ULI]
+[ULI]Roubar Mapa da Galáxia[/ULI]
+[ULI]Roubar Mapa de Operações[/ULI]
 
 Iniciar o compartilhamento de inteligência requer que o proponente tenha um [WARN]embaixador designado[/WARN] para a capital do receptor.
 
@@ -75,14 +75,14 @@ Iniciar o compartilhamento do mapa de operações requer que o proponente tenha 
 [H3]Guerra[/H3]
 Guerra aberta entre dois impérios. Espere ataques oportunistas a estações de mineração isoladas, bem como ataques coordenados às suas colônias, junto com invasões terrestres.
 
-A guerra continua até que ambos os lados concordem em encerrá-la. Os impérios geralmente concordam em terminar uma guerra quando sofrem pesadas perdas. Alternativamente, a população de um império pode ficar cansada de uma guerra longa e forçar o fim dos combates.
+A guerra continua até que ambos os lados concordem em encerrá-la. Os impérios geralmente concordam em terminar uma guerra quando sofrem pesadas perdas. Como alternativa, a população de um império pode ficar cansada de uma guerra longa e forçar o fim dos combates.
 
 [H3]Vassalo Subjugado[/H3]
-Quando uma guerra termina com uma vitória decisiva, o vencedor pode exigir que o perdedor se torne seu vassalo subjugado. Alternativamente, o perdedor pode oferecer-se para se tornar vassalo do vencedor.
+Quando uma guerra termina com uma vitória decisiva, o vencedor pode exigir que o perdedor se torne seu vassalo subjugado. Como alternativa, o perdedor pode oferecer-se para se tornar vassalo do vencedor.
 
 Vassalos subjugados pagam tributo mensal ao seu império-mãe. Eles também são proibidos de realizar diplomacia independente. Portanto, não podem formar tratados com nenhuma outra facção.
 
-Quando um império se torna vassalo, ele também inclui automaticamente os seguintes tipos de tratado: Não Agressão, Livre Comércio, Compartilhamento do Mapa Galáctico, Reabastecimento Militar e Defesa.
+Quando um império se torna vassalo, ele também inclui automaticamente os seguintes tipos de tratado: Não Agressão, Livre Comércio, Compartilhamento de Mapa Galáctico, Reabastecimento Militar e Defesa.
 
 Quando um vassalo realiza ações arriscadas que podem levar à guerra (atacar outro império, missões de inteligência contra outro império), ele enfurece seu império-mãe e seus pagamentos de tributo podem aumentar.
 

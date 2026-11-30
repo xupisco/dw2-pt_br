@@ -1,15 +1,15 @@
 Naves e frotas possuem configurações táticas que determinam como elas respondem a ameaças e como se envolvem em batalhas.
 
-As configurações táticas podem ser acessadas pelo botão 'Definir Táticas', localizado no canto direito abaixo do Painel de Seleção (é necessário ter uma de suas próprias naves ou frotas selecionada).
+As configurações táticas podem ser acessadas pelo botão 'Definir Táticas', localizado no extremo direito abaixo do Painel de Seleção (é necessário ter uma de suas próprias naves ou frotas selecionada).
 
 O significado de cada uma dessas configurações está descrito abaixo, primeiro para naves e, em seguida, para configurações específicas de frotas.
 
 [H2]Configurações Táticas de Naves[/H2]
 [H3]Posição na Frota[/H3]
 A Posição na Frota especifica como a nave opera dentro de uma frota.
-[ULI][B]Núcleo:[/B] Naves Núcleo são as mais importantes da frota e são escoltadas pelas outras naves da frota (Escolta Próxima e Patrulha). Normalmente, uma frota terá apenas uma ou duas naves Núcleo[/ULI]
-[ULI][B]Escolta Próxima:[/B] essas naves escoltam as naves Núcleo em um perímetro defensivo próximo. Quando não há inimigos presentes ou os inimigos estão por todos os lados, elas formam um perímetro defensivo circular ao redor das naves Núcleo. Quando as forças inimigas vêm predominantemente de uma direção, elas formam uma formação defensiva em arco entre as naves Núcleo e as naves inimigas.[/ULI]
-[ULI][B]Patrulha:[/B] essas naves escoltam as naves Núcleo em um perímetro defensivo mais distante. Quando não há inimigos presentes ou os inimigos estão por todos os lados, elas formam um perímetro defensivo circular ao redor das naves Núcleo. Quando as forças inimigas vêm predominantemente de uma direção, elas formam uma formação defensiva em arco entre as naves Núcleo e as naves inimigas.[/ULI]
+[ULI][B]Núcleo:[/B] As naves do Núcleo são as mais importantes da frota e são escoltadas pelas outras naves da frota (Escolta Próxima e Vanguarda). Normalmente, uma frota terá apenas uma ou duas naves do Núcleo[/ULI]
+[ULI][B]Escolta Próxima:[/B] essas naves escoltam as naves do Núcleo em um perímetro defensivo próximo. Quando não há inimigos presentes ou os inimigos estão por todos os lados, elas formam um perímetro defensivo circular ao redor das naves do Núcleo. Quando as forças inimigas vêm predominantemente de uma direção, elas formam uma formação defensiva em arco entre as naves do Núcleo e as naves inimigas.[/ULI]
+[ULI][B]Vanguarda:[/B] essas naves escoltam as naves do Núcleo em um perímetro defensivo mais distante. Quando não há inimigos presentes ou os inimigos estão por todos os lados, elas formam um perímetro defensivo circular ao redor das naves do Núcleo. Quando as forças inimigas vêm predominantemente de uma direção, elas formam uma formação defensiva em arco entre as naves do Núcleo e as naves inimigas.[/ULI]
 
 [H3]Alcance de Engajamento[/H3]
 O Alcance de Engajamento especifica quando uma nave irá engajar alvos inimigos.
@@ -37,12 +37,12 @@ Determina como uma nave irá engajar um alvo mais forte que ela, incluindo como 
 
 [H3]Recuar Quando[/H3]
 Define quando uma nave irá fugir de um local de batalha.
-[ULI][B]Inimigo no mesmo Sistema:[/B] irá fugir ao avistar um inimigo no mesmo sistema estelar[/ULI]
-[ULI][B]Inimigo no mesmo Local:[/B] irá fugir ao avistar um inimigo no mesmo local[/ULI]
+[ULI][B]Inimigo no mesmo sistema:[/B] irá fugir ao avistar um inimigo no mesmo sistema estelar[/ULI]
+[ULI][B]Inimigo no mesmo local:[/B] irá fugir ao avistar um inimigo no mesmo local[/ULI]
 [ULI][B]Inimigo Próximo:[/B] irá fugir quando um inimigo estiver próximo no mesmo local[/ULI]
-[ULI][B]Quando Atacada:[/B] irá fugir quando for atacada diretamente por um inimigo[/ULI]
-[ULI][B]Escudos abaixo de 50% ou qualquer dano na Blindagem:[/B] irá fugir quando os escudos caírem abaixo de 50% ou qualquer blindagem for danificada[/ULI]
-[ULI][B]Escudos abaixo de 20% ou Blindagem abaixo de 50%:[/B] irá fugir quando os escudos caírem abaixo de 20% ou a blindagem estiver abaixo de 50%[/ULI]
+[ULI][B]Ao Ser Atacado:[/B] irá fugir quando for atacada diretamente por um inimigo[/ULI]
+[ULI][B]Escudos abaixo de 50% ou qualquer dano à blindagem:[/B] irá fugir quando os escudos caírem abaixo de 50% ou qualquer blindagem for danificada[/ULI]
+[ULI][B]Escudos abaixo de 20% ou blindagem abaixo de 50%:[/B] irá fugir quando os escudos caírem abaixo de 20% ou a blindagem estiver abaixo de 50%[/ULI]
 [ULI][B]Qualquer componente não defensivo danificado:[/B] irá fugir quando qualquer componente não defensivo for danificado, ou seja, componentes que não sejam escudos ou blindagem[/ULI]
 [ULI][B]20% dos componentes não defensivos danificados:[/B] irá fugir quando 20% dos componentes não defensivos estiverem danificados[/ULI]
 [ULI][B]50% dos componentes não defensivos danificados:[/B] irá fugir quando 50% dos componentes não defensivos estiverem danificados[/ULI]
@@ -59,7 +59,7 @@ Define como uma nave desembarcará tropas durante uma invasão de colônia.
 O Alcance de Engajamento da Frota especifica quando uma frota irá engajar alvos.
 [ULI][B]Não Engajar:[/B] a frota nunca engajará inimigos[/ULI]
 [ULI][B]Engajar Quando Atacado:[/B] engajará inimigos apenas quando for atacado diretamente por eles[/ULI]
-[ULI][B]Próximos:[/B] engajará alvos inimigos que estiverem próximos (dentro de 5000 unidades)[/ULI]
+[ULI][B]Próximo:[/B] engajará alvos inimigos que estiverem próximos (dentro de 5000 unidades)[/ULI]
 [ULI][B]Mesmo Local:[/B] engajará alvos inimigos que estiverem no mesmo local (planeta e luas)[/ULI]
 [ULI][B]Mesmo Sistema:[/B] engajará alvos inimigos que estiverem no mesmo sistema estelar[/ULI]
 [ULI][B]Alcance de 50M:[/B] engajará alvos inimigos que estiverem dentro de 50 milhões de unidades[/ULI]
@@ -73,18 +73,18 @@ Observe que o alcance de engajamento da frota substitui os alcances de engajamen
 
 Frotas controladas manualmente não responderão automaticamente a ameaças fora de seu sistema estelar atual. Isso é indicado pelo texto em amarelo para essa configuração quando a frota está sob controle manual. Para habilitar o alcance de engajamento da frota além do sistema estelar atual, você deve usar uma função de frota automatizada (Defender, Atacar, Incursão, Invadir).
 
-As frotas também não engajarão automaticamente ameaças fora de seu sistema estelar atual quando os Ataques Militares estiverem sob controle manual (veja a seção Militar nas configurações de Política do Império). Isso é indicado pelo texto em laranja para essa configuração quando os Ataques Militares estão sob controle manual. Portanto, para que as frotas respondam automaticamente a ameaças fora de seu sistema estelar atual, você deve habilitar a automação de Ataques Militares (Totalmente Automatizado ou Sugestão). Além disso, deve usar frotas automatizadas (não a função Manual) se quiser que elas engajem automaticamente ameaças além de seu sistema atual.
+As frotas também não engajarão automaticamente ameaças fora de seu sistema estelar atual quando os Ataques Militares estiverem sob controle manual (veja a seção Militar nas configurações de Política do Império). Isso é indicado pelo texto em laranja para essa configuração quando os Ataques Militares estão sob controle manual. Portanto, para que as frotas respondam automaticamente a ameaças fora de seu sistema estelar atual, você deve habilitar a automação de Ataques Militares (Totalmente Automatizado ou Sugerir). Além disso, deve usar frotas automatizadas (não a função Manual) se quiser que elas engajem automaticamente ameaças além de seu sistema atual.
 
 [H3]Formação[/H3]
-Especifica a proximidade das naves de Escolta Próxima e Piquete em relação às naves Nucleares escoltadas na frota.
-[ULI]Muito Próxima[/ULI]
-[ULI]Próxima[/ULI]
+Especifica a proximidade das naves de Escolta Próxima e Vanguarda em relação às naves do Núcleo escoltadas na frota.
+[ULI]Muito Apertado[/ULI]
+[ULI]Apertado[/ULI]
 [ULI]Normal[/ULI]
-[ULI]Solta[/ULI]
-[ULI]Muito Solta[/ULI]
+[ULI]Folgado[/ULI]
+[ULI]Muito Folgado[/ULI]
 
 [H3]Permitir Reatribuição de Função da Nave[/H3]
-Determina se as naves podem ter sua 'Função Dentro da Frota' reatribuída automaticamente ou não. Isso significa que, sempre que uma nova nave líder da frota for selecionada (por exemplo, quando uma nave melhor se juntar à frota ou quando a antiga nave líder for perdida), as naves Nucleares, de Escolta Próxima e Piquete podem mudar.
+Determina se as naves podem ter sua 'Função Dentro da Frota' reatribuída automaticamente ou não. Isso significa que, sempre que uma nova nave líder da frota for selecionada (por exemplo, quando uma nave melhor se juntar à frota ou quando a antiga nave líder for perdida), as naves do Núcleo, de Escolta Próxima e Vanguarda podem mudar.
 [ULI]Naves reatribuem funções dentro da frota conforme necessário[/ULI]
 [ULI]Naves mantêm a função atual dentro da frota[/ULI]
 

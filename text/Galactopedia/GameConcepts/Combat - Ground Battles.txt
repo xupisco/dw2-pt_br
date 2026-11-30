@@ -13,9 +13,9 @@ A própria população também contribuirá com uma pequena quantidade de força
 Durante uma batalha terrestre em andamento, cada lado pode ter bônus ou penalidades em sua força de ataque ou defesa. Esses bônus ou penalidades estão relacionados à composição de suas forças, ao tipo de planeta e outros fatores.
 
 [H3]Estratégia[/H3]
-Para que uma invasão seja bem-sucedida, as tropas invasoras devem superar significativamente os defensores. Batalhas prolongadas podem enfraquecer as tropas invasoras – mesmo que eventualmente vençam a invasão, levará algum tempo para recuperarem sua prontidão. Dominar rapidamente os defensores com uma força irresistível é a melhor estratégia.
+Para que uma invasão seja bem-sucedida, as tropas invasoras devem superar significativamente os defensores. Batalhas prolongadas podem enfraquecer as tropas invasoras – mesmo que acabem vencendo a invasão, levará algum tempo para recuperarem sua prontidão. Dominar rapidamente os defensores com uma força irresistível é a melhor estratégia.
 
-Alguns tipos de tropas são melhores atacantes do que outros. Unidades de tropas blindadas e titânicas possuem a maior força de ataque. Desembarcar um grupo combinado de vários tipos de tropas traz bônus adicionais.
+Alguns tipos de tropas são melhores atacantes do que outros. Unidades de tropas Blindadas e Titã possuem a maior força de ataque. Desembarcar um grupo combinado de vários tipos de tropas traz bônus adicionais.
 
 Você também deve tentar desembarcar suas forças invasoras simultaneamente, ou o mais próximo disso possível. O desembarque fragmentado de tropas invasoras fará com que sejam eliminadas individualmente pelos defensores, diluindo muito seu impacto.
 

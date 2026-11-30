@@ -23,10 +23,10 @@ Conversar com a outra facção oferece várias opções, incluindo propor tratad
 A Reputação atual de um império indica como os outros geralmente o veem. A reputação de um império vem de suas ações. Passe o mouse sobre o valor para ver uma lista dos fatores que contribuem para a reputação do império.
 
 
-[H3]Exaustão de Guerra[/H3]
-O Cansaço de Guerra aumenta com o tempo sempre que um império está em guerra com outra facção. Ele aumenta muito quando o império sofre perdas significativas em batalha. Um alto cansaço de guerra leva à infelicidade e agitação nas colônias. Assim, um império geralmente buscará a paz quando seu cansaço de guerra estiver alto.
+[H3]Fadiga de Guerra[/H3]
+A Fadiga de Guerra aumenta com o tempo sempre que um império está em guerra com outra facção. Ela aumenta muito quando o império sofre perdas significativas em batalha. Uma alta fadiga de guerra leva à infelicidade e agitação nas colônias. Assim, um império geralmente buscará a paz quando sua fadiga de guerra estiver alta.
 
-No entanto, às vezes o valor do cansaço de guerra de um império pode ser positivo se eles forem vítimas de uma declaração de guerra injustificada por outra facção. Nesse caso, eles têm motivação adicional para lutar contra os agressores.
+No entanto, às vezes o valor da fadiga de guerra de um império pode ser positivo se eles forem vítimas de uma declaração de guerra injustificada por outra facção. Nesse caso, eles têm motivação adicional para lutar contra os agressores.
 
 
 [H3]Estratégia[/H3]
@@ -46,7 +46,7 @@ Abaixo do total resumido está uma lista completa de todos os fatores que contri
 [H3]Outras Informações[/H3]
 A seção Informações do Império exibe informações-chave que você conhece sobre a outra facção. Observe que algumas das informações aqui podem estar incompletas, por exemplo, Força Militar Conhecida mostra apenas a força das naves militares que você viu.
 
-A seção Fornecimento de Recursos mostra qualquer renda comercial com a outra facção. Isso significa os recursos que você comprou e vendeu para eles.
+A seção Suprimento de Recursos mostra qualquer renda comercial com a outra facção. Isso significa os recursos que você comprou deles e vendeu a eles.
 
 Esta seção também mostra os recursos exclusivos que a outra facção pode fornecer a você (assim que você tiver um acordo comercial). Esses são recursos dos quais você tem escassez, mas o outro império pode negociar com você.
 

@@ -20,42 +20,42 @@ Destroyers frequentemente atuam como atacantes de mísseis ou torpedos de longo 
 
 Alguns cascos de Destroyer possuem hangares, permitindo que sirvam como pequenos porta-caças.
 
-Em frotas grandes, Destroyers geralmente servem como escoltas próximas, protegendo as grandes naves capitais de atacantes inimigos.
+Em frotas grandes, Destroyers geralmente servem como escoltas próximas, protegendo os grandes encouraçados de atacantes inimigos.
 
 [H3]Cruzador[/H3]
-Cruzadores são grandes navios de guerra bem armados.
+Cruzadores são grandes naves de guerra bem armadas.
 
 Com muitas baias de armas, eles têm espaço suficiente para adicionar tipos extras de armas, como armas de íons e armas de bombardeio.
 
 Cruzadores normalmente possuem múltiplas baias de sensores, permitindo scanners de longo alcance e outros sensores.
 
-Assim, são capazes de servir como eficientes navios-almirantes de frota quando não há encouraçados ou porta-naves disponíveis.
+Assim, são capazes de servir como eficientes naves-almirantes de frota quando não há encouraçados ou porta-naves disponíveis.
 
 Cruzadores também podem usar baias de hangar, permitindo que sirvam como pequenos porta-caças.
 
 [H3]Encouraçado[/H3]
-Encouraçados são o maior tipo de navio militar. São fortemente armados e defendidos.
+Encouraçados são o maior tipo de nave militar. São fortemente armados e defendidos.
 
 Com muitas baias de armas, eles têm espaço suficiente para adicionar qualquer tipo de arma, incluindo armas de íons, armas de bombardeio, armas de área e feixes tratores.
 
-Eles também podem utilizar componentes HyperDeny para impedir a fuga de naves inimigas.
+Eles também podem utilizar componentes de Negação de Hiperespaço para impedir a fuga de naves inimigas.
 
 Suas múltiplas baias de sensores são normalmente preenchidas com scanners de longo alcance, mira de frota, contramedidas de frota e sensores de rastreamento de salto.
 
-Assim, são a escolha ideal para servir como navios-almirantes de frota.
+Assim, são a escolha ideal para servir como naves-almirantes de frota.
 
 Encouraçados também podem optar por ter baias de caças, servindo assim como porta-naves.
 
-[H3]Porta-naves[/H3]
-Porta-naves são grandes navios de guerra projetados para lançar um grande número de caças. Podem ter armamento fraco, mas compensam isso com suas muitas baias de caças.
+[H3]Porta-Naves[/H3]
+Porta-naves são grandes naves de guerra projetadas para lançar um grande número de caças. Podem ter armamento fraco, mas compensam isso com suas muitas baias de caças.
 
-Funcionam melhor em uma frota, sendo escoltados por outros navios militares que podem fornecer defesa extra.
+Funcionam melhor em uma frota, sendo escoltados por outras naves militares que podem fornecer defesa extra.
 
-Porta-aviões também podem utilizar componentes de HiperNegação para impedir a fuga de naves inimigas em retirada.
+Porta-naves também podem utilizar componentes de Negação de Hiperespaço para impedir a fuga de naves inimigas em retirada.
 
 Seus múltiplos compartimentos de sensores são normalmente equipados com scanners de longo alcance, sistemas de mira de frota, contramedidas de frota e sensores de rastreamento de salto.
 
-Porta-aviões são, portanto, uma boa escolha para servirem como navios-almirantes de frota.
+Porta-naves são, portanto, uma boa escolha para servirem como naves-almirantes de frota.
 
 [H3]Transporte de Tropas[/H3]
 Transportes de Tropas são naves especializadas que movem tropas entre suas colônias. Eles também desembarcam tropas para a invasão de colônias inimigas.
@@ -68,20 +68,20 @@ Transportes de Tropas possuem 2 componentes principais:
 
 Transportes de Tropas geralmente fazem parte de uma frota de invasão completa, que inclui outras naves para atacar instalações defensivas inimigas nas colônias-alvo.
 
-[H3]Petroleiro de Combustível[/H3]
-Petroleiros de Combustível reabastecem os suprimentos de combustível de outras naves.
+[H3]Nave-Tanque[/H3]
+Naves-Tanque reabastecem os suprimentos de combustível de outras naves.
 
-Eles podem minerar combustível de uma fonte natural ou carregar combustível de um espaçoporto ou colônia. Em seguida, procuram naves que precisam de reabastecimento e transferem combustível para elas.
+Elas podem minerar combustível de uma fonte natural ou carregar combustível de um porto espacial ou colônia. Em seguida, procuram naves que precisam de reabastecimento e transferem combustível para elas.
 
-Petroleiros de Combustível não precisam atracar com outras naves para reabastecê-las. Em vez disso, seu componente de Transferência Remota de Combustível permite que reabasteçam qualquer nave assim que se aproximam dela.
+Naves-Tanque não precisam atracar com outras naves para reabastecê-las. Em vez disso, seu componente de Transferência Remota de Combustível permite que reabasteçam qualquer nave assim que se aproximam dela.
 
-Quando Petroleiros de Combustível são designados para uma frota, eles concentram seus esforços no reabastecimento das naves dessa frota.
+Quando Naves-Tanque são designadas para uma frota, elas concentram seus esforços no reabastecimento das naves dessa frota.
 
 Isso permite que a frota tenha maior autonomia, operando de forma mais eficaz mesmo quando distante de um ponto de reabastecimento amigo.
 
-Por padrão, os Petroleiros de Combustível designados para frotas [HL]devem ser automatizados[/HL], mesmo que a frota seja controlada manualmente. Isso permite que operem de forma semi-independente, mesmo quando designados a uma frota. Eles irão automaticamente reabastecer seus suprimentos de combustível (seja minerando ou carregando combustível em uma colônia ou base) e, em seguida, distribuir automaticamente esse combustível para as naves da frota quando ela estiver inativa. Além disso, quando uma frota recebe uma missão (Ataque, Mover, Guardar, etc.), os Petroleiros de Combustível automatizados são excluídos, pois, em vez disso, focam em obter e distribuir combustível automaticamente para a frota, enquanto fazem o possível para evitar batalhas. Você também pode usar o comando de frota 'Reabastecer com Petroleiros' para direcioná-los a reabastecer a frota.
+Por padrão, as Naves-Tanque designadas para frotas [HL]devem ser automatizadas[/HL], mesmo que a frota seja controlada manualmente. Isso permite que operem de forma semi-independente, mesmo quando designadas a uma frota. Elas irão automaticamente reabastecer seus suprimentos de combustível (seja minerando ou carregando combustível em uma colônia ou base) e, em seguida, distribuir automaticamente esse combustível para as naves da frota quando ela estiver ociosa. Além disso, quando uma frota recebe uma missão (Ataque, Mover, Guardar, etc.), as Naves-Tanque automatizadas são excluídas, pois, em vez disso, focam em obter e distribuir combustível automaticamente para a frota, enquanto fazem o possível para evitar batalhas. Você também pode usar o comando de frota 'Reabastecer com Naves-Tanque' para direcioná-las a reabastecer a frota.
 
-No entanto, se preferir, você pode [HL]controlar manualmente[/HL] os Petroleiros de Combustível da frota. Para isso, altere individualmente o status de cada Petroleiro de Combustível da frota para controle manual. Eles então se moverão com a frota. Mas você deverá direcioná-los manualmente para minerar ou carregar combustível. Você também pode direcioná-los manualmente para reabastecer naves individuais da frota ou, em vez disso, usar o comando de frota 'Reabastecer com Petroleiros'.
+No entanto, se preferir, você pode [HL]controlar manualmente[/HL] as Naves-Tanque da frota. Para isso, altere individualmente o status de cada Nave-Tanque da frota para controle manual. Elas então se moverão com a frota. Mas você deverá direcioná-las manualmente para minerar ou carregar combustível. Você também pode direcioná-las manualmente para reabastecer naves individuais da frota ou, em vez disso, usar o comando de frota 'Reabastecer com Naves-Tanque'.
 
 [H2]Naves Estatais Não Militares[/H2]
 Existem 3 tipos de naves estatais não militares, conforme descrito abaixo.
@@ -89,11 +89,11 @@ Existem 3 tipos de naves estatais não militares, conforme descrito abaixo.
 [H3]Nave de Exploração[/H3]
 Naves de exploração mapeiam áreas desconhecidas da galáxia. À medida que exploram, revelam planetas colonizáveis, descobrem recursos valiosos e fazem contato com outros impérios.
 
-Naves de Exploração iniciais podem utilizar Módulos de Pesquisa que permitem enviar uma equipe de levantamento para locais inexplorados. A pesquisa pode ser lenta, mas bastante detalhada.
+Naves de Exploração iniciais podem utilizar Módulos de Levantamento que permitem enviar uma equipe de levantamento para locais inexplorados. O levantamento pode ser lento, mas bastante detalhado.
 
 Tecnologias mais avançadas permitem que Naves de Exploração sejam equipadas com sensores poderosos de detecção de recursos para descobrir minerais valiosos.
 
-Esses scanners de recursos são mais rápidos que a pesquisa. No entanto, a pesquisa ainda pode ser útil para explorar mais a fundo quando você detectar locais com itens ocultos.
+Esses scanners de recursos são mais rápidos que o levantamento. No entanto, o levantamento ainda pode ser útil para explorar mais a fundo quando você detectar locais com itens ocultos.
 
 Percorra todas as suas Naves de Exploração usando a tecla X ou Shift-X para percorrer em sentido inverso.
 
@@ -108,12 +108,12 @@ Antes de construir uma nova base, as Naves de Construção devem primeiro carreg
 
 Percorra todas as suas Naves de Construção usando a tecla U ou Shift-U para percorrer em ordem inversa.
 
-[H3]Nave de Colonização[/H3]
-As naves de colonização permitem que você colonize outros planetas, fundando novos mundos para o seu império.
+[H3]Nave Colonial[/H3]
+As naves coloniais permitem que você colonize outros planetas, fundando novos mundos para o seu império.
 
 A nave é consumida quando uma nova colônia é estabelecida. Os recursos da nave são usados para dar um impulso inicial à colônia.
 
-Uma vez construída, uma Nave de Colonização carregará população de uma colônia próxima. Estes servirão como os colonos do novo mundo fundado pela Nave de Colonização.
+Uma vez construída, uma Nave Colonial carregará população de uma colônia próxima. Essa população servirá como os colonos do novo mundo fundado pela Nave Colonial.
 
 No início do jogo, você só pode colonizar planetas muito adequados, geralmente do tipo nativo da sua raça.
 
@@ -121,7 +121,7 @@ Porém, conforme sua pesquisa descobre novas tecnologias, você pode progressiva
 
 Você sempre pode colonizar planetas onde há uma população alienígena independente existente, independentemente do tipo ou adequação do planeta.
 
-No entanto, nessas situações, a população preexistente provavelmente resistirá à sua tentativa de colonização, resultando na perda da sua nave de colonização e em uma mancha na sua reputação diplomática.
+No entanto, nessas situações, a população preexistente provavelmente resistirá à sua tentativa de colonização, resultando na perda da sua nave colonial e em uma mancha na sua reputação diplomática.
 
 Portanto, antes de tentar colonizar um mundo independente, você deve primeiro estabelecer boas relações com eles por meio de presentes diplomáticos e tratados comerciais. Quando eles gostarem de você, sua chance de sucesso na colonização aumentará, e eles podem até convidá-lo para colonizar.
 
@@ -143,7 +143,7 @@ Cargueiros trabalham para o seu império, mas não são seus. Eles pertencem aos
 Portanto, você não pode atribuir missões a cargueiros.
 
 [H3]Nave de Passageiros[/H3]
-Naves de passageiros transportam migrantes ou turistas pela galáxia. Elas recolhem passageiros de colônias e os transportam para uma nova colônia (para migração) ou para uma base de resort (para turismo).
+Naves de passageiros transportam migrantes ou turistas pela galáxia. Elas recolhem passageiros de colônias e os transportam para uma nova colônia (para migração) ou para uma base de lazer (para turismo).
 
 Naves de passageiros são de propriedade privada e operam automaticamente.
 
@@ -160,23 +160,23 @@ Portos espaciais também fornecem outras funções vitais:
 [ULI]Instalações de pesquisa para seus cientistas e engenheiros[/ULI]
 [ULI]Bônus que ajudam a manter a população da colônia feliz: instalações médicas e centros de lazer[/ULI]
 
-Normalmente, você deve ter um espaçoporto na maioria dos sistemas onde possui colônias. Os recursos coletados por naves de mineração, bem como os recursos excedentes nas estações de mineração, são levados ao espaçoporto mais próximo. Assim, ter espaçoportos estrategicamente distribuídos por todo o seu império reduz o tempo de viagem dos seus cargueiros e melhora a eficiência.
+Normalmente, você deve ter um porto espacial na maioria dos sistemas onde possui colônias. Os recursos coletados por naves de mineração, bem como os recursos excedentes nas estações de mineração, são levados ao porto espacial mais próximo. Assim, ter portos espaciais estrategicamente distribuídos por todo o seu império reduz o tempo de viagem dos seus cargueiros e melhora a eficiência.
 
-Para alternar entre todos os seus Espaçoportos, use a tecla Y ou Shift-Y para alternar no sentido inverso.
+Para alternar entre todos os seus Portos Espaciais, use a tecla Y ou Shift-Y para alternar no sentido inverso.
 
 [H3]Estação de Pesquisa[/H3]
 Estações de pesquisa oferecem instalações dedicadas de pesquisa que desbloqueiam novas tecnologias para uso do seu império.
 
 Elas geralmente são construídas em locais especiais que oferecem bônus de pesquisa em uma área específica. Esses locais com bônus de pesquisa são descobertos por meio da exploração.
 
-[H3]Base Turística[/H3]
-Bases Turísticas são bases especializadas de propriedade estatal, construídas em locais pitorescos por toda a galáxia. Elas são destinos de férias preferidos dos turistas.
+[H3]Base de Lazer[/H3]
+Bases de Lazer são bases especializadas de propriedade estatal, construídas em locais pitorescos por toda a galáxia. Elas são destinos de férias preferidos dos turistas.
 
-Naves de Construção constroem Bases Turísticas em qualquer local considerado suficientemente pitoresco. Esses locais podem ser planetas com anéis, buracos negros, estrelas de nêutrons ou planetas com ruínas incomuns ou monumentos antigos.
+Naves de Construção constroem Bases de Lazer em qualquer local considerado suficientemente pitoresco. Esses locais podem ser planetas com anéis, buracos negros, estrelas de nêutrons ou planetas com ruínas incomuns ou monumentos antigos.
 
-Naves de Passageiros transportam turistas de colônias ricas para Bases Turísticas. À medida que os turistas chegam à base, o império que a possui ganha renda. Os turistas só escolhem visitar bases onde a paisagem é suficientemente atraente. Eles também não gostam de viajar muito longe. Portanto, construa suas bases turísticas nos locais mais pitorescos que estejam razoavelmente próximos de colônias grandes e ricas.
+Naves de Passageiros transportam turistas de colônias ricas para Bases de Lazer. À medida que os turistas chegam à base, o império que a possui ganha renda. Os turistas só escolhem visitar bases onde a paisagem é suficientemente atraente. Eles também não gostam de viajar muito longe. Portanto, construa suas bases de lazer nos locais mais pitorescos que estejam razoavelmente próximos de colônias grandes e ricas.
 
-As Bases Turísticas geralmente são levemente armadas e defendidas, com poder de fogo suficiente para afastar piratas saqueadores ou criaturas espaciais errantes.
+As Bases de Lazer geralmente são levemente armadas e defendidas, com poder de fogo suficiente para afastar piratas saqueadores ou criaturas espaciais errantes.
 
 [H3]Base Defensiva[/H3]
 Bases Defensivas são estacionadas em órbita ao redor de colônias importantes, oferecendo uma defesa poderosa contra qualquer atacante.
@@ -200,6 +200,6 @@ Cargueiros recolhem os recursos extraídos das estações de mineração, transp
 
 Estações de Mineração são construídas por Naves de Construção em planetas ricos em recursos. Por serem projetadas especificamente para sua localização, as estações de mineração extraem recursos muito mais rápido do que naves de mineração móveis.
 
-Estações de Mineração geralmente devem ser patrulhadas por naves militares para se defenderem de ataques piratas ou criaturas espaciais agressivas.
+Estações de Mineração geralmente devem ser patrulhadas por naves militares para se defenderem de incursões piratas ou criaturas espaciais agressivas.
 
 Uma vez que a primeira estação de mineração tenha sido construída em um planeta ou lua, nenhuma outra poderá ser construída ali. No entanto, se o planeta ou lua for posteriormente colonizado, a estação de mineração será removida. Colônias extraem recursos por conta própria, sem a necessidade de estações de mineração ou naves de mineração.

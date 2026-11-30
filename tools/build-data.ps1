@@ -54,6 +54,7 @@ $fixes = [ordered]@{
     'Petroleiro Grande'  = 'Nave-Tanque Grande'
     'Petroleiro'         = 'Nave-Tanque'
     'Escâneres' = 'Scanners'; '(?-i)escâneres' = 'scanners'; 'Escâner' = 'Scanner'; '(?-i)escâner' = 'scanner'
+    'Propulsor Inercial Experimental' = 'Propulsor sem Inércia Experimental'; 'Design de Naves dos Guardiões' = 'Projeto de Naves dos Guardiões'; 'Design de Motores dos Guardiões' = 'Projeto de Motores dos Guardiões'
     'Sendero dos Antigos' = 'Senda dos Antigos'; 'acordos de corso' = 'Contratos de Pirataria'; 'Chefe Saqueador' = 'Chefe Incursor'; 'Saqueadores' = 'Incursores'; 'saqueiam colônias' = 'fazem incursões em colônias'   # Raid = Incursão
 }
 function Fix([string]$s) { foreach ($k in $fixes.Keys) { $s = $s -creplace $k, $fixes[$k] }; $s }

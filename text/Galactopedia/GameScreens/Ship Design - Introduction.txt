@@ -1,6 +1,6 @@
-A tela de Design de Naves permite criar um novo projeto para uma nave, base ou caça.
+A tela de Projeto de Naves permite criar um novo projeto para uma nave, base ou caça.
 
-Você cria um novo projeto adicionando componentes às baias de um casco.
+Você cria um novo projeto adicionando componentes aos compartimentos de um casco.
 
 Seu novo projeto deve atender a vários requisitos para ser considerado válido. Por exemplo:
 [ULI]todos os projetos devem ter um centro de comando[/ULI]

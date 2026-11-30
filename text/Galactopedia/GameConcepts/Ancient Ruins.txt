@@ -7,7 +7,7 @@ As ruínas antigas também costumam oferecer bônus, como bônus de pesquisa ou 
 
 Bônus de pesquisa podem ser obtidos construindo uma Estação de Pesquisa no planeta.
 
-Algumas ruínas possuem bônus de paisagem, atraindo turismo para qualquer colônia que as tenha. Se as ruínas estiverem em um planeta ou lua desabitada, você pode construir uma base de resort lá para permitir o turismo até as ruínas.
+Algumas ruínas possuem bônus de paisagem, atraindo turismo para qualquer colônia que as tenha. Se as ruínas estiverem em um planeta ou lua desabitada, você pode construir uma Base de Lazer lá para permitir o turismo até as ruínas.
 
 Para obter qualquer outro tipo de bônus, você deve colonizar o planeta, se isso for possível com sua tecnologia atual.
 

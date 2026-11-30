@@ -8,15 +8,15 @@ Tropas podem ser guarnecidas em colônias. Isso significa que elas ficam permane
 
 Unidades de tropas têm um custo monetário único para recrutamento. Elas também têm custos contínuos de manutenção anual.
 
-Cada tropa também tem um tamanho: algumas são pequenas (Infantaria), enquanto outras são maiores (Blindadas, Defesa Planetária). O tamanho é importante ao considerar a capacidade de transporte de tropas para naves de transporte e frotas de invasão.
+Cada tropa também tem um tamanho: algumas são pequenas (Infantaria), enquanto outras são maiores (Blindados, Defesa Planetária). O tamanho é importante ao considerar a capacidade de transporte de tropas para naves de Transporte de Tropas e frotas de invasão.
 
 [H3]Tipos de Unidades de Tropas[/H3]
 Existem 5 tipos de unidades de tropas:
 [ULI]Infantaria: a unidade de tropa defensiva básica. A infantaria está disponível desde o início do jogo. Cada raça possui sua própria unidade de infantaria única, com várias forças e fraquezas[/ULI]
-[ULI]Blindadas: a principal unidade de tropa de ataque. Requer uma instalação de Quartel de Blindados para recrutamento[/ULI]
+[ULI]Blindados: a principal unidade de tropa de ataque. Requer uma instalação de Quartel de Blindados para recrutamento[/ULI]
 [ULI]Defesa Planetária: unidades de tropas defensivas especializadas que podem interceptar tropas inimigas enquanto elas se deslocam de suas naves de desembarque para a superfície planetária. Requer uma instalação de Centro de Defesa Planetária para recrutamento[/ULI]
 [ULI]Forças Especiais: unidades de infantaria altamente treinadas que se especializam em eliminar defesas de colônias durante uma invasão (instalações terrestres, unidades de defesa planetária inimigas, generais inimigos). Forças Especiais defensoras focam em eliminar unidades de Forças Especiais invasoras. Requer uma instalação de Quartel de Operações Especiais para recrutamento[/ULI]
-[ULI]Titãs: unidades de ataque de alto nível muito poderosas. Requer uma instalação de Centro de Fabricação de Titãs para recrutamento[/ULI]
+[ULI]Titãs: unidades de ataque de alto nível muito poderosas. Requer uma instalação de Centro de Manufatura Titã para recrutamento[/ULI]
 
 [H3]Lista de Tropas[/H3]
 Esta tela lista todas as unidades de tropas em seu império. Verifique as extensas opções de ordenação e filtragem no topo do painel. Você pode ordenar por força de ataque e defesa, custo de manutenção e localização. Pode filtrar por tipo de tropa, status de guarnição e localização (colônias vs transportes).

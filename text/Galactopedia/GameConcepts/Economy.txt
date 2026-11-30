@@ -7,7 +7,7 @@ Assim, esses cidadãos procuram oportunidades de negócios, comercializando merc
 
 Cidadãos empreendedores também formarão expedições de mineração – usando naves mineradoras para extrair recursos valiosos por toda a galáxia explorada e retornando-os aos seus portos espaciais para uso.
 
-A população em cada uma de suas colônias crescerá com o tempo, eventualmente atingindo um limite natural em cada tipo de mundo. Conforme a população cresce, ela produz mais renda, fornecendo uma base tributária maior para financiar seu império.
+A população em cada uma de suas colônias crescerá com o tempo, até atingir um limite natural em cada tipo de mundo. Conforme a população cresce, ela produz mais renda, fornecendo uma base tributária maior para financiar seu império.
 
 Um resumo das economias Estatal e Privada do seu império é exibido na Tela de Economia do Império (F2).
 
@@ -23,25 +23,25 @@ Você pode ajustar diretamente as alíquotas de impostos das colônias. Isso per
 A expansão do seu império com novas colônias estimula a demanda por novos cargueiros e naves mineradoras por parte de seus cidadãos privados. Essas compras de naves em seus estaleiros adicionam mais dinheiro à sua economia estatal.
 
 [H3]Taxas de Transações Comerciais[/H3]
-Taxas são cobradas em cada transação em seus espaçoportos e estações de mineração, gerando renda para seu império. Portanto, é importante garantir o comércio livre e seguro para esses locais. Você deve patrulhar seus espaçoportos e estações de mineração e afastar quaisquer ameaças, como piratas, criaturas espaciais agressivas ou impérios inimigos.
+Taxas são cobradas em cada transação em seus portos espaciais e estações de mineração, gerando renda para seu império. Portanto, é importante garantir o comércio livre e seguro para esses locais. Você deve patrulhar seus portos espaciais e estações de mineração e afastar quaisquer ameaças, como piratas, criaturas espaciais agressivas ou impérios inimigos.
 
 [H3]Renda de Bônus Comercial[/H3]
-Quando seu império possui bônus comerciais, você ganha renda extra em cada transação em seus espaçoportos, colônias e estações de mineração.
+Quando seu império possui bônus comerciais, você ganha renda extra em cada transação em seus portos espaciais, colônias e estações de mineração.
 
 Bônus de renda comercial podem vir de certos tipos de governo. Algumas raças alienígenas também possuem bônus comerciais naturais. Algumas instalações planetárias e maravilhas também fornecem bônus comerciais.
 
 [H3]Acordos Comerciais[/H3]
 Você obtém renda ao firmar Acordos Comerciais com outros impérios. Nesse caso, uma porcentagem do volume total de comércio entre os dois impérios é recebida como renda bônus por cada império. Com o tempo, a porcentagem do bônus aumenta até atingir um limite máximo.
 
-[H3]Turismo em Resorts[/H3]
-As Bases de Resort do seu império geram renda quando turistas viajam até elas.
+[H3]Turismo em Bases de Lazer[/H3]
+As Bases de Lazer do seu império geram renda quando turistas viajam até elas.
 
 [H3]Estratégia Econômica[/H3]
 Portanto, sua estratégia para aumentar a renda do Estado deve incluir o seguinte:
 [ULI]Continue expandindo seu império com novas colônias – isso estimula o comércio e faz com que seus cidadãos privados comprem mais cargueiros e outras naves[/ULI]
 [ULI]Garanta rotas comerciais seguras para cargueiros transportando mercadorias até suas colônias – um nível maior de desenvolvimento nas colônias significa mais renda de impostos[/ULI]
 [ULI]Busque acordos comerciais com impérios amigáveis para complementar sua renda. Você obtém renda bônus do volume total de comércio entre seus dois impérios[/ULI]
-[ULI]Construa Bases de Resort em locais com bônus de Paisagem[/ULI]
+[ULI]Construa Bases de Lazer em locais com bônus de Paisagem[/ULI]
 
 [H3]Despesas Regulares[/H3]
 A economia estatal do seu império possui três grandes despesas regulares:
@@ -64,5 +64,5 @@ Outras despesas são irregulares e não recorrentes:
 [ULI]Recrutamento de Tropas: custo para recrutar novas unidades de tropas[/ULI]
 [ULI]Construção de Instalações: custo para construir novas instalações planetárias e maravilhas[/ULI]
 [ULI]Compra de Recursos de Outros Impérios: custos de comprar recursos de outros impérios[/ULI]
-[ULI]Tributos: inclui presentes para outros impérios e taxas de Proteção Pirata[/ULI]
+[ULI]Tributos: inclui presentes para outros impérios e taxas de Proteção contra Piratas[/ULI]
 [ULI]Combustível: custos de combustível para suas naves e bases estatais[/ULI]

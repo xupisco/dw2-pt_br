@@ -3,7 +3,7 @@ INFO_NOFUNDS				;Parece que você não tem dinheiro suficiente para pagar por is
 INFO_UNMETEMPIRE			;O novo império se chama {0}
 INFO_EXPLORATION	 		;Fornecemos a você mapas do sistema {0} no setor {1}
 INFO_INDEPENDENTCOLONY			;A colônia independente está em {0}
-INFO_RUINS				;Nossos contatos nos falaram sobre umas ruínas antigas, os {0}, em {1}.\n\nTalvez você encontre algo de valor lá...
+INFO_RUINS				;Nossos contatos nos falaram sobre umas ruínas antigas, {0}, em {1}.\n\nTalvez você encontre algo de valor lá...
 INFO_DEBRISFIELD			;Ouvimos rumores sobre um vasto campo de destroços de naves de uma batalha antiga no sistema {0} no setor {1}.\n\nAparentemente, muitos dos destroços podem ser recuperados. Se você enviar uma nave de construção, deve conseguir resgatar alguns deles...
 INFO_PLANETDESTROYER			;Ouvimos rumores sobre um colossal projeto de construção abandonado no sistema {0} no setor {1}.\n\nNão temos certeza para que serve o projeto, mas, com o equipamento certo, provavelmente poderia ser concluído...
 INFO_RESTRICTEDAREA			;Ouvimos rumores sobre uma área restrita secreta perto do sistema {0} no setor {1}.\n\nAparentemente, naves que entram nessa área descobrem que seu hiperpropulsor é desativado de forma repentina e misteriosa. Muitos que entram nunca mais são vistos...
@@ -34,8 +34,8 @@ INFO_OFFER_RESTRICTEDAREA		;Há muitos segredos valiosos escondidos pela galáxi
 INFO_OFFER_PLANETDESTROYER		;Há muitos segredos valiosos escondidos por toda a galáxia.\n\nFizemos uma descoberta intrigante que teríamos prazer em compartilhar com você por {0} créditos.\n\nO que acha?
 
 OFFER_FREETRADE				;Nós o instamos a se juntar à nossa economia dinâmica em um Acordo de Livre Comércio!\n\nO que acha?
-OFFER_PROTECTORATE			;Nossos amigos, oferecemos a vocês refúgio em um tratado de Protetorado. Nosso poderoso império irá defendê-los contra qualquer atacante.\n\nO que acham?
-OFFER_MUTUALDEFENSE			;Nossos bons amigos, acreditamos que seria do interesse de ambos formarmos um Pacto de Defesa Mútua.\n\nIsso desencorajaria outros de lançar ataques contra qualquer um de nós.\n\nO que acham?
+OFFER_PROTECTORATE			;Amigo, oferecemos a você refúgio em um tratado de Protetorado. Nosso poderoso império irá defendê-lo contra qualquer atacante.\n\nO que acha?
+OFFER_MUTUALDEFENSE			;Bom amigo, acreditamos que seria do interesse de ambos formarmos um Pacto de Defesa.\n\nIsso desencorajaria outros de lançar ataques contra qualquer um de nós.\n\nO que acha?
 
 OFFER_DEAL_TERRITORYMAP	;Gostaria de trocar mapas territoriais?
 OFFER_DEAL_GALAXYMAP	;Gostaria de trocar mapas da galáxia?
@@ -51,13 +51,13 @@ DEAL_REJECTDEMAND_RESPONSE	;Como ousa rejeitar nosso ultimato totalmente razoáv
 'DEAL_REJECTCOMPLAIN		;Esta proposta é totalmente unilateral! NÃO a aceitaremos!
 'DEAL_REJECTCOMPLAIN		;Não nos intimide! Ofereça um comércio justo e talvez consideremos
 
-MUTUALDEFENSE_ACCEPT			;Concordamos, um Pacto de Defesa Mútua com você seria altamente benéfico.\n\nVida longa à nossa aliança!
-MUTUALDEFENSE_REJECT			;Agradecemos pela oferta, mas não desejamos um Pacto de Defesa Mútua neste momento
+MUTUALDEFENSE_ACCEPT			;Concordamos, um Pacto de Defesa com você seria altamente benéfico.\n\nVida longa à nossa aliança!
+MUTUALDEFENSE_REJECT			;Agradecemos pela oferta, mas não desejamos um Pacto de Defesa neste momento
 MUTUALDEFENSE_REQUESTHELP		;Estamos sendo atacados pelos {0}! Apelamos para que honre seu tratado conosco e declare guerra a eles.\n\nVocê estará ao nosso lado?
 MUTUALDEFENSE_HONORREQUESTHELP		;Estamos ao lado de nossos amigos e aliados – declaramos guerra aos {0}!
 MUTUALDEFENSE_HONORREQUESTHELP_RESPONSE	;Agradecemos profundamente pelo seu apoio leal, amigo!
-MUTUALDEFENSE_DECLINEREQUESTHELP	;Desculpe, mas vocês estão por conta própria...
-MUTUALDEFENSE_DECLINEREQUESTHELP_RESPONSE	;Não esqueceremos a forma como nos abandonaram traiçoeiramente!
+MUTUALDEFENSE_DECLINEREQUESTHELP	;Desculpe, mas você está por conta própria...
+MUTUALDEFENSE_DECLINEREQUESTHELP_RESPONSE	;Não esqueceremos a forma como você nos abandonou traiçoeiramente!
 PROTECTORATE_ACCEPT			;Aceitamos com gratidão sua oferta de Protetorado!
 PROTECTORATE_REJECT			;Desculpe, mas não queremos fazer parte de um tratado de Protetorado no momento
 FREETRADE_ACCEPT			;Aceitamos com prazer sua oferta de Acordo de Livre Comércio!
@@ -68,31 +68,31 @@ SUBJUGATION_RELEASE_RESPONSE		;Liberdade enfim!
 SUBJUGATIONDEMAND_ACCEPT_RESPONSE	;Bem-vindos aos nossos novos escravos! A derrota é amarga, não concordam?
 WAR_END_ACCEPT_RESPONSE			;Uma escolha sábia
 
-TRADESANCTIONS_IMPOSE			;Estamos impondo Sanções Comerciais contra vocês. A partir de agora, todo o comércio entre nossos impérios está encerrado!
-TRADESANCTIONS_IMPOSE_RESPONSE_ANGRY	;Isso é um ultraje! Vocês pagarão por essa traição!
-TRADESANCTIONS_IMPOSE_RESPONSE_NEUTRAL	;Tudo bem então! Isso vai prejudicar mais vocês do que a nós!
+TRADESANCTIONS_IMPOSE			;Estamos impondo Sanções Comerciais contra você. A partir de agora, todo o comércio entre nossos impérios está encerrado!
+TRADESANCTIONS_IMPOSE_RESPONSE_ANGRY	;Isso é um ultraje! Você pagará por essa traição!
+TRADESANCTIONS_IMPOSE_RESPONSE_NEUTRAL	;Tudo bem então! Isso vai prejudicar mais você do que a nós!
 TRADESANCTIONS_IMPOSE_RESPONSE_SURPRISED	;Sanções Comerciais?! O que fizemos de errado? Achei que éramos amigos!
-TRADESANCTIONS_LIFT			;Estamos suspendendo nossas Sanções Comerciais contra vocês. Retomaremos o comércio normal
-TRADESANCTIONS_LIFT_RESPONSE		;Humpf! Não precisamos do comércio de vocês,... mas aceitamos essa mudança
-TRADESANCTIONS_REQUESTLIFTOTHER		;Exigimos que restaurem o comércio com os {0} imediatamente!
+TRADESANCTIONS_LIFT			;Estamos suspendendo nossas Sanções Comerciais contra você. Retomaremos o comércio normal
+TRADESANCTIONS_LIFT_RESPONSE		;Humpf! Não precisamos do seu comércio,... mas aceitamos essa mudança
+TRADESANCTIONS_REQUESTLIFTOTHER		;Exigimos que você restaure o comércio com os {0} imediatamente!
 TRADESANCTIONS_REQUESTLIFTOTHER_ACCEPT	;Como solicitado, retomaremos o comércio com os {0}
 TRADESANCTIONS_REQUESTLIFTOTHER_REJECT	;Não vemos motivo para retomar o comércio com os {0}
-TRADESANCTIONS_REQUESTIMPOSEJOINT	;Solicitamos que encerrem o comércio com os {0}
+TRADESANCTIONS_REQUESTIMPOSEJOINT	;Solicitamos que você encerre o comércio com os {0}
 TRADESANCTIONS_REQUESTIMPOSEJOINT_ACCEPT	;A seu pedido, encerramos todo o comércio com os {0}
 TRADESANCTIONS_REQUESTIMPOSEJOINT_REJECT	;Não vemos necessidade de encerrar o comércio com os {0}
 
 WAR_DECLARE				;Declaramos formalmente Guerra ao seu império desprezível. Suas colônias aguardam a libertação de sua tirania
 'WAR_DECLARE_RESPONSE_EAGER		;Ansiamos por esmagar seu império desprezível até virar pó!
-'WAR_DECLARE_RESPONSE_NEUTRAL		;Que assim seja. Preparem suas defesas!
-'WAR_DECLARE_RESPONSE_SURPRISED		;Deve haver algum engano! O que fizemos para ofendê-lo?! Ainda não somos mais amigos?
+'WAR_DECLARE_RESPONSE_NEUTRAL		;Que assim seja. Prepare suas defesas!
+'WAR_DECLARE_RESPONSE_SURPRISED		;Deve haver algum engano! O que fizemos para ofendê-lo?! Não somos mais amigos?
 
 WAR_DECLARE_REQUESTJOINT		;Solicitamos formalmente que declare guerra ao {0}
 WAR_DECLARE_REQUESTJOINT_ACCEPT		;A seu pedido, declaramos guerra ao {0}
-WAR_DECLARE_REQUESTJOINT_REJECT		;Não declararemos guerra ao {0}. Lutem suas próprias guerras!
+WAR_DECLARE_REQUESTJOINT_REJECT		;Não declararemos guerra ao {0}. Lute suas próprias guerras!
 
 WAR_END					;Propomos o fim desta guerra sem sentido.\n\nO que acha?
-WAR_END_SUBJUGATIONDEMAND		;Concordamos em encerrar esta guerra somente se vocês aceitarem escravizar-se e se tornarem nosso Domínio Subjugado.\n\nUm pequeno preço a pagar para poupar suas vidas, não acham?
-WAR_END_SUBJUGATIONOFFER		;Oferecemos nos subjugar como escravos de seu poderoso império se concordarem em encerrar esta guerra destrutiva contra nós.\n\nSeus humildes escravos aguardam sua resposta — o que dizem?
+WAR_END_SUBJUGATIONDEMAND		;Concordamos em encerrar esta guerra somente se você aceitar escravizar seu povo e se tornar nosso Domínio Subjugado.\n\nUm pequeno preço a pagar para poupar suas vidas, não acha?
+WAR_END_SUBJUGATIONOFFER		;Oferecemos nos subjugar como escravos de seu poderoso império se você concordar em encerrar esta guerra destrutiva contra nós.\n\nSeus humildes escravos aguardam sua resposta — o que diz?
 
 WAR_END_REQUESTOTHER			;Por favor, encerre sua guerra com o {0}
 WAR_END_REQUESTOTHER_ACCEPT		;A seu pedido, encerraremos nossa guerra com o {0}
@@ -100,51 +100,51 @@ WAR_END_REQUESTOTHER_REJECT		;Não pararemos nossa luta contra os miseráveis {0
 
 SUBJUGATIONDEMAND_ACCEPT		;Sim, aceitamos a derrota e reconhecemos seu status como nosso governante
 SUBJUGATIONDEMAND_REJECT		;Não, não aceitaremos sua absurda exigência de subjugação!
-SUBJUGATIONOFFER_ACCEPT			;Ótimo, aceitamos seu reconhecimento da derrota. Aguardamos ansiosos pelo nosso tributo regular.\n\nVão agora e tentem não causar tantos problemas!
-SUBJUGATIONOFFER_REJECT			;Não, vocês devem sofrer mais antes que esta guerra termine
+SUBJUGATIONOFFER_ACCEPT			;Ótimo, aceitamos seu reconhecimento da derrota. Aguardamos ansiosos pelo nosso tributo regular.\n\nVá agora e tente não causar tantos problemas!
+SUBJUGATIONOFFER_REJECT			;Não, você deve sofrer mais antes que esta guerra termine
 
 SUBJUGATION_REQUESTRELEASE		;Nosso povo se rebela sob seu governo despótico! Imploramos que nos liberte da escravidão
-SUBJUGATION_RELEASE			;Nós te libertamos da escravidão. Use sua liberdade com sabedoria
-SUBJUGATION_REFUSERELEASE		;Não, vocês continuarão sendo nossos escravos. Vocês são escravos muito bons, não acham?
+SUBJUGATION_RELEASE			;Libertamos você da escravidão. Use sua liberdade com sabedoria
+SUBJUGATION_REFUSERELEASE		;Não, você continuará sendo nosso escravo. Você é um escravo muito bom, não acha?
 
 WARNING						;O que é?
 WARNING_INTELLIGENCEMISSIONS			;Nós o advertimos para encerrar imediatamente suas missões secretas traiçoeiras contra nós! Não toleraremos mais sua contínua interferência em nossos assuntos!
-WARNING_INTELLIGENCEMISSIONS_RESPONSE_FRIENDLY	;Não temos conhecimento de nenhuma missão contra vocês, meu amigo, mas investigaremos essa situação imediatamente
+WARNING_INTELLIGENCEMISSIONS_RESPONSE_FRIENDLY	;Não temos conhecimento de nenhuma missão contra você, meu amigo, mas investigaremos essa situação imediatamente
 WARNING_INTELLIGENCEMISSIONS_RESPONSE_NEUTRAL	;Fique certo de que investigaremos este incidente
-WARNING_INTELLIGENCEMISSIONS_RESPONSE_ANGRY	;Missões secretas? Que missões? Se houvesse alguma missão, certamente não falaríamos sobre elas com vocês. Mas não há missões nenhuma... Então parem de ser tão paranoicos!
+WARNING_INTELLIGENCEMISSIONS_RESPONSE_ANGRY	;Missões secretas? Que missões? Se houvesse alguma missão, certamente não falaríamos sobre elas com você. Mas não há missão nenhuma... Então pare de ser tão paranoico!
 WARNING_ATTACKS					;Nós o notificamos oficialmente para cessar todos os ataques militares contra nós! A falha em parar resultará em uma resposta com força esmagadora!
-WARNING_ATTACKS_RESPONSE_FRIENDLY		;Que terrível, por favor, aceitem nossas sinceras desculpas por quaisquer ações excessivas de nossos comandantes militares
-WARNING_ATTACKS_RESPONSE_NEUTRAL		;Investigaremos este incidente e lidaremos com o comandante militar ofensivo
-WARNING_ATTACKS_RESPONSE_ANGRY			;Ataques? Não perderíamos nosso tempo com ataques contra um império tão patético quanto o de vocês.
+WARNING_ATTACKS_RESPONSE_FRIENDLY		;Que terrível, por favor, aceite nossas sinceras desculpas por quaisquer ações excessivas de nossos comandantes militares
+WARNING_ATTACKS_RESPONSE_NEUTRAL		;Investigaremos este incidente e lidaremos com o comandante militar responsável
+WARNING_ATTACKS_RESPONSE_ANGRY			;Ataques? Não perderíamos nosso tempo com ataques contra um império tão patético quanto o seu.
 
-WARNING_REMOVEFORCESSYSTEM					;Não toleraremos a presença de suas forças em nosso território.\n\nRetirem suas naves militares do sistema {0} imediatamente!
+WARNING_REMOVEFORCESSYSTEM					;Não toleraremos a presença de suas forças em nosso território.\n\nRetire suas naves militares do sistema {0} imediatamente!
 WARNING_REMOVEFORCESSYSTEM_RESPONSE_COMPLY	;Não vemos motivo para retirar nossas naves do sistema {0}.
 WARNING_REMOVEFORCESSYSTEM_RESPONSE_REFUSE	;Atenderemos ao seu pedido. Nossas naves estão deixando o sistema {0}.
-WARNING_REMOVEFORCESSYSTEM_RESPONSE_NOFORCESPRESENT	;Certamente estão enganados? Não temos nenhuma força militar em seu território.
+WARNING_REMOVEFORCESSYSTEM_RESPONSE_NOFORCESPRESENT	;Certamente você está enganado? Não temos nenhuma força militar em seu território.
 
 HISTORY_OFFER_LOCATIONHINT		;Nossa pesquisa revelou a localização de itens históricos importantes.\n\nGostaria de saber mais?
 HISTORY_LOCATIONHINT			;Nossas fontes nos informam sobre o {0}.\n\nItens importantes podem ser encontrados lá.
-HISTORY_OFFER_STORYCLUE			;Descobrimos algo importante que acreditamos que vocês deveriam ver pessoalmente.\n\nTemos sua total atenção?
-HISTORY_OFFER_STORYMESSAGE		;Temos um aviso importante que vocês precisam ouvir.\n\nTemos sua total atenção?
+HISTORY_OFFER_STORYCLUE			;Descobrimos algo importante que acreditamos que você deveria ver pessoalmente.\n\nTemos sua total atenção?
+HISTORY_OFFER_STORYMESSAGE		;Temos um aviso importante que você precisa ouvir.\n\nTemos sua total atenção?
 
 
 
-MININGRIGHTS_OFFER		;Temos o prazer de oferecer ao seu império direitos de mineração dentro de nossas fronteiras.\n\nAgora vocês podem construir estações de mineração em nosso território.
-MININGRIGHTS_CANCEL		;Os direitos de mineração do seu império dentro de nossas fronteiras foram cancelados.\n\nVocês devem remover todas as suas estações de mineração dentro do nosso território!
+MININGRIGHTS_OFFER		;Temos o prazer de oferecer ao seu império direitos de mineração dentro de nossas fronteiras.\n\nAgora você pode construir estações de mineração em nosso território.
+MININGRIGHTS_CANCEL		;Os direitos de mineração do seu império dentro de nossas fronteiras foram cancelados.\n\nVocê deve remover todas as suas estações de mineração dentro do nosso território!
 MILITARYREFUELING_OFFER		;Temos o prazer de permitir que suas naves militares reabasteçam em nossas colônias e portos espaciais.\n\nEsperamos que suas frotas considerem este acordo útil.
-MILITARYREFUELING_CANCEL		;Os direitos de reabastecimento militar de vocês foram cancelados.\n\nSuas naves militares não podem mais reabastecer em nossas colônias e portos espaciais.
+MILITARYREFUELING_CANCEL		;Seus direitos de reabastecimento militar foram cancelados.\n\nSuas naves militares não podem mais reabastecer em nossas colônias e portos espaciais.
 
 
 
-CANCELPIRATEPROTECTION				;Não queremos mais sua 'proteção'. Nosso acordo com vocês está cancelado.
-CANCELPIRATEPROTECTIONPIRATE				;Não desejamos mais protegê-los. Nosso acordo de proteção com vocês está cancelado.
-PIRATE_PROTECTIONPROPOSE_OFFER_ACCEPT		;Aceitamos sua oferta de proteção. Concordamos em pagar {0} créditos por mês a vocês.
+CANCELPIRATEPROTECTION				;Não queremos mais sua 'proteção'. Nosso acordo com você está cancelado.
+CANCELPIRATEPROTECTIONPIRATE				;Não desejamos mais protegê-lo. Nosso acordo de proteção com você está cancelado.
+PIRATE_PROTECTIONPROPOSE_OFFER_ACCEPT		;Aceitamos sua oferta de proteção. Concordamos em pagar {0} créditos por mês a você.
 PIRATE_PROTECTIONPROPOSE_OFFER_REJECT		;Rejeitamos sua oferta de 'proteção'.
 
-PIRATE_EXTORTPROTECTION		;Saudações às nossas vítimas! Vocês devem ter notado que estamos prestes a atacar. Mas, pelo pequeno preço de {0} créditos por mês, poderíamos evitar essa violência desnecessária.\n\nClaro, vocês realmente deveriam ter pago antes. Agora que nosso ataque está em andamento, não temos escolha a não ser aumentar nossos preços.\n\nEntão, estão prontos para pagar agora?
+PIRATE_EXTORTPROTECTION		;Saudações às nossas vítimas! Você deve ter notado que estamos prestes a atacar. Mas, pelo pequeno preço de {0} créditos por mês, poderíamos evitar essa violência desnecessária.\n\nClaro, você realmente deveria ter pago antes. Agora que nosso ataque está em andamento, não temos escolha a não ser aumentar nossos preços.\n\nEntão, está pronto para pagar agora?
 
-PIRATE_TRUCEPROPOSE		;Vocês são sábios em buscar uma trégua conosco. Se concordarem com uma trégua, podemos garantir sua segurança em todo o nosso domínio.
-PIRATE_TRUCEPROPOSEINITIATE		;Quem sabe quais perigos ocultos aguardam vocês ao viajar pelas regiões sem lei do espaço?\n\nAo concordar com uma trégua, podemos garantir sua segurança em todo o nosso domínio.\n\nO que acham?
+PIRATE_TRUCEPROPOSE		;Você é sábio em buscar uma trégua conosco. Se concordar com uma trégua, podemos garantir sua segurança em todo o nosso domínio.
+PIRATE_TRUCEPROPOSEINITIATE		;Quem sabe quais perigos ocultos aguardam você ao viajar pelas regiões sem lei do espaço?\n\nAo concordar com uma trégua, podemos garantir sua segurança em todo o nosso domínio.\n\nO que acha?
 PIRATE_TRUCEACCEPTRESPONSE		;Excelente! Garantiremos que suas naves não sofram 'acidentes infelizes' enquanto nossa trégua estiver em vigor...
 PIRATE_TRUCEREJECTRESPONSE		;Como desejar. Mas sem uma trégua, não podemos garantir sua segurança...
 
@@ -216,16 +216,16 @@ PROTECTION_ACCEPTRESPONSE		;Excelente! Aguardamos ansiosamente seus pagamentos m
 PROTECTION_REJECTRESPONSE		;Uma escolha tola. Você pagará de um jeito ou de outro...
 
 GIFT_GIVE				;Por favor, aceite este presente de {0} créditos como um gesto de nossa boa vontade
-GIFT_THANKS_ANGRY				;Seu mero presente foi notado
+GIFT_THANKS_ANGRY				;Seu minguado presente foi notado
 GIFT_THANKS_NEUTRAL				;Agradecemos pelo seu gentil presente
 GIFT_THANKS_FRIENDLY				;Ficamos encantados em receber seu presente tão generoso!
 GIFT_PROPOSE				;Que tipo de presente você tem em mente?
 
 WAR_DECLARE_RESPONSE_ANGRY		;Mal podemos esperar para esmagar seu império inútil e reduzi-lo a pó!
 WAR_DECLARE_RESPONSE_NEUTRAL		;Que assim seja. Prepare suas defesas!
-WAR_DECLARE_RESPONSE_FRIENDLY		;Deve haver algum engano! O que fizemos para ofendê-lo?! Ainda não somos mais amigos?
+WAR_DECLARE_RESPONSE_FRIENDLY		;Deve haver algum engano! O que fizemos para ofendê-lo?! Não somos mais amigos?
 EXPLOIT_TRADE_LOOPHOLES_RESPONSE		;Estamos chocados com seu roubo descarado! Nosso tratado comercial está cancelado!
 CANCEL_PRIVATEERING_RESPONSE		;Como quiser
-REQUEST_CONTRACT_RESPONSE		;Que tipo de contrato vocês podem fazer para nós?
+REQUEST_CONTRACT_RESPONSE		;Que tipo de contrato você pode fazer para nós?
 GIVE_CONTRACT_RESPONSE		;Há um novo contrato disponível nas suas mensagens. Clique no botão Aceitar na mensagem para cumprir o contrato para nós
 GIVE_CONTRACT_RESPONSE_NONE_AVAILABLE		;Não temos nenhum contrato desse tipo disponível

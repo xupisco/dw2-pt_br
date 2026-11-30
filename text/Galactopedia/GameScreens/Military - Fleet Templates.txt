@@ -3,7 +3,7 @@ Os Modelos de Frota permitem definir a composição das suas frotas, estabelecen
 As frotas tentarão incluir naves que correspondam às funções e quantidades descritas em seu modelo. Porém, se não houver naves suficientes disponíveis para uma função desejada, a frota recorrerá ao uso de naves de outras funções para completar o número total de naves.
 
 [H3]Tipos de Modelos de Frota[/H3]
-Cada função de frota possui um modelo padrão: Ataque, Incursão, Defesa, Invasão. Você também pode criar manualmente outros modelos para cada função de frota.
+Cada função de frota possui um modelo padrão: Atacar, Incursão, Defender, Invadir. Você também pode criar manualmente outros modelos para cada função de frota.
 
 [H3]Criando Frotas usando Modelos de Frota[/H3]
 Você pode criar novas frotas selecionando manualmente as naves e formando uma frota com elas. No entanto, a tela de Modelos de Frota oferece algumas maneiras rápidas de criar novas frotas.

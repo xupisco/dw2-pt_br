@@ -4,20 +4,20 @@ GREETING_FRIENDLY			;Que esquema maligno você veio compartilhar conosco, amigo?
 GREETING_NEUTRAL			;Explique sua presença diante de nós
 GREETING_ANGRY				;Você vem falar conosco, inimigo?\n\nO que tem a dizer?
 
-OFFER_FREETRADE				;Vocês aceitariam um Acordo de Livre Comércio conosco?\n\nAmbas as nossas economias se beneficiariam muito. E também podemos avaliar vocês para uma conquista futura.\n\nO que acham?
+OFFER_FREETRADE				;Você se submeteria a um Acordo de Livre Comércio conosco?\n\nAmbas as nossas economias se beneficiariam muito. E também podemos avaliar você para uma conquista futura.\n\nO que acha?
 FREETRADE_ACCEPT			;Um Acordo de Livre Comércio seria muito útil. Nós aceitamos
-FREETRADE_REJECT			;Não, não estamos interessados em um Acordo de Livre Comércio.\n\nTemos outros planos para vocês...
+FREETRADE_REJECT			;Não, não estamos interessados em um Acordo de Livre Comércio.\n\nTemos outros planos para você...
 
-CANCELTREATY						;Nosso {0} com vocês está agora encerrado.\n\nEste acordo não nos é mais útil
-CANCELTREATY_RESPONSE_FRIENDLY		;Nós costumávamos gostar de vocês.\n\nMas talvez tenhamos julgado mal a situação...
+CANCELTREATY						;Nosso {0} com você está agora encerrado.\n\nEste acordo não nos é mais útil
+CANCELTREATY_RESPONSE_FRIENDLY		;Nós costumávamos gostar de você.\n\nMas talvez tenhamos julgado mal a situação...
 CANCELTREATY_RESPONSE_NEUTRAL		;Muito bem. Sua ofensa foi anotada
 CANCELTREATY_RESPONSE_ANGRY			;Ótimo, ótimo. Este tratado estava atrapalhando nossos planos de qualquer forma
 
-TREATY_PROPOSAL					;O que exatamente vocês estão propondo?
-TREATY_ACCEPTRESPONSE			;Excelente!\n\nEsperamos que sejam aliados complacentes e submissos. São?
-TREATY_REJECTRESPONSE			;Que independência a de vocês.\n\nEssa não é uma característica que apreciamos
+TREATY_PROPOSAL					;O que exatamente você está propondo?
+TREATY_ACCEPTRESPONSE			;Excelente!\n\nEsperamos que você seja um aliado complacente e submisso. É?
+TREATY_REJECTRESPONSE			;Que independência a sua.\n\nEssa não é uma característica que apreciamos
 
-TRADESANCTIONS_IMPOSE			;Chegou a hora de enfraquecê-los: estamos impondo Sanções Comerciais a vocês!\n\nNão se incomodem em responder; não estamos interessados na sua resposta
+TRADESANCTIONS_IMPOSE			;Chegou a hora de enfraquecê-lo: estamos impondo Sanções Comerciais a você!\n\nNão se incomode em responder; não estamos interessados na sua resposta
 TRADESANCTIONS_IMPOSE_RESPONSE_ANGRY	;Nós fervemos de ódio por você!\n\nNão pense que é forte o suficiente para nos desafiar - você não é
 TRADESANCTIONS_IMPOSE_RESPONSE_NEUTRAL	;Se nos importássemos com isso, talvez ficássemos bravos.\n\nMas não nos importamos, então não estamos
 TRADESANCTIONS_IMPOSE_RESPONSE_SURPRISED	;Admitimos que sua ação nos surpreendeu.\n\nMas agradecemos por se identificar como nosso inimigo.\n\nFique certo de que lidaremos com você quando estivermos prontos...
@@ -38,10 +38,10 @@ GIFT_THANKS				;Obrigado pelo seu presente.\n\nIsso nos lembra de um inimigo con
 
 WARNING						;Você quer nos avisar?\n\nVá em frente e desperdice suas palavras conosco
 WARNING_INTELLIGENCEMISSIONS			;Sabemos de suas missões secretas contra nós.\n\nEsteja avisado de que podemos lhe dar uma lição de traição que você jamais esquecerá...\n\nPare com suas missões agora, enquanto ainda pode
-WARNING_INTELLIGENCEMISSIONS_RESPONSE_FRIENDLY	;Missões secretas contra vocês? Que chocante
+WARNING_INTELLIGENCEMISSIONS_RESPONSE_FRIENDLY	;Missões secretas contra você? Que chocante
 WARNING_INTELLIGENCEMISSIONS_RESPONSE_NEUTRAL	;Não se preocupe. Isso é apenas nossa vigilância de rotina sobre seu império.\n\nNada sinistro com que se preocupar
 WARNING_INTELLIGENCEMISSIONS_RESPONSE_ANGRY	;Missões secretas? Isso normalmente indicaria preparativos para guerra.\n\nMas certamente não é o caso aqui. Então não se preocupe com isso...
-WARNING_ATTACKS					;Parem com seus ataques descarados às nossas naves e bases!\n\nEssas ações os colocam em terreno muito perigoso. Advertimos que parem agora
-WARNING_ATTACKS_RESPONSE_FRIENDLY		;Ataques a vocês? Estamos muito chateados com isso
-WARNING_ATTACKS_RESPONSE_NEUTRAL		;Ataques a VOCÊS?!\n\nNão, não – nossas naves estavam se defendendo de ataques de suas forças.\n\nPor favor, não façam isso novamente
-WARNING_ATTACKS_RESPONSE_ANGRY			;Ataques?\n\nSim, estamos amolecendo vocês antes de lançar um ataque total.\n\nMais alguma coisa que gostariam de discutir?
+WARNING_ATTACKS					;Pare com seus ataques descarados às nossas naves e bases!\n\nEssas ações o colocam em terreno muito perigoso. Advertimos que pare agora
+WARNING_ATTACKS_RESPONSE_FRIENDLY		;Ataques a você? Estamos muito chateados com isso
+WARNING_ATTACKS_RESPONSE_NEUTRAL		;Ataques a VOCÊ?!\n\nNão, não – nossas naves estavam se defendendo de ataques de suas forças.\n\nPor favor, não faça isso novamente
+WARNING_ATTACKS_RESPONSE_ANGRY			;Ataques?\n\nSim, estamos amolecendo você antes de lançar um ataque total.\n\nMais alguma coisa que gostaria de discutir?

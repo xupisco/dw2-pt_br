@@ -32,9 +32,9 @@ Você pode recrutar novas unidades de tropas usando os botões abaixo desta seç
 A seção Instalações Planetárias mostra todas as instalações, maravilhas e ruínas na colônia.
 
 
-Você pode construir novas instalações usando os botões abaixo desta seção. Selecionar instalações individuais também permite desmantelar a construção.
+Você pode construir novas instalações usando os botões abaixo desta seção. Selecionar instalações individuais também permite desmontar o edifício.
 
 [H3]Construção[/H3]
 A seção Construção mostra quaisquer naves ou bases atualmente em construção na colônia. Você pode construir novas naves ou bases usando os botões abaixo desta seção.
 
-Clique no botão fechar no canto superior direito do painel para fechá-lo.
+Clique no botão Fechar no canto superior direito do painel para fechá-lo.

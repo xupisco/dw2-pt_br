@@ -1,6 +1,6 @@
-Passar o cursor sobre um projeto exibirá um resumo dele, incluindo os benefícios que ele desbloqueia. Quanto mais tempo você passar com o cursor sobre ele, um resumo mais detalhado será exibido, com dados abrangentes sobre os benefícios do projeto.
+Passar o cursor sobre um projeto exibirá um resumo dele, incluindo os benefícios que ele desbloqueia. Se você mantiver o cursor sobre ele por mais tempo, um resumo mais detalhado será exibido, com dados abrangentes sobre os benefícios do projeto.
 
-Observe que você também pode passar o cursor sobre projetos na fila de pesquisa e sobre o botão 'Sugerir Projeto na Fila'.
+Observe que você também pode passar o cursor sobre projetos na fila de pesquisa e sobre o botão 'Adicionar Projeto Sugerido à Fila'.
 
 [H3]Adicionando um Projeto à Fila de Pesquisa[/H3]
 Clique com o botão esquerdo em um projeto para adicioná-lo à fila de pesquisa.

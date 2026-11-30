@@ -2,6 +2,6 @@ Esta tela mostra os custos de Manutenção de Naves para todas as naves e bases 
 
 A seção Militar mostra a quantidade e o custo total de manutenção das naves militares para cada função.
 
-A seção Outros Estatais mostra a quantidade e o custo total de manutenção de outras naves e bases estatais para cada função.
+A seção Outros Gastos Estatais mostra a quantidade e o custo total de manutenção de outras naves e bases estatais para cada função.
 
 A seção Privado mostra a quantidade e o custo total de manutenção de naves e bases privadas para cada função.

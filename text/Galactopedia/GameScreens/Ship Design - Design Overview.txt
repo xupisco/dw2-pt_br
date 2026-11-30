@@ -19,7 +19,7 @@ Também são destacados alguns requisitos importantes:
 [ULI]deve haver tripulação suficiente para o projeto[/ULI]
 
 [H3]Avaliação[/H3]
-A seção Avaliação resume os dados do projeto em 4 áreas principais: Força de Ataque, Força de Defesa, Velocidade e Manobrabilidade, e Scanners.
+A seção Avaliação resume os dados do projeto em 4 áreas principais: Força de Ataque, Força de Defesa, Velocidade e Manobrabilidade, e Sensores.
 
 Passe o cursor sobre cada valor para ver uma análise dos fatores que contribuem para a avaliação em cada área.
 
@@ -53,17 +53,17 @@ Passar o cursor sobre os gráficos de escudo e blindagem revela mais informaçõ
 
 Também é exibida a força de defesa contra abordagem.
 
-[H3]Sistemas de Mira e Contramedidas[/H3]
-Esta seção mostra os bônus de sistemas de mira e contramedidas.
+[H3]Mira e Contramedidas[/H3]
+Esta seção mostra os bônus de mira e contramedidas.
 
-Sistemas de mira aprimorados tornam as armas mais precisas e com maior probabilidade de atingir o alvo.
+Uma mira aprimorada torna as armas mais precisas e com maior probabilidade de atingir o alvo.
 
 Contramedidas aprimoradas tornam o projeto mais capaz de desviar armas inimigas e, assim, evitar danos.
 
 [H3]Sensores[/H3]
 A seção Sensores descreve a força e o alcance de vários tipos diferentes de scanners:
 [ULI]scanners de curto e longo alcance para detectar naves distantes[/ULI]
-[ULI]rastreamento de hiper salto de naves inimigas quando elas saltam para longe de sua localização[/ULI]
+[ULI]rastreamento de hipersalto de naves inimigas quando elas saltam para longe de sua localização[/ULI]
 [ULI]escaneamento de rastreio de informações internas sobre naves inimigas próximas[/ULI]
 [ULI]interferência de scanners que protege contra escaneamento por inimigos[/ULI]
 

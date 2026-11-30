@@ -1,11 +1,11 @@
-GREETING_INTRODUCTION   ;Nós somos os {0}.\n\nBuscamos o domínio total sobre tudo.\n\nVocê se curvará diante de nós ou precisará ser conquistado?
-GREETING_FRIENDLY   ;Que plano de conquista você veio compartilhar conosco, amigo?
-GREETING_NEUTRAL   ;Explique sua presença diante de nós
-GREETING_ANGRY    ;Você vem falar conosco, inimigo?\n\nQue oferta apaziguadora tem para nós?
+GREETING_INTRODUCTION   ;Nós somos os {0}.\n\nBuscamos o domínio total sobre tudo.\n\nVocês se curvarão diante de nós ou precisarão ser conquistados?
+GREETING_FRIENDLY   ;Que plano de conquista vocês vieram compartilhar conosco, amigos?
+GREETING_NEUTRAL   ;Expliquem sua presença diante de nós
+GREETING_ANGRY    ;Vocês vêm falar conosco, inimigos?\n\nQue oferta apaziguadora têm para nós?
 
 
-OFFER_DEAL    ;Você aceitaria esta troca?
-OFFER_DEAL_RESPONSE  ;Que tipo de acordo está oferecendo?
+OFFER_DEAL    ;Vocês aceitariam esta troca?
+OFFER_DEAL_RESPONSE  ;Que tipo de acordo estão oferecendo?
 
 PIRATEPROTECTION_DEAL    ;O espaço é um lugar frio e perigoso. Seria uma pena se alguma de suas naves ou bases sofresse algum dano...\n\nPela pequena taxa mensal de {0} créditos, podemos garantir que nenhuma de suas naves sofrerá 'acidentes infelizes'.\n\nPelo menos, até que nossa próxima taxa vença...
 
@@ -15,10 +15,10 @@ DEAL_ACCEPT_RESPONSE  ;Um excelente resultado!
 DEAL_REJECT_RESPONSE  ;Isso é muito decepcionante...
 DEAL_REJECT    ;Esta proposta não vale nada – sem acordo
 
-SWAP_MAPS  ;Que tipo de mapa você quer trocar?
+SWAP_MAPS  ;Que tipo de mapa vocês querem trocar?
 
-WAR_END_ACCEPT    ;Pela primeira vez, concordamos com você – esta guerra deve acabar.\n\nNossas forças estão recuando
-WAR_END_REJECT    ;Acabar com a guerra?!\n\nSomente os fracos desejam alívio para suas derrotas. Os fortes avançam com a conquista. Você é o fraco, e nós somos os fortes.\n\nEsta guerra ainda não acabou
+WAR_END_ACCEPT    ;Pela primeira vez, concordamos com vocês – esta guerra deve acabar.\n\nNossas forças estão recuando
+WAR_END_REJECT    ;Acabar com a guerra?!\n\nSomente os fracos desejam alívio para suas derrotas. Os fortes avançam com a conquista. Vocês são os fracos, e nós somos os fortes.\n\nEsta guerra ainda não acabou
 
 TREATY_ACCEPT   ;Aceitamos sua oferta de {0}
 TREATY_REJECT   ;Não, não estamos interessados em {0}
@@ -52,17 +52,17 @@ CANCELPROTECTION_RESPONSE_ANGRY  ;Tolo! Vocês realmente acham que podem sobrevi
 
 TREATY_PROPOSAL    ;O que exatamente vocês estão propondo?
 TREATY_ACCEPTRESPONSE   ;Excelente!\n\nEsperamos que sejam aliados obedientes e submissos. São?
-TREATY_REJECTRESPONSE   ;Que independentes vocês são.\n\nEssa não é uma característica que gostamos
+TREATY_REJECTRESPONSE   ;Que independentes vocês são.\n\nEssa não é uma característica de que gostamos
 
 PROTECTION_ACCEPTRESPONSE  ;Uma escolha astuta! Aguardamos ansiosos pelos seus pagamentos mensais
-PROTECTION_REJECTRESPONSE  ;Que escolha tola! Você vai pagar por isso...
+PROTECTION_REJECTRESPONSE  ;Que escolha tola! Vocês acabarão pagando por isso...
 
-GIFT_GIVE    ;Temos um presente para você de {0} créditos.\n\nNão é da nossa natureza sermos tão gentis.\n\nEntão, seria sábio de sua parte ver isso como um estratagema cínico
+GIFT_GIVE    ;Temos um presente para vocês de {0} créditos.\n\nNão é da nossa natureza sermos tão gentis.\n\nEntão, seria sábio da parte de vocês ver isso como um estratagema cínico
 GIFT_THANKS_ANGRY    ;Seu presente mesquinho foi registrado
 GIFT_THANKS_NEUTRAL    ;Obrigado pelo seu modesto presente
 GIFT_THANKS_FRIENDLY    ;Estamos encantados em receber seu presente tão satisfatório!
-GIFT_PROPOSE    ;Que tipo de presente você tinha em mente?
+GIFT_PROPOSE    ;Que tipo de presente vocês tinham em mente?
 
-WAR_DECLARE_RESPONSE_ANGRY  ;Que irônico - estávamos prestes a declarar guerra a você! Tão conveniente.\n\nE agora você deve morrer...
-WAR_DECLARE_RESPONSE_NEUTRAL  ;Que corajoso da sua parte - ousar nos enfrentar!\n\nClaro, coragem e tolice são parentes próximos.\n\nMuito próximos, neste caso
-WAR_DECLARE_RESPONSE_FRIENDLY  ;Você está cheio de surpresas!\n\nMas sempre recebemos bem uma boa luta.\n\nEntão, vitória para os fortes! - que somos nós, é claro
+WAR_DECLARE_RESPONSE_ANGRY  ;Que irônico - estávamos prestes a declarar guerra a vocês! Tão conveniente.\n\nE agora vocês devem morrer...
+WAR_DECLARE_RESPONSE_NEUTRAL  ;Quanta coragem da parte de vocês - ousar nos enfrentar!\n\nClaro, coragem e tolice são parentes próximos.\n\nMuito próximos, neste caso
+WAR_DECLARE_RESPONSE_FRIENDLY  ;Vocês estão cheios de surpresas!\n\nMas sempre recebemos bem uma boa luta.\n\nEntão, vitória para os fortes! - que somos nós, é claro

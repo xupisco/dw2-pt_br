@@ -13,12 +13,12 @@ Cascos também exigem recursos para serem construídos.
 Os cascos contêm compartimentos de componentes — espaços que abrigam componentes de vários tipos no projeto.
 
 Existem 6 tipos de compartimentos de componentes. Cada tipo de compartimento permite apenas certos tipos de componentes:
-[ULI]Geral: centros de comando, alojamentos da tripulação, células de combustível, reatores, hiperpropulsores, compartimentos de carga, compartimentos de passageiros, compartimentos de tropas, motores de mineração, coletores de energia e todos os outros[/ULI]
-[ULI]Armas: armas ou feixes tratores[/ULI]
+[ULI]Geral: centros de comando, alojamentos da tripulação, células de combustível, reatores, hiperpropulsores, porões de carga, compartimentos de passageiros, compartimentos de tropas, motores de mineração, coletores de energia e todos os outros[/ULI]
+[ULI]Armas: armas ou raios tratores[/ULI]
 [ULI]Motores: motores e motores vetoriais[/ULI]
 [ULI]Defesa: blindagem, escudos ou controle de danos[/ULI]
-[ULI]Hangares: docas, estaleiros de construção ou hangares de caças[/ULI]
-[ULI]Sensores: scanners, contramedidas, computadores de mira, módulos de pesquisa, bloqueadores de scanners[/ULI]
+[ULI]Hangares: hangares de atracação, estaleiros de construção ou hangares de caças[/ULI]
+[ULI]Sensores: scanners, contramedidas, computadores de mira, módulos de levantamento, bloqueadores de scanners[/ULI]
 
 Cada compartimento de componentes também possui um tamanho máximo. Componentes maiores do que esse tamanho não cabem no compartimento.
 
@@ -27,7 +27,7 @@ Os projetos são criados adicionando um conjunto de componentes que fornecem tod
 
 Alguns tipos de componentes estão sempre presentes em todos os projetos: por exemplo, reatores, armazenamento de combustível, alojamentos da tripulação e centros de comando são sempre necessários para qualquer tipo de nave ou base.
 
-Outros tipos de componentes são mais especializados, como estaleiros de construção, laboratórios de pesquisa e docas de atracação.
+Outros tipos de componentes são mais especializados, como estaleiros de construção, laboratórios de pesquisa e hangares de atracação.
 
 Conforme sua pesquisa avança, você desbloqueia melhorias para os componentes existentes em suas naves e bases. Essas melhorias aprimoram automaticamente as capacidades de suas naves e bases.
 

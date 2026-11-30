@@ -8,7 +8,7 @@ Você pode alterar o nome do seu Líder clicando no nome abaixo do retrato e dig
 Seu líder deve estar localizado na capital do seu império. Mas, se desejar, você pode transferi-lo para outro local usando a lista suspensa e o botão Transferir abaixo.
 
 [H3]Eventos[/H3]
-Na parte inferior do painel de detalhes há uma lista de todos os eventos em que seu líder esteve envolvido. Vários eventos podem melhorar ou diminuir as habilidades do seu Líder ou conceder novos traços de personalidade.
+Na parte inferior do painel de detalhes há uma lista de todos os eventos em que seu líder esteve envolvido. Vários eventos podem melhorar ou diminuir as habilidades do seu Líder ou conceder novos traços de personagem.
 
 [H3]Dispensar seu Líder[/H3]
-Se o seu líder tiver habilidades muito ruins, você pode decidir dispensá-lo usando o botão abaixo do retrato. Um novo líder será eventualmente selecionado para substituí-lo.
+Se o seu líder tiver habilidades muito ruins, você pode decidir dispensá-lo usando o botão abaixo do retrato. Com o tempo, um novo líder será selecionado para substituí-lo.

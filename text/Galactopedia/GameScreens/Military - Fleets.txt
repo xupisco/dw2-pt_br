@@ -12,9 +12,9 @@ Cada item da lista mostra a missão atual da frota. Também são exibidos o núm
 Passar o cursor sobre um item da lista exibe um resumo detalhado em um painel à direita. Este painel de resumo mostra uma divisão completa de todas as naves na frota por função, nível de dano e nível de combustível. Também fornece detalhes sobre quaisquer almirantes ou generais na frota.
 
 [H3]Modelos e Funções de Frota[/H3]
-Como explicado anteriormente, as frotas são baseadas em um modelo. Frotas podem ter uma função específica, como: Ataque, Incursão, Defesa ou Invasão. Essas frotas selecionarão missões apropriadas à sua função.
+Como explicado anteriormente, as frotas são baseadas em um modelo. Frotas podem ter uma função específica, como: Atacar, Incursão, Defender ou Invadir. Essas frotas selecionarão missões apropriadas à sua função.
 
-Você também pode optar por controlar uma frota manualmente definindo sua função como Manual (botão Função da Frota no Painel de Seleção) ou simplesmente atribuindo uma missão à frota (alterando automaticamente para uma frota Manual).
+Você também pode optar por controlar uma frota manualmente definindo sua função como Manual (botão 'Definir Função da Frota' no Painel de Seleção) ou simplesmente atribuindo uma missão à frota (alterando-a automaticamente para uma frota Manual).
 
 [H3]Criando Novas Frotas[/H3]
 Você pode criar uma nova frota de várias maneiras:
@@ -22,7 +22,7 @@ Você pode criar uma nova frota de várias maneiras:
 [ULI]selecione várias naves na lista de Naves Militares clicando com Ctrl e Shift pressionados. Em seguida, clique no botão 'Criar Nova Frota' no Painel de Seleção[/ULI]
 [ULI]na tela de Modelos de Frota, selecione o modelo desejado e clique nos botões 'Formar nova frota' ou 'Construir nova frota' à direita[/ULI]
 
-Você também pode adicionar naves individuais a uma frota existente selecionando a nave e clicando no botão 'Adicionar nave à frota' no Painel de Seleção. Isso abrirá uma lista de todas as frotas que podem ser ingressadas. Selecione a frota à qual deseja adicionar a nave clicando nela na lista.
+Você também pode adicionar naves individuais a uma frota existente selecionando a nave e clicando no botão 'Juntar-se à Frota' no Painel de Seleção. Isso abrirá uma lista de todas as frotas às quais a nave pode se juntar. Selecione a frota à qual deseja adicionar a nave clicando nela na lista.
 
 [H3]Configurações Táticas[/H3]
 As frotas possuem uma ampla variedade de configurações táticas que ajustam seu funcionamento. Abra a tela de configurações táticas selecionando a frota e clicando no botão 'Definir Táticas' no canto direito do Painel de Seleção.

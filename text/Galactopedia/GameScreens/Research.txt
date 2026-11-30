@@ -8,7 +8,7 @@ A pesquisa libera novas tecnologias que você pode usar para aprimorar seu impé
 [H3]Tela de Pesquisa[/H3]
 Na Tela de Pesquisa, você pode visualizar toda a árvore tecnológica e selecionar novos projetos para pesquisar.
 
-Você também pode acelerar o progresso da pesquisa pagando para 'pesquisar urgentemente' um projeto.
+Você também pode acelerar o progresso da pesquisa pagando pela 'pesquisa acelerada' de um projeto.
 
 [H3]Projetos Simultâneos[/H3]
 Quando você possui várias estações de pesquisa, pode pesquisar mais de um projeto ao mesmo tempo.

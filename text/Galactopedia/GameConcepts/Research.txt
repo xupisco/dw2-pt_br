@@ -58,7 +58,7 @@ Você pode obter bônus de pesquisa em áreas específicas explorando e buscando
 [H3]Pesquisa Acelerada[/H3]
 Você pode acelerar a pesquisa de um projeto importante por meio de 'pesquisa acelerada'. Isso significa gastar dinheiro para dobrar a taxa de pesquisa daquele projeto.
 
-Para iniciar um programa de pesquisa acelerada, clique no projeto que está sendo pesquisado no momento (ou seja, o primeiro projeto na fila). Uma janela de confirmação indicará o custo do programa acelerado e pedirá que você confirme o gasto. Projetos de pesquisa acelerada são indicados por um ícone de cronômetro no canto superior esquerdo do projeto.
+Para iniciar um programa de pesquisa acelerada, clique no projeto mais acima entre os que estão sendo pesquisados no momento (ou seja, o primeiro projeto na fila). Uma janela de confirmação indicará o custo do programa acelerado e pedirá que você confirme o gasto. Projetos de pesquisa acelerada são indicados por um ícone de cronômetro no canto superior esquerdo do projeto.
 
 [H2]Fontes e Produção de Pesquisa[/H2]
 A produção de pesquisa vem tanto das populações em suas colônias quanto das estações de pesquisa que você constrói.

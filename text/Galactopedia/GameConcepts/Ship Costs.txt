@@ -13,7 +13,7 @@ Os preços dos recursos são determinados no mercado aberto com base na oferta e
 
 Assim, quando um recurso está em alta demanda pela galáxia, mas com baixa oferta, seu preço aumentará drasticamente. Por outro lado, um recurso com alta oferta pela galáxia e demanda relativamente baixa será barato.
 
-Quando você fornece suprimentos de recursos por meio de seus espaçoportos e estações de mineração, ajuda a reduzir o preço dos recursos em toda a galáxia. Isso beneficia seu império, pois diminui os custos de compra e manutenção de naves. Também proporciona os mesmos benefícios para outros impérios.
+Quando você fornece suprimentos de recursos por meio de seus portos espaciais e estações de mineração, ajuda a reduzir o preço dos recursos em toda a galáxia. Isso beneficia seu império, pois diminui os custos de compra e manutenção de naves. Também proporciona os mesmos benefícios para outros impérios.
 
 [H3]Reduzindo os custos de manutenção de naves[/H3]
 A manutenção de naves é uma grande despesa para o seu império. Portanto, você deve fazer todo o possível para reduzir esses custos. Alguns mecanismos eficazes para diminuir os custos de manutenção de naves são:
@@ -21,4 +21,4 @@ A manutenção de naves é uma grande despesa para o seu império. Portanto, voc
 [ULI]Pesquise completamente a tecnologia de Centro de Comando. Componentes de Centro de Comando de nível superior reduzem os custos de manutenção de suas naves e bases[/ULI]
 [ULI]Use um tipo de governo que tenha custos de manutenção de naves mais baixos: Feudalismo, Monarquia, Ditadura Militar, Mente Coletiva e governos de Guilda Mercantil têm custos mais baixos[/ULI]
 [ULI]Escolha uma raça alienígena com custos naturais de manutenção de naves mais baixos: as raças Ackdarian e Haakonish possuem custos menores[/ULI]
-[ULI]Absorva muitas colônias de uma das raças acima em seu império por meio de colonização ou conquista[/ULI]
+[ULI]Absorva uma grande população de uma das raças acima em seu império por meio de colonização ou conquista[/ULI]

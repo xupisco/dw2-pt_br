@@ -15,7 +15,7 @@ Assimilar significa aceitar esta raça em seu império. Esta é a configuração
 Não permitir a migração desta raça para a colônia. Isso impedirá que naves de passageiros desembarquem migrantes desta raça na colônia.
 
 [H3]Realocar[/H3]
-Migrar ativamente esta raça para longe da colônia, enviando-a para outras colônias que as aceitem. Naves de passageiros recolherão esta raça da colônia.
+Migrar ativamente esta raça para longe da colônia, enviando-a para outras colônias que a aceitem. Naves de passageiros recolherão esta raça da colônia.
 
 [H3]Escravizar[/H3]
 Escraviza esta raça, forçando-a a trabalhos forçados. Quando uma raça é escravizada em uma colônia, sua taxa de crescimento será zero.

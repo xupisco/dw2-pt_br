@@ -1,29 +1,29 @@
 
-GREETING_INTRODUCTION			;Nós somos os {0}.\n\nConsumimos tudo, especialmente coisas saborosas.\n\nVocê é saboroso?
-GREETING_FRIENDLY			;Olá, amigo. Nos envie suas palavras
+GREETING_INTRODUCTION			;Nós somos os {0}.\n\nConsumimos tudo, especialmente coisas saborosas.\n\nVocês são saborosos?
+GREETING_FRIENDLY			;Olá, amigos. Enviem-nos suas palavras
 GREETING_NEUTRAL			;O que é?
-GREETING_ANGRY				;Sua presença nos desagrada. Seja rápido no que quer
+GREETING_ANGRY				;Sua presença nos desagrada. Sejam rápidos no que querem
 
-GIFT_PROPOSE				;Que tipo de presente está nos oferecendo? Podemos comê-lo?
+GIFT_PROPOSE				;Que tipo de presente vocês estão nos oferecendo? Podemos comê-lo?
 GIFT_THANKS_ANGRY				;Sua oferta miserável foi notada
 GIFT_THANKS_NEUTRAL				;Obrigado pelo presente!
 GIFT_THANKS_FRIENDLY				;Seu presente generoso nos deixa felizes!
 
-OFFER_DEAL				;Aceitaria esta troca?
+OFFER_DEAL				;Aceitariam esta troca?
 PIRATEPROTECTION_DEAL				;Seria muito desafortunado se alguma de suas naves ou bases sofresse danos.\n\nPela modesta taxa mensal de {0} créditos, podemos garantir que nossas embarcações evitem danificar as suas.\n\nSeria sábio aceitar nossa oferta...
 DEAL_BEGIN				;Que acordo é esse?
 DEAL_ACCEPT				;Gostamos desse acordo – aceitamos
-DEAL_ACCEPT_RESPONSE		;Ficamos felizes que aceitou!
+DEAL_ACCEPT_RESPONSE		;Ficamos felizes que aceitaram!
 DEAL_REJECT_RESPONSE		;Que decepção...
 DEAL_REJECT				;Esse acordo não tem gosto bom – nós o rejeitamos
 
-TREATY_PROPOSAL				;Que novo tratado você está propondo?
+TREATY_PROPOSAL				;Que novo tratado vocês estão propondo?
 TREATY_ACCEPTRESPONSE			;Maravilhoso! Vamos festejar junto com nossos novos aliados!
 TREATY_REJECTRESPONSE			;Que decepcionante...
 PROTECTION_ACCEPTRESPONSE		;Boa escolha! Aguardamos seus pagamentos mensais
-PROTECTION_REJECTRESPONSE		;Uma péssima escolha. Você vai pagar de um jeito ou de outro...
+PROTECTION_REJECTRESPONSE		;Uma péssima escolha. Vocês vão pagar de um jeito ou de outro...
 
-SWAP_MAPS		;Que tipo de mapa você gostaria de trocar?
+SWAP_MAPS		;Que tipo de mapa vocês gostariam de trocar?
 
 WAR_END_ACCEPT				;Sim, esta guerra deve acabar agora. Retiraremos nossas forças. Esperamos que vocês façam o mesmo
 WAR_END_REJECT				;Não, vocês devem ser consumidos. Já criamos algumas receitas saborosas com vocês como ingrediente principal!
@@ -35,8 +35,8 @@ WAR_END_ACCEPT_ACCEPTVASSAL				;Aceitamos sua rendição e subjugação como nos
 WAR_END_REJECT_ACCEPTVASSAL				;Não, recusamos sua oferta de subjugação como nossos vassalos. Esta guerra ainda não acabou
 
 WAR_DECLARE_RESPONSE_ANGRY		;Nós saudamos a guerra com vocês! Preparem-se para serem consumidos...
-WAR_DECLARE_RESPONSE_NEUTRAL		;Como desejar. Nossos enxames de guerra estão prontos
-WAR_DECLARE_RESPONSE_FRIENDLY		;Espere, o quê?! Por que isso?! Achávamos que vocês gostavam da gente?
+WAR_DECLARE_RESPONSE_NEUTRAL		;Como quiserem. Nossos enxames de guerra estão prontos
+WAR_DECLARE_RESPONSE_FRIENDLY		;Esperem, o quê?! Por que isso?! Achávamos que vocês gostavam da gente?
 
 TREATY_ACCEPT			;Aceitamos sua oferta de {0}
 TREATY_REJECT			;Não, não queremos {0} no momento

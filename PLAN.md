@@ -95,7 +95,18 @@ com crédito no README e na Workshop.
 - [x] 0.0.6 (2026-11-30): Galactopédia (105 artigos + títulos; busca por título traduzida), dicas
   (`Galaxy.HintText`), diálogos das raças (`DialogSystem.LoadFile`), tour (86 passos); 111 frases sem
   "um(a)/o(a)"; Conselheiro, "{0}: {1}" na automação. Instalada; falta testar no jogo.
-- [ ] Revisar Galactopédia, diálogos e tour com o glossário (textos ainda são os dele).
+- [x] 0.0.7 (2026-11-30): eventos (chave = Name em inglês; Title, Description e MessageTitle/Description/
+  ChoiceButtonText das ações, caminhos `Lista#i.Campo`), descrições dos 33 tipos de astro, títulos de estrela/planeta
+  na Galactopédia, governos de IA (`id: null`, pelo inglês), HP/Combust./Veloc., Avariados/Destruídos/Inativos.
+- [x] 0.0.8 (2026-11-30): revisão por prioridade (o jogo base).
+  - Eventos do jogo base: 1.312 textos; 228 sem tradução traduzidos (142 botões de escolha + trechos com
+    inglês novo), ~165 corrigidos; em `text\data\ours\GameEvent.json` (por cima do gerado).
+  - Galactopédia: 80 artigos corrigidos (termos, rótulos iguais aos do jogo, trechos em inglês, "afastado").
+  - Diálogos: 336 linhas (tratamento você/vocês uniforme por raça, pontuação, sentido; Zenox com a ordem
+    invertida de volta).
+  - Picket = Vanguarda também nas explicações; "Propulsor sem Inércia Experimental"; "Projeto de Naves/Motores
+    dos Guardiões".
+- [ ] Revisar eventos das DLCs e o tour (ficaram para depois, por prioridade).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
 - [ ] Completar as ~600 chaves restantes (o modo Pirata Solitário inteiro é novo e está em inglês) e revisar as que

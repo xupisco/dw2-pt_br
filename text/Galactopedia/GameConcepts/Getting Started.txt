@@ -13,10 +13,10 @@ Você deve examinar especialmente os tópicos da Galactopédia em Conceitos do J
 
 Esses tópicos vão ajudá-lo a expandir seu império de forma mais eficaz. Eles também oferecem dicas para otimizar sua jogabilidade, até mesmo para jogadores experientes.
 
-[H3]Tutoriais[/H3]
-Tutoriais estão disponíveis para guiá-lo por cada área do jogo. Você pode iniciar os tutoriais pela tela de Tutoriais no menu principal (tecla Esc).
+[H3]Tours[/H3]
+Tours estão disponíveis para guiá-lo por cada área do jogo. Você pode iniciar os tours pela tela de Tours no menu principal (tecla Esc).
 
-Você também pode iniciar tutoriais usando o botão 'Iniciar Tutorial' no cabeçalho de cada seção do Centro de Controle (ícone de ponto de interrogação).
+Você também pode iniciar tours usando o botão 'Iniciar Tour' no cabeçalho de cada seção do Centro de Controle (ícone de ponto de interrogação).
 
 [H3]Construa seu império[/H3]
 Agora vá em frente, explore, expanda e conquiste!

@@ -21,14 +21,14 @@ Vários tipos de armas e outros componentes podem ser instalados em suas naves p
 
 [H3]Tecnologias Defensivas[/H3]
 [ULI]Escudos: protegem suas naves do fogo de armas inimigas. Os escudos são reduzidos quando atingidos por armas. Parte do fogo inimigo pode vazar pelos escudos, danificando a blindagem ou outros componentes. Isso é especialmente verdadeiro quando os componentes de Escudo têm uma alta classificação de Penetração de Escudo. Os escudos se regeneram com o tempo, mas não rápido o suficiente para compensar os impactos das armas durante o combate[/ULI]
-[ULI]Recarga de Escudo em Área: permite que uma nave ou base restaure os níveis de escudo de naves amigas próximas quando seus escudos caem abaixo de 50%[/ULI]
+[ULI]Recarga de Escudo de Área: permite que uma nave ou base restaure os níveis de escudo de naves amigas próximas quando seus escudos caem abaixo de 50%[/ULI]
 [ULI]Blindagem: a última linha de defesa para proteger suas naves do fogo de armas inimigas. Quando os escudos são penetrados, a blindagem absorve o dano das armas inimigas. A blindagem pode absorver completamente disparos de armas de baixa intensidade, sem sofrer danos. No entanto, armas de maior energia destruirão completamente a blindagem, deixando sua nave totalmente exposta a novos ataques[/ULI]
 [ULI]Contramedidas: desviam disparos de armas inimigas, tornando menos provável que atinjam sua nave[/ULI]
 [ULI]Contramedidas da Frota: oferecem capacidade aprimorada de contramedidas a todas as naves próximas na frota[/ULI]
 [ULI]Armas de Interceptação: sistema de armas de curto alcance que dispara rajadas letais contra armas ou caças inimigos próximos, desativando-os ou destruindo-os. Muitas armas de interceptação também podem ser usadas para atacar alvos inimigos, embora sejam mais especializadas em defesa[/ULI]
-[ULI]Defesa contra Íons: protege uma nave ou base contra os efeitos incapacitantes das armas de íons[/ULI]
+[ULI]Defesa de Íons: protege uma nave ou base contra os efeitos incapacitantes das armas de íons[/ULI]
 [ULI]Controle de Danos: reduz a quantidade de dano causado à nave pelo fogo de armas inimigas. Alguns componentes de controle de danos também oferecem função de reparo, permitindo que suas naves realizem reparos básicos mesmo durante o combate[/ULI]
-[ULI]Feixes Tratores: podem ser usados para afastar atacantes ao escapar[/ULI]
+[ULI]Raios Tratores: podem ser usados para afastar atacantes ao escapar[/ULI]
 [ULI]Cápsulas de Assalto: fornecem forças defensivas para combater equipes de abordagem inimigas que tentam capturar sua nave ou base[/ULI]
 
 [H3]Tecnologias de Ataque[/H3]
@@ -37,18 +37,18 @@ Vários tipos de armas e outros componentes podem ser instalados em suas naves p
 [ULI]Feixes de Comprimento Total: incluem muitos tipos de armas. Feixes de comprimento total disparam um feixe contínuo de energia que se estende do atirador até o alvo. Podem ter diferentes alcances: alguns são de curto alcance, outros são mais longos[/ULI]
 [ULI]Armas de Bombardeio: exterminam a população e as tropas em uma colônia inimiga e também danificam o próprio planeta, reduzindo sua qualidade. Algumas armas de bombardeio têm alvos mais específicos, danificando preferencialmente a população, o nível de desenvolvimento da colônia, a qualidade do planeta, as tropas ou as instalações planetárias[/ULI]
 [ULI]Armas de Íons: disparam rajadas de partículas ionizadas contra alvos inimigos, incapacitando temporariamente vários tipos de componentes. Algumas armas de íons têm alvos mais específicos, incapacitando preferencialmente alguns componentes mais do que outros: armas, motores, hiperpropulsores, sensores e escudos[/ULI]
-[ULI]Area weapons: fires a ball of energy to a point in space near an enemy and then initiates a blast that sends out an omni-directional, destructive energy wave outwards from that point. These weapons are usually very powerful, but have a short range and consume large amounts of energy. Area weapons cannot be aimed; elas danificam qualquer coisa dentro do alcance, incluindo suas próprias forças. Portanto, devem ser usadas com cuidado[/ULI]
-[ULI]Armas de HiperNegação: impedem que qualquer nave dentro do alcance inicie um hiperpulso. Isso pode ser útil para evitar que forças inimigas escapem de uma área de batalha. Observe que essas armas afetam todas as naves, incluindo as suas próprias. As armas de HiperNegação são acionadas automaticamente sempre que uma nave entra em combate. Forças inimigas podem neutralizar as armas de HiperNegação se seu HiperPropulsor tiver isolamento de Bloqueio de Hiper superior à força da arma de HiperNegação[/ULI]
-[ULI]Caças: caças e bombardeiros são pequenas espaçonaves tripuladas por uma única pessoa, transportadas a bordo de uma nave militar ou base maior. São rápidos e ágeis e podem atacar um alvo enquanto a nave-mãe mantém uma distância segura. As perdas de caças são repostas nos hangares de Convés de Caças a bordo da nave-mãe[/ULI]
+[ULI]Armas de Área: disparam uma esfera de energia até um ponto no espaço perto de um inimigo e então detonam uma explosão que emite, a partir desse ponto, uma onda de energia destrutiva em todas as direções. Essas armas costumam ser muito poderosas, mas têm alcance curto e consomem grandes quantidades de energia. Armas de área não podem ser apontadas; elas danificam qualquer coisa dentro do alcance, incluindo suas próprias forças. Portanto, devem ser usadas com cuidado[/ULI]
+[ULI]Armas de HiperNegação: impedem que qualquer nave dentro do alcance inicie um hipersalto. Isso pode ser útil para evitar que forças inimigas escapem de uma área de batalha. Observe que essas armas afetam todas as naves, incluindo as suas próprias. As armas de HiperNegação são acionadas automaticamente sempre que uma nave entra em combate. Forças inimigas podem neutralizar as armas de HiperNegação se seu Hiperpropulsor tiver isolamento de Bloqueio de Hiperespaço superior à força da arma de HiperNegação[/ULI]
+[ULI]Caças: caças e bombardeiros são pequenas espaçonaves tripuladas por uma única pessoa, transportadas a bordo de uma nave militar ou base maior. São rápidos e ágeis e podem atacar um alvo enquanto o porta-naves mantém uma distância segura. As perdas de caças são repostas nos Hangares de Caças a bordo do porta-naves[/ULI]
 [ULI]Sensores de Mira de Combate: aumentam a probabilidade de suas armas atingirem os alvos[/ULI]
 [ULI]Mira de Frota: aumenta a precisão de mira de todas as naves próximas na frota[/ULI]
-[ULI]Feixes Tratores: podem ser usados para puxar alvos inimigos para mais perto[/ULI]
+[ULI]Raios Tratores: podem ser usados para puxar alvos inimigos para mais perto[/ULI]
 [ULI]Cápsulas de Assalto: usadas para lançar equipes de abordagem contra uma nave ou base inimiga na tentativa de capturá-la. A nave inimiga deve estar dentro do alcance de abordagem e com seus escudos suficientemente abaixados[/ULI]
 
 Outros fatores que influenciam o combate são:
 [ULI]Agilidade de manobra da nave: naves mais manobráveis permitem melhor posicionamento para que você possa evitar as armas dos oponentes e, ao mesmo tempo, disparar suas próprias armas. Para aumentar a agilidade, adicione mais motores vetoriais às suas naves. Também minimize o tamanho da nave[/ULI]
 [ULI]Velocidade da nave: naves mais rápidas podem escapar de atacantes ou alcançar alvos[/ULI]
-[ULI]Componentes de Scanner: permitem rastrear naves inimigas à distância. Se um inimigo escapar por meio de hiperpulso para o espaço profundo, seu scanner às vezes pode rastrear o hiperpulso e permitir que você continue perseguindo o alvo. Essa capacidade é determinada pelo valor de Rastreamento de Pulo do componente do scanner[/ULI]
+[ULI]Componentes de Scanner: permitem rastrear naves inimigas à distância. Se um inimigo escapar por meio de hipersalto para o espaço profundo, seu scanner às vezes pode rastrear o hipersalto e permitir que você continue perseguindo o alvo. Essa capacidade é determinada pelo valor de Rastreamento de Salto do componente do scanner[/ULI]
 
 [H3]Precisão das Armas[/H3]
 Quando as armas são disparadas contra um alvo, sua precisão é determinada pelos seguintes fatores:

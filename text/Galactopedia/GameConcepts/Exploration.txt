@@ -3,18 +3,18 @@ No início do jogo, a galáxia é desconhecida. Você só tem informações conf
 [H3]Naves e missões de exploração[/H3]
 A exploração envolve enviar naves de exploração para visitar mundos desconhecidos, revelando seus recursos, adequação para colonização e quaisquer bônus especiais. Elas também podem encontrar ruínas antigas, naves abandonadas ou bases que podem ser investigadas.
 
-Em cada local, a nave de exploração envia equipes de pesquisa para inspecionar o planeta, lua, asteroide ou estrela. A pesquisa é lenta e demorada.
+Em cada local, a nave de exploração envia equipes de levantamento para inspecionar o planeta, lua, asteroide ou estrela. O levantamento é lento e demorado.
 
-Níveis tecnológicos mais altos desbloqueiam componentes de scanner de exploração que permitem uma exploração mais rápida. No entanto, equipes de pesquisa mais lentas ainda podem ser úteis para explorar um local mais minuciosamente e, assim, descobrir itens profundamente ocultos.
+Níveis tecnológicos mais altos desbloqueiam componentes de scanner de exploração que permitem uma exploração mais rápida. No entanto, equipes de levantamento mais lentas ainda podem ser úteis para explorar um local mais minuciosamente e, assim, descobrir itens profundamente ocultos.
 
 Você pode atribuir manualmente missões de exploração às suas naves de exploração ou automatizá-las para que busquem áreas inexploradas por conta própria.
 
 Várias naves de exploração no mesmo império se espalharão e explorarão diferentes áreas da galáxia ou sistema estelar.
 
 [H3]Exploração contínua[/H3]
-Enquanto alguns itens são facilmente descobertos por uma pesquisa ou varredura rápida de um local, outros estão mais profundamente escondidos e exigem uma exploração mais aprofundada para serem revelados.
+Enquanto alguns itens são facilmente descobertos por um levantamento ou varredura rápida de um local, outros estão mais profundamente escondidos e exigem uma exploração mais aprofundada para serem revelados.
 
-Uma nave de exploração pode detectar um item oculto, mas não ser capaz de identificar o que é. Uma pesquisa mais detalhada da área pode revelar o item. Porém, itens profundamente ocultos podem exigir componentes de pesquisa ou varredura de nível tecnológico mais alto antes de serem encontrados.
+Uma nave de exploração pode detectar um item oculto, mas não ser capaz de identificar o que é. Um levantamento mais detalhado da área pode revelar o item. Porém, itens profundamente ocultos podem exigir componentes de levantamento ou varredura de nível tecnológico mais alto antes de serem encontrados.
 
 Colônias e bases explorarão automaticamente sua localização, revelando progressivamente quaisquer itens profundamente ocultos ali.
 
@@ -46,7 +46,7 @@ Nuvens de nebulosas interferem significativamente nos scanners, reduzindo drasti
 Reduz a visibilidade do império ao qual a nave ou base pertence. A nave pode ser vista, mas o império pode ser desconhecido.
 
 [H3]Camuflagem de Função[/H3]
-Reduz a visibilidade do tipo de nave ou base. A nave pode ser vista, mas sua função aparece como uma nave de carga genérica.
+Reduz a visibilidade do tipo de nave ou base. A nave pode ser vista, mas sua função aparece como um cargueiro genérico.
 
 [H3]Furtividade[/H3]
-Furtividade reduz a visibilidade geral, tornando mais difícil avistar uma nave ou base. Ou, se for avistada, ela pode aparecer apenas como uma nave cargueira independente genérica.
+Furtividade reduz a visibilidade geral, tornando mais difícil avistar uma nave ou base. Ou, se for avistada, ela pode aparecer apenas como um cargueiro independente genérico.

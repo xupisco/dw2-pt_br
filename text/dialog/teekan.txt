@@ -17,7 +17,7 @@ DEAL_REJECT    ;A proposta não é boa para nós — sem acordo
 SWAP_MAPS  ;Que tipo de mapa você quer trocar?
 
 WAR_END_ACCEPT    ;Ok, a guerra acabou.\n\nA temporada de caça aos Bakdurs está quase chegando mesmo
-WAR_END_REJECT    ;Já se cansou de lutar contra o bafo dos Bakdurs?\n\nNós não! Vamos caçar mais alguns para você!
+WAR_END_REJECT    ;Já cansou de lutar, bafo de Bakdur?\n\nNós não! Vamos caçar você mais um pouco!
 
 TREATY_ACCEPT   ;Aceitamos sua oferta de {0}
 TREATY_REJECT   ;Não, não estamos interessados em {0} no momento
@@ -33,7 +33,7 @@ TREATY_REJECT_FRIENDLY   ;Desculpe, mas não estamos interessados em {0} no mome
 
 PROTECTION_ACCEPT  ;Aceitamos seu pedido de proteção. O custo mensal é de {0} créditos
 PROTECTION_ACCEPT_NEUTRAL  ;Aceitamos seu pedido de proteção. O custo mensal é de {0} créditos
-PROTECTION_ACCEPT_ANGRY  ;Hmm, sua fraqueza deve ser grande para fazer esse pedido. Nossa 'proteção' custará {0} créditos por mês
+PROTECTION_ACCEPT_ANGRY  ;Hmm, sua fraqueza deve ser grande para fazer esse pedido. Nossa 'proteção' custará {0} créditos por mês.
 PROTECTION_ACCEPT_FRIENDLY  ;Aceitamos seu pedido de proteção. O custo mensal é de {0} créditos
 PROTECTION_REJECT   ;Não, não estamos interessados em proteção agora
 PROTECTION_REJECT_NEUTRAL  ;Não, não queremos um Acordo de Proteção com você
@@ -54,7 +54,7 @@ TREATY_ACCEPTRESPONSE   ;Ihú! Novo amigo!\n\nVocê tem algum traste quebrado qu
 TREATY_REJECTRESPONSE   ;Que pena. A gente já tinha preparado uma festa.\n\nMas agora não
 
 PROTECTION_ACCEPTRESPONSE  ;Que emocionante! A gente mal pode esperar pelos seus custos mensais
-PROTECTION_REJECTRESPONSE  ;Idiotas! Vocês vão acabar como sucata quebrada que a gente recolhe...
+PROTECTION_REJECTRESPONSE  ;Burro! Você vai acabar como sucata quebrada que a gente recolhe...
 
 GIFT_GIVE    ;Algo pra você: {0} créditos.\n\nTenha um tempo feliz, tá bom?
 GIFT_THANKS_ANGRY    ;Recebemos seu presentinho. Será que caiu um pouco no caminho?

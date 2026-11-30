@@ -3,8 +3,8 @@ GREETING_FRIENDLY			;O que deseja discutir?
 GREETING_NEUTRAL			;Transmita sua mensagem.
 GREETING_ANGRY				;Fale.
 
-MUTUALDEFENSE_ACCEPT			;Sim, um Pacto de Defesa Mútua é uma excelente ideia.\n\nNós aceitamos.
-MUTUALDEFENSE_REJECT			;Não, não temos interesse em um Pacto de Defesa Mútua.
+MUTUALDEFENSE_ACCEPT			;Sim, um Pacto de Defesa é uma excelente ideia.\n\nNós aceitamos.
+MUTUALDEFENSE_REJECT			;Não, não temos interesse em um Pacto de Defesa
 MUTUALDEFENSE_REQUESTHELP		;Estamos sendo atacados pelos {0}. Solicitamos que honre seu tratado conosco e declare guerra a eles.\n\nPodemos contar com sua assistência?
 MUTUALDEFENSE_HONORREQUESTHELP		;Certamente, cumpriremos com as diretrizes de nossa aliança.\n\nDeclaramos guerra aos {0}.
 MUTUALDEFENSE_HONORREQUESTHELP_RESPONSE	;Isso é muito útil.
@@ -12,7 +12,7 @@ MUTUALDEFENSE_DECLINEREQUESTHELP	;Não podemos atender a este pedido.
 MUTUALDEFENSE_DECLINEREQUESTHELP_RESPONSE	;Isso é muito preocupante. Sua falha em nos auxiliar terá graves consequências.
 
 FREETRADE_ACCEPT			;Sua oferta de um Acordo de Livre Comércio é muito sensata – nós aceitamos.
-FREETRADE_REJECT			;Não temos interesse em um Acordo de Livre Comércio.
+FREETRADE_REJECT			;Não temos interesse em um Acordo de Livre Comércio
 
 CANCELTREATY						;Nosso {0} com você deve terminar agora.
 CANCELTREATY_RESPONSE_FRIENDLY		;Não compreendemos. Isso é muito ilógico.
@@ -20,7 +20,7 @@ CANCELTREATY_RESPONSE_NEUTRAL		;Atualizaremos nossos registros diplomáticos com
 CANCELTREATY_RESPONSE_ANGRY			;Isso é extremamente inútil.
 
 TREATY_PROPOSAL					;O que você propõe?
-TREATY_ACCEPTRESPONSE			;Este é um resultado bastante satisfatório. Antecipamos muitos benefícios com esse acordo.
+TREATY_ACCEPTRESPONSE			;Este é um resultado bastante satisfatório. Prevemos muitos benefícios com esse acordo.
 TREATY_REJECTRESPONSE			;Muito lamentável
 
 TRADESANCTIONS_IMPOSE						;É necessário impor Sanções Comerciais contra você.\n\nTodo o comércio entre nossos dois impérios está encerrado.
@@ -38,20 +38,20 @@ TRADESANCTIONS_REQUESTIMPOSEJOINT_REJECT	;Não vemos necessidade de encerrar o c
 
 WAR_DECLARE						;Declaramos formalmente guerra ao seu império. Não podemos permitir que sua existência continue.
 WAR_DECLARE_RESPONSE_EAGER		;Estamos preparados e prontos.
-WAR_DECLARE_RESPONSE_NEUTRAL	;Preservaremos nossa integridade territorial. Preparem-se para a batalha.
+WAR_DECLARE_RESPONSE_NEUTRAL	;Preservaremos nossa integridade territorial. Prepare-se para a batalha.
 WAR_DECLARE_RESPONSE_SURPRISED	;Este é um desenvolvimento bastante indesejável. E ilógico.\n\nCom certeza houve algum equívoco aqui?
 
-WAR_DECLARE_REQUESTJOINT			;Solicitamos formalmente que declarem guerra aos {0}
+WAR_DECLARE_REQUESTJOINT			;Solicitamos formalmente que declare guerra aos {0}
 WAR_DECLARE_REQUESTJOINT_ACCEPT		;A seu pedido, declaramos guerra aos {0}
 WAR_DECLARE_REQUESTJOINT_REJECT		;Não podemos declarar guerra aos {0}. Isso seria ilógico para nós.
 
 WAR_END							;Após avaliar a situação, determinamos que esta guerra deve terminar.\n\nVocê concorda?
-WAR_END_SUBJUGATIONDEMAND		;Só encerraremos esta guerra se vocês concordarem em se escravizar e se tornarem nosso Domínio Subjugado.\n\nTemos seu acordo?
-WAR_END_SUBJUGATIONOFFER		;O curso mais lógico para nós agora é nos oferecermos como escravos subjugados de seu império para encerrar esta guerra.\n\nO que dizem?
+WAR_END_SUBJUGATIONDEMAND		;Só encerraremos esta guerra se você concordar em escravizar seu povo e se tornar nosso Domínio Subjugado.\n\nTemos seu acordo?
+WAR_END_SUBJUGATIONOFFER		;O curso mais lógico para nós agora é nos oferecermos como escravos subjugados de seu império para encerrar esta guerra.\n\nO que você diz?
 WAR_END_ACCEPT					;Concordamos que esta guerra deve terminar — nossas forças estão recuando.
 WAR_END_REJECT					;Não, não podemos permitir que sua existência continue. Devemos lutar nesta guerra até o fim.
 
-WAR_END_REQUESTOTHER			;Por favor, encerrem sua guerra com os {0}
+WAR_END_REQUESTOTHER			;Por favor, encerre sua guerra com os {0}
 WAR_END_REQUESTOTHER_ACCEPT		;A seu pedido, encerraremos nossa guerra contra os {0}
 WAR_END_REQUESTOTHER_REJECT		;Desculpe, não podemos interromper nossa guerra contra os {0}
 
@@ -60,8 +60,8 @@ GIFT_THANKS					;Agradecemos pelo seu presente
 GIFT_PROPOSE				;Que tipo de presente você tem em mente?
 
 WARNING									;O que você deseja dizer?
-WARNING_INTELLIGENCEMISSIONS			;Detectamos suas missões secretas contra nós.\n\nAdvertimos que não continue com esses atos hostis.
-WARNING_INTELLIGENCEMISSIONS_RESPONSE_FRIENDLY	;Não temos conhecimento de nenhuma missão secreta contra vocês. Tem certeza de que os fatos estão corretos?
+WARNING_INTELLIGENCEMISSIONS			;Detectamos suas missões secretas contra nós.\n\nAdvertimos você a não continuar com esses atos hostis.
+WARNING_INTELLIGENCEMISSIONS_RESPONSE_FRIENDLY	;Não temos conhecimento de nenhuma missão secreta contra você. Tem certeza de que os fatos estão corretos?
 WARNING_INTELLIGENCEMISSIONS_RESPONSE_NEUTRAL	;Agradecemos por compartilhar suas preocupações conosco.
 WARNING_INTELLIGENCEMISSIONS_RESPONSE_ANGRY		;Receamos não poder fazer isso. Precisamos ter conhecimento de seus planos.
 WARNING_ATTACKS							;Não podemos permitir que seus ataques contra nós continuem. Eles devem cessar imediatamente.

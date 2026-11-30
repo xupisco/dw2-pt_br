@@ -41,7 +41,7 @@ PROTECTION_REJECT_NEUTRAL  ;Não, não queremos um Acordo de Proteção com voc�
 PROTECTION_REJECT_ANGRY  ;Não, não protegeremos seu império inútil!
 PROTECTION_REJECT_FRIENDLY  ;Não, não queremos um Acordo de Proteção com você
 
-CANCELTREATY    ;Não podemos mais sustentar nosso {0} com você. Por isso, estamos encerrando este tratado agora.\n\nDesejamos sucesso a vocês
+CANCELTREATY    ;Não podemos mais sustentar nosso {0} com você. Por isso, estamos encerrando este tratado agora.\n\nDesejamos sucesso a você
 CANCELTREATY_RESPONSE_FRIENDLY  ;Isso foi inesperado para nós!\n\nNão entendemos muito bem suas ações aqui, mas respeitamos sua decisão
 CANCELTREATY_RESPONSE_NEUTRAL  ;Quando os tratados deixam de funcionar, devemos enfrentar essas questões abertamente.\n\nAgradecemos por sua honestidade
 CANCELTREATY_RESPONSE_ANGRY  ;Concordamos com sua avaliação.\n\nEste tratado também não atende mais às nossas necessidades. É melhor encerrá-lo
@@ -51,14 +51,14 @@ CANCELPROTECTION_RESPONSE_NEUTRAL  ;Vamos sentir falta desses créditos mensais.
 CANCELPROTECTION_RESPONSE_ANGRY  ;Tolo! Você realmente acha que pode sobreviver sem nossa 'proteção'?!
 
 TREATY_PROPOSAL    ;Que tipo de mudança você tem em mente?
-TREATY_ACCEPTRESPONSE   ;Um excelente resultado! Celebramos com nossos novos aliados.\n\nGostariam de um vinho Nepthys?
+TREATY_ACCEPTRESPONSE   ;Um excelente resultado! Celebramos com nossos novos aliados.\n\nGostaria de um pouco de vinho Nepthys?
 TREATY_REJECTRESPONSE   ;Tem certeza de que não podemos fazê-lo mudar de ideia?\n\nTalvez você reconsidere no futuro
 
 PROTECTION_ACCEPTRESPONSE  ;Excelente! Aguardamos ansiosamente seus pagamentos mensais
 PROTECTION_REJECTRESPONSE  ;Uma escolha tola. Você pagará de um jeito ou de outro...
 
-GIFT_GIVE    ;Oferecemos este presente de {0} créditos.\n\nTalvez você possa gastar um pouco deles em nossas belas pérolas de Ucântio?
-GIFT_THANKS_ANGRY    ;Seu minguado presente foi anotado
+GIFT_GIVE    ;Oferecemos a você este presente de {0} créditos.\n\nTalvez você possa gastar um pouco deles em nossas belas pérolas Ucantianas?
+GIFT_THANKS_ANGRY    ;Seu minguado presente foi notado
 GIFT_THANKS_NEUTRAL    ;Agradecemos pelo seu gentil presente
 GIFT_THANKS_FRIENDLY    ;Ficamos encantados em receber seu presente tão generoso!
 GIFT_PROPOSE    ;Que tipo de presente você tem em mente?

@@ -32,12 +32,12 @@ Os bônus gerados pelos Líderes se aplicam a todo o império. Líderes são des
 Facções piratas têm Líderes Piratas especiais. Esses personagens combinam as habilidades e traços de Líderes e Almirantes de Frota. Alguns Líderes Piratas serão melhores em liderança, enquanto outros podem ser melhores como almirantes. Líderes Piratas geralmente são baseados na base pirata da facção.
 
 [H3]Embaixadores[/H3]
-Embaixadores são Diplomatas habilidosos que podem ajudar a manter seus inimigos calmos e desenvolver amizades em aliados plenos.
+Embaixadores são Diplomatas habilidosos que podem ajudar a manter seus inimigos calmos e transformar amigos em aliados plenos.
 
 Para influenciar uma facção alienígena com um Embaixador, você deve descobrir o mundo natal dessa facção e então designar o Embaixador para aquele local.
 
 [H3]Cientistas[/H3]
-Esses personagens podem aumentar a produção de Pesquisa em um único Espaçoporto ou Estação de Pesquisa. Designe-os a um Espaçoporto ou Estação de Pesquisa para ver seus efeitos.
+Esses personagens podem aumentar a produção de Pesquisa em um único Porto Espacial ou Estação de Pesquisa. Designe-os a um Porto Espacial ou Estação de Pesquisa para ver seus efeitos.
 
 [H3]Almirantes de Frota[/H3]
 Esses personagens afetam todas as naves de uma única frota. Designe-os a uma Frota para ver seus efeitos.
@@ -51,7 +51,7 @@ Esses personagens têm uma variedade de missões especiais. Por padrão, eles s�
 [H3]Sobrevivência dos Personagens[/H3]
 Personagens podem se aposentar ou perecer devido a diversas causas. Mantenha seus personagens mais valiosos em segurança, garantindo que eles e os locais onde estão designados estejam protegidos de danos.
 
-Personagens também podem ser demitidos usando o botão Demitir na Tela de Personagens, mas pode levar algum tempo até que outro personagem do mesmo tipo seja gerado. Na maioria dos casos, vale a pena tentar desenvolver os personagens em vez de demiti-los e esperar que um mais excepcional apareça.
+Personagens também podem ser dispensados usando o botão Dispensar na Tela de Personagens, mas pode levar algum tempo até que outro personagem do mesmo tipo seja gerado. Na maioria dos casos, vale a pena tentar desenvolver os personagens em vez de dispensá-los e esperar que um mais excepcional apareça.
 
 [H3]Geração de Novos Personagens[/H3]
 As ações do jogador influenciam o tipo de novos personagens que têm maior probabilidade de serem gerados. Iniciar uma grande expansão de naves militares provavelmente gerará um novo Almirante. Da mesma forma, convencer facções alienígenas a assinar novos tratados pode gerar um Embaixador, e um avanço crítico em Pesquisa pode revelar um novo Cientista.

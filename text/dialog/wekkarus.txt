@@ -19,15 +19,15 @@ DEAL_REJECT_RESPONSE		;Que infortúnio
 DEAL_REJECT				;Não estamos satisfeitos com este acordo, nós o rejeitamos
 
 TREATY_PROPOSAL				;Que novo acordo você busca?
-TREATY_ACCEPTRESPONSE			;Que este novo tratado seja lucrativo para ambos! Sejam bem-vindos, amigos
-TREATY_REJECTRESPONSE			;Não foi possível. Não podemos obrigá-lo
+TREATY_ACCEPTRESPONSE			;Que este novo tratado seja lucrativo para ambos! Bem-vindos, amigos
+TREATY_REJECTRESPONSE			;Não era para ser. Não podemos obrigá-lo
 PROTECTION_ACCEPTRESPONSE		;A galáxia acabou de se tornar um lugar um pouco mais seguro para você. Aguardamos seus pagamentos mensais
 PROTECTION_REJECTRESPONSE		;Uma escolha ruim. A galáxia acabou de se tornar um lugar ainda mais perigoso para você
 
 SWAP_MAPS		;Que tipo de mapa você gostaria de trocar?
 
 WAR_END_ACCEPT				;Sim, esta guerra deve acabar.\n\nNossas forças estão retornando para casa agora
-WAR_END_REJECT				;Acabar com a guerra? Não, esta guerra não pode terminar enquanto vocês ainda estiverem livres
+WAR_END_REJECT				;Acabar com a guerra? Não, esta guerra não pode terminar enquanto você ainda estiver livre
 WAR_END_ACCEPT_RESPONSE			;Muito bem. Nossas forças estão recuando agora
 
 WAR_END_ACCEPT_BECOMEVASSAL				;Concordamos em nos tornar seus vassalos. Cessaremos as hostilidades imediatamente e iniciaremos os pagamentos mensais de tributo
@@ -36,7 +36,7 @@ WAR_END_ACCEPT_ACCEPTVASSAL				;Aceitamos sua rendição e subjugação como nos
 WAR_END_REJECT_ACCEPTVASSAL				;Não, recusamos sua oferta de subjugação como nossos vassalos. Esta guerra ainda não acabou.
 
 WAR_DECLARE_RESPONSE_ANGRY		;Somos um povo pacífico, mas sabemos defender nossos lares!\n\nLutaremos com todas as forças
-WAR_DECLARE_RESPONSE_NEUTRAL		;Sua agressão tornou este caminho inevitável.\n\nEstamos prontos para vocês!
+WAR_DECLARE_RESPONSE_NEUTRAL		;Sua agressão tornou este caminho inevitável.\n\nEstamos prontos para você!
 WAR_DECLARE_RESPONSE_FRIENDLY		;Que chocante! Você é um Darkhul mortal, atacando pelas costas.\n\nVamos colocá-lo de volta na sua jaula!
 
 TREATY_ACCEPT			;Aceitamos sua oferta de {0}
@@ -56,14 +56,14 @@ PROTECTION_ACCEPT_NEUTRAL		;Aceitamos seu pedido de proteção. A taxa mensal é
 PROTECTION_ACCEPT_ANGRY		;Sua fraqueza foi notada. Nossa 'proteção' custará {0} créditos por mês. Pode ir agora
 PROTECTION_ACCEPT_FRIENDLY		;Aceitamos seu pedido de proteção. A taxa mensal é de {0} créditos
 PROTECTION_REJECT			;Não, não estamos interessados em proteção no momento
-PROTECTION_REJECT_NEUTRAL		;Não, não queremos um Acordo de Proteção com vocês
+PROTECTION_REJECT_NEUTRAL		;Não, não queremos um Acordo de Proteção com você
 PROTECTION_REJECT_ANGRY		;Não, não queremos proteger o seu império inútil!
-PROTECTION_REJECT_FRIENDLY		;Não, não queremos um Acordo de Proteção com vocês
+PROTECTION_REJECT_FRIENDLY		;Não, não queremos um Acordo de Proteção com você
 
-CANCELTREATY				;É hora de cancelar o {0} que temos com vocês. Não o queremos mais.
+CANCELTREATY				;É hora de cancelar o {0} que temos com você. Não o queremos mais.
 CANCELTREATY_RESPONSE_FRIENDLY		;Que triste. Achávamos que este era um bom tratado.
-CANCELTREATY_RESPONSE_NEUTRAL		;Como desejar. Não podemos mantê-lo se vocês não o quiserem
-CANCELTREATY_RESPONSE_ANGRY		;Sim, este tratado é ruim.\n\nDesconfiamos de vocês. Um Darkhul mortal, vocês são
+CANCELTREATY_RESPONSE_NEUTRAL		;Como desejar. Não podemos mantê-lo se você não o quiser
+CANCELTREATY_RESPONSE_ANGRY		;Sim, este tratado é ruim.\n\nDesconfiamos de você. Um Darkhul mortal, você é
 CANCELPROTECTION_RESPONSE_FRIENDLY		;Talvez seja o melhor
 CANCELPROTECTION_RESPONSE_NEUTRAL		;Vamos sentir falta desses créditos mensais. Talvez encontremos outras formas de obtê-los...
-CANCELPROTECTION_RESPONSE_ANGRY		;Uma jogada tola. Agora vocês pagarão de outras formas...
+CANCELPROTECTION_RESPONSE_ANGRY		;Uma jogada tola. Agora você pagará de outras formas...

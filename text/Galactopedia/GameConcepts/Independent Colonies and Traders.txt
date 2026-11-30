@@ -7,7 +7,7 @@ Embora as populações independentes comecem sem pertencer a um império, elas p
 [H3]Colonizando Mundos Independentes[/H3]
 A maioria das colônias independentes não receberá bem a colonização, a menos que você primeiro construa uma amizade com elas.
 
-Você pode melhorar as relações com colônias independentes formando tratados comerciais e oferecendo presentes. Eventualmente, elas podem se aproximar de você a ponto de estenderem um convite para colonizar. Nesse ponto, você pode enviar uma Nave de Colonização para o planeta e colonizá-lo, integrando o mundo ao seu império.
+Você pode melhorar as relações com colônias independentes formando tratados comerciais e oferecendo presentes. Com o tempo, elas podem se aproximar de você a ponto de estenderem um convite para colonizar. Nesse ponto, você pode enviar uma Nave Colonial para o planeta e colonizá-lo, integrando o mundo ao seu império.
 
 [H3]Invadindo Mundos Independentes[/H3]
 Infelizmente, algumas espécies podem ser tão hostis que nunca aceitarão sua diplomacia.

@@ -16,7 +16,7 @@ A construção de naves ou bases ocorre em três tipos de locais:
 Para iniciar a construção estatal, você tem quatro opções:
 [ULI]selecione uma colônia ou porto espacial e clique no botão amarelo 'Construir nova nave ou base' no Painel de Seleção. Os botões mudarão para mostrar todos os itens construíveis para aquele estaleiro. Passe o mouse sobre cada botão para ver o tipo e o custo de cada nova nave. Clique em um botão para construir um item[/ULI]
 [ULI]selecione uma nave de construção, encontre um local para construir uma nova base e clique com o botão direito para mostrar um menu pop-up com a opção 'Construir' para as bases que podem ser construídas neste local. Clique na opção desejada do menu 'Construir Base'[/ULI]
-[ULI]abra a tela de Ordens de Construção (na seção Construção do Centro de Controle) e selecione os projetos e quantidades para cada função de nave, depois clique no botão Comprar[/ULI]
+[ULI]abra a tela de Ordem de Construção (na seção Construção do Centro de Controle) e selecione os projetos e quantidades para cada função de nave, depois clique no botão Comprar[/ULI]
 [ULI]use os botões 'Enfileirar Nova Base' em qualquer uma das listas de Novos Locais, por exemplo, Novos Locais de Mineração (shift-F7) ou Novos Locais de Pesquisa (shift-F9)[/ULI]
 
 Observe que, após a construção, as naves começam totalmente automatizadas. Para assumir o controle de uma de suas naves estatais, basta atribuir uma missão a ela.
