@@ -825,7 +825,7 @@ No buildable facilities or events		;Nenhuma instalação ou evento construível
 Another empire has already built a base here		;Outro império já construiu uma base aqui
 Already have a base of this type here		;Já possui uma base deste tipo aqui
 Location is in another empires territory		;O local está no território de outro império
-No scenery bonus here		;Nenhum bônus de cenário aqui
+No scenery bonus here		;Nenhum bônus de paisagem aqui
 No research bonuses here		;Nenhum bônus de pesquisa aqui
 Construction Ship already building here		;Nave de Construção '{0}' já está construindo {1} aqui
 Colony Ship already colonizing here		;Nave Colonial '{0}' já está colonizando aqui
@@ -1169,7 +1169,7 @@ BonusType RecruitedTroopStrength SpecialForces		;Força das Forças Especiais Re
 BonusType RecruitedTroopStrength PlanetaryDefense		;Força das Defesas Planetárias Recrutadas
 BonusType ColonyDevelopment		;Desenvolvimento da Colônia
 BonusType ColonyDefense		;Defesa da Colônia
-BonusType Scenery		;Cenário
+BonusType Scenery		;Paisagem
 BonusType RaidIncome		;Renda de Incursões
 BonusType ScanEvasion		;Evasão de Varredura
 BonusType ScanFocusing		;Foco de Varredura
@@ -4571,7 +4571,7 @@ Private economy expense		;Despesa da economia privada
 Send SHIP to MISSION		;Enviar {0} para {1}
 PLANET has the following resources and abundances		;{0} possui os seguintes recursos e abundâncias
 PLANET has the following research bonuses		;{0} possui os seguintes bônus de pesquisa
-PLANET has the following scenery bonuses		;{0} possui os seguintes bônus de cenário
+PLANET has the following scenery bonuses		;{0} possui os seguintes bônus de paisagem
 
 Independent Colonization Minimum Success		;Sucesso Mínimo de Colonização Independente
 Incoming for repair or retrofit		;Chegando para reparos ou modernização

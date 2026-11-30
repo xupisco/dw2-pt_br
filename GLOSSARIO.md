@@ -75,6 +75,7 @@ Os termos foram levantados no texto de isyuricunha (2026-11-30) e decididos com 
 | Development (colônia) | Desenvolvimento (abrev. Desenvolv.) | |
 | Tax Rate | Impostos (rótulo) | |
 | Ruins / Artifact / Wonder | Ruínas / Artefato / Maravilha | |
+| Scenery | Paisagem (bônus de paisagem) | Cenário |
 
 Nomes de raça (Human, Teekan…) ficam em inglês: o jogo usa o nome para achar arquivos.
 
