@@ -3,7 +3,7 @@ Português do Brasil (pt-BR) - changelog
 Next
 - Colony corruption tooltip: the list of factors no longer breaks its
   lines (the heading says "os seguintes fatores", as in English, which
-  gives the box its width).
+  gives the box its width), and its two longest items are shorter.
 
 0.1.3 (2026-12-01)
 - Events placed in the galaxy at the start of a game (ruins and the like,
