@@ -5,7 +5,7 @@
   "dependencies": [],
   "displayName": "Portugu\u00EAs do Brasil (pt-BR)",
   "descriptionFile": "description.bbcode",
-  "shortDescription": "Brazilian Portuguese translation of Distant Worlds 2: the interface, the game\u0027s data (components, research, hulls, planet types...), the Galactopedia, hints, dialogs, events and the tour. Text only: game updates and balance keep working, and one version covers the base game and every DLC.",
+  "shortDescription": "Distant Worlds 2 em português do Brasil: a interface, os dados do jogo (componentes, pesquisas, cascos, tipos de planeta...), a Galactopédia, as dicas, os diálogos, os eventos e o tour. Só texto: atualizações e balanceamento do jogo continuam valendo, e uma versão serve para o jogo base e todas as DLCs.",
   "previewImage": "preview.jpg",
   "version": "0.1.0",
   "bundles": [],
