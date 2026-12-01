@@ -15,6 +15,13 @@ internal static class ShortLabels
     {
         ["ComponentCategory Armor"] = "Blind.",
         ["Shields"] = "Escudo",
+        // The components table under it: the headers ran into each other ("Não Construídas" over "Normal").
+        ["Amount"] = "Qtd.",
+        ["Ship Count"] = "Qtd.",
+        ["Unbuilt"] = "Não Constr.",
+        ["Damaged"] = "Danif.",
+        ["Destroyed"] = "Destr.",
+        ["Disabled"] = "Desativ.",
     };
 
     [ThreadStatic] private static int depth;
