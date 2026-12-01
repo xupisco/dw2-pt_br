@@ -7,10 +7,10 @@ namespace DW2PtBr;
 /// <summary>
 /// The tours the player has seen are kept by name (UserInterfaceController.TourItemsSeen). With the translation on,
 /// the "a tour is available" hint for the Diplomacy screen kept coming back after the tour was taken to its end and
-/// even after "Disable all tours" (2026-11-30): one side of that check seems to use the screen's name as shown
-/// ("Diplomacia") and the other the tour's own ("Diplomacy"). The bodies are protected, so: every name in the list
-/// is kept in both languages (whichever side compares, it finds it), and the calls involved are logged once each,
-/// to see which side it is.
+/// even after "Disable all tours" (2026-11-30). The log showed why: the screens ask by their name as shown
+/// (TourItem.ResolveTourTitle -> "Diplomacia", CheckShowTour("Diplomacia")), while the list holds names of either
+/// language ("Your Empire", "Seu Império", "Colonies"...). So every tour's name in the list is kept in both
+/// languages (whichever is compared, it is found); the calls are logged once each. Confirmed in game: the hint left.
 /// </summary>
 internal static class Tours
 {
@@ -42,14 +42,23 @@ internal static class Tours
             {
                 return;
             }
+            // Only the tours' own names (and their Portuguese): the game keeps nothing else in this list.
+            var titles = new HashSet<string>((UserInterfaceController.TourItems ?? new TourItemList()).Where(t => t?.Title != null).Select(t => t.Title));
+            // Text keys that are no tour, put there by the first version of this fix ("MessageType Colonies" next to
+            // "Colônias"), go away.
+            int removed = seen.RemoveAll(e => !titles.Contains(e) && Text.Pt(e) is { } p && p != e && seen.Contains(p));
             var add = new List<string>();
             foreach (string name in seen.ToList())
             {
-                if (Text.Pt(name) is { } pt && !seen.Contains(pt))
+                if (titles.Contains(name))
                 {
-                    add.Add(pt);
+                    if (Text.Pt(name) is { } pt && !seen.Contains(pt))
+                    {
+                        add.Add(pt);
+                    }
+                    continue;
                 }
-                foreach (string key in Text.KeysOf(name))
+                foreach (string key in Text.KeysOf(name).Where(titles.Contains))
                 {
                     if (!seen.Contains(key))
                     {
@@ -62,7 +71,7 @@ internal static class Tours
                 seen.Add(name);
             }
             lastCount = seen.Count;
-            Once($"seen [{string.Join(", ", seen)}]" + (add.Count > 0 ? $" (added {string.Join(", ", add.Distinct())})" : ""));
+            Once($"seen [{string.Join(", ", seen)}]" + (add.Count > 0 ? $" (added {string.Join(", ", add.Distinct())})" : "") + (removed > 0 ? $" (removed {removed})" : ""));
         }
         catch (Exception e)
         {
