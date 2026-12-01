@@ -44,6 +44,8 @@ function Child($node, $name) { Children $node | Where-Object { $_.get_LocalName(
 # Our corrections to the upstream Portuguese (regex -> replacement), applied to every value.
 $fixes = [ordered]@{
     '\[Cça?\]' = '[Caça]'   # [Ftr] (fighter): upstream wrote [Cça] and [Cç]
+    '\[Ftr\]' = '[Caça]'    # ...and kept [Ftr] in 42 names
+    'Canhão de Saudação' = 'Canhão de Granizo'   # Hail Cannon: hail as in hailstones, not a greeting
     # Fuel Tanker: upstream mixed Petroleiro and Navio-Tanque; we use Nave-Tanque (feminine, like the other ship classes)
     'Navio-Tanque de Combustível Médio' = 'Nave-Tanque Média'
     'Navio-Tanque de Combustível Pequeno' = 'Nave-Tanque Pequena'

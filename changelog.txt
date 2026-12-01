@@ -8,6 +8,8 @@ Português do Brasil (pt-BR) - changelog
 - The "a tour is available" hint no longer stays on a screen whose tour you
   have taken (the game compared the screen's translated name with the
   English one it had saved).
+- Fighter components all marked [Caça] (42 still showed [Ftr]); "Hail Cannon"
+  is "Canhão de Granizo".
 
 0.1.0 (2026-11-30)
 - First public version.

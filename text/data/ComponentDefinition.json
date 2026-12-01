@@ -321,7 +321,7 @@
       "id": 45,
       "Name": [
         "Hail Cannon [Ftr]",
-        "Canhão de Saudação [Caça]"
+        "Canhão de Granizo [Caça]"
       ]
     },
     {
@@ -433,7 +433,7 @@
       "id": 61,
       "Name": [
         "Phased Beam Array [Ftr]",
-        "Matriz de Feixe Faseado [Ftr]"
+        "Matriz de Feixe Faseado [Caça]"
       ]
     },
     {
@@ -447,7 +447,7 @@
       "id": 63,
       "Name": [
         "Quantum Shard [Ftr]",
-        "Estilhaço Quântico [Ftr]"
+        "Estilhaço Quântico [Caça]"
       ]
     },
     {
@@ -489,7 +489,7 @@
       "id": 69,
       "Name": [
         "Reinforcing Swarm Missiles [Ftr]",
-        "Mísseis Enxame Reforçadores [Ftr]"
+        "Mísseis Enxame Reforçadores [Caça]"
       ]
     },
     {
@@ -1371,42 +1371,42 @@
       "id": 197,
       "Name": [
         "Seeking Missile [Ftr]",
-        "Míssil Rastreador [Ftr]"
+        "Míssil Rastreador [Caça]"
       ]
     },
     {
       "id": 198,
       "Name": [
         "Epsilon Torpedo [Ftr]",
-        "Torpedo Épsilon [Ftr]"
+        "Torpedo Épsilon [Caça]"
       ]
     },
     {
       "id": 199,
       "Name": [
         "Long Range Cannon [Ftr]",
-        "Canhão de Longo Alcance [Ftr]"
+        "Canhão de Longo Alcance [Caça]"
       ]
     },
     {
       "id": 200,
       "Name": [
         "Maxos Blaster [Ftr]",
-        "Blaster Maxos [Ftr]"
+        "Blaster Maxos [Caça]"
       ]
     },
     {
       "id": 201,
       "Name": [
         "Concussion Missile [Ftr]",
-        "Míssil de Concussão [Ftr]"
+        "Míssil de Concussão [Caça]"
       ]
     },
     {
       "id": 202,
       "Name": [
         "Rail Gun [Ftr]",
-        "Canhão Eletromagnético [Ftr]"
+        "Canhão Eletromagnético [Caça]"
       ]
     },
     {
@@ -1441,77 +1441,77 @@
       "id": 207,
       "Name": [
         "Standard Armor [Ftr]",
-        "Blindagem Padrão [Ftr]"
+        "Blindagem Padrão [Caça]"
       ]
     },
     {
       "id": 208,
       "Name": [
         "Enhanced Armor [Ftr]",
-        "Blindagem Aprimorada [Ftr]"
+        "Blindagem Aprimorada [Caça]"
       ]
     },
     {
       "id": 209,
       "Name": [
         "Reactive Armor [Ftr]",
-        "Blindagem Reativa [Ftr]"
+        "Blindagem Reativa [Caça]"
       ]
     },
     {
       "id": 210,
       "Name": [
         "Deflection Field Generator [Ftr]",
-        "Gerador de Campo Defletor [Ftr]"
+        "Gerador de Campo Defletor [Caça]"
       ]
     },
     {
       "id": 211,
       "Name": [
         "Corvidian Shields [Ftr]",
-        "Escudos Corvidianos [Ftr]"
+        "Escudos Corvidianos [Caça]"
       ]
     },
     {
       "id": 212,
       "Name": [
         "Ion Engine [Ftr]",
-        "Motor de Íons [Ftr]"
+        "Motor de Íons [Caça]"
       ]
     },
     {
       "id": 213,
       "Name": [
         "Proton Engine [Ftr]",
-        "Motor de Prótons [Ftr]"
+        "Motor de Prótons [Caça]"
       ]
     },
     {
       "id": 214,
       "Name": [
         "Basic Space Reactor [Ftr]",
-        "Reator Espacial Básico [Ftr]"
+        "Reator Espacial Básico [Caça]"
       ]
     },
     {
       "id": 215,
       "Name": [
         "Fission Reactor [Ftr]",
-        "Reator de Fissão [Ftr]"
+        "Reator de Fissão [Caça]"
       ]
     },
     {
       "id": 216,
       "Name": [
         "Fusion Reactor [Ftr]",
-        "Reator de Fusão [Ftr]"
+        "Reator de Fusão [Caça]"
       ]
     },
     {
       "id": 217,
       "Name": [
         "Fuel Cell [Ftr]",
-        "Célula de Combustível [Ftr]"
+        "Célula de Combustível [Caça]"
       ]
     },
     {
@@ -1525,14 +1525,14 @@
       "id": 219,
       "Name": [
         "Ion Pulse Blaster [Ftr]",
-        "Canhão de Pulso de Íons [Ftr]"
+        "Canhão de Pulso de Íons [Caça]"
       ]
     },
     {
       "id": 220,
       "Name": [
         "Graviton Beam [Ftr]",
-        "Feixe de Gráviton [Ftr]"
+        "Feixe de Gráviton [Caça]"
       ]
     },
     {
@@ -1840,56 +1840,56 @@
       "id": 264,
       "Name": [
         "Flux Hardened Armor [Ftr]",
-        "Blindagem Endurecida por Fluxo [Ftr]"
+        "Blindagem Endurecida por Fluxo [Caça]"
       ]
     },
     {
       "id": 265,
       "Name": [
         "Flux Sheath Armor [Ftr]",
-        "Blindagem de Bainha de Fluxo [Ftr]"
+        "Blindagem de Bainha de Fluxo [Caça]"
       ]
     },
     {
       "id": 266,
       "Name": [
         "Ion Sheath Armor [Ftr]",
-        "Blindagem de Bainha de Íons [Ftr]"
+        "Blindagem de Bainha de Íons [Caça]"
       ]
     },
     {
       "id": 267,
       "Name": [
         "Ultra-Dense Armor [Ftr]",
-        "Blindagem Ultra-Densa [Ftr]"
+        "Blindagem Ultra-Densa [Caça]"
       ]
     },
     {
       "id": 268,
       "Name": [
         "Flux Barrier Armor [Ftr]",
-        "Blindagem de Barreira de Fluxo [Ftr]"
+        "Blindagem de Barreira de Fluxo [Caça]"
       ]
     },
     {
       "id": 269,
       "Name": [
         "Ion Hardened Armor [Ftr]",
-        "Blindagem Endurecida por Íons [Ftr]"
+        "Blindagem Endurecida por Íons [Caça]"
       ]
     },
     {
       "id": 270,
       "Name": [
         "Absorbing Armor [Ftr]",
-        "Blindagem Absorvente [Ftr]"
+        "Blindagem Absorvente [Caça]"
       ]
     },
     {
       "id": 271,
       "Name": [
         "Stellar Armor [Ftr]",
-        "Blindagem Estelar [Ftr]"
+        "Blindagem Estelar [Caça]"
       ]
     },
     {
@@ -1910,35 +1910,35 @@
       "id": 274,
       "Name": [
         "Megatron Z4 Shields [Ftr]",
-        "Escudos Megatron Z4 [Ftr]"
+        "Escudos Megatron Z4 [Caça]"
       ]
     },
     {
       "id": 275,
       "Name": [
         "Talassos Shields [Ftr]",
-        "Escudos Talassos [Ftr]"
+        "Escudos Talassos [Caça]"
       ]
     },
     {
       "id": 276,
       "Name": [
         "Deucalios Shields [Ftr]",
-        "Escudos Deucálios [Ftr]"
+        "Escudos Deucálios [Caça]"
       ]
     },
     {
       "id": 277,
       "Name": [
         "Meridian Shields [Ftr]",
-        "Escudos Meridianos [Ftr]"
+        "Escudos Meridianos [Caça]"
       ]
     },
     {
       "id": 278,
       "Name": [
         "Citadel Shields [Ftr]",
-        "Escudos da Cidadela [Ftr]"
+        "Escudos da Cidadela [Caça]"
       ]
     },
     {
@@ -1959,49 +1959,49 @@
       "id": 281,
       "Name": [
         "Quantum Engine [Ftr]",
-        "Motor Quântico [Ftr]"
+        "Motor Quântico [Caça]"
       ]
     },
     {
       "id": 282,
       "Name": [
         "Acceleros Engine [Ftr]",
-        "Motor Acceleros [Ftr]"
+        "Motor Acceleros [Caça]"
       ]
     },
     {
       "id": 283,
       "Name": [
         "TurboThruster Engine [Ftr]",
-        "Motor TurboPropulsor [Ftr]"
+        "Motor TurboPropulsor [Caça]"
       ]
     },
     {
       "id": 284,
       "Name": [
         "StarBurner Engine [Ftr]",
-        "Motor Queimador de Estrelas [Ftr]"
+        "Motor Queimador de Estrelas [Caça]"
       ]
     },
     {
       "id": 285,
       "Name": [
         "Vector Engine [Ftr]",
-        "Motor Vetorial [Ftr]"
+        "Motor Vetorial [Caça]"
       ]
     },
     {
       "id": 286,
       "Name": [
         "Vortex Engine [Ftr]",
-        "Motor Vortex [Ftr]"
+        "Motor Vortex [Caça]"
       ]
     },
     {
       "id": 287,
       "Name": [
         "Infinite Flux Drive [Ftr]",
-        "Propulsor de Fluxo Infinito [Ftr]"
+        "Propulsor de Fluxo Infinito [Caça]"
       ]
     },
     {
@@ -2659,7 +2659,7 @@
       "id": 382,
       "Name": [
         "Hail Cannon [M]",
-        "Canhão de Saudação [M]"
+        "Canhão de Granizo [M]"
       ]
     },
     {
