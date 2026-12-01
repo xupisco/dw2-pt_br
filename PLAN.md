@@ -130,3 +130,9 @@ com crédito no README e na Workshop.
   `changelog.txt` em inglês, `dw2modlauncher.json` (uid), `preview.jpg` (`tools\build-thumbnail.ps1`). Assinatura:
   é do launcher (Settings, Signing your mods), não do mod; o `install.ps1` apaga a assinatura velha da pasta
   instalada. [ ] Publicar pelo launcher (Leandro) e trazer de volta o `workshopId`.
+- [x] Compatibilidade com o Settings Keeper 1.0.58 (revisada em 2026-11-30, antes da 1ª publicação): 13 sobreposições
+  em `DrawingHelper.DrawStringDropShadow` (os dois são prefixos `ref string text`; o deles só troca "(UNDER
+  CONSTRUCTION)" pela forma normal, via `GetText`, e o nosso só reordena "X Planeta"/"X Lua": textos diferentes, a
+  ordem não importa) e 1 em `TextResolver.GetText` (o deles troca "Docked at X" de uma nave no estaleiro pelo texto
+  dele). O nosso postfix de `GetText` passou a ter `Priority.High`, para rodar antes e não escrever por cima do dele.
+  Marcadas como compatíveis no diálogo de publicar.
