@@ -224,12 +224,30 @@
       "reviewed": "2026-11-30"
     },
     {
+      "target": "DistantWorlds.Types.TextHelper:ResolveMissionDescriptionComplete(DistantWorlds.Types.Galaxy,DistantWorlds.Types.Empire,DistantWorlds.Types.Ship,DistantWorlds.Types.ShipMission,Stride.Graphics.SpriteBatch,Stride.Core.Mathematics.Color,Stride.Graphics.SpriteFont,System.Single,Stride.Core.Mathematics.Vector2,Stride.Core.Mathematics.RectangleF,System.Single,System.Single,DistantWorlds.Types.HotspotList&,Stride.Core.Mathematics.Color&,Stride.Core.Mathematics.RectangleF&)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "d86f8b01fd7c",
+        "facts": [
+          "postfix | changes-result | prio 400 | before [] | after [] | (ref System.String __result) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "d86f8b01fd7c",
+        "facts": [
+          "postfix | changes-result | prio 400 | before [] | after [] | (ref System.String __result) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
       "target": "DistantWorlds.Types.TextResolver:GetText(System.String)",
       "partner": "Settings Keeper",
       "self": {
-        "hash": "851da2ef813a",
+        "hash": "595118648c2a",
         "facts": [
-          "postfix | changes-result | prio 400 | before [] | after [] | (System.String tag, ref System.String __result) -> System.Void"
+          "postfix | changes-result | prio 400 | before [] | after [] | (System.String tag, ref System.String __result) -> System.Void",
+          "postfix | changes-result | prio 600 | before [] | after [] | (System.String tag, ref System.String __result) -> System.Void"
         ]
       },
       "other": {

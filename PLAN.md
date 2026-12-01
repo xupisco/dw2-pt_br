@@ -131,6 +131,7 @@ com crédito no README e na Workshop.
   é do launcher (Settings, Signing your mods), não do mod; o `install.ps1` apaga a assinatura velha da pasta
   instalada. [x] Publicada na Workshop em 2026-11-30: `3848883367`, assinada (chave `a1431ffd…`, conta Steam
   ligada); `workshopId` e `dw2modlauncher.hooks.json` (as 14 claims do Settings Keeper) trazidos de volta. Republicada no mesmo dia com a descrição e o `shortDescription` em português (exceção à regra do inglês, pedido do Leandro).
+  [x] **0.1.1 publicada** (2026-11-30, assinada): traços das raças, "Estrela Desconhecida", dica do tour que não saía (os nomes vistos nos dois idiomas), [Ftr] -> [Caça], Canhão de Granizo. Duas claims novas com o Settings Keeper (`ResolveMissionDescriptionComplete` e o `GetText` mudado) trazidas de volta no `dw2modlauncher.hooks.json`.
 - [x] Compatibilidade com o Settings Keeper 1.0.58 (revisada em 2026-11-30, antes da 1ª publicação): 13 sobreposições
   em `DrawingHelper.DrawStringDropShadow` (os dois são prefixos `ref string text`; o deles só troca "(UNDER
   CONSTRUCTION)" pela forma normal, via `GetText`, e o nosso só reordena "X Planeta"/"X Lua": textos diferentes, a
