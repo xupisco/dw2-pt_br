@@ -3690,7 +3690,7 @@ Significant		;Significativa
 Serious		;Grave
 Rampant		;Descontrolada
 
-This faction can supply our resource shortages		;Esta facção pode suprir nossas escassezes de recursos
+This faction can supply our resource shortages		;Esta facção pode suprir os recursos que nos faltam
 Evaluation		;Avaliação
 Known Colonies		;Colônias Conhecidas
 Resource Supply		;Suprimento de Recursos
