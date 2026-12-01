@@ -4569,7 +4569,7 @@ Cannot change role because this is the only fleet template for this role		;Não 
 Waiting for fuel tanker		;Aguardando Nave-Tanque
 Private economy expense		;Despesa da economia privada
 Send SHIP to MISSION		;Enviar {0} para {1}
-PLANET has the following resources and abundances		;Recursos e abundâncias em {0}
+PLANET has the following resources and abundances		;Recursos em {0}
 PLANET has the following research bonuses		;{0} possui os seguintes bônus de pesquisa
 PLANET has the following scenery bonuses		;{0} possui os seguintes bônus de paisagem
 
