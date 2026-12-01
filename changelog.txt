@@ -7,6 +7,8 @@ Next
 - Treaty labels where space is short read as words: "Não agressão",
   "Reabastec.", "Com. restr.", "Com. limit.", "Livre com." (they were
   "NãoAgr", "RefMil" and the English RTA, LTA, FTA).
+- "Construção de {0} concluída em {1}" (and the same for a retrofit): it
+  said "uma nova nave", a ship, even for a mining station.
 
 0.1.3 (2026-12-01)
 - Events placed in the galaxy at the start of a game (ruins and the like,

@@ -2701,9 +2701,9 @@ Facility Destroyed during Invasion Description		;A instalação [FACILITY]{0}[/F
 Character Killed during Invasion		;{0} Morre Durante Invasão
 Character Killed during Invasion Description		;Nosso personagem [CHARACTER]{0} {1}[/CHARACTER] foi morto por forças inimigas durante uma batalha terrestre em [LOCATION]{2}[/LOCATION].
 New Ship Completed		;Construção Concluída: {0}
-New Ship Completed Description		;A construção de uma nova nave ({0}) foi concluída em [LOCATION]{1}[/LOCATION].
+New Ship Completed Description		;Construção de {0} concluída em [LOCATION]{1}[/LOCATION].
 Retrofit Ship Completed		;Modernização de {0} Concluída
-Retrofit Ship Completed Description		;A modernização de uma nave ({0}) foi concluída em [LOCATION]{1}[/LOCATION].
+Retrofit Ship Completed Description		;Modernização de {0} concluída em [LOCATION]{1}[/LOCATION].
 Tech Bonus From Scrapping Ship		;Avanço Tecnológico ao Desmontar {0}
 Tech Bonus From Scrapping Ship Description		;Fizemos um avanço em pesquisa em [RESEARCH]{0}[/RESEARCH] ao examinar a tecnologia avançada durante a desmontagem de [LOCATION]{1} {2}[/LOCATION]
 Tech Bonus From Repairing Ship		;Avanço Tecnológico ao Reparar {0}
