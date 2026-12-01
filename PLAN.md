@@ -119,6 +119,7 @@ com crédito no README e na Workshop.
     GameText).
 - [x] Tour revisado (74 passos). [ ] Eventos das DLCs: traduzidos, não conferidos jogando (sem as DLCs).
 - [ ] Nome da raça só na exibição ("Human" na população).
+- [ ] Conferir no jogo a 0.1.3: "placed events" maior que zero no log ("Data translated after EndLoadGame") e um evento novo de ruína saindo em português.
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
 - [x] Chaves do GameText: faltam 11 de 7.494 (2026-11-30: botões do gamepad, "destroyed/disabled/damaged",
   dois do modo Pirata Solitário, `TradeOfferItem Description Artifact`, `Note Contract Available`).
