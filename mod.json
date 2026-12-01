@@ -7,7 +7,7 @@
   "descriptionFile": "description.bbcode",
   "shortDescription": "Distant Worlds 2 em português do Brasil: a interface, os dados do jogo (componentes, pesquisas, cascos, tipos de planeta...), a Galactopédia, as dicas, os diálogos, os eventos e o tour. Só texto: atualizações e balanceamento do jogo continuam valendo, e uma versão serve para o jogo base e todas as DLCs.",
   "previewImage": "preview.jpg",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "bundles": [],
   "workshopId": 3848883367
 }
