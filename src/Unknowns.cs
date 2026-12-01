@@ -4,9 +4,10 @@ using HarmonyLib;
 namespace DW2PtBr;
 
 /// <summary>
-/// "Unknown X" ("Unknown {0}") gets the noun first in Portuguese ("{0} Desconhecido"), and the game fills {0} after
-/// the text is looked up, so the adjective cannot agree there: "Estrela Desconhecido". Fixed where those texts end
-/// up: mission descriptions (an explorer's "Explorar sistema (Estrela Desconhecida)") and text as it is drawn.
+/// "Unknown" before a noun: the game builds it two ways, both with the adjective first and agreeing with nothing.
+/// "Unknown X" ("Unknown {0}", our "{0} Desconhecido", {0} filled after the lookup) and, for an explorer's mission,
+/// "Unknown" + " " + the orb's category in code ("Desconhecido Estrela"). Fixed where those texts end up: mission
+/// descriptions ("Explorar sistema (Estrela Desconhecida)") and text as it is drawn.
 /// </summary>
 internal static class Unknowns
 {
@@ -20,15 +21,35 @@ internal static class Unknowns
         "Criatura", "Colônia", "Raça", "Facção", "Localização", "Forma de Vida",
     };
 
+    // Masculine nouns that also come after "Unknown" (the explorer's mission joins "Unknown" and the orb's category
+    // in code: "Desconhecido Estrela").
+    private static readonly string[] masculine = { "Planeta", "Asteroide", "Buraco Negro", "Cometa", "Sistema", "Objeto", "Local" };
+
     public static string Fix(string text)
     {
-        if (text == null || !text.Contains(Masculine, StringComparison.Ordinal))
+        if (text == null || !text.Contains("Desconhecid", StringComparison.Ordinal))
         {
             return text;
         }
-        foreach (string noun in feminine)
+        // "Desconhecido Estrela" (built in code): the noun first, the adjective agreeing with it.
+        if (text.Contains("Desconhecido ", StringComparison.Ordinal))
         {
-            text = text.Replace(noun + Masculine, noun + Feminine, StringComparison.Ordinal);
+            foreach (string noun in feminine)
+            {
+                text = text.Replace("Desconhecido " + noun, noun + Feminine, StringComparison.Ordinal);
+            }
+            foreach (string noun in masculine)
+            {
+                text = text.Replace("Desconhecido " + noun, noun + Masculine, StringComparison.Ordinal);
+            }
+        }
+        // "{0} Desconhecido" (the "Unknown X" text): the adjective agreeing with the noun.
+        if (text.Contains(Masculine, StringComparison.Ordinal))
+        {
+            foreach (string noun in feminine)
+            {
+                text = text.Replace(noun + Masculine, noun + Feminine, StringComparison.Ordinal);
+            }
         }
         return text;
     }
