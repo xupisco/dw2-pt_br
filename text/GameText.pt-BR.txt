@@ -740,20 +740,20 @@ EmpireRelationType Peace		;Paz
 
 EmpireRelationType Short FirstContact		;Contato
 EmpireRelationType Short Defense		;Defesa
-EmpireRelationType Short RestrictedTrade		;RTA
-EmpireRelationType Short LimitedTrade		;LTA
-EmpireRelationType Short FreeTrade		;FTA
+EmpireRelationType Short RestrictedTrade		;Com. restr.
+EmpireRelationType Short LimitedTrade		;Com. limit.
+EmpireRelationType Short FreeTrade		;Livre com.
 EmpireRelationType Short IntelligenceSharing		;Inteligência
 EmpireRelationType Short Exploration		;Explor.
 EmpireRelationType Short TerritoryMapSharing		;MapaTer
 EmpireRelationType Short GalaxyMapSharing		;MapaGal
 EmpireRelationType Short Migration		;Migr.
-EmpireRelationType Short MilitaryRefuelling		;RefMil
+EmpireRelationType Short MilitaryRefuelling		;Reabastec.
 EmpireRelationType Short MiningRights		;Mineração
 EmpireRelationType Short PirateProtection		;Proteção
 EmpireRelationType Short PirateNeutral		;Neutro
 EmpireRelationType Short PirateHostile		;Hostil
-EmpireRelationType Short NonAggression		;NãoAgr
+EmpireRelationType Short NonAggression		;Não agressão
 EmpireRelationType Short OperationsMapSharing		;MapaOps
 EmpireRelationType Short Research		;Pesquisa
 EmpireRelationType Short ResourceSupply		;Recurso
