@@ -1800,7 +1800,7 @@ Number of resources with less than X months supply		;Número de recursos com men
 Required Rate		;Taxa Requerida
 Current		;Atual
 Required		;Requerido
-Fuel and Construction Resources In Use		;Combust. e Constr. em Uso
+Fuel and Construction Resources In Use		;Comb./Constr. em Uso
 Resources In Use		;Recursos em Uso
 Demand		;Demanda
 Production Shortage		;Escassez de Produção

@@ -1,5 +1,9 @@
 Português do Brasil (pt-BR) - changelog
 
+0.1.2 (2026-11-30)
+- Resources screen: the "Fuel and Construction Resources In Use" filter fits
+  on one line ("Comb./Constr. em Uso").
+
 0.1.1 (2026-11-30)
 - The races' special features (the six base-game races: traits, events and
   unique leader traits), as the Reference and the race screens show them.
