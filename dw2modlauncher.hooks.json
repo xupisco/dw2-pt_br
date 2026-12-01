@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "claims": [
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,DistantWorlds.Types.FontSize,System.Boolean,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,DistantWorlds.Types.FontSize,System.Boolean,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2,Stride.Core.Mathematics.Vector2,Stride.Graphics.TextAlignment)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,DistantWorlds.Types.FontSize,System.Boolean,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2,Stride.Core.Mathematics.Vector2,Stride.Graphics.TextAlignment,Stride.Core.Mathematics.Vector2&)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,DistantWorlds.Types.FontSize,System.Boolean,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,System.Int32,System.Int32)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,DistantWorlds.Types.FontSize,System.Boolean,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,DistantWorlds.Types.FontSize,System.Boolean,Stride.Core.Mathematics.Color,System.Int32,System.Int32)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2,Stride.Core.Mathematics.Vector2,Stride.Graphics.TextAlignment)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "198984db2dd6",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (System.String text, ref Stride.Core.Mathematics.Vector2 position) -> System.Void",
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2,Stride.Core.Mathematics.Vector2,Stride.Graphics.TextAlignment,Stride.Core.Mathematics.RectangleF&)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2,Stride.Core.Mathematics.Vector2,Stride.Graphics.TextAlignment,Stride.Core.Mathematics.Vector2&)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,System.Int32,System.Int32)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Vector2)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.DrawingHelper:DrawStringDropShadow(Stride.Graphics.SpriteBatch,System.String,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,System.Int32,System.Int32)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "efea37e9f65c",
+        "facts": [
+          "prefix | changes-args | prio 400 | before [] | after [] | (ref System.String text) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    },
+    {
+      "target": "DistantWorlds.Types.TextResolver:GetText(System.String)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "851da2ef813a",
+        "facts": [
+          "postfix | changes-result | prio 400 | before [] | after [] | (System.String tag, ref System.String __result) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "851da2ef813a",
+        "facts": [
+          "postfix | changes-result | prio 400 | before [] | after [] | (System.String tag, ref System.String __result) -> System.Void"
+        ]
+      },
+      "reviewed": "2026-11-30"
+    }
+  ]
+}

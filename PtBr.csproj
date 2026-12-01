@@ -27,7 +27,7 @@
   <ItemGroup>
     <None Include="mod.json" CopyToOutputDirectory="PreserveNewest" />
     <!-- What the launcher publishes to the Workshop with the mod. -->
-    <None Include="description.bbcode;preview.jpg;changelog.txt;dw2modlauncher.json;LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="description.bbcode;preview.jpg;changelog.txt;dw2modlauncher.json;dw2modlauncher.hooks.json;LICENSE" CopyToOutputDirectory="PreserveNewest" />
     <None Include="text\**" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 

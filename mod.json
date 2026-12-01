@@ -3,10 +3,11 @@
   "mainModule": "DW2PtBr.dll",
   "mainClass": "DW2PtBr.Mod",
   "dependencies": [],
-  "displayName": "Português do Brasil (pt-BR)",
+  "displayName": "Portugu\u00EAs do Brasil (pt-BR)",
   "descriptionFile": "description.bbcode",
-  "shortDescription": "Brazilian Portuguese translation of Distant Worlds 2: the interface, the game's data (components, research, hulls, planet types...), the Galactopedia, hints, dialogs, events and the tour. Text only: game updates and balance keep working, and one version covers the base game and every DLC.",
+  "shortDescription": "Brazilian Portuguese translation of Distant Worlds 2: the interface, the game\u0027s data (components, research, hulls, planet types...), the Galactopedia, hints, dialogs, events and the tour. Text only: game updates and balance keep working, and one version covers the base game and every DLC.",
   "previewImage": "preview.jpg",
   "version": "0.1.0",
-  "bundles": []
+  "bundles": [],
+  "workshopId": 3848883367
 }
