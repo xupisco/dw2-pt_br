@@ -71,8 +71,11 @@ internal static class Text
             postfix: new HarmonyMethod(typeof(Text), nameof(LoadTextPostfix)));
         harmony.Patch(AccessTools.Method(typeof(TextResolver), nameof(TextResolver.Freeze)),
             postfix: new HarmonyMethod(typeof(Text), nameof(FreezePostfix)));
+        // Before other mods' postfixes (Harmony runs a higher priority first): a mod that replaces one text in some
+        // context (Settings Keeper's "Docked at X" for a ship in a yard) then gets the last word, instead of the
+        // translation writing over its text.
         harmony.Patch(AccessTools.Method(typeof(TextResolver), nameof(TextResolver.GetText)),
-            postfix: new HarmonyMethod(typeof(Text), nameof(GetTextPostfix)));
+            postfix: new HarmonyMethod(typeof(Text), nameof(GetTextPostfix)) { priority = Priority.High });
     }
 
     private static void LoadTextPrefix(string filename) => Log.Info("Game LoadText: " + filename);
