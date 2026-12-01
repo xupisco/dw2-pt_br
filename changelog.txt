@@ -1,5 +1,13 @@
 Português do Brasil (pt-BR) - changelog
 
+0.1.3 (2026-12-01)
+- Events placed in the galaxy at the start of a game (ruins and the like,
+  such as "An Ancient Colony" and its choices) come in Portuguese too: the
+  game keeps their own copy on the planet or its facility. Messages already
+  in your log stay as they were written.
+- A planet's resources are headed "Recursos em {0}" (it read "{0} possui
+  os seguintes recursos e abundâncias", even with a single resource).
+
 0.1.2 (2026-11-30)
 - Resources screen: the "Fuel and Construction Resources In Use" filter fits
   on one line ("Comb./Constr. em Uso").

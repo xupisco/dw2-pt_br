@@ -133,6 +133,7 @@ com crédito no README e na Workshop.
   ligada); `workshopId` e `dw2modlauncher.hooks.json` (as 14 claims do Settings Keeper) trazidos de volta. Republicada no mesmo dia com a descrição e o `shortDescription` em português (exceção à regra do inglês, pedido do Leandro).
   [x] **0.1.1 publicada** (2026-11-30, assinada): traços das raças, "Estrela Desconhecida", dica do tour que não saía (os nomes vistos nos dois idiomas), [Ftr] -> [Caça], Canhão de Granizo. Duas claims novas com o Settings Keeper (`ResolveMissionDescriptionComplete` e o `GetText` mudado) trazidas de volta no `dw2modlauncher.hooks.json`.
   [x] **0.1.2 publicada** (2026-12-01, assinada): filtro "Comb./Constr. em Uso" e os rótulos curtos da caixa de saúde da nave (ShortLabels). A claim do `GetText` com o Settings Keeper ganhou o postfix do ShortLabels (hash novo, revisada em 2026-12-01), trazida de volta no `dw2modlauncher.hooks.json`.
+  [x] **0.1.3 pronta** (2026-12-01): eventos colocados na galáxia (cópia em `Orb.GameEvents` e `PlanetaryFacility.GameEvents`, guardada no save) traduzidos ao carregar e de volta em inglês antes de salvar; "Recursos em {0}". Mensagens já criadas continuam como foram escritas.
 - [x] Compatibilidade com o Settings Keeper 1.0.58 (revisada em 2026-11-30, antes da 1ª publicação): 13 sobreposições
   em `DrawingHelper.DrawStringDropShadow` (os dois são prefixos `ref string text`; o deles só troca "(UNDER
   CONSTRUCTION)" pela forma normal, via `GetText`, e o nosso só reordena "X Planeta"/"X Lua": textos diferentes, a
