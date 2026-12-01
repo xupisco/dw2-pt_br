@@ -164,7 +164,40 @@ internal static class Data
                         }
                     }
                 }
-                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text");
+                // Events placed in the galaxy (ruins and the like, at the game's start) keep their own copy on the planet
+                // or its facility, saved with the game: "An Ancient Colony" stayed in English (2026-12-01).
+                int placed = 0;
+                if (galaxy != null && kinds.TryGetValue(nameof(GameEvent), out var events))
+                {
+                    void Each(GameEventList list)
+                    {
+                        if (list == null)
+                        {
+                            return;
+                        }
+                        foreach (var ev in list.ToArray())
+                        {
+                            if (ev != null)
+                            {
+                                placed++;
+                                ApplyItem(events, ev, forward, ref changed, ref already, ref other);
+                            }
+                        }
+                    }
+                    foreach (var orb in galaxy.Orbs?.ToArray() ?? Array.Empty<Orb>())
+                    {
+                        if (orb == null)
+                        {
+                            continue;
+                        }
+                        Each(orb.GameEvents);
+                        foreach (var facility in orb.Facilities?.ToArray() ?? Array.Empty<PlanetaryFacility>())
+                        {
+                            Each(facility?.GameEvents);
+                        }
+                    }
+                }
+                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events");
             }
             catch (Exception e)
             {
