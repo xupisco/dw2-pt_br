@@ -130,7 +130,7 @@ com crédito no README e na Workshop.
   `changelog.txt` em inglês, `dw2modlauncher.json` (uid), `preview.jpg` (`tools\build-thumbnail.ps1`). Assinatura:
   é do launcher (Settings, Signing your mods), não do mod; o `install.ps1` apaga a assinatura velha da pasta
   instalada. [x] Publicada na Workshop em 2026-11-30: `3848883367`, assinada (chave `a1431ffd…`, conta Steam
-  ligada); `workshopId` e `dw2modlauncher.hooks.json` (as 14 claims do Settings Keeper) trazidos de volta.
+  ligada); `workshopId` e `dw2modlauncher.hooks.json` (as 14 claims do Settings Keeper) trazidos de volta. Republicada no mesmo dia com a descrição e o `shortDescription` em português (exceção à regra do inglês, pedido do Leandro).
 - [x] Compatibilidade com o Settings Keeper 1.0.58 (revisada em 2026-11-30, antes da 1ª publicação): 13 sobreposições
   em `DrawingHelper.DrawStringDropShadow` (os dois são prefixos `ref string text`; o deles só troca "(UNDER
   CONSTRUCTION)" pela forma normal, via `GetText`, e o nosso só reordena "X Planeta"/"X Lua": textos diferentes, a
