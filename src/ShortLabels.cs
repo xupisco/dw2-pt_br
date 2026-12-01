@@ -15,9 +15,13 @@ internal static class ShortLabels
     {
         ["ComponentCategory Armor"] = "Blind.",
         ["Shields"] = "Escudo",
-        // The components table under it asks for its headers outside these methods (UserInterfaceController.
-        // DrawPostScene, ptbr.json watch, 2026-11-30), so they cannot be shortened here; "Unbuilt", used only there,
-        // is short in the text table instead ("Não Constr.").
+        // The components table under it: the headers ran into each other ("Não Construídas" over "Normal").
+        ["Amount"] = "Qtd.",
+        ["Ship Count"] = "Qtd.",
+        ["Unbuilt"] = "Não Constr.",
+        ["Damaged"] = "Danif.",
+        ["Destroyed"] = "Destr.",
+        ["Disabled"] = "Desativ.",
     };
 
     [ThreadStatic] private static int depth;
