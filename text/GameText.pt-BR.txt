@@ -4575,7 +4575,7 @@ PLANET has the following scenery bonuses		;{0} possui os seguintes bônus de pai
 
 Independent Colonization Minimum Success		;Sucesso Mínimo de Colonização Independente
 Incoming for repair or retrofit		;Chegando para reparos ou modernização
-Corruption Factors Explanation		;A corrupção aumenta com:[ULI]população grande[/ULI][ULI]impostos altos (acima de 20%)[/ULI][ULI]incursões piratas recentes[/ULI][ULI]desenvolvimento baixo para a população[/ULI][ULI]populações não assimiladas[/ULI][ULI]influência pirata (inclusive bases ocultas)[/ULI]
+Corruption Factors Explanation		;A corrupção aumenta com os seguintes fatores:[ULI]população grande[/ULI][ULI]impostos altos (acima de 20%)[/ULI][ULI]incursões piratas recentes[/ULI][ULI]desenvolvimento baixo para a população[/ULI][ULI]populações não assimiladas[/ULI][ULI]influência pirata (inclusive bases ocultas)[/ULI]
 Very high corruption reduces our happiness		;Corrupção muito alta reduz nossa felicidade
 High corruption reduces our happiness		;Alta corrupção reduz nossa felicidade
 Corruption reduces our happiness		;Corrupção reduz nossa felicidade
