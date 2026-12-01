@@ -14,6 +14,13 @@ internal static class Text
 {
     private static readonly FieldInfo textField = AccessTools.Field(typeof(TextResolver), "_Text");
     private static Dictionary<string, string> translation = new();
+
+    /// <summary>Our Portuguese for a game text key, or null.</summary>
+    internal static string Pt(string key) => key != null && translation.TryGetValue(key, out string pt) ? pt : null;
+
+    /// <summary>The game text keys whose Portuguese is this text (the way back to the English name).</summary>
+    internal static IEnumerable<string> KeysOf(string pt) => pt == null ? Enumerable.Empty<string>()
+        : translation.Where(kv => kv.Value == pt).Select(kv => kv.Key);
     private static HashSet<string> ownTexts = new();
     private static readonly ConcurrentDictionary<string, byte> missing = new();
 
