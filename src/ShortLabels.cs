@@ -16,6 +16,7 @@ internal static class ShortLabels
         ["ComponentCategory Armor"] = "Blind.",
         ["Shields"] = "Escudo",
         // The components table under it: the headers ran into each other ("Não Construídas" over "Normal").
+        // Confirmed in game 2026-11-30 (the watch log's stack showed only DrawPostScene, but they are asked inside).
         ["Amount"] = "Qtd.",
         ["Ship Count"] = "Qtd.",
         ["Unbuilt"] = "Não Constr.",
