@@ -1,0 +1,12 @@
+Português do Brasil (pt-BR) - changelog
+
+0.1.0 (2026-11-30)
+- First public version.
+- The interface (the game's text table), the names and descriptions of the
+  game's data (components, research, hulls, resources, facilities,
+  governments, planet types...), the Galactopedia, hints, race dialogs, game
+  events and the tour, in Brazilian Portuguese.
+- Planet and moon types in Portuguese word order ("Planeta Gigante Gasoso").
+- New fleets get Portuguese ordinals ("4ª Frota de Invasão").
+- Saves stay in English underneath: turning the mod off leaves them as they
+  were.

@@ -117,11 +117,16 @@ com crédito no README e na Workshop.
     TOTAL; o jogo não tem nomes curtos de função); nomes de bases já construídas ("Ylisea Research Center",
     gravados no save). A conferir: se bases novas nascem com sufixo em inglês ("Research Center" não está no
     GameText).
-- [ ] Revisar eventos das DLCs e o tour (ficaram para depois, por prioridade).
+- [x] Tour revisado (74 passos). [ ] Eventos das DLCs: traduzidos, não conferidos jogando (sem as DLCs).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.
-- [ ] Completar as ~600 chaves restantes (o modo Pirata Solitário inteiro é novo e está em inglês) e revisar as que
-  mudaram em inglês desde o snapshot dele (`reference\upstream\GameText.en.txt`).
-- [ ] Galactopédia, diálogos, tour, dicas de carregamento (`data\Hints.txt`).
-- [ ] Overview em pt-BR (idioma do launcher: chave `Language` nas opções).
-- [ ] README em inglês, `mod.json` final, repo no GitHub, Workshop.
+- [x] Chaves do GameText: faltam 11 de 7.494 (2026-11-30: botões do gamepad, "destroyed/disabled/damaged",
+  dois do modo Pirata Solitário, `TradeOfferItem Description Artifact`, `Note Contract Available`).
+- [x] Galactopédia, diálogos, tour, dicas de carregamento.
+- [x] Overview em pt-BR (no navegador, botão EN/PT; ver `..\Overview\I18N.md`).
+- [x] Ordinal das frotas novas: `TextHelper.GetOrdinalNumberDescription` vira "4ª" (os quatro nomes que usam são
+  femininos e o ordinal vai na frente: "4ª Frota de Invasão"). O log registra quem pede um ordinal, uma vez cada.
+- [x] Workshop preparada (2026-11-30, 0.1.0): nome "Português do Brasil (pt-BR)", `description.bbcode` e
+  `changelog.txt` em inglês, `dw2modlauncher.json` (uid), `preview.jpg` (`tools\build-thumbnail.ps1`). Assinatura:
+  é do launcher (Settings, Signing your mods), não do mod; o `install.ps1` apaga a assinatura velha da pasta
+  instalada. [ ] Publicar pelo launcher (Leandro) e trazer de volta o `workshopId`.

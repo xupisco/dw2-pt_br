@@ -84,6 +84,15 @@ internal static class Core
         }
         try
         {
+            Ordinals.Install(new Harmony("dw2ptbr.ordinals"));
+            Log.Info("Installed: ordinals");
+        }
+        catch (Exception e)
+        {
+            Log.Error("Ordinals failed to install: " + e);
+        }
+        try
+        {
             Data.Load(Path.Combine(ModDir, "text", "data"));
             Data.Install(new Harmony("dw2ptbr.data"));
             Log.Info("Installed: data");

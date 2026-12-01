@@ -1,0 +1,127 @@
+<!doctype html>
+<!-- Workshop preview image, square (Steam and the launcher show it in a square), in the style of the UI Themes and
+     Empire Overview previews. Render with tools\build-thumbnail.ps1 (720x720 CSS at 2x = 1440x1440). -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Português do Brasil preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 720px; height: 720px; overflow: hidden; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif; color: #e8eef0;
+    background:
+      radial-gradient(520px 420px at 78% 70%, rgba(0, 156, 59, .30), transparent 70%),
+      radial-gradient(420px 300px at 92% 40%, rgba(255, 223, 0, .10), transparent 70%),
+      radial-gradient(600px 360px at 4% 100%, rgba(0, 39, 118, .35), transparent 70%),
+      radial-gradient(900px 500px at 40% 30%, #0f1416 0%, #06090a 70%),
+      #040607;
+    position: relative;
+  }
+  .stars { position: absolute; inset: 0; pointer-events: none; }
+  .stars i { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #fff; }
+
+  .title { position: absolute; left: 48px; top: 44px; right: 40px; z-index: 2; }
+  .kicker { font-size: 15px; letter-spacing: 5px; color: #9fb0a8; font-weight: 600; }
+  h1 { font-size: 84px; line-height: .98; font-weight: 700; letter-spacing: 3px; margin-top: 14px;
+    background: linear-gradient(95deg, #eafff2 0%, #7ff0a8 30%, #ffe45c 75%, #fff3b0 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { font-size: 21px; color: #c6d2cc; margin-top: 18px; letter-spacing: .4px; }
+  .sub b { color: #fff; font-weight: 600; }
+  .tag { display: inline-block; margin-top: 22px; font: 700 18px "Segoe UI", sans-serif; letter-spacing: 4px; color: #062a12;
+    background: linear-gradient(90deg, #ffdf00, #ffe95e); padding: 7px 16px; border-radius: 3px;
+    box-shadow: 0 0 26px rgba(255, 223, 0, .35); }
+
+  /* The flag as a world: the yellow rhombus as an orbit, the blue disc as a planet with its white band. */
+  .flag { position: absolute; right: -40px; bottom: -20px; width: 470px; height: 470px; z-index: 1; }
+
+  /* What the game looks like in Portuguese: a tooltip and a few lines, in the game's panel style. */
+  .panel { position: absolute; left: 40px; bottom: 40px; width: 330px; z-index: 3;
+    background: linear-gradient(#1b2226, #12181b); border: 1px solid #3a4a44; box-shadow: 0 18px 40px rgba(0,0,0,.6); }
+  .panel .ph { height: 30px; display: flex; align-items: center; padding: 0 12px; background: #24302c; color: #ffe45c;
+    font-size: 14px; letter-spacing: 1.5px; font-weight: 600; }
+  .panel .pr { display: flex; justify-content: space-between; padding: 6px 12px; font-size: 13.5px; border-top: 1px solid #222c29; }
+  .panel .pr span:last-child { color: #8fe3ae; }
+  .panel .pr.sub2 span:first-child { color: #9fb0a8; }
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+
+<svg class="flag" viewBox="0 0 470 470" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="planet" cx="38%" cy="34%" r="70%">
+      <stop offset="0" stop-color="#4f8ff0"/>
+      <stop offset=".55" stop-color="#1a4bb0"/>
+      <stop offset="1" stop-color="#001a52"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset=".55" stop-color="#ffdf00" stop-opacity=".0"/>
+      <stop offset=".72" stop-color="#ffdf00" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffdf00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rhomb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3a0"/>
+      <stop offset="1" stop-color="#ffcf00"/>
+    </linearGradient>
+    <radialGradient id="night" cx="30%" cy="28%" r="85%">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    </radialGradient>
+    <clipPath id="disc"><circle cx="235" cy="235" r="118"/></clipPath>
+    <filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <circle cx="235" cy="235" r="230" fill="url(#glow)"/>
+  <!-- the rhombus, as an orbit around the planet -->
+  <polygon points="235,40 450,235 235,430 20,235" fill="rgba(255,223,0,.05)" stroke="url(#rhomb)" stroke-width="3"
+    filter="url(#blur)" opacity=".7"/>
+  <polygon points="235,40 450,235 235,430 20,235" fill="none" stroke="url(#rhomb)" stroke-width="2.5"/>
+  <circle cx="235" cy="40" r="5" fill="#fff6c0"/><circle cx="450" cy="235" r="4" fill="#fff6c0"/>
+  <circle cx="20" cy="235" r="4" fill="#fff6c0"/><circle cx="235" cy="430" r="5" fill="#fff6c0"/>
+  <!-- the planet -->
+  <circle cx="235" cy="235" r="126" fill="#5aa0ff" opacity=".18" filter="url(#blur)"/>
+  <circle cx="235" cy="235" r="118" fill="url(#planet)"/>
+  <g clip-path="url(#disc)">
+    <!-- the white band, curved like the flag's -->
+    <path d="M100 205 Q 235 160 370 250 L 370 272 Q 235 182 100 228 Z" fill="#f4f7ff" opacity=".92"/>
+    <!-- stars of the southern sky -->
+    <g fill="#fff">
+      <circle cx="210" cy="275" r="3.2"/><circle cx="232" cy="300" r="3.6"/><circle cx="258" cy="282" r="2.8"/>
+      <circle cx="240" cy="262" r="2.2"/><circle cx="190" cy="300" r="2.4"/><circle cx="280" cy="310" r="2.6"/>
+      <circle cx="300" cy="270" r="2"/><circle cx="170" cy="262" r="1.8"/><circle cx="252" cy="330" r="2.2"/>
+      <circle cx="218" cy="330" r="1.8"/><circle cx="320" cy="300" r="1.6"/><circle cx="265" cy="210" r="2.6"/>
+    </g>
+    <!-- night side: a soft shade toward the bottom right -->
+    <circle cx="235" cy="235" r="118" fill="url(#night)"/>
+  </g>
+  <circle cx="235" cy="235" r="118" fill="none" stroke="#9cc6ff" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>
+
+<div class="title">
+  <div class="kicker">DISTANT WORLDS 2 MOD</div>
+  <h1>PORTUGUÊS<br>DO BRASIL</h1>
+  <div class="sub">O jogo <b>inteiro</b> em português<br>textos, Galactopédia, eventos e tour</div>
+  <div class="tag">PT-BR</div>
+</div>
+
+<div class="panel">
+  <div class="ph">KINTARIS 2</div>
+  <div class="pr"><span>Planeta Gigante Gasoso</span><span>Adequação 72</span></div>
+  <div class="pr sub2"><span>Estação de Pesquisa</span><span>+10% Alta Tecnologia</span></div>
+  <div class="pr sub2"><span>4ª Frota de Invasão</span><span>Em rota</span></div>
+</div>
+
+<script>
+  // The same starfield in every render (a seeded generator).
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 140; i++) {
+    const s = document.createElement('i');
+    const size = rnd() < .12 ? 3 : rnd() < .5 ? 2 : 1.4;
+    s.style.cssText = `left:${(rnd() * 720).toFixed(1)}px;top:${(rnd() * 720).toFixed(1)}px;width:${size}px;height:${size}px;opacity:${(.25 + rnd() * .7).toFixed(2)}`;
+    box.appendChild(s);
+  }
+</script>
+</body>
+</html>

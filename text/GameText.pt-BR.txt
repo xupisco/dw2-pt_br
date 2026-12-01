@@ -1651,10 +1651,10 @@ TacticsStance Evade		;Evadir
 TacticsStance Aggressive		;Agressivo
 TacticsStance Cautious		;Cauteloso
 
-X Fleet		;Frota {0}
-X Strike Force		;Força-Tarefa {0}
-X Defense Force		;Força de Defesa {0}
-X Invasion Fleet		;Frota de Invasão {0}
+X Fleet		;{0} Frota
+X Strike Force		;{0} Força-Tarefa
+X Defense Force		;{0} Força de Defesa
+X Invasion Fleet		;{0} Frota de Invasão
 
 Retrofit		;Modernizar
 Tech Level X		;Nível Tecnológico {0}
