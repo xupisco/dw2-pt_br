@@ -4,8 +4,8 @@ Português do Brasil (pt-BR) - changelog
 - Resources screen: the "Fuel and Construction Resources In Use" filter fits
   on one line ("Comb./Constr. em Uso").
 - Ship health box (the shield hexagon's tooltip): "Escudo" and "Blind." fit
-  their labels, and the components table's headers no longer run into each
-  other (Qtd., Não Constr., Danif., Destr., Desativ.).
+  their labels, and "Não Constr." no longer runs over "Normal" in the
+  components table.
 
 0.1.1 (2026-11-30)
 - The races' special features (the six base-game races: traits, events and

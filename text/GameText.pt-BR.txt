@@ -2048,7 +2048,7 @@ Construction Wait Time		;Tempo de Espera para Construção
 BASENAME already built here		;{0} já existe aqui
 SHIPROLE already under construction here		;{0} já em construção aqui
 Ship Designs		;Projetos de Naves
-Unbuilt		;Não Construídas
+Unbuilt		;Não Constr.
 Normal		;Normal
 Destroyed		;Destruídas
 Disabled		;Desativado
