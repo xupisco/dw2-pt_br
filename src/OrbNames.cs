@@ -67,6 +67,7 @@ internal static class OrbNames
 
     private static void DrawTextPrefix(ref string text)
     {
+        text = Unknowns.Fix(text);   // "Estrela Desconhecido" -> "Estrela Desconhecida", in any drawn text
         if (text == null || text.Length > 60 || text.Length < 4)
         {
             return;

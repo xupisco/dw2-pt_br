@@ -1,0 +1,304 @@
+{
+  "type": "Race",
+  "idMember": "RaceId",
+  "items": [
+    {
+      "id": 0,
+      "FeatureExplanations#0": [
+        "[HL]Great Art Exposition:[/HL] When you sign a Free Trade Agreement or build a new Resort Base obtain a 2 year boost to Trade and Tourism income throughout your empire along with a boost to Colony income and Tourism for the colony where the Great Art Exposition is held. Cannot trigger more than once every 5 years",
+        "[HL]Grande Exposição de Arte:[/HL] ao assinar um Acordo de Livre Comércio ou construir uma nova Base de Lazer, ganhe por 2 anos um aumento na Renda com Comércio e com Turismo em todo o império, além de um aumento na renda e no Turismo da colônia que sedia a Grande Exposição de Arte. Não ocorre mais de uma vez a cada 5 anos"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Hero of the Hour:[/HL] When war is declared on you choose either a new Admiral or new General with two positive traits",
+        "[HL]Herói do Momento:[/HL] quando declararem guerra contra você, escolha um novo Almirante ou um novo General com dois traços positivos"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Internal Debates:[/HL] When you sign a new Defense treaty obtain a capable new Ambassador but also a 2 year decrease to Colony Happiness throughout your empire",
+        "[HL]Debates Internos:[/HL] ao assinar um novo Pacto de Defesa, ganhe um novo Embaixador competente, mas também uma queda de 2 anos na Felicidade das Colônias em todo o império"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Heightened Security:[/HL] When a foreign intelligence mission against you succeeds (but is detected) you may choose to spend a Spy to gain a 2 year boost to Counter Espionage along with a decrease to Colony Happiness throughout your empire",
+        "[HL]Segurança Reforçada:[/HL] quando uma missão de inteligência estrangeira contra você tiver sucesso (mas for detectada), você pode gastar um Espião para ganhar por 2 anos um aumento na Contraespionagem, junto com uma queda na Felicidade das Colônias em todo o império"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]New Worlds:[/HL] When you colonize or conquer a Continental planet obtain a free random Colonization tech advance",
+        "[HL]Novos Mundos:[/HL] ao colonizar ou conquistar um planeta Continental, ganhe de graça um avanço aleatório de tecnologia de Colonização"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Large Carriers:[/HL] all Carrier ship hulls +50 size",
+        "[HL]Porta-Naves Grandes:[/HL] todos os cascos de Porta-Naves têm +50 de tamanho"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Unique Leader trait - Alliance Builder:[/HL] +10% Diplomacy",
+        "[HL]Traço único de Líder - Construtor de Alianças:[/HL] +10% Diplomacia"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Unique Ambassador trait - Entrepreneur:[/HL] +10% Trade Income",
+        "[HL]Traço único de Embaixador - Empreendedor:[/HL] +10% Renda com Comércio"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique Spy trait - Industrial Agent:[/HL] +5% Espionage",
+        "[HL]Traço único de Espião - Agente Industrial:[/HL] +5% Espionagem"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Scientist trait - Destructive:[/HL] +10% Weapons Research",
+        "[HL]Traço único de Cientista - Destrutivo:[/HL] +10% Pesquisa de Armamentos"
+      ]
+    },
+    {
+      "id": 2,
+      "FeatureExplanations#0": [
+        "[HL]Rapid Modular Construction:[/HL] all ships, bases and planetary facilities are built +30% faster than normal",
+        "[HL]Construção Modular Rápida:[/HL] todas as naves, bases e instalações planetárias são construídas +30% mais rápido que o normal"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Natural Traders:[/HL] -5 threshold to sign new trade treaties",
+        "[HL]Comerciantes Natos:[/HL] -5 no limiar para assinar novos tratados comerciais"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Nomadic Population:[/HL] naturally dispersed population provides +30% resistance to bombardment and ground combat losses",
+        "[HL]População Nômade:[/HL] a população naturalmente dispersa dá +30% de resistência a perdas por bombardeio e por combate terrestre"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Desert Dwellers:[/HL] Teekan Militia troops gain +50% attack and defense strength, and all other Teekan troops (i.e. Infantry, Armor, etc) gain +20% attack and defense strength when fighting on any desert planet (Sandy Desert, Rocky Desert, Desert Savanna)",
+        "[HL]Habitantes do Deserto:[/HL] as tropas de Milícia Teekan ganham +50% de força de ataque e de defesa, e todas as outras tropas Teekan (Infantaria, Blindados etc.) ganham +20% de força de ataque e de defesa ao lutar em qualquer planeta desértico (Deserto Arenoso, Deserto Rochoso, Savana Desértica)"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Galactic Nomads:[/HL] when a Teekan faction has only one colony then they can choose to abandon that planet and become a Refugee Fleet in search of a new home. The full population of the last colony is loaded onto the single Colony Ship. All previous ships and bases are lost, with the exception of the small Refugee Fleet. To activate Galactic Nomads, select your last colony and click the 'Galactic Nomads' action button under the Selection Panel",
+        "[HL]Nômades Galácticos:[/HL] quando uma facção Teekan tem uma só colônia, ela pode abandonar esse planeta e virar uma Frota de Refugiados em busca de um novo lar. Toda a população da última colônia embarca na única Nave Colonial. Todas as naves e bases anteriores se perdem, exceto a pequena Frota de Refugiados. Para ativar os Nômades Galácticos, selecione a sua última colônia e clique no botão de ação 'Nômades Galácticos' no Painel de Seleção"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Wander Time:[/HL] when a new colony is established, migration draw to the new colony is greatly increased for 5 years",
+        "[HL]Hora de Vagar:[/HL] quando uma nova colônia é fundada, a atração de migrantes para ela aumenta muito por 5 anos"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Great Bakdur Hunt:[/HL] Teekan player can manually initiate a Great Bakdur Hunt at any Desert colony (Sandy Desert, Rocky Desert, Desert Savanna) for 25,000 credits once every 5 years. The outcome of the hunt will vary, but will always provide some benefits: typically an empire-wide Happiness bonus and a Development bonus at the colony",
+        "[HL]Grande Caçada ao Bakdur:[/HL] o jogador Teekan pode iniciar uma Grande Caçada ao Bakdur em qualquer colônia desértica (Deserto Arenoso, Deserto Rochoso, Savana Desértica) por 25.000 créditos, uma vez a cada 5 anos. O resultado da caçada varia, mas sempre traz algum benefício: em geral um bônus de Felicidade em todo o império e um bônus de Desenvolvimento na colônia"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Salvage Kings:[/HL] when a Teekan ship discovers loot from salvaged ship debris, they may sometimes have the opportunity to forfeit the initial discovery in exchange for a chance to instead find better loot by searching harder. However sometimes pursuing this option will yield no further benefits, in which case nothing will be gained from the salvage",
+        "[HL]Reis da Sucata:[/HL] quando uma nave Teekan encontra espólios nos destroços de uma nave, às vezes pode abrir mão da descoberta inicial em troca da chance de achar espólios melhores procurando com mais cuidado. Mas às vezes essa escolha não rende mais nada, e então nada se ganha com os destroços"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Fragile Hulls:[/HL] all military ship hulls are 20% smaller, making them more fragile in combat",
+        "[HL]Cascos Frágeis:[/HL] todos os cascos de naves militares são 20% menores, o que as deixa mais frágeis em combate"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Leader trait - Wanderer:[/HL] +20% Leader Quality causing more rapid skill progression",
+        "[HL]Traço único de Líder - Andarilho:[/HL] +20% Qualidade do Líder, com progresso mais rápido das habilidades"
+      ],
+      "FeatureExplanations#10": [
+        "[HL]Unique Leader trait - Haggler:[/HL] +5% Trade Income",
+        "[HL]Traço único de Líder - Pechincheiro:[/HL] +5% Renda com Comércio"
+      ],
+      "FeatureExplanations#11": [
+        "[HL]Unique Scientist trait - Tinkerer:[/HL] +5% High Tech Research, +5% Industrial Research",
+        "[HL]Traço único de Cientista - Inventor:[/HL] +5% Pesquisa de Alta Tecnologia, +5% Pesquisa Industrial"
+      ],
+      "FeatureExplanations#12": [
+        "[HL]Unique Ambassador trait - Bargainer:[/HL] +5% Trade Income",
+        "[HL]Traço único de Embaixador - Negociador:[/HL] +5% Renda com Comércio"
+      ],
+      "FeatureExplanations#13": [
+        "[HL]Unique Spy trait - Unnoticed:[/HL] +10% Concealment",
+        "[HL]Traço único de Espião - Despercebido:[/HL] +10% Camuflagem"
+      ]
+    },
+    {
+      "id": 3,
+      "FeatureExplanations#0": [
+        "[HL]Pretentious Design:[/HL] all ship and base hulls use 20% more resources and cost 10% more to build. Planetary facilities are 10% slower to build",
+        "[HL]Design Pretensioso:[/HL] todos os cascos de naves e bases usam 20% mais recursos e custam 10% mais para construir. As instalações planetárias são construídas 10% mais devagar"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Binding Contracts:[/HL] other factions with a trade treaty with the Haakonish are [B]more likely to buy resources from Haakonish locations[/B] instead of other foreign suppliers",
+        "[HL]Contratos Vinculantes:[/HL] outras facções com tratado comercial com os Haakonish têm [B]mais chance de comprar recursos em locais Haakonish[/B] do que de outros fornecedores estrangeiros"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Penalty Clauses:[/HL] factions declaring war on a Haakonish faction suffer a [B]-10 Reputation penalty[/B]. Independent Colonies will also immediately [B]cancel any trade treaties with the warring faction[/B] if they also have a trade treaty with the Haakonish faction",
+        "[HL]Cláusulas Penais:[/HL] facções que declaram guerra a uma facção Haakonish sofrem [B]-10 de Reputação[/B]. As Colônias Independentes também [B]cancelam na hora qualquer tratado comercial com a facção em guerra[/B] se também tiverem tratado comercial com a facção Haakonish"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Acccount Confiscation:[/HL] when a faction declares war on the Haakonish, the Haakonish faction will immediately [B]take bonus income equal to all trade[/B] with the warring faction over the previous year",
+        "[HL]Confisco de Contas:[/HL] quando uma facção declara guerra aos Haakonish, a facção Haakonish [B]fica na hora com uma renda extra igual a todo o comércio[/B] com a facção em guerra no último ano"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Superior Destiny:[/HL] each time a Haakonish-specific research project is completed, gain a [GOOD]+5 empire-wide Happiness bonus[/GOOD] for 2 years",
+        "[HL]Destino Superior:[/HL] cada vez que um projeto de pesquisa exclusivo dos Haakonish é concluído, ganhe [GOOD]+5 de Felicidade em todo o império[/GOOD] por 2 anos"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Exploit Loopholes:[/HL] a Haakonish faction may choose to exploit a trade treaty with another faction by [GOOD]taking money directly from the other faction[/GOOD] (up to 30,000 credits for standard empires, up to 15,000 credits for independent colonies). However this action will cause the other faction to immediately [BAD]cancel the trade treaty[/BAD] and will [BAD]harm our reputation[/BAD]",
+        "[HL]Explorar Brechas:[/HL] uma facção Haakonish pode explorar um tratado comercial com outra facção [GOOD]tirando dinheiro direto da outra facção[/GOOD] (até 30.000 créditos de impérios comuns, até 15.000 de colônias independentes). Mas isso faz a outra facção [BAD]cancelar na hora o tratado comercial[/BAD] e [BAD]prejudica a nossa reputação[/BAD]"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Economic Boost:[/HL] creative accounting [GOOD]boosts empire income by +10%[/GOOD] for 5 years. However later it also triggers [BAD]growing corruption throughout all colonies[/BAD] that lasts 5 years. Can be initiated at any colony once every 8 years",
+        "[HL]Impulso Econômico:[/HL] uma contabilidade criativa [GOOD]aumenta a renda do império em +10%[/GOOD] por 5 anos. Mas depois também causa [BAD]corrupção crescente em todas as colônias[/BAD], que dura 5 anos. Pode ser iniciado em qualquer colônia uma vez a cada 8 anos"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Xenophobic Riots:[/HL] can be initiated at any colony to [B]immediately reduce non-Haakonish populations by 25%[/B] at the colony. The colony also gains [GOOD]+10 Happiness[/GOOD] for 5 years and has [BAD]reduced Migration[/BAD] for 10 years. The Haakonish faction also suffers a [BAD]-10 Reputation penalty[/BAD]",
+        "[HL]Distúrbios Xenofóbicos:[/HL] podem ser iniciados em qualquer colônia para [B]reduzir na hora em 25% as populações não Haakonish[/B] da colônia. A colônia também ganha [GOOD]+10 de Felicidade[/GOOD] por 5 anos e tem [BAD]Migração reduzida[/BAD] por 10 anos. A facção Haakonish também sofre [BAD]-10 de Reputação[/BAD]"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique Leader trait - Hard Bargainer:[/HL] +10% Trade Income, -5% Diplomacy",
+        "[HL]Traço único de Líder - Negociador Duro:[/HL] +10% Renda com Comércio, -5% Diplomacia"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Leader trait - Xenophile:[/HL] -5% Colony Happiness, -5% Counter Esionage",
+        "[HL]Traço único de Líder - Xenófilo:[/HL] -5% Felicidade nas Colônias, -5% Contraespionagem"
+      ],
+      "FeatureExplanations#10": [
+        "[HL]Unique Scientist trait - Multi-Dimensional:[/HL] +5% Armor Research, +5% Construction Research, +5% Engine Research, +5% High Tech Research, +5% Hyperdrive Research, +5% Industrial Research, +5% Reactor Research, +5% Sensor Research, +5% Shields Research, +5% Troop Research, +5% Weapons Research",
+        "[HL]Traço único de Cientista - Multidimensional:[/HL] +5% Pesquisa de Blindagem, +5% Pesquisa de Construção, +5% Pesquisa de Motores, +5% Pesquisa de Alta Tecnologia, +5% Pesquisa de Hiperpropulsão, +5% Pesquisa Industrial, +5% Pesquisa de Reatores, +5% Pesquisa de Sensores, +5% Pesquisa de Escudos, +5% Pesquisa de Tropas, +5% Pesquisa de Armamentos"
+      ],
+      "FeatureExplanations#11": [
+        "[HL]Unique Ambassador trait - Xenolocutor:[/HL] +10% Diplomacy, -5% Counter Esionage",
+        "[HL]Traço único de Embaixador - Xenolocutor:[/HL] +10% Diplomacia, -5% Contraespionagem"
+      ],
+      "FeatureExplanations#12": [
+        "[HL]Unique Spy trait - Suspicious:[/HL] +5% Counter Esionage, +5% Concealment",
+        "[HL]Traço único de Espião - Desconfiado:[/HL] +5% Contraespionagem, +5% Camuflagem"
+      ]
+    },
+    {
+      "id": 4,
+      "FeatureExplanations#0": [
+        "[HL]Warrior Wave:[/HL] When you declare war obtain a 2 year boost to Mortalen Population Growth along with your choice of either a large Troop Recruitment Rate boost or a Troop Attack Strength boost",
+        "[HL]Onda Guerreira:[/HL] ao declarar guerra, ganhe por 2 anos um aumento no Crescimento Populacional Mortalen e escolha entre um grande aumento na Taxa de Recrutamento de Tropas ou na Força de Ataque das Tropas"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Patriotic Wave:[/HL] When war is declared on you obtain a 2 year boost to Mortalen Population Growth along with your choice of either Colony Coruption Reduction or War Weariness Reduction",
+        "[HL]Onda Patriótica:[/HL] quando declararem guerra contra você, ganhe por 2 anos um aumento no Crescimento Populacional Mortalen e escolha entre Redução da Corrupção nas Colônias ou Redução da Fadiga de Guerra"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Know Your Enemy:[/HL] When you invade and conquer an enemy world choose a 2 year boost to either Espionage and Counter Espionage or Targeting and Countermeasures",
+        "[HL]Conheça seu Inimigo:[/HL] ao invadir e conquistar um mundo inimigo, escolha por 2 anos um aumento em Espionagem e Contraespionagem ou em Mira e Contramedidas"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Prove Yourself:[/HL] Periodically choose between 2 characters (from Leader, Admirals, Generals) to undergo a trial by arms. If successful the selected character gains a positive trait, otherwise a negative trait",
+        "[HL]Prove seu Valor:[/HL] de tempos em tempos, escolha entre 2 personagens (entre o Líder, Almirantes e Generais) para passar por uma prova de armas. Se vencer, o personagem escolhido ganha um traço positivo; se não, um traço negativo"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Reinforced Hulls:[/HL] all ship and spaceport hulls have +1 Reactive Armor rating",
+        "[HL]Cascos Reforçados:[/HL] todos os cascos de naves e de portos espaciais têm +1 de Blindagem Reativa"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Unique Leader trait - Warmaster:[/HL] +10% Troop Maintenance Savings, +20% Ship Maintenance Savings",
+        "[HL]Traço único de Líder - Mestre da Guerra:[/HL] +10% Economia Manut. Tropas, +20% Economia Manut. Naves"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Unique Admiral trait - Grand Admiral:[/HL] +10% Weapons Damage, +10% Targeting",
+        "[HL]Traço único de Almirante - Grande Almirante:[/HL] +10% Aumento de Dano das Armas, +10% Mira"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Unique General trait - Disciple of War:[/HL] +20% Troop Attack Strength, +10% Troop Maintenance Savings",
+        "[HL]Traço único de General - Discípulo da Guerra:[/HL] +20% Força de Ataque das Tropas, +10% Economia Manut. Tropas"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique Ambassador trait - Intimidating Presence:[/HL] +10% Diplomacy",
+        "[HL]Traço único de Embaixador - Presença Intimidadora:[/HL] +10% Diplomacia"
+      ]
+    },
+    {
+      "id": 6,
+      "FeatureExplanations#0": [
+        "[HL]Poor Damage Control:[/HL] all ship and base hulls have -10% Damage Reduction, increasing damage that penetrates shields and armor",
+        "[HL]Controle de Danos Precário:[/HL] todos os cascos de naves e bases têm -10% de Redução de Dano, o que aumenta o dano que atravessa escudos e blindagem"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Warspawn:[/HL] option to obtain a new strong 'Warspawn' [CHARACTER]admiral or general[/CHARACTER] when you declare war against another faction, but at the cost of [BAD]greatly reduced relations[/BAD] with all other factions without a Non Aggression Pact or Defense treaty. Having a Warspawn character also enables the [B]War Spawning[/B] feature (see below). Will not occur if you already have a Warspawn character",
+        "[HL]Cria da Guerra:[/HL] opção de ganhar um novo [CHARACTER]almirante ou general[/CHARACTER] forte, 'Cria da Guerra', ao declarar guerra a outra facção, mas ao custo de [BAD]relações muito piores[/BAD] com todas as outras facções sem Tratado de Não Agressão ou Pacto de Defesa. Ter um personagem Cria da Guerra também libera o recurso [B]Gerar Crias da Guerra[/B] (veja abaixo). Não ocorre se você já tiver um personagem Cria da Guerra"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Underlords:[/HL] discover an additional resource when establish a new Volcanic colony",
+        "[HL]Senhores do Subsolo:[/HL] descubra um recurso a mais ao fundar uma nova colônia Vulcânica"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]We Reign Supreme:[/HL] when you conquer another empire's homeworld obtain +20% Empire Happiness for 10 years",
+        "[HL]Nós Reinamos Supremos:[/HL] ao conquistar o mundo natal de outro império, ganhe +20% de Felicidade no Império por 10 anos"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Crazed Cannibalism:[/HL] when not at war, one of your Boskara colonies may periodically engage in a hyper-aggressive frenzy of cannibalism, losing about 10% of it's population",
+        "[HL]Canibalismo Desvairado:[/HL] quando não estiver em guerra, uma das suas colônias Boskara pode, de tempos em tempos, entrar num frenesi hiperagressivo de canibalismo e perder cerca de 10% da população"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Total War:[/HL] when not at war, the player can mobilize any colony towards war production for 2 years. During this time the colony will have +50% Ship Construction Speed and +50% Troop Recruitment Rate. However the colony will also take [BAD]5 damage per year[/BAD]",
+        "[HL]Guerra Total:[/HL] quando não estiver em guerra, o jogador pode mobilizar qualquer colônia para a produção de guerra por 2 anos. Nesse período a colônia tem +50% de Velocidade de Construção de Naves e +50% de Taxa de Recrutamento de Tropas. Mas a colônia também sofre [BAD]5 de dano por ano[/BAD]"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]War Spawning:[/HL] when a 'Warspawn' character exists in the empire, player can initiate War Spawning at any colony with over 1 billion Boskara. This will immediately convert 10% of the colony population into 10 new Infantry troop units at no cost",
+        "[HL]Gerar Crias da Guerra:[/HL] quando existe um personagem 'Cria da Guerra' no império, o jogador pode Gerar Crias da Guerra em qualquer colônia com mais de 1 bilhão de Boskara. Isso converte na hora 10% da população da colônia em 10 novas unidades de Infantaria, sem custo"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Core-Linked Weapons Mega Lab:[/HL] unique Boskara facility that provides bonuses to Weapons Research and All Research, but lowers the planet quality where it is built",
+        "[HL]Megalaboratório de Armas Ligado ao Núcleo:[/HL] instalação exclusiva dos Boskara que dá bônus à Pesquisa de Armamentos e à Pesquisa Geral, mas reduz a qualidade do planeta onde é construída"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique Leader trait - Underlord:[/HL] +10% Mining Rate. High chance of acquiring when establish a new Volcanic colony",
+        "[HL]Traço único de Líder - Senhor do Subsolo:[/HL] +10% Taxa de Mineração. Grande chance de ser adquirido ao fundar uma nova colônia Vulcânica"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Spy trait - Malicious:[/HL] +10% Sabotage, +10% Assassination. High chance of acquiring when successfully complete any sabotage or assassination spy mission",
+        "[HL]Traço único de Espião - Malicioso:[/HL] +10% Sabotagem, +10% Assassinato. Grande chance de ser adquirido ao concluir com sucesso uma missão de sabotagem ou de assassinato"
+      ],
+      "FeatureExplanations#10": [
+        "[HL]Unique Admiral and General trait - Warspawn:[/HL] +20% Ground Attack Strength, +10% Weapons Damage, +10% Targeting. Acquired when choose to assign a Warspawn after declaring war",
+        "[HL]Traço único de Almirante e General - Cria da Guerra:[/HL] +20% Força de Ataque Terrestre, +10% Aumento de Dano das Armas, +10% Mira. Adquirido ao escolher nomear uma Cria da Guerra depois de declarar guerra"
+      ],
+      "FeatureExplanations#11": [
+        "[HL]Unique Admiral trait - World Scorcher:[/HL] +20% Bombardment Damage. Acquired when completely destroy a colony via bombardment",
+        "[HL]Traço único de Almirante - Incinerador de Mundos:[/HL] +20% Aumento de Dano de Bombardeio. Adquirido ao destruir completamente uma colônia por bombardeio"
+      ]
+    },
+    {
+      "id": 7,
+      "FeatureExplanations#0": [
+        "[HL]Built-in Stealth:[/HL] most hulls for military ships and bases have +10 Stealth",
+        "[HL]Furtividade Embutida:[/HL] a maioria dos cascos de naves militares e de bases tem +10 de Furtividade"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Ancient Star Charts:[/HL] Exploration ships scan and survey 20% faster. All ships have 20% better Hyperdrive jump accuracy, exiting their jumps closer to the target (at foreign locations)",
+        "[HL]Cartas Estelares Antigas:[/HL] as naves de exploração escaneiam e investigam 20% mais rápido. Todas as naves têm 20% a mais de precisão nos hipersaltos e saem dos saltos mais perto do alvo (em locais estrangeiros)"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Wonders of the Past:[/HL] when a ruin is investigated there is a choice of +10% Empire Happiness or +10% All Research for one year",
+        "[HL]Maravilhas do Passado:[/HL] quando uma ruína é investigada, escolha entre +10% de Felicidade no Império ou +10% de Pesquisa Geral por um ano"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Predictive History:[/HL] when a ruin is investigated can choose to get improved Diplomacy and Intelligence for two years, but at the cost of reduced Research",
+        "[HL]História Preditiva:[/HL] quando uma ruína é investigada, pode-se escolher melhorar a Diplomacia e a Inteligência por dois anos, ao custo de menos Pesquisa"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Preserve the Ruins:[/HL] when establishing a new colony at a location with ruins there is a choice to convert the ruin to a free Governance facility, or keep the ruin, but with increased bonus levels",
+        "[HL]Preservar as Ruínas:[/HL] ao fundar uma nova colônia num local com ruínas, escolha entre converter a ruína numa instalação de Governo gratuita ou manter a ruína, com níveis de bônus maiores"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Subterranean Cities:[/HL] all planetary facilities have +25% Bombardment Resistance and +25% Ground Combat Resistance",
+        "[HL]Cidades Subterrâneas:[/HL] todas as instalações planetárias têm +25% de Resistência a Bombardeio e +25% de Resistência em Combate Terrestre"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Search the Archives:[/HL] can pay to perform a thorough review of all data in the Zenox archives. This review will provide a random benefit: a short-term boost to happiness or research, or even the coordinates of an important galactic location...",
+        "[HL]Pesquisar os Arquivos:[/HL] pode-se pagar por uma revisão completa de todos os dados dos arquivos Zenox. Essa revisão traz um benefício aleatório: um aumento curto na felicidade ou na pesquisa, ou até as coordenadas de um local galáctico importante..."
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Unique Leader trait - Archivist:[/HL] +5% All Research, -5% Diplomacy. Acquired when investigate a ruin with any bonus of 10% or higher",
+        "[HL]Traço único de Líder - Arquivista:[/HL] +5% Pesquisa Geral, -5% Diplomacia. Adquirido ao investigar uma ruína com qualquer bônus de 10% ou mais"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique Leader trait - Ancient Lineage:[/HL] ensures the character only ever has positive traits. Any negative traits will be changed to positive ones. High chance of acquiring when investigate a ruin with an 'All Research' bonus",
+        "[HL]Traço único de Líder - Linhagem Antiga:[/HL] garante que o personagem só tenha traços positivos. Qualquer traço negativo é trocado por um positivo. Grande chance de ser adquirido ao investigar uma ruína com bônus de 'Pesquisa Geral'"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Scientist trait - Living in the Past:[/HL] -5% All Research, but greatly increased chances of critical research breakthroughs. Acquired when investigate Ancient Guardian vaults",
+        "[HL]Traço único de Cientista - Vivendo no Passado:[/HL] -5% Pesquisa Geral, mas chance muito maior de descobertas críticas na pesquisa. Adquirido ao investigar cofres dos Guardiões Antigos"
+      ],
+      "FeatureExplanations#10": [
+        "[HL]Unique Ambassador trait - Manipulator:[/HL] -10% Diplomacy, +10% PsyOps. Acquire when sign treaty with another empire",
+        "[HL]Traço único de Embaixador - Manipulador:[/HL] -10% Diplomacia, +10% PsyOps. Adquirido ao assinar um tratado com outro império"
+      ],
+      "FeatureExplanations#11": [
+        "[HL]Unique Spy trait - Secretive:[/HL] +5% Counter Espionage, +5% Concealment. Acquire when intercept an enemy spy",
+        "[HL]Traço único de Espião - Reservado:[/HL] +5% Contraespionagem, +5% Camuflagem. Adquirido ao interceptar um espião inimigo"
+      ]
+    }
+  ]
+}

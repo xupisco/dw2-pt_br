@@ -861,7 +861,7 @@ Colonization Suitability		;Adequação para Colonização
 No race can colonize		;Nenhuma raça pode colonizar
 Can colonize with SHIP containing RACE		;Pode colonizar com a Nave Colonial '{0}' contendo {1}s
 Unknown		;Desconhecido
-Unknown X		;Desconhecido {0}
+Unknown X		;{0} Desconhecido
 Unknown mission		;Missão desconhecida
 Click for options		;Clique para opções
 Troops must be at a colony to be garrisoned		;As tropas devem estar em uma colônia para serem guarnecidas
