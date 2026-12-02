@@ -263,10 +263,12 @@
       "target": "DistantWorlds.Types.UserInterfaceHelper:DrawShipSummary(Stride.Graphics.SpriteBatch,Stride.Core.Mathematics.RectangleF,System.Single,System.Single,Stride.Graphics.SpriteFont,Stride.Graphics.SpriteFont,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,DistantWorlds.Types.Galaxy,DistantWorlds.Types.Empire,DistantWorlds.Types.Ship)",
       "partner": "Settings Keeper",
       "self": {
-        "hash": "ddda51a55b02",
+        "hash": "07df3119eb57",
         "facts": [
           "finalizer | changes-result | prio 400 | before [] | after [] | (System.Exception __exception) -> System.Exception",
-          "prefix | observes | prio 800 | before [] | after [] | () -> System.Void"
+          "finalizer | changes-result | prio 400 | before [] | after [] | (System.Exception __exception, System.Boolean __state) -> System.Exception",
+          "prefix | observes | prio 800 | before [] | after [] | () -> System.Void",
+          "prefix | observes | prio 800 | before [] | after [] | (ref System.Boolean __state) -> System.Void"
         ]
       },
       "other": {
