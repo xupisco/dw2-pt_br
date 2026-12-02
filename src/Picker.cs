@@ -213,7 +213,7 @@ internal static class Picker
                 && !m.DeclaringType.FullName.StartsWith("DW2PtBr", StringComparison.Ordinal)
                 && !m.DeclaringType.FullName.StartsWith("HarmonyLib", StringComparison.Ordinal)
                 && !m.Name.Contains("_Patch", StringComparison.Ordinal))
-            .Take(3)
+            .Take(5)
             .Select(m => $"{m.DeclaringType.Name}.{m.Name}");
         return string.Join(" < ", names);
     }
@@ -232,7 +232,12 @@ internal static class Picker
         {
             under = all.OrderBy(d => Distance(d.Rect, mouse)).Take(3).ToList();
         }
-        var picked = under.GroupBy(d => d.Text).Select(g => g.First()).Take(3).ToList();
+        // A method with the box's width often draws through another without it (DrawStringDropShadow with a
+        // maximum size, then DrawString): the same text is in the frame twice. The one that knows the box tells
+        // whether the text runs past it.
+        var picked = under.GroupBy(d => d.Text).Select(g => g.First()).Take(3)
+            .Select(d => all.FirstOrDefault(o => o.Text == d.Text && o.BoxWidth > 0 && Overlap(o.Rect, d.Rect) > 0) ?? d)
+            .ToList();
 
         var sb = new StringBuilder();
         sb.AppendLine($"== {DateTime.Now:yyyy-MM-dd HH:mm:ss}  {mouseNote}, {all.Count} texts drawn{(nearest ? ", none under the mouse: nearest ones" : "")}");
@@ -283,6 +288,20 @@ internal static class Picker
         var keys = Text.KeysOf(clean).Take(3).ToList();
         if (keys.Count == 0)
         {
+            // A heading the game wraps itself is drawn a line at a time ("Velocidade e" / "Manobrabilidade"): the
+            // lines above and below it in the same column, drawn by the same code, make the whole text back.
+            string whole = Whole(d, all);
+            if (whole != d.Text)
+            {
+                keys = Text.KeysOf(Clean(whole)).Take(3).ToList();
+                if (keys.Count > 0)
+                {
+                    sb.AppendLine($"   one line of: {Flat(Clean(whole))}");
+                }
+            }
+        }
+        if (keys.Count == 0)
+        {
             sb.AppendLine("   (no game text key with exactly this text)");
         }
         foreach (string k in keys)
@@ -299,6 +318,29 @@ internal static class Picker
             sb.AppendLine($"   over: {string.Join(" | ", over.Select(o => "\"" + o + "\""))}");
         }
         sb.AppendLine($"   drawn by {d.Method} < {d.Caller}");
+    }
+
+    /// <summary>The lines stacked right above and below this one, same column and drawing code, joined.</summary>
+    private static string Whole(Drawn d, List<Drawn> all)
+    {
+        var column = all.Where(o => o.Caller == d.Caller && o.BoxWidth == d.BoxWidth
+                && Math.Abs((o.Rect.X + o.Rect.Width / 2) - (d.Rect.X + d.Rect.Width / 2)) < Math.Max(4, d.BoxWidth / 2))
+            .GroupBy(o => o.Rect.Y).Select(g => g.First()).OrderBy(o => o.Rect.Y).ToList();
+        int at = column.FindIndex(o => o.Text == d.Text && o.Rect.Y == d.Rect.Y);
+        if (at < 0)
+        {
+            return d.Text;
+        }
+        int first = at, last = at;
+        while (first > 0 && column[first].Rect.Y - column[first - 1].Rect.Y <= column[first - 1].Rect.Height * 1.3f)
+        {
+            first--;
+        }
+        while (last < column.Count - 1 && column[last + 1].Rect.Y - column[last].Rect.Y <= column[last].Rect.Height * 1.3f)
+        {
+            last++;
+        }
+        return string.Join(" ", column.Skip(first).Take(last - first + 1).Select(o => o.Text.Trim()));
     }
 
     private static void Write(StringBuilder sb)

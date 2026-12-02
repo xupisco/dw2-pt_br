@@ -101,6 +101,8 @@ internal static class Core
         try
         {
             Data.Load(Path.Combine(ModDir, "text", "data"));
+            PlanetBonuses.Load(Path.Combine(ModDir, "text", "PlanetBonuses.json"));
+            FacilityNames.Load(Path.Combine(ModDir, "text", "FacilityNames.json"));
             Data.Install(new Harmony("dw2ptbr.data"));
             Log.Info("Installed: data");
             Data.ApplyNow();

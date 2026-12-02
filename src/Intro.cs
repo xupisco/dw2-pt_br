@@ -76,6 +76,8 @@ internal static class Intro
             m => $"{Home(m.Groups[1].Value)} é {m.Groups[2].Value}, no sistema {m.Groups[3].Value}."),
         (R(@"Our home (colony|base) is ([^\n]+?)\.(?=\s|$)"), m => $"{Home(m.Groups[1].Value)} é {m.Groups[2].Value}."),
         (R(@"Nearby is the ([^\n]+?)\.(?=\s|$)"), m => $"Aqui perto fica {Orb(m.Groups[1].Value, definite: true)}."),
+        // A second body near the home colony, in the same paragraph.
+        (R(@"Also nearby is the ([^\n]+?)\.(?=\s|$)"), m => $"Também por perto fica {Orb(m.Groups[1].Value, definite: true)}."),
         (R(@"Our faction has ([a-z]+) technology\.(?=\s|$)"), m => $"Nossa facção tem tecnologia {Tech(m.Groups[1].Value)}."),
         (R(@"We are just beginning to take our first steps into space\."), m => "Estamos apenas começando a dar nossos primeiros passos no espaço."),
         (R(@"We are in contact with ([^\n]+?)\.(?=\s*(\n|$))"), m => $"Estamos em contato com {Contacts(m.Groups[1].Value)}."),

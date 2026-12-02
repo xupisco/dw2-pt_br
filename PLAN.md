@@ -130,6 +130,21 @@ com crédito no README e na Workshop.
   com o Leandro: nada de abreviar em massa; marcar jogando. `Picker.cs` (só com `install.ps1 -Pick`, `"pick": true`):
   Ctrl+Alt+K com o mouse sobre um texto (Ctrl+Alt+T: a tela toda, para tooltips) grava em `data\Logs\DW2PtBr\marcados.txt` o português, chave, inglês, largura x caixa,
   textos sobrepostos e quem desenhou. Falta testar no jogo (coordenadas do mouse x desenho em tooltips).
+- [ ] Nomes de bônus de planeta (2026-12-02): 157 nomes sem id em `OrbTypes.xml` (CommonBonuses > BonusRange >
+  Descriptions, `{0}` = nome do planeta), copiados para `Orb.Bonuses[i].Description` e gravados no save.
+  `text\PlanetBonuses.json` + `PlanetBonuses.cs`, aplicados no `Data.Apply` (tipos de astro e bônus dos planetas;
+  inglês de volta antes de salvar). Falta conferir no jogo ("planet bonus names" no log).
+- [ ] Antes de publicar a próxima versão: claims novas no `dw2modlauncher.hooks.json` (ShortLabels agora tem prefixo
+  em todos os métodos de texto do `DrawingHelper` e nos `DrawComponentStats`/`DrawShipSummary`; Intro em
+  `Dialog.SetText`/`ScrollablePanel.BindMarkupText`). Visto no launcher (2026-12-02): o `DrawShipSummary` bate com o
+  prefixo do Settings Keeper que pula o original e desenha a própria grade; o nosso `EnterTable` passou a
+  `Priority.First` para valer também nela, qualquer que seja a ordem de carga. Os `DrawStringDropShadow` "changed"
+  eram só o postfix do Picker (`pick`): marcar as claims com o jogo instalado sem `-Pick`.
+  Também novos: `DWGame.EndGenerateGame` (postfix) e `InitializeSinglePlayerGame` (prefix) no `Data`.
+- [ ] Nomes de construções de eventos (2026-12-02): `text\FacilityNames.json` + `FacilityNames.cs` (35 nomes de
+  `BuildFacility > GeneratedItemName`), fora os 23 que um evento procura depois por `ActionLocationItemName`.
+  Junto, jogo novo traduzido no `EndGenerateGame` (antes só no primeiro autosave). Falta conferir no jogo
+  ("facility names" e "after EndGenerateGame" no log).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Conferir no jogo a 0.1.3: "placed events" maior que zero no log ("Data translated after EndLoadGame") e um evento novo de ruína saindo em português.
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.

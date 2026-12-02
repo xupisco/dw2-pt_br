@@ -17,6 +17,22 @@ Next
   options such as "Sempre na Base (Tecnologia e Recursos)", "Sempre na
   Hora (Dinheiro)" and "Na Base se Avançada ou Maior; Senão na Hora",
   which went to three lines and were cut.
+- Component stats in the research tooltip and a design's summary in the
+  ship design screen: shorter labels there only, so they stop running
+  over their values ("Energia em Cruzeiro", "Armazenamento do Reator",
+  "Prod." / "Estát." / "Motor" / "Escudo" over the energy table...).
+- Planet bonus names beside a planet's type in Portuguese ("Cordilheiras
+  Imponentes", "Grandes Cavernas de {planet}"...), also on planets of
+  games already under way; saves keep the English.
+- Names of ruins and other places that events build on planets ("Ruínas
+  da Cidade Ancestral Humana", the Guardian vaults...), except those a
+  later event finds by name. Saves keep the English.
+- A new game gets its planets' texts in Portuguese from the start (bonus
+  names, placed events): they used to wait for the first autosave.
+- The introduction's second nearby moon or planet ("Também por perto
+  fica...").
+- "Velocidade e Manobra" (Speed and Maneuverability): "Manobrabilidade"
+  alone was wider than its column in a design's evaluation.
 
 0.1.3 (2026-12-01)
 - Events placed in the galaxy at the start of a game (ruins and the like,

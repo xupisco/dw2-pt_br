@@ -3328,7 +3328,7 @@ Automate Tax Rates		;Automatizar Impostos
 
 Click to move view to bay		;Clique para mover a visão para o compartimento
 Toggle component bay indicators		;Alternar indicadores de compartimentos de componentes
-Speed and Maneuverability		;Velocidade e Manobrabilidade
+Speed and Maneuverability		;Velocidade e Manobra
 Scanners		;Scanners
 Attack Strength Explanation		;Inclui os seguintes fatores:\nArmas padrão e de íons modificadas por bônus de mira\nCaças (Interceptadores e Bombardeiros)
 Defend Strength Explanation		;Inclui os seguintes fatores:\nArmas de defesa de ponto modificadas por bônus de mira\nCaças interceptadores\nEscudos e Blindagem modificados por bônus de contramedidas

@@ -106,7 +106,18 @@ internal static class Data
             postfix: new HarmonyMethod(typeof(Data), nameof(AfterEndSave)));
         harmony.Patch(AccessTools.Method(d, nameof(DWGame.EndLoadGame)),
             postfix: new HarmonyMethod(typeof(Data), nameof(AfterEndLoad)));
+        // A new game: the galaxy (its planets' bonuses, the events and facilities placed on them) is made after the
+        // copies above, and nothing else translated it before the first autosave (seen 2026-12-02: "0 placed events;
+        // 0 planet bonus names" until EndSaveGame).
+        harmony.Patch(AccessTools.Method(d, nameof(DWGame.EndGenerateGame)),
+            postfix: new HarmonyMethod(typeof(Data), nameof(AfterEndGenerate)));
+        harmony.Patch(AccessTools.Method(d, nameof(DWGame.InitializeSinglePlayerGame)),
+            prefix: new HarmonyMethod(typeof(Data), nameof(BeforeInitializeSinglePlayer)));
     }
+
+    private static void AfterEndGenerate(DWGame __instance) => Apply(__instance.Galaxy, "after EndGenerateGame", forward: true);
+
+    private static void BeforeInitializeSinglePlayer(Galaxy galaxy) => Apply(galaxy, "before InitializeSinglePlayerGame", forward: true);
 
     /// <summary>In case the game loaded its data before the mod started.</summary>
     public static void ApplyNow() => Apply(null, "at start", forward: true);
@@ -197,7 +208,9 @@ internal static class Data
                         }
                     }
                 }
-                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events");
+                int bonuses = PlanetBonuses.Apply(galaxy, forward);
+                int facilities = FacilityNames.Apply(galaxy, forward);
+                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events; {bonuses} planet bonus names; {facilities} facility names");
             }
             catch (Exception e)
             {
