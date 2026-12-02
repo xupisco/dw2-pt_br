@@ -1,5 +1,13 @@
 Português do Brasil (pt-BR) - changelog
 
+0.1.5 (2026-12-02)
+- Short labels in the ship design summary and the ship health box keep
+  working even when another mod skips the game's own drawing of them
+  before this mod gets its turn (they could stop for the rest of the
+  session).
+- Reviewed as compatible with Settings Keeper on the ship design summary,
+  where its own panel replaces the game's.
+
 0.1.4 (2026-12-02)
 - Colony corruption tooltip: the list of factors no longer breaks its
   lines (the heading says "os seguintes fatores", as in English, which

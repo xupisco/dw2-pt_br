@@ -89,11 +89,20 @@ internal static class ShortLabels
             postfix: new HarmonyMethod(typeof(ShortLabels), nameof(Shorten)) { priority = Priority.HigherThanNormal });
     }
 
-    private static void EnterTable() => tableDepth++;
-
-    private static Exception LeaveTable(Exception __exception)
+    // __state: whether our prefix ran. A finalizer runs even when an earlier prefix returned false and skipped ours,
+    // and without it the depth would go below zero and the short labels would stop for the rest of the session.
+    private static void EnterTable(out bool __state)
     {
-        tableDepth--;
+        tableDepth++;
+        __state = true;
+    }
+
+    private static Exception LeaveTable(Exception __exception, bool __state)
+    {
+        if (__state)
+        {
+            tableDepth--;
+        }
         return __exception;
     }
 
@@ -131,11 +140,19 @@ internal static class ShortLabels
         }
     }
 
-    private static void Enter() => depth++;
-
-    private static Exception Leave(Exception __exception)
+    // __state as in EnterTable.
+    private static void Enter(out bool __state)
     {
-        depth--;
+        depth++;
+        __state = true;
+    }
+
+    private static Exception Leave(Exception __exception, bool __state)
+    {
+        if (__state)
+        {
+            depth--;
+        }
         return __exception;
     }
 

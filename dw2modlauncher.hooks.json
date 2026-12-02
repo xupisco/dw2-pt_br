@@ -258,6 +258,24 @@
         ]
       },
       "reviewed": "2026-12-01"
+    },
+    {
+      "target": "DistantWorlds.Types.UserInterfaceHelper:DrawShipSummary(Stride.Graphics.SpriteBatch,Stride.Core.Mathematics.RectangleF,System.Single,System.Single,Stride.Graphics.SpriteFont,Stride.Graphics.SpriteFont,Stride.Graphics.SpriteFont,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,DistantWorlds.Types.Galaxy,DistantWorlds.Types.Empire,DistantWorlds.Types.Ship)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "ddda51a55b02",
+        "facts": [
+          "finalizer | changes-result | prio 400 | before [] | after [] | (System.Exception __exception) -> System.Exception",
+          "prefix | observes | prio 800 | before [] | after [] | () -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "6527ba5dd44c",
+        "facts": [
+          "prefix | skips-original | prio 400 | before [] | after [] | (Stride.Graphics.SpriteBatch spriteBatch, Stride.Core.Mathematics.RectangleF rectangle, System.Single margin, System.Single gap, Stride.Graphics.SpriteFont headerFont, Stride.Graphics.SpriteFont normalFont, Stride.Graphics.SpriteFont boldFont, Stride.Core.Mathematics.Color textColor, Stride.Core.Mathematics.Color fillColor, DistantWorlds.Types.Galaxy galaxy, DistantWorlds.Types.Empire empire, DistantWorlds.Types.Ship ship, ref System.Single __result) -> System.Boolean"
+        ]
+      },
+      "reviewed": "2026-12-02"
     }
   ]
 }
