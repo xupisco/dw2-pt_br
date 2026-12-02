@@ -1,6 +1,6 @@
 Português do Brasil (pt-BR) - changelog
 
-Next
+0.1.4 (2026-12-02)
 - Colony corruption tooltip: the list of factors no longer breaks its
   lines (the heading says "os seguintes fatores", as in English, which
   gives the box its width), and its two longest items are shorter.
