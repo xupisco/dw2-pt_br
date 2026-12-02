@@ -9,6 +9,14 @@ Next
   "NãoAgr", "RefMil" and the English RTA, LTA, FTA).
 - "Construção de {0} concluída em {1}" (and the same for a retrofit): it
   said "uma nova nave", a ship, even for a mining station.
+- The introduction shown when a new game starts ("Our faction is known as
+  the...") is in Portuguese: the game writes those sentences in its own
+  code, not in its text file.
+- Three loading hints read "(tecla /)" instead of "(/ tecla)".
+- Capture policies (military automation) fit their drop-downs: shorter
+  options such as "Sempre na Base (Tecnologia e Recursos)", "Sempre na
+  Hora (Dinheiro)" and "Na Base se Avançada ou Maior; Senão na Hora",
+  which went to three lines and were cut.
 
 0.1.3 (2026-12-01)
 - Events placed in the galaxy at the start of a game (ruins and the like,

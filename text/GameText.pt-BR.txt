@@ -2743,27 +2743,27 @@ Abandoned Base Repaired		;Base Abandonada Reparada
 
 ShipCaptureCondition Always		;Sempre
 ShipCaptureCondition Never		;Nunca
-ShipCaptureCondition WhenHighTechOrLargerThanCanBuild		;Quando for de Alta Tecnologia ou Maior do que Pode Construir
-ShipCaptureCondition WhenStrongerThanTarget		;Quando for Mais Forte que o Alvo
+ShipCaptureCondition WhenHighTechOrLargerThanCanBuild		;Se Avançada ou Maior do que Construímos
+ShipCaptureCondition WhenStrongerThanTarget		;Se Formos Mais Fortes que o Alvo
 
 BaseCaptureCondition Always		;Sempre
 BaseCaptureCondition Never		;Nunca
-BaseCaptureCondition WhenBaseInOwnOrNeutralTerritory		;Quando a Base Estiver em Território Próprio ou Neutro
-BaseCaptureCondition WhenBaseInOwnTerritory		;Quando a Base Estiver em Território Próprio
-BaseCaptureCondition WhenStrongerThanTarget		;Quando for Mais Forte que o Alvo
+BaseCaptureCondition WhenBaseInOwnOrNeutralTerritory		;Se em Território Próprio ou Neutro
+BaseCaptureCondition WhenBaseInOwnTerritory		;Se em Território Próprio
+BaseCaptureCondition WhenStrongerThanTarget		;Se Formos Mais Fortes que o Alvo
 
 ShipCaptureEnlistment Always		;Sempre
 ShipCaptureEnlistment Never		;Nunca
-ShipCaptureEnlistment WhenHighTechOrLargerThanCanBuild		;Quando for de Alta Tecnologia ou Maior do que Pode Construir
-ShipCaptureEnlistment WhenNOTHighTechOrLargerThanCanBuild		;Quando NÃO for de Alta Tecnologia ou Maior do que Pode Construir
+ShipCaptureEnlistment WhenHighTechOrLargerThanCanBuild		;Se Avançada ou Maior do que Construímos
+ShipCaptureEnlistment WhenNOTHighTechOrLargerThanCanBuild		;Exceto se Avançada ou Maior do que Construímos
 
-ShipCaptureDisassemble AlwaysDisassembleAtBaseForTechAndResources		;Sempre Desmontar na Base para Obter Tecnologia e Recursos
-ShipCaptureDisassemble AlwaysImmediatelyScrapForMoney		;Sempre Desmontar Imediatamente por Dinheiro
-ShipCaptureDisassemble DisassembleAtBaseWhenHighTechOrLargerThanCanBuildOtherwiseImmediatelyScrapForMoney		;Desmontar na Base Quando for de Alta Tecnologia ou Maior do que Pode Construir, Caso Contrário Desmontar Imediatamente por Dinheiro
+ShipCaptureDisassemble AlwaysDisassembleAtBaseForTechAndResources		;Sempre na Base (Tecnologia e Recursos)
+ShipCaptureDisassemble AlwaysImmediatelyScrapForMoney		;Sempre na Hora (Dinheiro)
+ShipCaptureDisassemble DisassembleAtBaseWhenHighTechOrLargerThanCanBuildOtherwiseImmediatelyScrapForMoney		;Na Base se Avançada ou Maior; Senão na Hora
 
 BaseCaptureEnlistment Always		;Sempre
 BaseCaptureEnlistment Never		;Nunca
-BaseCaptureEnlistment ScrapWhenNotResearchStation		;Desmontar Quando Não For Estação de Pesquisa
+BaseCaptureEnlistment ScrapWhenNotResearchStation		;Desmontar se Não For Estação de Pesquisa
 
 CharacterHandlingBehavior CaptureIfEnemyReturnHomeIfOther		;Capturar Se Inimigo, Retornar à Base Se Outro
 CharacterHandlingBehavior ReturnHome		;Retornar à Base

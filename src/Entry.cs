@@ -31,6 +31,9 @@ internal static class Core
     /// <summary>Development only (ptbr.json "watch": ["Return", ...]): log which game code asks for these keys.</summary>
     public static HashSet<string> Watch { get; } = new();
 
+    /// <summary>Development only (ptbr.json "pick": true): the text picker (Picker.cs).</summary>
+    public static bool Pick { get; private set; }
+
     public static string Version => typeof(Core).Assembly.GetName().Version?.ToString(3) ?? "?";
 
     public static void Init(string via)
@@ -88,7 +91,8 @@ internal static class Core
             Unknowns.Install(new Harmony("dw2ptbr.unknowns"));
             Tours.Install(new Harmony("dw2ptbr.tours"));
             ShortLabels.Install(new Harmony("dw2ptbr.shortlabels"));
-            Log.Info("Installed: ordinals, unknowns, tours, short labels");
+            Intro.Install(new Harmony("dw2ptbr.intro"));
+            Log.Info("Installed: ordinals, unknowns, tours, short labels, intro");
         }
         catch (Exception e)
         {
@@ -104,6 +108,17 @@ internal static class Core
         catch (Exception e)
         {
             Log.Error("Data failed to install: " + e);
+        }
+        if (Pick)
+        {
+            try
+            {
+                Picker.Install(new Harmony("dw2ptbr.picker"));
+            }
+            catch (Exception e)
+            {
+                Log.Error("Picker failed to install: " + e);
+            }
         }
     }
 
@@ -132,7 +147,11 @@ internal static class Core
                     }
                 }
             }
-            Log.Info($"ptbr.json: mark {Mark}, watch [{string.Join(", ", Watch)}]");
+            if (doc.RootElement.TryGetProperty("pick", out var pick) && pick.ValueKind == JsonValueKind.True)
+            {
+                Pick = true;
+            }
+            Log.Info($"ptbr.json: mark {Mark}, watch [{string.Join(", ", Watch)}], pick {Pick}");
         }
         catch (Exception e)
         {

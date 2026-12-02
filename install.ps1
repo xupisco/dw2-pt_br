@@ -1,12 +1,14 @@
 # Builds the mod and installs it into the game's mods folder.
-# Usage: .\install.ps1 [-GameDir "..."] [-NoRegister] [-Mark]
+# Usage: .\install.ps1 [-GameDir "..."] [-NoRegister] [-Mark] [-Pick]
 #   -Mark: writes data\Logs\DW2PtBr\ptbr.json with "mark": true, so translated text shows with ^ and English
 #          fallbacks with ~ (text with no mark does not go through the game's text table). Without it, the
 #          setting is removed.
+#   -Pick: "pick": true, the text picker: Ctrl+Alt+K with the mouse over a text notes it (Ctrl+Alt+T: the whole screen) in data\Logs\DW2PtBr\marcados.txt.
 param(
     [string]$GameDir = 'D:\games\steam\steamapps\common\Distant Worlds 2',
     [switch]$NoRegister,
-    [switch]$Mark
+    [switch]$Mark,
+    [switch]$Pick
 )
 $ErrorActionPreference = 'Stop'
 
@@ -32,16 +34,24 @@ Write-Host "Copied $modName $($manifest.version) to $target"
 $sig = Join-Path $target 'dw2modlauncher.sig.json'
 if (Test-Path $sig) { Remove-Item $sig; Write-Host 'Removed the old launcher signature (dw2modlauncher.sig.json)' }
 
-# ptbr.json lives next to the log, never in the mod folder (the launcher publishes the whole folder).
+# ptbr.json lives next to the log, never in the mod folder (the launcher publishes the whole folder). The switches
+# set or clear only their own settings; others (watch, pickKey) stay. Nothing left: the file goes.
 $configDir = Join-Path $GameDir 'data\Logs\DW2PtBr'
 $config = Join-Path $configDir 'ptbr.json'
-if ($Mark) {
+$settings = [ordered]@{}
+if (Test-Path $config) {
+    (Get-Content $config -Raw | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $settings[$_.Name] = $_.Value }
+}
+foreach ($pair in @(@('mark', $Mark), @('pick', $Pick))) {
+    if ($pair[1]) { $settings[$pair[0]] = $true } else { $settings.Remove($pair[0]) }
+}
+if ($settings.Count -gt 0) {
     New-Item -ItemType Directory -Force $configDir | Out-Null
-    '{ "mark": true }' | Set-Content $config -Encoding utf8NoBOM
-    Write-Host "ptbr.json: mark on"
+    $settings | ConvertTo-Json -Compress | Set-Content $config -Encoding utf8NoBOM
+    Write-Host "ptbr.json: $($settings | ConvertTo-Json -Compress)"
 } elseif (Test-Path $config) {
     Remove-Item $config
-    Write-Host "ptbr.json removed: mark off"
+    Write-Host "ptbr.json removed"
 }
 
 if ($NoRegister) { return }

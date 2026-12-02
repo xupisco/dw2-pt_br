@@ -118,6 +118,18 @@ com crédito no README e na Workshop.
     gravados no save). A conferir: se bases novas nascem com sufixo em inglês ("Research Center" não está no
     GameText).
 - [x] Tour revisado (74 passos). [ ] Eventos das DLCs: traduzidos, não conferidos jogando (sem as DLCs).
+- [ ] Introdução do jogo novo (2026-12-02): as frases ("Our faction is known as the X. Our government is Y", "Our home
+  colony is X, a Y in the Z system", "Our faction has primitive technology"...) estão no código do jogo, não no GameText
+  (as chaves "Our faction is known as the X" existem mas o diálogo não as usa); só os valores vêm traduzidos. `Intro.cs`
+  reescreve frase a frase no prefixo de `Dialog.SetText` e `ScrollablePanel.BindMarkupText` (o diálogo tem título,
+  imagem, texto e botão "Let's get started"; qual dos dois recebe o texto, a conferir) e registra no log o antes e o
+  depois ("Intro:"). Variantes não vistas (outros níveis de tecnologia, sem contato, base natal de pirata) ficam em
+  inglês até aparecerem no log. Falta testar no jogo e decidir se precisa de claim no `dw2modlauncher.hooks.json`.
+- [ ] Textos que não cabem (2026-12-02): estouram em tabelas (colunas de largura fixa), não em texto corrido.
+  `tools\check-length.ps1` lista por grupo do GameText (690 com folga 2: radar, não lista de tarefas). Decidido
+  com o Leandro: nada de abreviar em massa; marcar jogando. `Picker.cs` (só com `install.ps1 -Pick`, `"pick": true`):
+  Ctrl+Alt+K com o mouse sobre um texto (Ctrl+Alt+T: a tela toda, para tooltips) grava em `data\Logs\DW2PtBr\marcados.txt` o português, chave, inglês, largura x caixa,
+  textos sobrepostos e quem desenhou. Falta testar no jogo (coordenadas do mouse x desenho em tooltips).
 - [ ] Nome da raça só na exibição ("Human" na população).
 - [ ] Conferir no jogo a 0.1.3: "placed events" maior que zero no log ("Data translated after EndLoadGame") e um evento novo de ruína saindo em português.
 - [ ] Trocar `_Text` por um `FrozenDictionary` já mesclado no `Freeze` (sem custo por chamada) e manter o postfix só para o que faltar.

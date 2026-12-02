@@ -10,6 +10,8 @@
     <Nullable>disable</Nullable>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <!-- The game only runs on Windows; Stride.Input marks its API as Windows-only. -->
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
     <!-- Override with: dotnet build -p:GameDir="..." -->
     <GameDir Condition="'$(GameDir)' == ''">D:\games\steam\steamapps\common\Distant Worlds 2</GameDir>
   </PropertyGroup>
@@ -22,6 +24,9 @@
     <Reference Include="Stride.Engine" HintPath="$(GameDir)\Stride.Engine.dll" Private="false" />
     <Reference Include="Stride.Games" HintPath="$(GameDir)\Stride.Games.dll" Private="false" />
     <Reference Include="Stride.Core" HintPath="$(GameDir)\Stride.Core.dll" Private="false" />
+    <Reference Include="Stride.Core.Mathematics" HintPath="$(GameDir)\Stride.Core.Mathematics.dll" Private="false" />
+    <Reference Include="Stride.Graphics" HintPath="$(GameDir)\Stride.Graphics.dll" Private="false" />
+    <Reference Include="Stride.Input" HintPath="$(GameDir)\Stride.Input.dll" Private="false" />
   </ItemGroup>
 
   <ItemGroup>
