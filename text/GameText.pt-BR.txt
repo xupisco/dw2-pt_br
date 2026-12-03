@@ -1363,7 +1363,7 @@ Click to queue research		;Clique para colocar em fila de pesquisa
 Completed		;Concluído
 Right-click to cancel		;Clique com o botão direito para cancelar
 Click to initiate Crash Program		;Clique para iniciar Programa Acelerado por {0} créditos do Saldo Disponível de {1} créditos
-CRASH PROGRAM (X speed)		;PROGRAMA ACELERADO ({0}x velocidade)
+CRASH PROGRAM (X speed)		;ACELERADO ({0}x velocidade)
 X% Complete		;{0} Concluído
 Must first research PROJECTS		;É necessário pesquisar primeiro {0}
 We have X		;Nós temos {0}
