@@ -1,5 +1,36 @@
 Português do Brasil (pt-BR) - changelog
 
+Next
+- The Research update (game 2026-12-02): its new and renamed research
+  projects (about 100), the new weapons (Feixe Dilacerador, Blaster de
+  Pulso Carregado, Repetidor Transfásico Ômega and more sizes of others)
+  and the fighter hulls with versions (Interceptador Gerifalte v2...) in
+  Portuguese.
+- Attack Shuttles are "Naves de Ataque" everywhere (research and the
+  ZimZip hulls); they were "Lançadeiras", "Ônibus" and, once, "Ataques de
+  Lançadeiras".
+- Spaceport and freighter sizes as "Porto Espacial (P)", "(M)" and "(G)"
+  and "Cargueiro (P)"...: the whole word stays and the size is the short
+  part. They were "Porto Esp. Pequeno" and "Cargueiro Pequeno".
+- Names the game gives to cargo ship designs, as a set with one word for
+  each English one: Hauler "Transportador", Transport "Transporte",
+  Trader "Mercador", Barge "Plataforma" ("Plataforma de Carga"), Cargo
+  Shuttle "Nave de Carga". Light Hauler and Light Freighter were both
+  "Cargueiro Leve", and Heavy Lifter was a crane.
+- Shorter texts where they overflowed: the fleet template screens ("Atualizar
+  Projetos Obsoletos", "Mais Recente do Maior Casco da Função", "Escudos <
+  20% ou blindagem < 50%"...), "Alvo" for a fleet's attack point, and
+  "Energia Base" for static energy (it was "Energia Estática Consumida"),
+  and component stats: "Feixe Contínuo" (was "Feixe de Comprimento Total"),
+  "Explosão em Área", "Alcance do Rastreador", "Interc. de Disparo Direto",
+  "Resistência a Invasão", "Permite Clonar a Melhor Infantaria", "Evasão de
+  Def. Planetária", "Defesa contra Abordagem", "Resistência a Íons" (was "Defesa Íons
+  (Comp.)"), "Chance" and "Taxa de Penetração" on shields, the hyperdrive's
+  "Consumo de Energia" and "Tempo de Recarga", and "Postura de Ataque: Mais
+  Fracos" / "Mais Fortes" on one line in fleet tactics.
+- Research time reads "(projetos simultâneos: 1)" instead of "(1 projetos
+  simultâneos)".
+
 0.1.5 (2026-12-02)
 - Short labels in the ship design summary and the ship health box keep
   working even when another mod skips the game's own drawing of them

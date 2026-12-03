@@ -692,21 +692,105 @@
       "id": null,
       "Name": [
         "ZimZip Attack Shuttle",
-        "Lançadeira de Ataque ZimZip"
+        "Nave de Ataque ZimZip"
       ]
     },
     {
       "id": null,
       "Name": [
         "ZimZip Attack Shuttle v2",
-        "Lançadeira de Ataque ZimZip v2"
+        "Nave de Ataque ZimZip v2"
       ]
     },
     {
       "id": null,
       "Name": [
         "ZimZip Attack Shuttle v3",
-        "Lançadeira de Ataque ZimZip v3"
+        "Nave de Ataque ZimZip v3"
+      ]
+    },
+    {
+      "id": 220,
+      "Name": [
+        "ZimZip Attack Shuttle v4",
+        "Nave de Ataque ZimZip v4"
+      ]
+    },
+    {
+      "id": 388,
+      "Name": [
+        "Gyrfalcon Interceptor v2",
+        "Interceptador Gerifalte v2"
+      ]
+    },
+    {
+      "id": 389,
+      "Name": [
+        "Gyrfalcon Interceptor v3",
+        "Interceptador Gerifalte v3"
+      ]
+    },
+    {
+      "id": 420,
+      "Name": [
+        "Skip Fighter v2",
+        "Caça Saltador v2"
+      ]
+    },
+    {
+      "id": 422,
+      "Name": [
+        "Skip Fighter v3",
+        "Caça Saltador v3"
+      ]
+    },
+    {
+      "id": 424,
+      "Name": [
+        "Skip Fighter v4",
+        "Caça Saltador v4"
+      ]
+    },
+    {
+      "id": 1121,
+      "Name": [
+        "Hive Cruiser",
+        "Cruzador da Colmeia"
+      ]
+    },
+    {
+      "id": 1122,
+      "Name": [
+        "Hive Cruiser",
+        "Cruzador da Colmeia"
+      ]
+    },
+    {
+      "id": 1209,
+      "Name": [
+        "Gyrfalcon Interceptor v4",
+        "Interceptador Gerifalte v4"
+      ]
+    },
+    {
+      "id": 1778,
+      "Name": [
+        "Wave Bomber v2",
+        "Bombardeiro de Ondas v2"
+      ]
+    },
+    {
+      "id": 1779,
+      "Name": [
+        "Wave Bomber v3",
+        "Bombardeiro de Ondas v3"
+      ]
+    },
+    {
+      "id": 1780,
+      "Name": [
+        "Wave Bomber v4",
+        "Bombardeiro de Ondas v4"
       ]
     }
   ]

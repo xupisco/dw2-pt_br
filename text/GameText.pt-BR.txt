@@ -17,9 +17,9 @@ Planet Destroyer		;Destruidor de Planetas
 Carrier		;Porta-Naves
 Troop Transport		;Transporte de Tropas
 Freighter		;Cargueiro
-Small Freighter		;Cargueiro Pequeno
-Medium Freighter		;Cargueiro Médio
-Large Freighter		;Cargueiro Grande
+Small Freighter		;Cargueiro (P)
+Medium Freighter		;Cargueiro (M)
+Large Freighter		;Cargueiro (G)
 Mining Ship		;Nave Mineradora
 Fuel Tanker		;Nave-Tanque
 Construction Ship		;Nave de Construção
@@ -27,9 +27,9 @@ Exploration Ship		;Nave de Exploração
 Passenger Ship		;Nave de Passageiros
 Colony Ship		;Nave Colonial
 Spaceport		;Porto Espacial
-Small Spaceport		;Porto Esp. Pequeno
-Medium Spaceport		;Porto Esp. Médio
-Large Spaceport		;Porto Esp. Grande
+Small Spaceport		;Porto Espacial (P)
+Medium Spaceport		;Porto Espacial (M)
+Large Spaceport		;Porto Espacial (G)
 Mining Station		;Estação de Mineração
 Defensive Base		;Base Defensiva
 Research Station		;Estação de Pesquisa
@@ -457,9 +457,9 @@ GameTaskType SetArmyTemplate		;Modelo de Exército: {0}
 GameTaskType SetFleetFormationCoherence		;Formação: {0}
 GameTaskType SetFleetAllowShipRoleReassignment			;Reatribuição de Posição de Naves da Frota: {0}
 GameTaskType SetFleetOverrideShipTacticsWithFleet		;Táticas - Usar Frota ou Nave: {0}
-GameTaskType SetFleetAllowShipRoleUpgrade			;Promover/Rebaixar Função da Nave: {0}
-GameTaskType SetFleetAllowTrimmingExcessShips			;Reduzir Naves Excedentes: {0}
-GameTaskType SetFleetAllowAutoUpgradingSpecificDesigns			;Atualizar Automaticamente Projetos Específicos Obsoletos: {0}
+GameTaskType SetFleetAllowShipRoleUpgrade			;Promover/Rebaixar Naves: {0}
+GameTaskType SetFleetAllowTrimmingExcessShips			;Remover Excedentes: {0}
+GameTaskType SetFleetAllowAutoUpgradingSpecificDesigns			;Atualizar Projetos Obsoletos: {0}
 GameTaskType SetCapital		;Definir {0} como nova capital do império
 GameTaskType TransitionToRefugeeFleet		;Abandonar {0} e tornar-se uma Frota de Refugiados. Você perderá todas as suas naves, bases e tropas existentes. Em vez disso, comandará uma pequena Frota de Refugiados em busca de um novo lar. Sua nova e solitária Nave Colonial terá toda a população de {0} a bordo, pronta para estabelecer uma nova colônia
 GameTaskType AbandonColony		;Abandonar {0}, permitindo que se torne independente
@@ -808,11 +808,11 @@ TacticsRetreatType EnemyNearby		;Inimigo Próximo
 TacticsRetreatType EnemySightedLocation		;Inimigo no mesmo local
 TacticsRetreatType EnemySightedSystem		;Inimigo no mesmo sistema
 TacticsRetreatType Never		;Nunca
-TacticsRetreatType Shields20OrArmor50		;Escudos abaixo de 20% ou blindagem abaixo de 50%
-TacticsRetreatType Shields50OrArmor99		;Escudos abaixo de 50% ou qualquer dano à blindagem
-TacticsRetreatType NonDefenseComponentDestroyedOrDamaged1		;Qualquer componente não defensivo danificado
-TacticsRetreatType NonDefenseComponentDestroyedOrDamaged20		;20% dos componentes não defensivos danificados
-TacticsRetreatType NonDefenseComponentDestroyedOrDamaged50		;50% dos componentes não defensivos danificados
+TacticsRetreatType Shields20OrArmor50		;Escudos < 20% ou blindagem < 50%
+TacticsRetreatType Shields50OrArmor99		;Escudos < 50% ou blindagem danificada
+TacticsRetreatType NonDefenseComponentDestroyedOrDamaged1		;Qualquer não defensivo danificado
+TacticsRetreatType NonDefenseComponentDestroyedOrDamaged20		;20% dos não defensivos danificados
+TacticsRetreatType NonDefenseComponentDestroyedOrDamaged50		;50% dos não defensivos danificados
 TacticsRetreatType WhenAttacked		;Ao Ser Atacado
 
 TacticsRoleWithinFleet Attack		;Núcleo
@@ -901,7 +901,7 @@ ColonizationPopulationAmount		;Quantidade de População
 CommandMaintenanceSavings		;Economia de Manutenção
 CommerceTradeBonus		;Bônus Comercial
 ComponentCountermeasuresBonus		;Contramedidas de Armas
-ComponentIonDefense		;Defesa Íons (Comp.)
+ComponentIonDefense		;Resistência a Íons
 ComponentTargetingBonus		;Mira das Armas
 ConstructionBuildSpeed		;Velocidade de Construção
 ConstructionRepairSpeed		;Velocidade de Reparo
@@ -939,11 +939,11 @@ HyperDenyEnergyUsage		;Consumo de Energia para Negação de Hiperespaço
 HyperDenyRange		;Alcance de Negação de Hiperespaço
 HyperDenyStrength		;Força de Negação de Hiperespaço
 HyperDriveBlockingInsulation		;Isolamento de Bloqueio de Hiperespaço
-HyperDriveEnergyUsage		;Consumo de Energia do Hiperpropulsor
+HyperDriveEnergyUsage		;Consumo de Energia
 HyperDriveJumpInitiationTime		;Tempo de Iniciação de Salto
 HyperDriveJumpRange		;Alcance de Salto
 HyperDriveJumpAccuracy		;Precisão de Salto
-HyperDriveRechargeTime		;Tempo de Recarga do Hiperpropulsor
+HyperDriveRechargeTime		;Tempo de Recarga
 HyperDriveSpeed		;Velocidade do Hiperpropulsor
 HyperStopRange		;Alcance de Parada no Hiperespaço
 HyperStopStrength		;Força de Parada no Hiperespaço
@@ -969,15 +969,15 @@ ScannerJumpTrackingChance		;Rastreamento de Salto
 ScannerLongRange		;Alcance de Varredura
 ScannerLongRangePower		;Poder de Varredura
 ScannerRoleMaskingPower		;Poder de Mascaramento de Função
-ScannerTracePower		;Poder de Varredura de Rastro
-ScannerTraceRange		;Alcance de Varredura de Rastro
-ShieldPenetrationChance		;Chance de Penetração de Escudo
-ShieldPenetrationRatio		;Taxa de Penetração de Escudo
+ScannerTracePower		;Poder do Rastreador
+ScannerTraceRange		;Alcance do Rastreador
+ShieldPenetrationChance		;Chance de Penetração
+ShieldPenetrationRatio		;Taxa de Penetração
 ShieldRechargeRate		;Taxa de Recarga de Escudo
 ShieldRechargeEnergyUsage		;Energia da Recarga de Escudo
 ShieldResistance		;Resistência do Escudo
 ShieldStrength		;Força do Escudo
-StaticEnergyUsed		;Energia Estática Consumida
+StaticEnergyUsed		;Energia Base
 StealthRating		;Índice de Furtividade
 TargetingBonus		;Mira
 PsychicTargetingBonus		;Mira Psíquica
@@ -992,8 +992,8 @@ TractorBeamRange		;Alcance do Trator
 TroopCapacity		;Capacidade de Tropas
 TroopRecruitmentRate		;Taxa de Produção de Tropas
 Troops Produced		;Tropas Produzidas
-WeaponAreaEffectRange		;Alcance da Explosão em Área
-WeaponAreaBlastWaveSpeed		;Velocidade da Explosão em Área
+WeaponAreaEffectRange		;Alcance da Explosão
+WeaponAreaBlastWaveSpeed		;Velocidade da Explosão
 WeaponArmorBypass		;Ignorar Blindagem
 WeaponBombardDamageInfrastructure		;Infraestrutura de Bombardeio
 WeaponBombardDamageInfrastructureRate		;Taxa de Bombardeio de Infraestrutura
@@ -1013,12 +1013,12 @@ WeaponEnergyPerShot		;Energia por Disparo
 WeaponFireRate		;Taxa de Disparo
 WeaponFireType		;Tipo de Disparo
 WeaponInterceptComponentTargetingBonus		;Mira de Interc.
-WeaponInterceptDamageDirectFire		;Disparo Direto de Interceptação
-WeaponInterceptDamageDirectFireRate		;Taxa de Dano de Disparo Direto de Interceptação
+WeaponInterceptDamageDirectFire		;Interc. de Disparo Direto
+WeaponInterceptDamageDirectFireRate		;Taxa de Interc. de Disparo Direto
 WeaponInterceptDamageFighter		;Interceptação de Caça
 WeaponInterceptDamageFighterRate		;Taxa de Dano de Interceptação de Caça
-WeaponInterceptDamageFullLengthBeam		;Interceptação de Feixe de Comprimento Total
-WeaponInterceptDamageFullLengthBeamRate		;Taxa de Dano de Interceptação de Feixe de Comprimento Total
+WeaponInterceptDamageFullLengthBeam		;Interc. de Feixe Contínuo
+WeaponInterceptDamageFullLengthBeamRate		;Taxa de Interc. de Feixe Contínuo
 WeaponInterceptDamageSeeking		;Interc. de Mísseis
 WeaponInterceptDamageSeekingRate		;Taxa de Dano de Interceptação de Mísseis Teleguiados
 WeaponInterceptEnergyPerShot		;Energia/Disparo Interc.
@@ -1062,11 +1062,11 @@ WeaponDamageFalloffRatioUnits		;{0} por {1}
 ReactorFuelEnergyRatioValues		;{0}/{1}
 
 WeaponDamageType Impact		;Impacto Padrão
-WeaponDamageType AreaEffect		;Onda de Explosão em Área
+WeaponDamageType AreaEffect		;Explosão em Área
 
 WeaponFireType DirectFire		;Disparo Direto
 WeaponFireType Seeking		;Teleguiado
-WeaponFireType FullLengthBeam		;Feixe de Comprimento Total
+WeaponFireType FullLengthBeam		;Feixe Contínuo
 
 BonusType Assassination		;Assassinato
 BonusType ShipMaintenanceCivilian		;Economia Manut. Naves Civis
@@ -1144,7 +1144,7 @@ BonusType WeaponsDamage		;Aumento de Dano das Armas
 BonusType BombardmentDamage		;Aumento de Dano de Bombardeio
 BonusType WeaponsRange		;Aumento de Alcance das Armas
 BonusType BoardingAssault		;Força de Abordagem
-BonusType BoardingDefense		;Força de Defesa contra Abordagem
+BonusType BoardingDefense		;Defesa contra Abordagem
 BonusType CharacterAppearanceAmbassador		;Chance de Aparecimento de Embaixadores
 BonusType CharacterAppearanceColonyGovernor		;Chance de Aparecimento de Governadores
 BonusType CharacterAppearanceFleetAdmiral		;Chance de Aparecimento de Almirantes
@@ -1293,7 +1293,7 @@ PlanetaryShieldMaximumDamageAbsorbed		;Dano Absorvido pelos Escudos
 PlanetaryShieldPenetrationChance		;Chance de Penetração de Escudos
 
 BombardmentResistance		;Resistência a Bombardeio
-GroundCombatResistance		;Resistência a Ataque Terrestre
+GroundCombatResistance		;Resistência a Invasão
 
 TerraformingDamageRepairRate		;Taxa de Reparo de Dano
 TerraformingQualityImprovementRate		;Taxa de Melhoria de Qualidade
@@ -1304,7 +1304,7 @@ SlaveryIncomeFactor		;Renda da Escravidão
 SlaveryUnhappinessFactor		;Insatisfação por Escravidão
 WeaponCount		;Contagem de Armas
 Allows Troop Recruitment		;Permite Recrutamento de Tropas
-Allows Cloning Best Infantry Units		;Permite Clonagem das Melhores Unidades de Infantaria
+Allows Cloning Best Infantry Units		;Permite Clonar a Melhor Infantaria
 Empire Bonuses		;Bônus do Império
 Colony Bonuses		;Bônus da Colônia
 Location Bonuses		;Bônus de Localização
@@ -1339,7 +1339,7 @@ Sabotage		;Sabotagem
 EvasionInfantry		;Evasão de Infantaria
 EvasionArmor		;Evasão de Blindagem
 EvasionTitan		;Evasão de Titã
-EvasionPlanetaryDefense		;Evasão de Defesa Planetária
+EvasionPlanetaryDefense		;Evasão de Def. Planetária
 EvasionSpecialForces		;Evasão de Forças Especiais
 Recruitment Cost		;Custo de Recrutamento
 
@@ -1567,7 +1567,7 @@ Reactive Armor Rating		;Classificação de Blindagem Reativa
 Reactive Armor Description		;{0} (Casco = {1})
 Distance		;Distância
 Static		;Estático
-Static Energy Usage		;Consumo de Energia Estático
+Static Energy Usage		;Consumo Base de Energia
 Energy Usage		;Consumo de Energia
 Energy Usage - General		;Consumo de Energia - Geral
 Energy Usage - Hyperjump		;Consumo de Energia - Hipersalto
@@ -2233,31 +2233,31 @@ Fighters must have weapons		;Caças devem ter armas
 Engine Limit		;Limite de Motores
 You have reached the maximum limit of X engines for this Ship Hull		;Você atingiu o limite máximo de {0} motores para este Casco de Nave
 
-Light Transport		;Transportador Leve
-Light Trader		;Comerciante Leve
-Light Hauler		;Cargueiro Leve
+Light Transport		;Transporte Leve
+Light Trader		;Mercador Leve
+Light Hauler		;Transportador Leve
 Light Freighter		;Cargueiro Leve
-Cargo Shuttle		;Lançadeira de Carga
+Cargo Shuttle		;Nave de Carga
 Merchant Freighter		;Cargueiro Mercante
-Medium Transport		;Transportador Médio
-Cargo Freighter		;Cargueiro de Carga
+Medium Transport		;Transporte Médio
+Cargo Freighter		;Cargueiro Geral
 Cargo Hauler		;Transportador de Carga
 Cargo Ferry		;Balsa de Carga
 Freight Hauler		;Transportador de Frete
-Super Hauler		;Super Transportador
+Super Hauler		;Supertransportador
 Cargo Carrier		;Porta-Carga
 Heavy Freighter		;Cargueiro Pesado
-Cargo Barge		;Barcaça de Carga
+Cargo Barge		;Plataforma de Carga
 Bulk Freighter		;Cargueiro de Granéis
-Heavy Lifter		;Guindaste Pesado
-Bulk Transport		;Transportador de Granéis
+Heavy Lifter		;Nave de Carga Pesada
+Bulk Transport		;Transporte de Granéis
 Ore Prospector		;Prospector de Minério
 Ore Hauler		;Transportador de Minério
 Miner		;Mineradora
 Mineral Miner		;Mineradora de Minerais
 Supply Tanker		;Nave-Tanque de Suprimentos
 Fuel Transport		;Transporte de Combustível
-Fuel Barge		;Barcaça de Combustível
+Fuel Barge		;Plataforma de Combustível
 Constructor		;Construtor
 Ship Yard		;Estaleiro
 Space Dock		;Doca Espacial
@@ -4299,9 +4299,9 @@ Spies		;Espiões
 Non Spies		;Não Espiões
 Reputation Factors		;Fatores de Reputação
 
-Research Time In Days Description		;{0} dias para pesquisar ({1} projetos simultâneos)
-Research Time In Years Description		;{0} anos para pesquisar ({1} projetos simultâneos)
-Research Time Suffix		;para pesquisar ({0} projetos simultâneos)
+Research Time In Days Description		;{0} dias para pesquisar (projetos simultâneos: {1})
+Research Time In Years Description		;{0} anos para pesquisar (projetos simultâneos: {1})
+Research Time Suffix		;para pesquisar (projetos simultâneos: {0})
 No Projects Queued		;Nenhum Projeto na Fila
 X days		;{0} dias
 X years		;{0} anos
@@ -4547,10 +4547,10 @@ Fleet Template		;Modelo de Frota
 Edit Fleet Template		;Editar Modelo de Frota
 Fleet Templates and Fleet Creation		;Modelos de Frota e Criação de Frotas
 
-Form new FLEETTEMPLATE from existing ships at		;Formar nova {0} a partir de naves existentes em...
-Build new FLEETTEMPLATE at		;Construir nova {0} em...
-Select a single Fleet Template to form a new fleet		;Selecione um único Modelo de Frota para formar uma nova frota a partir de naves existentes
-Select a single Fleet Template to build a new fleet		;Selecione um único Modelo de Frota para construir uma nova frota
+Form new FLEETTEMPLATE from existing ships at		;Formar {0} com naves existentes em...
+Build new FLEETTEMPLATE at		;Construir {0} em...
+Select a single Fleet Template to form a new fleet		;Formar frota com naves existentes: selecione um modelo
+Select a single Fleet Template to build a new fleet		;Construir frota: selecione um modelo
 Any construction yards in empire		;Qualquer estaleiro de construção no império
 Load Fleet Templates		;Carregar Modelos de Frota
 Load Fleet Templates Explanation		;Selecione um arquivo de modelo de frota para carregar na lista abaixo.
@@ -5038,8 +5038,8 @@ Weapons Report		;Relatório de Armamentos
 Suitable for RACE		;Adequado para {0}
 
 Tactical Settings		;Configurações Táticas
-AttackRangeWeaker		;Postura de Ataque - Alvos mais fracos
-AttackRangeStronger		;Postura de Ataque - Alvos mais fortes
+AttackRangeWeaker		;Postura de Ataque: Mais Fracos
+AttackRangeStronger		;Postura de Ataque: Mais Fortes
 FleetStance		;Postura de Ataque
 FleetFormationCoherence		;Formação
 EngagementRange		;Alcance de Engajamento
@@ -5063,8 +5063,8 @@ Immediately show full project detail		;Mostrar imediatamente todos os detalhes d
 First show project summary, then full detail after brief pause		;Primeiro mostrar resumo do projeto, depois detalhes completos após breve pausa
 First show project summary, then full detail after longer pause		;Primeiro mostrar resumo do projeto, depois detalhes completos após pausa mais longa
 
-FleetAllowShipRoleReassignment Automate		;Naves reajustam posições dentro da frota conforme necessário
-FleetAllowShipRoleReassignment Manual		;Naves mantêm a posição atual dentro da frota
+FleetAllowShipRoleReassignment Automate		;Naves trocam de posição quando preciso
+FleetAllowShipRoleReassignment Manual		;Naves mantêm a posição
 
 FleetAllowShipRoleUpgrade Automate		;As funções das naves na frota podem ser atualizadas ou rebaixadas para atender aos requisitos gerais da frota
 FleetAllowShipRoleUpgrade Manual		;As funções das naves na frota nunca são atualizadas ou rebaixadas para atender aos requisitos gerais da frota
@@ -5722,8 +5722,8 @@ Modifications ;Modificações
 ModsListInstruction ;Aqui você pode organizar a ordem das modificações, bem como ativá-las ou desativá-las. As alterações são salvas imediatamente.\n\nVocê também pode salvar uma coleção de mods como um perfil nomeado, que poderá ser recarregado usando a lista suspensa à direita.
 ModNoDescription ;Nenhuma descrição fornecida
 
-Latest Design for Role		;Projeto Mais Recente para a Função
-Latest Design for SHIPHULL		;Projeto Mais Recente para o casco '{0}'
+Latest Design for Role		;Mais Recente da Função
+Latest Design for SHIPHULL		;Mais Recente do Casco '{0}'
 Add Item		;Adicionar Item
 
 FleetTemplateItem Role Button Explanation		;Clique para alterar a função deste item
@@ -5734,8 +5734,8 @@ Bonus Application Rate Explanation		;aplicado em {0}
 Currently researching		;Em pesquisa atualmente
 
 Retrofit Path		;Caminho de Modernização
-Latest Design for Hull		;Projeto Mais Recente para o Casco
-Latest Design for Largest Hull for Role		;Projeto Mais Recente para o Maior Casco da Função
+Latest Design for Hull		;Mais Recente do Casco
+Latest Design for Largest Hull for Role		;Mais Recente do Maior Casco da Função
 View		;Ver
 Other Designs That Upgrade To This Design		;Projetos Anteriores
 Upgrades To		;Moderniza Para
@@ -6293,7 +6293,7 @@ Colonies & Outposts		;Colônias e Postos Avançados
 New Colonies & Outposts		;Novas Colônias e Postos Avançados
 Existing population at independent colony is already suitable for this location		;População existente na colônia independente já é adequada para este local
 
-Attack Point		;Ponto de Ataque
+Attack Point		;Alvo
 Not Set		;Não Definido
 
 Rift Refugees		;Refugiados da Fenda

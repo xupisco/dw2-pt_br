@@ -39,7 +39,17 @@ Os termos foram levantados no texto de isyuricunha (2026-11-30) e decididos com 
 | Escort / Frigate / Cruiser | Escolta / Fragata / Cruzador | |
 | Troop Transport | Transporte de Tropas | |
 | Freighter (Small/Medium/Large) | Cargueiro (Pequeno/Médio/Grande) | Nave de Carga |
-| Spaceport | Porto Espacial (abrev. Porto Esp.) | Espaçoporto |
+| Hauler (nomes de projeto: Light/Cargo/Super Hauler...) | Transportador | Cargueiro |
+| Transport (nomes de projeto: Light/Medium/Bulk Transport) | Transporte | Transportador |
+| Trader (Light Trader) | Mercador | Comerciante |
+| Cargo Shuttle / Heavy Lifter | Nave de Carga / Nave de Carga Pesada | Lançadeira, Guindaste |
+| Attack Shuttle (ZimZip, pesquisas) | Nave de Ataque | Lançadeira, Ônibus |
+| Barge (Cargo/Fuel Barge) | Plataforma | Barcaça, Batelão |
+| Spaceport | Porto Espacial (tamanhos: Porto Espacial (P)/(M)/(G)) | Espaçoporto, Porto Esp. |
+| Static Energy (Used / Usage) | Energia Base / Consumo Base de Energia | Energia Estática Consumida |
+| Full Length Beam | Feixe Contínuo | Feixe de Comprimento Total |
+| Area Blast (Wave) | Explosão em Área | Onda de Explosão em Área |
+| Trace Scanner (Trace Scan Power/Range) | Rastreador (Poder/Alcance do Rastreador) | Varredura de Rastro |
 | Shadowport | Porto Sombrio | Shadowport |
 | ShadowNet | ShadowNet (nome próprio) | |
 | Colony Ship | Nave Colonial | Nave-Colônia, Nave de Colonização |
@@ -88,7 +98,7 @@ Nomes de raça (Human, Teekan…) ficam em inglês: o jogo usa o nome para achar
 | Construção | Constr. | Constr. de Naves Privadas |
 | Velocidade | Veloc. | Veloc. Constr. de Naves |
 | Crescimento | Cresc. | Cresc. Colonial |
-| Espacial | Esp. | Porto Esp. Pequeno |
+| Pequeno / Médio / Grande (tamanho de porto espacial e cargueiro) | (P) / (M) / (G) | Porto Espacial (P), Cargueiro (M) (sem ponto; "Esp." não se usa mais) |
 | Interceptação | Interc. | Cadência de Interc. |
 | Automática | Auto. | Atualização Auto. de Casco |
 | Desenvolvimento | Desenvolv. | |

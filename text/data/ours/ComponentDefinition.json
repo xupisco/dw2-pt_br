@@ -1,0 +1,160 @@
+{
+  "type": "ComponentDefinition",
+  "idMember": "ComponentId",
+  "items": [
+    {
+      "id": 422,
+      "Name": [
+        "Charged Pulse Blaster [L]",
+        "Blaster de Pulso Carregado [G]"
+      ]
+    },
+    {
+      "id": 423,
+      "Name": [
+        "Charged Pulse Blaster [S]",
+        "Blaster de Pulso Carregado [P]"
+      ]
+    },
+    {
+      "id": 424,
+      "Name": [
+        "Charged Pulse Blaster [M]",
+        "Blaster de Pulso Carregado [M]"
+      ]
+    },
+    {
+      "id": 425,
+      "Name": [
+        "Charged Pulse Blaster [Ftr]",
+        "Blaster de Pulso Carregado [Caça]"
+      ]
+    },
+    {
+      "id": 426,
+      "Name": [
+        "Ripper Beam [L]",
+        "Feixe Dilacerador [G]"
+      ]
+    },
+    {
+      "id": 427,
+      "Name": [
+        "Ripper Beam [M]",
+        "Feixe Dilacerador [M]"
+      ]
+    },
+    {
+      "id": 428,
+      "Name": [
+        "Ripper Beam [S]",
+        "Feixe Dilacerador [P]"
+      ]
+    },
+    {
+      "id": 429,
+      "Name": [
+        "Ripper Beam [Ftr]",
+        "Feixe Dilacerador [Caça]"
+      ]
+    },
+    {
+      "id": 430,
+      "Name": [
+        "Omega Transphasic Repeater [L]",
+        "Repetidor Transfásico Ômega [G]"
+      ]
+    },
+    {
+      "id": 431,
+      "Name": [
+        "Omega Transphasic Repeater [M]",
+        "Repetidor Transfásico Ômega [M]"
+      ]
+    },
+    {
+      "id": 432,
+      "Name": [
+        "Omega Transphasic Repeater [S]",
+        "Repetidor Transfásico Ômega [P]"
+      ]
+    },
+    {
+      "id": 433,
+      "Name": [
+        "Omega Transphasic Repeater [Ftr]",
+        "Repetidor Transfásico Ômega [Caça]"
+      ]
+    },
+    {
+      "id": 434,
+      "Name": [
+        "Bulwark Missile Battery [M]",
+        "Bateria de Mísseis Baluarte [M]"
+      ]
+    },
+    {
+      "id": 435,
+      "Name": [
+        "Bulwark Missile Battery [L]",
+        "Bateria de Mísseis Baluarte [G]"
+      ]
+    },
+    {
+      "id": 436,
+      "Name": [
+        "Bulwark Missile Battery [Ftr]",
+        "Bateria de Mísseis Baluarte [Caça]"
+      ]
+    },
+    {
+      "id": 437,
+      "Name": [
+        "Forge Rail Battery [S]",
+        "Bateria de Trilhos Forja [P]"
+      ]
+    },
+    {
+      "id": 438,
+      "Name": [
+        "Forge Rail Battery [Ftr]",
+        "Bateria de Trilhos Forja [Caça]"
+      ]
+    },
+    {
+      "id": 439,
+      "Name": [
+        "Plasma Thunderbolt [Ftr]",
+        "Trovão de Plasma [Caça]"
+      ]
+    },
+    {
+      "id": 440,
+      "Name": [
+        "Shockwave Torpedo [S]",
+        "Torpedo de Onda de Choque [P]"
+      ]
+    },
+    {
+      "id": 441,
+      "Name": [
+        "Shockwave Torpedo [Ftr]",
+        "Torpedo de Onda de Choque [Caça]"
+      ]
+    },
+    {
+      "id": 442,
+      "Name": [
+        "Velocity Shard [L]",
+        "Estilhaço de Velocidade [G]"
+      ]
+    },
+    {
+      "id": 443,
+      "Name": [
+        "Plasma Torpedo [Ftr]",
+        "Torpedo de Plasma [Caça]"
+      ]
+    }
+  ]
+}

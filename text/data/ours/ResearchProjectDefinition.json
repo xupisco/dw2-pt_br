@@ -1,0 +1,727 @@
+{
+  "type": "ResearchProjectDefinition",
+  "idMember": "ResearchProjectId",
+  "items": [
+    {
+      "id": 44,
+      "Name": [
+        "Rapid Recharge Acceleration",
+        "Aceleração de Recarga Rápida"
+      ]
+    },
+    {
+      "id": 45,
+      "Name": [
+        "Large Dense Projectiles",
+        "Projéteis Densos Grandes"
+      ]
+    },
+    {
+      "id": 54,
+      "Name": [
+        "Enhanced Ion Weapons",
+        "Armas de Íons Aprimoradas"
+      ]
+    },
+    {
+      "id": 63,
+      "Name": [
+        "Fast Swarm Missiles",
+        "Mísseis Enxame Rápidos"
+      ]
+    },
+    {
+      "id": 71,
+      "Name": [
+        "Enhanced Projectiles",
+        "Projéteis Aprimorados"
+      ]
+    },
+    {
+      "id": 85,
+      "Name": [
+        "Improved Beam Focusing",
+        "Focalização de Feixe Aprimorada"
+      ]
+    },
+    {
+      "id": 102,
+      "Name": [
+        "Advanced Projectiles",
+        "Projéteis Avançados"
+      ]
+    },
+    {
+      "id": 108,
+      "Name": [
+        "Reduced Beam Disruption",
+        "Perturbação de Feixe Reduzida"
+      ]
+    },
+    {
+      "id": 111,
+      "Name": [
+        "Superior EMP Blast",
+        "Explosão Superior de EMP"
+      ]
+    },
+    {
+      "id": 122,
+      "Name": [
+        "Intense Energy Containment",
+        "Contenção de Energia Intensa"
+      ]
+    },
+    {
+      "id": 124,
+      "Name": [
+        "Smooth Energy Concentration",
+        "Concentração de Energia Suave"
+      ]
+    },
+    {
+      "id": 135,
+      "Name": [
+        "Adaptive Projectiles",
+        "Projéteis Adaptativos"
+      ]
+    },
+    {
+      "id": 144,
+      "Name": [
+        "Armored Exo Marines",
+        "Exofuzileiros Blindados"
+      ]
+    },
+    {
+      "id": 158,
+      "Name": [
+        "Advanced Heavy Swarms",
+        "Enxames Pesados Avançados"
+      ]
+    },
+    {
+      "id": 198,
+      "Name": [
+        "Armored Grav Marines",
+        "Fuzileiros Grav Blindados"
+      ]
+    },
+    {
+      "id": 210,
+      "Name": [
+        "Self-Repairing Heavy Swarms",
+        "Enxames Pesados Autorreparáveis"
+      ]
+    },
+    {
+      "id": 219,
+      "Name": [
+        "Increased Blast Area",
+        "Área de Explosão Aumentada"
+      ]
+    },
+    {
+      "id": 220,
+      "Name": [
+        "Improved Blast Damage",
+        "Dano de Explosão Aprimorado"
+      ]
+    },
+    {
+      "id": 221,
+      "Name": [
+        "Reduced Blast Energy Cost",
+        "Custo de Energia de Explosão Reduzido"
+      ]
+    },
+    {
+      "id": 315,
+      "Name": [
+        "Multiple Beam Melding",
+        "Fusão de Múltiplos Feixes"
+      ]
+    },
+    {
+      "id": 409,
+      "Name": [
+        "Fuel Storage Systems",
+        "Sistemas de Armazenamento de Combustível"
+      ]
+    },
+    {
+      "id": 422,
+      "Name": [
+        "Enhanced Fuel Storage",
+        "Armazenamento Aprimorado de Combustível"
+      ]
+    },
+    {
+      "id": 635,
+      "Name": [
+        "Improved Engines",
+        "Motores Melhorados"
+      ]
+    },
+    {
+      "id": 636,
+      "Name": [
+        "Improved Evasion",
+        "Evasão Aprimorada"
+      ]
+    },
+    {
+      "id": 638,
+      "Name": [
+        "Improved Targeting",
+        "Mira Aprimorada"
+      ]
+    },
+    {
+      "id": 639,
+      "Name": [
+        "Improved Countermeasures",
+        "Contramedidas Aprimoradas"
+      ]
+    },
+    {
+      "id": 1024,
+      "Name": [
+        "Gravitic Vortices",
+        "Vórtices Gravíticos"
+      ]
+    },
+    {
+      "id": 1029,
+      "Name": [
+        "Ultimate Light Control",
+        "Controle de Luz Supremo"
+      ]
+    },
+    {
+      "id": 1030,
+      "Name": [
+        "Enhanced Logistics",
+        "Logística Melhorada"
+      ]
+    },
+    {
+      "id": 1031,
+      "Name": [
+        "Zero-G Combat Supremacy",
+        "Supremacia em Combate de Gravidade Zero"
+      ]
+    },
+    {
+      "id": 1032,
+      "Name": [
+        "Planetary Warfare Mastery",
+        "Domínio da Guerra Planetária"
+      ]
+    },
+    {
+      "id": 1033,
+      "Name": [
+        "Elite Force Quality",
+        "Qualidade de Força de Elite"
+      ]
+    },
+    {
+      "id": 1034,
+      "Name": [
+        "Complete Planetary Defenses",
+        "Defesas Planetárias Completas"
+      ]
+    },
+    {
+      "id": 1035,
+      "Name": [
+        "Armored Void Marines",
+        "Fuzileiros do Vácuo Blindados"
+      ]
+    },
+    {
+      "id": 1036,
+      "Name": [
+        "Short Range Beams",
+        "Feixes de Curto Alcance"
+      ]
+    },
+    {
+      "id": 1037,
+      "Name": [
+        "Enhanced Beam Cutting",
+        "Corte de Feixe Aprimorado"
+      ]
+    },
+    {
+      "id": 1038,
+      "Name": [
+        "Powerful Slicing Beams",
+        "Feixes Cortantes Poderosos"
+      ]
+    },
+    {
+      "id": 1040,
+      "Name": [
+        "Improved Plasma Forming",
+        "Modelagem de Plasma Aprimorada"
+      ]
+    },
+    {
+      "id": 1042,
+      "Name": [
+        "Precise Point Defense",
+        "Defesa Pontual de Precisão"
+      ]
+    },
+    {
+      "id": 1043,
+      "Name": [
+        "Focused Point Defense",
+        "Defesa Pontual Focalizada"
+      ]
+    },
+    {
+      "id": 1044,
+      "Name": [
+        "Long Range Blasters",
+        "Blasters de Longo Alcance"
+      ]
+    },
+    {
+      "id": 1045,
+      "Name": [
+        "Charged Energy Output",
+        "Saída de Energia Carregada"
+      ]
+    },
+    {
+      "id": 1046,
+      "Name": [
+        "Contained Overcharge",
+        "Sobrecarga Contida"
+      ]
+    },
+    {
+      "id": 1048,
+      "Name": [
+        "Ultimate Plasma Weapons",
+        "Armas de Plasma Supremas"
+      ]
+    },
+    {
+      "id": 1049,
+      "Name": [
+        "Advanced Beam Weapons",
+        "Armas de Feixe Avançadas"
+      ]
+    },
+    {
+      "id": 1050,
+      "Name": [
+        "Superior Star Beams",
+        "Feixes Estelares Superiores"
+      ]
+    },
+    {
+      "id": 1052,
+      "Name": [
+        "Superior EM Beams",
+        "Feixes Eletromagnéticos Superiores"
+      ]
+    },
+    {
+      "id": 1053,
+      "Name": [
+        "Ultimate Star Beams",
+        "Feixes Estelares Supremos"
+      ]
+    },
+    {
+      "id": 1056,
+      "Name": [
+        "Extreme Ion Point Defense",
+        "Defesa Pontual de Íons Extrema"
+      ]
+    },
+    {
+      "id": 1057,
+      "Name": [
+        "Intense EMP Defenses",
+        "Defesas Intensas contra EMP"
+      ]
+    },
+    {
+      "id": 1058,
+      "Name": [
+        "Advanced Ion Weapons",
+        "Armas de Íons Avançadas"
+      ]
+    },
+    {
+      "id": 1059,
+      "Name": [
+        "Enhanced EMP Blast",
+        "Explosão Aprimorada de EMP"
+      ]
+    },
+    {
+      "id": 1060,
+      "Name": [
+        "Advanced EMP Blast",
+        "Explosão Avançada de EMP"
+      ]
+    },
+    {
+      "id": 1061,
+      "Name": [
+        "Reduced Ion Energy Cost",
+        "Custo de Energia de Íons Reduzido"
+      ]
+    },
+    {
+      "id": 1062,
+      "Name": [
+        "Improved Ion Range",
+        "Alcance de Íons Aprimorado"
+      ]
+    },
+    {
+      "id": 1063,
+      "Name": [
+        "Improved Ion Damage",
+        "Dano de Íons Aprimorado"
+      ]
+    },
+    {
+      "id": 1064,
+      "Name": [
+        "Extreme Ion Blasts",
+        "Explosões Extremas de Íons"
+      ]
+    },
+    {
+      "id": 1065,
+      "Name": [
+        "Superior Wave Field",
+        "Campo de Ondas Superior"
+      ]
+    },
+    {
+      "id": 1066,
+      "Name": [
+        "Gravitic Storms",
+        "Tempestades Gravíticas"
+      ]
+    },
+    {
+      "id": 1067,
+      "Name": [
+        "Intense Gravitic Modulation",
+        "Modulação Gravítica Intensa"
+      ]
+    },
+    {
+      "id": 1068,
+      "Name": [
+        "Advanced Gravitic Vortices",
+        "Vórtices Gravíticos Avançados"
+      ]
+    },
+    {
+      "id": 1074,
+      "Name": [
+        "Intense Coherent Containment",
+        "Contenção Coerente Intensa"
+      ]
+    },
+    {
+      "id": 1075,
+      "Name": [
+        "Superior Coherent Containment",
+        "Contenção Coerente Superior"
+      ]
+    },
+    {
+      "id": 1076,
+      "Name": [
+        "Ultimate Missile Defense",
+        "Defesa Antimíssil Suprema"
+      ]
+    },
+    {
+      "id": 1077,
+      "Name": [
+        "Increased Bulwark Range",
+        "Alcance do Baluarte Aumentado"
+      ]
+    },
+    {
+      "id": 1078,
+      "Name": [
+        "Improved Bulwark Damage",
+        "Dano do Baluarte Aprimorado"
+      ]
+    },
+    {
+      "id": 1079,
+      "Name": [
+        "Improved Bulwark Rate of Fire",
+        "Taxa de Disparo do Baluarte Aprimorada"
+      ]
+    },
+    {
+      "id": 1080,
+      "Name": [
+        "Regenerating Heavy Swarms",
+        "Enxames Pesados Regenerativos"
+      ]
+    },
+    {
+      "id": 1081,
+      "Name": [
+        "Advanced Adaptive Projectiles",
+        "Projéteis Adaptativos Avançados"
+      ]
+    },
+    {
+      "id": 1085,
+      "Name": [
+        "Improved Megatron Shield Strength",
+        "Resistência Aprimorada do Escudo Megatron"
+      ]
+    },
+    {
+      "id": 1086,
+      "Name": [
+        "Improved Megatron Shield Recharge",
+        "Recarga Aprimorada do Escudo Megatron"
+      ]
+    },
+    {
+      "id": 1090,
+      "Name": [
+        "Superior Synchronized Fire",
+        "Fogo Sincronizado Superior"
+      ]
+    },
+    {
+      "id": 1091,
+      "Name": [
+        "Improved Hail Cannon Rate of Fire",
+        "Taxa de Disparo do Canhão de Granizo Aprimorada"
+      ]
+    },
+    {
+      "id": 1092,
+      "Name": [
+        "Improved Hail Cannon Damage",
+        "Dano do Canhão de Granizo Aprimorado"
+      ]
+    },
+    {
+      "id": 1093,
+      "Name": [
+        "Reduced Hail Cannon Energy Cost",
+        "Custo de Energia do Canhão de Granizo Reduzido"
+      ]
+    },
+    {
+      "id": 1097,
+      "Name": [
+        "Improved Hyperdrive Jump Range",
+        "Alcance de Salto do Hiperpropulsor Aprimorado"
+      ]
+    },
+    {
+      "id": 1098,
+      "Name": [
+        "Improved Hyperdrive Recharge",
+        "Recarga Aprimorada do Hiperpropulsor"
+      ]
+    },
+    {
+      "id": 1102,
+      "Name": [
+        "Improved Planetary Warfare",
+        "Guerra Planetária Aprimorada"
+      ]
+    },
+    {
+      "id": 1103,
+      "Name": [
+        "Improved Force Quality",
+        "Qualidade de Força Aprimorada"
+      ]
+    },
+    {
+      "id": 1104,
+      "Name": [
+        "Improved Planetary Defense",
+        "Defesa Planetária Aprimorada"
+      ]
+    },
+    {
+      "id": 1105,
+      "Name": [
+        "Improved Void Combat",
+        "Combate no Vácuo Aprimorado"
+      ]
+    },
+    {
+      "id": 1106,
+      "Name": [
+        "Improved TurboThruster Thrust",
+        "Impulso Aprimorado do TurboPropulsor"
+      ]
+    },
+    {
+      "id": 1107,
+      "Name": [
+        "Reduced TurboThruster Energy Usage",
+        "Redução do Consumo de Energia do TurboPropulsor"
+      ]
+    },
+    {
+      "id": 1108,
+      "Name": [
+        "Extreme Thrust",
+        "Impulso Extremo"
+      ]
+    },
+    {
+      "id": 1109,
+      "Name": [
+        "Superior Unified Thrust",
+        "Impulso Unificado Superior"
+      ]
+    },
+    {
+      "id": 1110,
+      "Name": [
+        "Improved Vector Engine Thrust",
+        "Impulso Aprimorado do Motor Vetorial"
+      ]
+    },
+    {
+      "id": 1111,
+      "Name": [
+        "Reduced Vector Engine Energy Usage",
+        "Redução do Consumo de Energia do Motor Vetorial"
+      ]
+    },
+    {
+      "id": 1112,
+      "Name": [
+        "Instant Omni-Directional Acceleration",
+        "Aceleração Omnidirecional Instantânea"
+      ]
+    },
+    {
+      "id": 1113,
+      "Name": [
+        "Improved Swift Vector Thrust",
+        "Impulso Aprimorado do Vetor Rápido"
+      ]
+    },
+    {
+      "id": 1114,
+      "Name": [
+        "Reduced Swift Vector Energy Usage",
+        "Redução do Consumo de Energia do Vetor Rápido"
+      ]
+    },
+    {
+      "id": 1115,
+      "Name": [
+        "Improved Fast Interceptors",
+        "Interceptadores Rápidos Aprimorados"
+      ]
+    },
+    {
+      "id": 1116,
+      "Name": [
+        "Improved Fast Bombers",
+        "Bombardeiros Rápidos Aprimorados"
+      ]
+    },
+    {
+      "id": 1117,
+      "Name": [
+        "Advanced Fast Interceptors",
+        "Interceptadores Rápidos Avançados"
+      ]
+    },
+    {
+      "id": 1118,
+      "Name": [
+        "Advanced Fast Bombers",
+        "Bombardeiros Rápidos Avançados"
+      ]
+    },
+    {
+      "id": 1119,
+      "Name": [
+        "Superior Fast Interceptors",
+        "Interceptadores Rápidos Superiores"
+      ]
+    },
+    {
+      "id": 1120,
+      "Name": [
+        "Superior Fast Bombers",
+        "Bombardeiros Rápidos Superiores"
+      ]
+    },
+    {
+      "id": 1121,
+      "Name": [
+        "Ultimate Attack Shuttles",
+        "Naves de Ataque Supremas"
+      ]
+    },
+    {
+      "id": 1123,
+      "Name": [
+        "Ultimate Crystal Sensors",
+        "Sensores de Cristal Supremos"
+      ]
+    },
+    {
+      "id": 1124,
+      "Name": [
+        "Improved Crystal Sensor Range",
+        "Alcance Aprimorado dos Sensores de Cristal"
+      ]
+    },
+    {
+      "id": 1125,
+      "Name": [
+        "Improved Crystal Sensor Power",
+        "Potência Aprimorada dos Sensores de Cristal"
+      ]
+    },
+    {
+      "id": 1126,
+      "Name": [
+        "Cargo Storage",
+        "Armazenamento de Carga"
+      ]
+    },
+    {
+      "id": 1127,
+      "Name": [
+        "Enhanced Cargo Storage",
+        "Armazenamento Aprimorado de Carga"
+      ]
+    },
+    {
+      "id": 1128,
+      "Name": [
+        "Advanced Fighter Bays",
+        "Hangares de Caças Avançados"
+      ]
+    }
+  ]
+}
