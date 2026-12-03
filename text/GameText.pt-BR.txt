@@ -1605,7 +1605,7 @@ Active		;Ativo
 Image		;Imagem
 Role		;Função
 Date Created		;Criado em
-Amount		;Quantidade
+Amount		;Qtd.
 Auto Design		;Atualização
 Status		;Status
 Edit		;Editar
@@ -4557,7 +4557,7 @@ Load Fleet Templates Explanation		;Selecione um arquivo de modelo de frota para 
 Save Fleet Templates		;Salvar Modelos de Frota
 Save Fleet Templates Explanation		;Digite ou selecione um nome de arquivo para salvar os modelos de frota.
 New ROLE Fleet		;Nova Frota {0}
-Ship Count		;Quantidade
+Ship Count		;Qtd.
 ROLE Fleet		;Frota {0}
 Must have at least one fleet template per fleet role		;Deve haver pelo menos um modelo de frota para cada função de frota
 Cannot delete fleet templates that are being used by fleets		;Não é possível excluir modelos de frota que estão sendo usados por frotas
