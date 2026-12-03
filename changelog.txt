@@ -1,6 +1,6 @@
 Português do Brasil (pt-BR) - changelog
 
-Next
+0.1.7 (2026-12-03)
 - A crash program in research reads "ACELERADO (2x velocidade)"; "PROGRAMA
   ACELERADO" ran over the "82% Concluído" beside it.
 - The research bonuses filter reads "Todos os Bônus" (it was "Todos os Bônus
