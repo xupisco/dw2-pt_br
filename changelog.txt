@@ -11,6 +11,8 @@ Next
   are translated when a game loads.
 - "Qtd." for a quantity on its own (the build order's field, the ship designs'
   column, fleet templates); "Quantidade" ran into the numbers.
+- A hull's bays table heads its first column "Compartimento" (it was "Tipo de
+  Compartimento", over "Padrão").
 
 0.1.6 (2026-12-03)
 - The Research update (game 2026-12-02): its new and renamed research

@@ -1472,7 +1472,7 @@ Name		;Nome
 Category		;Categoria
 Ascending		;Crescente
 Descending		;Decrescente
-Bay Type		;Tipo de Compartimento
+Bay Type		;Compartimento
 Empty		;Vazio
 VersusAbbreviation		;vs
 Bay Type, Name		;Tipo de Compartimento, Nome
