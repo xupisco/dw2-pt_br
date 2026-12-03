@@ -1962,7 +1962,7 @@ Colonies Summary		;{0} colônias em {1} sistemas, população total de {2}
 Research Stations		;Estações de Pesquisa
 New Research Locations		;Novos Locais de Pesquisa
 Research Screen		;Tela de Pesquisa
-All Research Bonuses		;Todos os Bônus de Pesquisa
+All Research Bonuses		;Todos os Bônus
 Research		;Pesquisa
 Maximum Potential Research		;Potencial Máximo de Pesquisa
 Actual Research Output		;Produção Real de Pesquisa

@@ -3,6 +3,8 @@ Português do Brasil (pt-BR) - changelog
 Next
 - A crash program in research reads "ACELERADO (2x velocidade)"; "PROGRAMA
   ACELERADO" ran over the "82% Concluído" beside it.
+- The research bonuses filter reads "Todos os Bônus" (it was "Todos os Bônus
+  de Pesquisa", on two lines).
 
 0.1.6 (2026-12-03)
 - The Research update (game 2026-12-02): its new and renamed research
