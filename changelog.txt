@@ -1,6 +1,6 @@
 Português do Brasil (pt-BR) - changelog
 
-Next
+0.1.6 (2026-12-03)
 - The Research update (game 2026-12-02): its new and renamed research
   projects (about 100), the new weapons (Feixe Dilacerador, Blaster de
   Pulso Carregado, Repetidor Transfásico Ômega and more sizes of others)
