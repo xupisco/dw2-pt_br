@@ -207,6 +207,34 @@ internal static class Data
                             Each(facility?.GameEvents);
                         }
                     }
+                    // The game keeps copies on other things too: the Ghost Fleet's "Ancient Orders" (placed at the start,
+                    // triggered at first contact) stayed in English (2026-12-03). Counted per holder in the log.
+                    var where = new List<string>();
+                    void Holders<T>(string name, IEnumerable<T> items, Func<T, GameEventList> events)
+                    {
+                        int before = placed;
+                        foreach (var x in items?.ToArray() ?? Array.Empty<T>())
+                        {
+                            if (x != null)
+                            {
+                                Each(events(x));
+                            }
+                        }
+                        if (placed > before)
+                        {
+                            where.Add($"{name} {placed - before}");
+                        }
+                    }
+                    Holders("empires", galaxy.Empires, e => e.GameEvents);
+                    Holders("ships", galaxy.Ships, s => s.GameEvents);
+                    Holders("space items", galaxy.SpaceItems, s => s.GameEvents);
+                    Holders("creatures", galaxy.Creatures, c => c.GameEvents);
+                    Holders("artifacts", galaxy.Artifacts, a => a.GameEvents);
+                    Holders("characters", galaxy.Characters, c => c.GameEvents);
+                    if (where.Count > 0)
+                    {
+                        Log.Info($"Placed events beyond planets and facilities: {string.Join(", ", where)}");
+                    }
                 }
                 int bonuses = PlanetBonuses.Apply(galaxy, forward);
                 int facilities = FacilityNames.Apply(galaxy, forward);

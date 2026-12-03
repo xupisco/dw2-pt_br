@@ -5,6 +5,10 @@ Next
   ACELERADO" ran over the "82% Concluído" beside it.
 - The research bonuses filter reads "Todos os Bônus" (it was "Todos os Bônus
   de Pesquisa", on two lines).
+- Events the game keeps on empires, ships, space items, creatures, artifacts
+  and characters are translated too: the Ghost Fleet's "Ancient Orders"
+  ("Ordens Ancestrais") came up in English. Like the ones on planets, they
+  are translated when a game loads.
 
 0.1.6 (2026-12-03)
 - The Research update (game 2026-12-02): its new and renamed research
