@@ -1,7 +1,7 @@
 # Distant Worlds 2 — Brazilian Portuguese
 
 A Brazilian Portuguese (pt-BR) translation of Distant Worlds 2, as a code mod, published on the Steam Workshop as
-**Português do Brasil (pt-BR)** and loaded with the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher).
+[**Português do Brasil (pt-BR)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3848883367). Requires the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). Tested with Distant Worlds 2 version 1.3.8.8.
 
 It only changes text. The game's data files are never copied, so game updates and balance changes keep working,
 and one version covers the base game and every DLC: entries for a DLC you don't own simply find nothing.
