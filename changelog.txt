@@ -1,5 +1,16 @@
 Português do Brasil (pt-BR) - changelog
 
+0.1.8 (2026-12-04)
+- The Frozen Ice planet type is "Congelado" (it was "Gelo Congelado") and
+  Sulphur Volcanic is "Vulcânico Sulfuroso"; the research projects, resources
+  and race texts that name them follow.
+- Messages that name a planet or moon type put the noun first: the ruins
+  message reads "(Planeta Congelado)", not "(Gelo Congelado planeta)".
+- The population policy window's title is "Política de População"; with the
+  colony's name it ran past both sides of the window.
+- The population window's growth column reads "Crescimento"; it ran into the
+  "Qtd." column beside it.
+
 0.1.7 (2026-12-03)
 - A crash program in research reads "ACELERADO (2x velocidade)"; "PROGRAMA
   ACELERADO" ran over the "82% Concluído" beside it.
