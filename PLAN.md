@@ -172,7 +172,8 @@ com crédito no README e na Workshop.
   ordem não importa) e 1 em `TextResolver.GetText` (o deles troca "Docked at X" de uma nave no estaleiro pelo texto
   dele). O nosso postfix de `GetText` passou a ter `Priority.High`, para rodar antes e não escrever por cima do dele.
   Marcadas como compatíveis no diálogo de publicar.
-- [x] **Anotado pelo Leandro (2026-12-04), feito para a próxima versão (não publicado):**
+- [x] **0.1.8 publicada** (2026-12-04, assinada; manifestos e `hooks.json` instalados iguais aos do repositório, o launcher não gravou claim nova para os construtores de `EmpireMessage`): Congelado, Vulcânico Sulfuroso, "(Planeta Congelado)" nas mensagens, Política de População, Crescimento. Falta ver no log uma linha "Orb type: in text" quando sair uma mensagem com tipo de planeta.
+- [x] **Anotado pelo Leandro (2026-12-04), publicado na 0.1.8:**
   - "Frozen Ice" virou **"Congelado"** (era "Gelo Congelado", redundante; o `OrbTypeDescription.json` já dizia
     "Planeta Congelado"), e "Sulphur Volcanic" virou **"Vulcânico Sulfuroso"** (era "Vulcânica de Enxofre", feminino,
     fora do par com "Planeta Vulcânico Sulfuroso"). Junto: "Desenvolvimento Harmonioso de Mundos Congelados",
