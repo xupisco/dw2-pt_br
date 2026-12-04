@@ -172,3 +172,19 @@ com crédito no README e na Workshop.
   ordem não importa) e 1 em `TextResolver.GetText` (o deles troca "Docked at X" de uma nave no estaleiro pelo texto
   dele). O nosso postfix de `GetText` passou a ter `Priority.High`, para rodar antes e não escrever por cima do dele.
   Marcadas como compatíveis no diálogo de publicar.
+- [x] **Anotado pelo Leandro (2026-12-04), feito para a próxima versão (não publicado):**
+  - "Frozen Ice" virou **"Congelado"** (era "Gelo Congelado", redundante; o `OrbTypeDescription.json` já dizia
+    "Planeta Congelado"), e "Sulphur Volcanic" virou **"Vulcânico Sulfuroso"** (era "Vulcânica de Enxofre", feminino,
+    fora do par com "Planeta Vulcânico Sulfuroso"). Junto: "Desenvolvimento Harmonioso de Mundos Congelados",
+    "...de Pradarias" (era "de Campos", fora do nome do tipo) e "...Carbonáceo" (era "Harmônico"); "mundos
+    congelados" no Terálio e nos Attarions; Zenox e Naxxilianos em `Race.json`.
+  - A ordem "(X planeta)": o jogo monta o tipo + a palavra "planeta" em minúscula no código da mensagem (os corpos
+    dos métodos do jogo não podem ser lidos, só vistos rodando). `OrbNames` agora tem um postfix nos construtores de
+    `EmpireMessage` que troca "<tipo> planeta/lua" (tipos que o jogo conhece, já traduzidos) pelo texto completo do
+    `OrbTypeDescription.json`: "(Congelado planeta)" -> "(Planeta Congelado)". Vale para toda mensagem nova; as já
+    criadas ficam como foram escritas. Falta conferir no jogo ("Orb type: in text" no log) e, antes de publicar,
+    ver se o launcher pede claim nova para os construtores de `EmpireMessage`.
+  - Título da janela de política de população: **"Política de População"**, sem o nome da colônia (já está
+    selecionada; o jogo passa o nome e a frase sem `{0}` o ignora; o `check-text.ps1` aponta esse placeholder de
+    propósito). Na janela de população, a coluna "Growth Rate" virou **"Crescimento"** ("Taxa de Crescimento"
+    encostava no "Qtd." ao lado).

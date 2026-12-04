@@ -3313,7 +3313,7 @@ ColonyPopulationPolicyType Enslave Explanation		;Escravizar esta raça nesta col
 ColonyPopulationPolicyType Exterminate Explanation		;Exterminar esta raça nesta colônia.\n\nO extermínio terá um [BAD]impacto negativo extremo em nossa reputação[/BAD]. Também causará [BAD]extrema agitação em nossas outras colônias com esta raça[/BAD].
 
 Colony Population Policy		;Política de População da Colônia
-Population Policy for COLONY		;Política de População para {0}
+Population Policy for COLONY		;Política de População
 Apply this policy to all colonies		;Aplicar esta política a todas as colônias
 Apply Policy to All Colonies		;Aplicar Política a Todas as Colônias
 Are you sure you want to apply this population policy to all the colonies in your empire		;Tem certeza de que deseja aplicar esta política de população a todas as colônias do seu império?
@@ -4757,7 +4757,7 @@ Annual Bonus Income		;Renda Anual com Bônus
 
 Population Growth Rate Explanation		;A taxa de crescimento não inclui perdas por desastres ou emigração. Tampouco inclui ganhos por imigração.
 Population at COLONY		;População em {0}
-Growth Rate		;Taxa de Crescimento
+Growth Rate		;Crescimento
 
 Weapon Facilities		;Instalações de Armas
 Fighter Base		;Base de Caças

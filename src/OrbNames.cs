@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using DistantWorlds.Types;
 using HarmonyLib;
 
@@ -59,6 +60,89 @@ internal static class OrbNames
             }
         }
         Log.Info($"Orb type texts: {patched} drawing methods watched");
+        // Messages build the type inline too, with the noun in lower case: "(Frozen Ice planet)" in the ruins
+        // message came out "(Gelo Congelado planeta)" (Leandro, 2026-12-04). Fixed once, as the message is made.
+        int ctors = 0;
+        foreach (var c in AccessTools.GetDeclaredConstructors(typeof(EmpireMessage)).Where(c => !c.IsStatic && c.GetParameters().Length > 0))
+        {
+            harmony.Patch(c, postfix: new HarmonyMethod(typeof(OrbNames), nameof(MessagePostfix)));
+            ctors++;
+        }
+        Log.Info($"Orb type texts: {ctors} message constructors watched");
+    }
+
+    private static Regex inText;
+    private static int inTextCount = -1;
+
+    private static void MessagePostfix(EmpireMessage __instance)
+    {
+        if (__instance == null)
+        {
+            return;
+        }
+        try
+        {
+            __instance.Title = FixInText(__instance.Title);
+            __instance.Text = FixInText(__instance.Text);
+        }
+        catch
+        {
+        }
+    }
+
+    /// <summary>
+    /// "&lt;type&gt; planeta" / "&lt;type&gt; lua" anywhere in a longer text, for the types the game knows, becomes the
+    /// full Portuguese text: "Congelado planeta" -> "Planeta Congelado".
+    /// </summary>
+    public static string FixInText(string text)
+    {
+        if (string.IsNullOrEmpty(text) || !EnsureTypes())
+        {
+            return text;
+        }
+        if (inText == null || inTextCount != typeCount)
+        {
+            string names = string.Join("|", typeByName.Keys.OrderByDescending(n => n.Length).Select(Regex.Escape));
+            string nouns = string.Join("|", new[] { planetNoun, moonNoun }.SelectMany(n => new[] { n, n.ToLowerInvariant() }).Distinct().Select(Regex.Escape));
+            inText = new Regex($@"\b(?<type>{names}) (?<noun>{nouns})\b", RegexOptions.CultureInvariant);
+            inTextCount = typeCount;
+        }
+        return inText.Replace(text, m =>
+        {
+            string category = string.Equals(m.Groups["noun"].Value, planetNoun, StringComparison.OrdinalIgnoreCase) ? "Planet" : "Moon";
+            if (typeByName.TryGetValue(m.Groups["type"].Value, out int id) && table.TryGetValue((category, id), out string full))
+            {
+                Note($"in text [{m.Value}] -> [{full}]");
+                return full;
+            }
+            return m.Value;
+        });
+    }
+
+    /// <summary>The nouns and the game's type names (translated by Data), rebuilt when the type list changes.</summary>
+    private static bool EnsureTypes()
+    {
+        planetNoun ??= TextResolver.GetText("Planet");
+        moonNoun ??= TextResolver.GetText("Moon");
+        var types = Galaxy.OrbTypesStatic;
+        if (types == null || string.IsNullOrEmpty(planetNoun) || string.IsNullOrEmpty(moonNoun))
+        {
+            return false;
+        }
+        if (typeByName == null || types.Count != typeCount)
+        {
+            var map = new Dictionary<string, int>();
+            foreach (var t in types)
+            {
+                if (t?.Name != null)
+                {
+                    map.TryAdd(t.Name, t.OrbTypeId);
+                }
+            }
+            typeByName = map;
+            typeCount = types.Count;
+        }
+        return typeByName.Count > 0;
     }
 
     private static string planetNoun, moonNoun;
@@ -74,31 +158,15 @@ internal static class OrbNames
         }
         try
         {
-            planetNoun ??= TextResolver.GetText("Planet");
-            moonNoun ??= TextResolver.GetText("Moon");
+            if (!EnsureTypes())
+            {
+                return;
+            }
             string category = text.EndsWith(" " + planetNoun, StringComparison.Ordinal) ? "Planet"
                 : text.EndsWith(" " + moonNoun, StringComparison.Ordinal) ? "Moon" : null;
             if (category == null)
             {
                 return;
-            }
-            var types = Galaxy.OrbTypesStatic;
-            if (types == null)
-            {
-                return;
-            }
-            if (typeByName == null || types.Count != typeCount)
-            {
-                var map = new Dictionary<string, int>();
-                foreach (var t in types)
-                {
-                    if (t?.Name != null)
-                    {
-                        map.TryAdd(t.Name, t.OrbTypeId);
-                    }
-                }
-                typeByName = map;
-                typeCount = types.Count;
             }
             string noun = category == "Planet" ? planetNoun : moonNoun;
             string typeName = text.Substring(0, text.Length - noun.Length - 1);
