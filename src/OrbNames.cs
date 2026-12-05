@@ -60,6 +60,35 @@ internal static class OrbNames
             }
         }
         Log.Info($"Orb type texts: {patched} drawing methods watched");
+        // The controls' own text methods (DWControl.DrawText..., SelectionPanel.DrawTextWithHotspot), by the names
+        // of their string parameters.
+        int controls = 0;
+        foreach (var type in new[] { typeof(DistantWorlds.UI.DWControl), typeof(DistantWorlds.UI.SelectionPanel) })
+        {
+            foreach (var m in AccessTools.GetDeclaredMethods(type))
+            {
+                if (m.IsStatic || m.IsAbstract || !m.Name.StartsWith("DrawText", StringComparison.Ordinal))
+                {
+                    continue;
+                }
+                var names = m.GetParameters().Where(p => p.ParameterType == typeof(string) || p.ParameterType == typeof(string[]))
+                    .Select(p => p.Name).ToHashSet();
+                string prefix = m.GetParameters().Any(p => p.Name == "text" && p.ParameterType == typeof(string[])) ? nameof(SpacedPrefix)
+                    : names.SetEquals(new[] { "text", "hotspotText" }) ? nameof(HotspotTextPrefix)
+                    : names.SetEquals(new[] { "text" }) ? nameof(ControlTextPrefix)
+                    : names.SetEquals(new[] { "leftAlignedText", "rightAlignedText" }) ? nameof(LeftRightPrefix)
+                    : names.SetEquals(new[] { "leftAlignedText", "centerAlignedText", "rightAlignedText" }) ? nameof(LeftCenterRightPrefix)
+                    : null;
+                if (prefix == null)
+                {
+                    Log.Warn($"Orb type texts: {type.Name}.{m.Name} not watched (string parameters: {string.Join(", ", names)})");
+                    continue;
+                }
+                harmony.Patch(m, prefix: new HarmonyMethod(typeof(OrbNames), prefix));
+                controls++;
+            }
+        }
+        Log.Info($"Orb type texts: {controls} control text methods watched");
         // Messages build the type inline too, with the noun in lower case: "(Frozen Ice planet)" in the ruins
         // message came out "(Gelo Congelado planeta)" (Leandro, 2026-12-04). Fixed once, as the message is made.
         int ctors = 0;
@@ -149,35 +178,81 @@ internal static class OrbNames
     private static Dictionary<string, int> typeByName;
     private static int typeCount = -1;
 
-    private static void DrawTextPrefix(ref string text)
+    private static void DrawTextPrefix(ref string text) => text = FixDrawn(text, "drawn");
+
+    // The game's controls draw some text through their own methods, not DrawingHelper's: the selected planet's
+    // panel (SelectionPanel.RenderOrb) draws its type line as a hotspot that opens the Galactopedia, and it read
+    // "Floresta Lua" (Leandro, 2026-12-05). The same fixes, on the text and on the hotspot's hover text.
+    private static void ControlTextPrefix(ref string text) => text = FixDrawn(text, "control");
+
+    private static void HotspotTextPrefix(ref string text, ref string hotspotText)
     {
-        text = Unknowns.Fix(text);   // "Estrela Desconhecido" -> "Estrela Desconhecida", in any drawn text
-        if (text == null || text.Length > 60 || text.Length < 4)
+        text = FixDrawn(text, "hotspot");
+        hotspotText = FixDrawn(hotspotText, "hotspot tip");
+    }
+
+    private static void LeftRightPrefix(ref string leftAlignedText, ref string rightAlignedText)
+    {
+        leftAlignedText = FixDrawn(leftAlignedText, "control");
+        rightAlignedText = FixDrawn(rightAlignedText, "control");
+    }
+
+    private static void LeftCenterRightPrefix(ref string leftAlignedText, ref string centerAlignedText, ref string rightAlignedText)
+    {
+        leftAlignedText = FixDrawn(leftAlignedText, "control");
+        centerAlignedText = FixDrawn(centerAlignedText, "control");
+        rightAlignedText = FixDrawn(rightAlignedText, "control");
+    }
+
+    private static void SpacedPrefix(string[] text)
+    {
+        if (text == null)
         {
             return;
+        }
+        for (int i = 0; i < text.Length; i++)
+        {
+            text[i] = FixDrawn(text[i], "control");
+        }
+    }
+
+    /// <summary>
+    /// The fixes for a text about to be drawn: "Estrela Desconhecido" -> "Estrela Desconhecida", and a text that
+    /// is a known type plus the noun ("Floresta Lua") -> the full text ("Lua Florestal"), or the noun moved to the
+    /// front for a type missing from the table.
+    /// </summary>
+    public static string FixDrawn(string text, string where)
+    {
+        text = Unknowns.Fix(text);
+        if (text == null || text.Length > 60 || text.Length < 4)
+        {
+            return text;
         }
         try
         {
             if (!EnsureTypes())
             {
-                return;
+                return text;
             }
             string category = text.EndsWith(" " + planetNoun, StringComparison.Ordinal) ? "Planet"
                 : text.EndsWith(" " + moonNoun, StringComparison.Ordinal) ? "Moon" : null;
             if (category == null)
             {
-                return;
+                return text;
             }
             string noun = category == "Planet" ? planetNoun : moonNoun;
             string typeName = text.Substring(0, text.Length - noun.Length - 1);
-            if (typeByName.TryGetValue(typeName, out int id) && table.TryGetValue((category, id), out string full))
+            if (!typeByName.TryGetValue(typeName, out int id))
             {
-                Note($"drawn [{text}] -> [{full}]");
-                text = full;
+                return text;
             }
+            string full = table.TryGetValue((category, id), out string found) ? found : noun + " " + typeName;
+            Note($"{where} [{text}] -> [{full}]");
+            return full;
         }
         catch
         {
+            return text;
         }
     }
 

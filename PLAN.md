@@ -189,3 +189,13 @@ com crédito no README e na Workshop.
     selecionada; o jogo passa o nome e a frase sem `{0}` o ignora; o `check-text.ps1` aponta esse placeholder de
     propósito). Na janela de população, a coluna "Growth Rate" virou **"Crescimento"** ("Taxa de Crescimento"
     encostava no "Qtd." ao lado).
+- [ ] **Painel do planeta selecionado (2026-12-05, instalado, falta conferir no jogo):** a linha do tipo saía "Floresta
+  Lua" (Ehewosser). O `SelectionPanel.RenderOrb` não usa o `ResolveOrbTypeDescription` nem desenha pelo
+  `DrawingHelper`: a linha deve ser um hotspot (abre a Galactopédia) desenhado por `SelectionPanel.DrawTextWithHotspot`, e o
+  `DWControl` tem os seus `DrawText`/`DrawTextLeftRight`/`DrawTextLeftCenterRight`/`DrawTextSpaced` (métodos de
+  instância). `OrbNames` agora tem prefixos neles, pelos nomes dos parâmetros de texto (o do hotspot também corrige o
+  texto da dica), com o mesmo `FixDrawn` do `DrawingHelper`: "Desconhecida", a tabela do `OrbTypeDescription.json` e,
+  para tipo fora da tabela, o substantivo na frente (antes o `DrawingHelper` só usava a tabela). O log diz "control
+  text methods watched" (esperado 11) e "Orb type: hotspot [...]" / "control [...]" quando corrige. Conferir um
+  planeta e uma lua no painel; antes de publicar, ver se o launcher pede claim nova (Settings Keeper ou outro mod
+  nesses métodos).
