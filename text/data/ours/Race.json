@@ -3,6 +3,20 @@
   "idMember": "RaceId",
   "items": [
     {
+      "id": 3,
+      "DeclareWarWarningMessage": [
+        "\n\t\t\t[HL]Penalty Clauses[/HL]\\nDeclaring war on this Haakonish empire will give us an additional [BAD]-10 reputation penalty[/BAD].\\n\\nIt will also cause any [BAD]Independent Colonies to cancel their trade treaties with us[/BAD] if they also have trade treaties with this Haakonish empire",
+        "\n\t\t\t[HL]Cláusulas de Penalidade[/HL]\\nDeclarar guerra contra este império Haakonish nos dará uma [BAD]penalidade adicional de -10 de reputação[/BAD].\\n\\nIsso também fará com que todas as [BAD]Colônias Independentes cancelem seus tratados comerciais conosco[/BAD] se também tiverem tratados comerciais com este império Haakonish"
+      ]
+    },
+    {
+      "id": 3,
+      "DeclareWarWarningMessage": [
+        "[HL]Penalty Clauses[/HL]\\nDeclaring war on this Haakonish empire will give us an additional [BAD]-10 reputation penalty[/BAD].\\n\\nIt will also cause any [BAD]Independent Colonies to cancel their trade treaties with us[/BAD] if they also have trade treaties with this Haakonish empire",
+        "[HL]Cláusulas de Penalidade[/HL]\\nDeclarar guerra contra este império Haakonish nos dará uma [BAD]penalidade adicional de -10 de reputação[/BAD].\\n\\nIsso também fará com que todas as [BAD]Colônias Independentes cancelem seus tratados comerciais conosco[/BAD] se também tiverem tratados comerciais com este império Haakonish"
+      ]
+    },
+    {
       "id": 0,
       "FeatureExplanations#0": [
         "[HL]Great Art Exposition:[/HL] When you sign a Free Trade Agreement or build a new Resort Base obtain a 2 year boost to Trade and Tourism income throughout your empire along with a boost to Colony income and Tourism for the colony where the Great Art Exposition is held. Cannot trigger more than once every 5 years",

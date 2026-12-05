@@ -2,6 +2,10 @@
   "type": "Government",
   "idMember": "GovernmentId",
   "items": [
+    { "id": null, "CabinetTitle": [ "Cabinet", "Gabinete" ] },
+    { "id": null, "CabinetTitle": [ "Noble Council", "Conselho dos Nobres" ] },
+    { "id": null, "CabinetTitle": [ "War Council", "Conselho de Guerra" ] },
+    { "id": null, "CabinetTitle": [ "Panel of Experts", "Painel de Especialistas" ] },
     { "id": null, "Name": [ "Pirate Raider", "Pirata Incursor" ] },
     { "id": null, "Name": [ "Zombie Hive", "Colmeia Zumbi" ] },
     { "id": null, "Name": [ "Ancient Mortalen Planet Destroyer", "Destruidor de Planetas Mortalen Ancestral" ] },

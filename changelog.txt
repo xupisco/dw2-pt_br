@@ -7,7 +7,12 @@ Português do Brasil (pt-BR) - changelog
   "destroyed" and "damaged", are translated again (since 0.0.7 their keys had
   the wrong case).
 - The diplomacy factors from a race's language research ("Your knowledge of
-  our language...") are translated, also in games already saved.
+  our language...") are translated, also in games already saved; so is the
+  reputation penalty for declaring war on the Haakonish.
+- Translated: the descriptions of Hekretos Fever, Dekara Virus and Merturov
+  Plague, the Hive Destroyer and Hive Frigate hulls, the governments' cabinet
+  names (Gabinete, Conselho dos Nobres...) and the warning before declaring
+  war on the Haakonish.
 
 0.1.8 (2026-12-04)
 - The Frozen Ice planet type is "Congelado" (it was "Gelo Congelado") and

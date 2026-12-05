@@ -2,6 +2,9 @@
   "type": "ShipHull",
   "idMember": "ShipHullId",
   "items": [
+    { "id": 1118, "Name": [ "Hive Destroyer", "Destroyer da Colmeia" ] },
+    { "id": 1119, "Name": [ "Hive Destroyer", "Destroyer da Colmeia" ] },
+    { "id": 1120, "Name": [ "Hive Frigate", "Fragata da Colmeia" ] },
     {
       "id": null,
       "Name": [

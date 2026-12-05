@@ -1,0 +1,27 @@
+{
+  "type": "ColonyEventDefinition",
+  "idMember": "ColonyEventDefinitionId",
+  "items": [
+    {
+      "id": 6,
+      "Description": [
+        "Hekretos Fever is a deadly infection that attacks the internal organs, causing rapid degeneration and death. An outbreak of Hekretos Fever typically lasts about 1-2 years.",
+        "A Febre Hekretos é uma infecção mortal que ataca os órgãos internos, causando degeneração rápida e morte. Um surto de Febre Hekretos costuma durar de 1 a 2 anos."
+      ]
+    },
+    {
+      "id": 7,
+      "Description": [
+        "Dekara Virus is a very painful disease that slowly cripples the central nervous system of any creature it infects, ultimately leading to death. An outbreak of Dekara Virus typically lasts about 1-3 years.",
+        "O Vírus Dekara é uma doença muito dolorosa que aos poucos incapacita o sistema nervoso central de qualquer criatura que infecta, levando por fim à morte. Um surto de Vírus Dekara costuma durar de 1 a 3 anos."
+      ]
+    },
+    {
+      "id": 9,
+      "Description": [
+        "Merturov Plague is the most deadly disease in the known galaxy. It swiftly eats the brain of the infected creature, progressively causing insanity, immobilization and eventual death. Merturov Plague is a highly resilient air-borne virus, and is thus very infectious. An outbreak of Merturov Plague typically lasts 1-2 years.",
+        "A Peste de Merturov é a doença mais mortal da galáxia conhecida. Ela devora rapidamente o cérebro da criatura infectada, causando aos poucos loucura, imobilidade e, por fim, a morte. A Peste de Merturov é um vírus transmitido pelo ar, muito resistente e, por isso, muito contagioso. Um surto de Peste de Merturov costuma durar de 1 a 2 anos."
+      ]
+    }
+  ]
+}
