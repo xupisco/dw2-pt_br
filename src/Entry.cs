@@ -77,6 +77,7 @@ internal static class Core
         }
         try
         {
+            DrawnTexts.Load(Path.Combine(ModDir, "text", "Drawn.pt-BR.txt"));
             OrbNames.Load(Path.Combine(ModDir, "text", "OrbTypeDescription.json"));
             OrbNames.Install(new Harmony("dw2ptbr.orbnames"));
             Log.Info("Installed: orb type texts");

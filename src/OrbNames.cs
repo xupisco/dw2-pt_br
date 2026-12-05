@@ -223,7 +223,7 @@ internal static class OrbNames
     /// </summary>
     public static string FixDrawn(string text, string where)
     {
-        text = Unknowns.Fix(text);
+        text = Unknowns.Fix(DrawnTexts.Fix(text));
         if (text == null || text.Length > 60 || text.Length < 4)
         {
             return text;

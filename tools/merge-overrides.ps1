@@ -6,7 +6,9 @@ $over = Join-Path $PSScriptRoot '..\text\GameText.pt-BR.overrides.txt'
 function Key([string]$line) { $i = $line.IndexOf(';'); if ($i -gt 0) { $line.Substring(0, $i).Trim() } else { $null } }
 
 $lines = [System.Collections.Generic.List[string]]::new([IO.File]::ReadAllLines($main))
-$index = @{}
+# Keys are case-sensitive in the game ("disabled" and "Disabled" are two texts); a PowerShell @{} is not, and put
+# the 0.0.7 overrides for Destroyed/Disabled/Damaged on the lowercase keys' lines.
+$index = [System.Collections.Generic.Dictionary[string, int]]::new([StringComparer]::Ordinal)
 for ($i = 0; $i -lt $lines.Count; $i++) { $k = Key $lines[$i]; if ($k -and -not $index.ContainsKey($k)) { $index[$k] = $i } }
 $replaced = 0; $added = 0
 foreach ($line in [IO.File]::ReadAllLines($over)) {

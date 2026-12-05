@@ -1,0 +1,21 @@
+namespace DW2PtBr;
+
+/// <summary>
+/// English texts the game keeps in the save and draws as they are, with no text key: the diplomacy factors a race's
+/// language research leaves in each relation (ResearchProjectDefinition.DiplomacyFactors, copied by
+/// Empire.AddDiplomacyIncidents). Translating the research definitions would reach only new research and would write
+/// Portuguese into the save, so the whole text is swapped as it is drawn (text\Drawn.pt-BR.txt, English;Portuguese).
+/// </summary>
+internal static class DrawnTexts
+{
+    private static Dictionary<string, string> table = new();
+
+    public static void Load(string path)
+    {
+        table = File.Exists(path) ? Text.Parse(path) : new Dictionary<string, string>();
+        Log.Info($"Drawn texts: {table.Count}");
+    }
+
+    public static string Fix(string text) =>
+        text != null && table.Count > 0 && table.TryGetValue(text, out string pt) ? pt : text;
+}

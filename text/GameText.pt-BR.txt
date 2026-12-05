@@ -247,8 +247,8 @@ Docked		;Atracados
 Awaiting Construction		;Aguardando Construção
 Onboard		;A bordo
 Components		;Componentes
-Destroyed		;Destruídos
-Disabled		;Inativos
+destroyed		;destruídos
+disabled		;desativado
 All components normal		;Todos os componentes normais
 Fleet		;Frota
 
@@ -1482,7 +1482,7 @@ Bay Type, Category, Family, Size		;Tipo de Compartimento, Categoria, Família, T
 Crew		;Tripulação
 Highest Tech Level		;Nível Tecnológico Máximo
 Lowest Tech Level		;Nível Tecnológico Mínimo
-Damaged		;Avariados
+damaged		;danificado
 Peak Weapons Energy Usage		;Uso Máximo de Energia das Armas
 Maximum Engine Energy Usage		;Uso Máximo de Energia dos Motores
 Standard		;Padrão
