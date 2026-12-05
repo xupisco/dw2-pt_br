@@ -1,5 +1,9 @@
 Português do Brasil (pt-BR) - changelog
 
+0.1.9 (2026-12-05)
+- The selected planet's panel puts the noun first in the type line: "Lua
+  Florestal", not "Floresta Lua".
+
 0.1.8 (2026-12-04)
 - The Frozen Ice planet type is "Congelado" (it was "Gelo Congelado") and
   Sulphur Volcanic is "Vulcânico Sulfuroso"; the research projects, resources
