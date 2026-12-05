@@ -189,6 +189,7 @@ com crédito no README e na Workshop.
     selecionada; o jogo passa o nome e a frase sem `{0}` o ignora; o `check-text.ps1` aponta esse placeholder de
     propósito). Na janela de população, a coluna "Growth Rate" virou **"Crescimento"** ("Taxa de Crescimento"
     encostava no "Qtd." ao lado).
+- [x] **0.1.9 publicada** (2026-12-05, assinada, junto com o Overview 0.9.2-beta; manifestos e `hooks.json` instalados iguais aos do repositório, só as quebras de linha no `mod.json`): "[DISABLED]", "destroyed" e "damaged" de volta (chaves com a caixa errada desde a 0.0.7; o `merge-overrides.ps1` agora compara com caixa), fatores de diplomacia da pesquisa de idioma e a penalidade dos Haakonish (`Drawn.pt-BR.txt`), doenças, cascos Hive, gabinetes de governo, aviso de guerra dos Haakonish, Undermine como "Enfraquecer", tipo do planeta selecionado com o substantivo na frente. Ficou para depois: o ordinal em inglês no nome das tropas ("1st Brigada de Tropas de Choque").
 - [ ] **Painel do planeta selecionado (2026-12-05, instalado, falta conferir no jogo):** a linha do tipo saía "Floresta
   Lua" (Ehewosser). O `SelectionPanel.RenderOrb` não usa o `ResolveOrbTypeDescription` nem desenha pelo
   `DrawingHelper`: a linha deve ser um hotspot (abre a Galactopédia) desenhado por `SelectionPanel.DrawTextWithHotspot`, e o
