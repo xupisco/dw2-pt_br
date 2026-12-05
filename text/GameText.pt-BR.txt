@@ -5163,7 +5163,7 @@ DiplomaticStrategy Defend		;Defender
 DiplomaticStrategy Raid		;Incursão
 DiplomaticStrategy Neutral		;Neutro
 DiplomaticStrategy Neutral Independent		;Ignorar
-DiplomaticStrategy Undermine		;Minar
+DiplomaticStrategy Undermine		;Enfraquecer
 
 DiplomaticStrategy Colonization		;Diplomacia levando à Colonização pacífica
 DiplomaticStrategy Eliminate		;Eliminar
@@ -5177,7 +5177,7 @@ DiplomaticStrategy Explanation Conquer		;A estratégia Conquistar significa que 
 DiplomaticStrategy Explanation Defend		;A estratégia Defender significa que seu império se preparará para se defender de agressões esperadas deste império, posicionando frotas defensivas em alvos vulneráveis. Você também realizará uma ampla gama de missões de espionagem e possivelmente algumas missões de sabotagem contra este império.
 DiplomaticStrategy Explanation Raid		;A estratégia Incursão significa que sua facção pirata estará disposta a fazer incursões nas colônias e bases deles. Você também tentará extorquir impérios não piratas com acordos de proteção.
 DiplomaticStrategy Explanation Neutral		;A estratégia Neutro significa que seu império tem maior probabilidade de trabalhar em direção a tratados comerciais e Tratados de Não Agressão. Normalmente, você estará disposto a realizar uma ampla gama de missões de espionagem contra este império, mas nenhuma missão de sabotagem.
-DiplomaticStrategy Explanation Undermine		;A estratégia Minar significa que seu império realizará um conjunto completo de missões de espionagem e sabotagem contra este império em um esforço para enfraquecê-lo secretamente.
+DiplomaticStrategy Explanation Undermine		;A estratégia Enfraquecer significa que seu império realizará um conjunto completo de missões de espionagem e sabotagem contra este império em um esforço para enfraquecê-lo secretamente.
 
 
 DiplomaticStrategy Explanation Befriend Pirate		;A estratégia Fazer Amizade significa que seu império tem maior probabilidade de trabalhar em direção a Tratados de Reabastecimento Militar. Você também só realizará missões de espionagem de baixo nível contra este império (roubo de dados de mapa).
