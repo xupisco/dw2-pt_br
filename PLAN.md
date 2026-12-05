@@ -199,3 +199,12 @@ com crédito no README e na Workshop.
   text methods watched" (esperado 11) e "Orb type: hotspot [...]" / "control [...]" quando corrige. Conferir um
   planeta e uma lua no painel; antes de publicar, ver se o launcher pede claim nova (Settings Keeper ou outro mod
   nesses métodos).
+- [ ] **Frases de localização das ruínas (2026-12-05, sem exemplo ainda):** `OrbType.RuinLocationDescriptions` (85
+  ocorrências, 45 frases: "lie deep in a dense forest", "sit on a rocky mountain outcrop") não são traduzidas. Servem
+  às ruínas espalhadas ao acaso na criação da galáxia: `PlanetaryFacility.GenerateRuinDescription(Orb)` (corpo
+  protegido) monta a descrição, guardada na ruína (`_Description`) e no save. Há a chave `Ruin Location Description`
+  ("{0} at the {1} {2} {3} in the {4} system"), mas não se sabe se a frase entra nela. As ruínas de evento ("Ruínas
+  da Cidade Ancestral Humana") não têm descrição. Falta ver no jogo a dica de uma ruína comum para saber a montagem;
+  aí traduzir as 45 (no `RuinLocationDescriptions#i` do `OrbType` para galáxias novas e no desenho, como o
+  `Drawn.pt-BR.txt`, para as já salvas). Levantamento da mesma data: `ComponentDefinition.Family` ("Rail Guns") ficou
+  de fora, sem lugar conhecido na tela.
