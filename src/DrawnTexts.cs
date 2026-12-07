@@ -4,7 +4,9 @@ namespace DW2PtBr;
 /// English texts the game keeps in the save and draws as they are, with no text key: the diplomacy factors a race's
 /// language research leaves in each relation (ResearchProjectDefinition.DiplomacyFactors, copied by
 /// Empire.AddDiplomacyIncidents), and the reputation penalty for declaring war on the Haakonish
-/// (Race.WarDeclaredAgainstUsReputationImpactDescription, kept in Empire.Reputation). Translating the research definitions would reach only new research and would write
+/// (Race.WarDeclaredAgainstUsReputationImpactDescription, kept in Empire.Reputation), and the factors events leave
+/// (GameEvent actions AddEmpireIncidentFactorGeneral and ChangeEmpireReputation: "You dismissed our ancient legends
+/// of unity."), already in the save when the event fired in English. Translating the research definitions would reach only new research and would write
 /// Portuguese into the save, so the whole text is swapped as it is drawn (text\Drawn.pt-BR.txt, English;Portuguese).
 /// </summary>
 internal static class DrawnTexts

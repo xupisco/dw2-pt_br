@@ -3,3 +3,37 @@ Your knowledge of our culture and customs improves our relations.		;Seu conhecim
 Your knowledge of our history and traditions has impressed us.		;Seu conhecimento da nossa história e das nossas tradições nos impressionou.
 You understand our ways as completely as any alien ever could.		;Você entende nossos costumes tão bem quanto qualquer alienígena poderia.
 Penalty Clauses impacted our reputation when we declared war on a Haakonish empire		;As Cláusulas de Penalidade afetaram nossa reputação quando declaramos guerra contra um império Haakonish
+Ancient History		;História Antiga
+Negotiations went sour		;As negociações azedaram
+We appreciate your assistance		;Agradecemos sua assistência
+We appreciate your cleverness		;Apreciamos sua esperteza
+We appreciate your diplomatic efforts		;Apreciamos seus esforços diplomáticos
+We appreciate your mediation attempt		;Apreciamos sua tentativa de mediação
+We are suspicious of you!		;Estamos desconfiados de vocês!
+We believe you are selfish and secretive		;Acreditamos que vocês são egoístas e reservados
+We came to an honorable agreement		;Chegamos a um acordo honroso
+We fear what you have become.		;Tememos o que você se tornou.
+We feel you have much to teach us		;Sentimos que vocês têm muito a nos ensinar
+We may have misjudged you		;Talvez tenhamos julgado vocês mal
+We remember your past crimes.		;Lembramos dos seus crimes passados.
+We suspect you of spying on us		;Suspeitamos que vocês estejam nos espionando
+Xenophobic Riots		;Tumultos Xenófobos
+You accepted our offer of friendship.		;Vocês aceitaram nossa oferta de amizade.
+You are not the Boskara Supremacy		;Vocês não são a Supremacia Boskara
+You are not the right Boskara		;Você não é o Boskara correto
+You assisted our lost ship		;Você ajudou nossa nave perdida
+You cling to your inferior ways		;Vocês se agarram aos seus modos inferiores
+You demanded a refund		;Você exigiu um reembolso
+You denounced our rivals		;Você denunciou nossos rivais
+You denounced us!		;Você nos denunciou!
+You destroyed our lost ship		;Você destruiu nossa nave perdida
+You dismissed our ancient legends of unity.		;Você rejeitou nossas antigas lendas de união.
+You follow a false path.		;Você segue um caminho falso.
+You have purchased explorer rights from us.		;Você adquiriu direitos de exploração conosco.
+You insulted our honor		;Vocês insultaram nossa honra
+You invested in us		;Vocês investiram em nós
+You know how this works		;Você sabe como isso funciona
+You refused our perfectly reasonable bribe.		;Você recusou nosso suborno perfeitamente razoável.
+You refused to help us		;Você se recusou a nos ajudar
+You rejected our offer of friendship.		;Vocês rejeitaram nossa oferta de amizade.
+You stole our technology!		;Vocês roubaram nossa tecnologia!
