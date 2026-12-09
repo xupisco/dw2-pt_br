@@ -2274,6 +2274,13 @@
         "We have discovered a ruin on {0} in the ancient Mortalen home system.\n        \nCareful study of the ruins has revealed information on two technologies. We can now work toward understanding the research projects 'Super Beams' and 'Planet Destroyer'.\n\nThese projects will give us the ability to construct a mighty Planet Destroyer.",
         "Descobrimos uma ruína em {0} no antigo sistema natal dos Mortalen.\n        \nUm estudo cuidadoso das ruínas revelou informações sobre duas tecnologias. Agora podemos trabalhar para compreender os projetos de pesquisa 'Superfeixes' e 'Destruidor de Planetas'.\n\nEsses projetos nos darão a capacidade de construir um poderoso Destruidor de Planetas."
       ]
+    },
+    {
+      "id": "Neighbour System Reach Out Choice (Ikkuro)",
+      "TriggerActions#0.Description": [
+        "Our operatives have attempted to reach out to the Dhayut of Damazy who are still loyal to us and who appreciate what our ancestors did for them. There may be more of these than the Web of Destiny would like to believe. Many of the loyalists are in positions of power, and they are willing to fight for our side.\n\n3 of their newly constructed destroyers have been stolen by these loyalists and are now under our control.",
+        "Nossos agentes tentaram entrar em contato com os Dhayut de Damazy que ainda são leais a nós e que apreciam o que nossos ancestrais fizeram por eles. Pode haver mais desses do que a Teia do Destino gostaria de admitir. Muitos dos lealistas ocupam posições de poder e estão dispostos a lutar ao nosso lado.\n\n3 de seus novos destroyers foram roubados por esses lealistas e agora estão sob nosso controle."
+      ]
     }
   ]
 }

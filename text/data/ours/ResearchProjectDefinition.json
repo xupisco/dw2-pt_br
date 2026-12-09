@@ -143,6 +143,13 @@
       ]
     },
     {
+      "id": 359,
+      "Name": [
+        "Improved Destroyers",
+        "Destroyers Aprimorados"
+      ]
+    },
+    {
       "id": 409,
       "Name": [
         "Fuel Storage Systems",
@@ -182,6 +189,13 @@
       "Name": [
         "Improved Countermeasures",
         "Contramedidas Aprimoradas"
+      ]
+    },
+    {
+      "id": 681,
+      "Name": [
+        "Interstellar Destroyers",
+        "Destroyers Interestelares"
       ]
     },
     {
