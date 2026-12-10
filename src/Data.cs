@@ -238,7 +238,8 @@ internal static class Data
                 }
                 int bonuses = PlanetBonuses.Apply(galaxy, forward);
                 int facilities = FacilityNames.Apply(galaxy, forward);
-                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events; {bonuses} planet bonus names; {facilities} facility names");
+                int ruins = RuinLocations.Apply(galaxy, forward);
+                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events; {bonuses} planet bonus names; {facilities} facility names; {ruins} ruin locations");
             }
             catch (Exception e)
             {

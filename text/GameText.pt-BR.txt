@@ -2035,7 +2035,7 @@ Tourists in Transit		;Turistas em Trânsito
 Tourists in Transit Explanation		;Número total de turistas atualmente em trânsito a bordo de todas as naves de passageiros em seu império
 Migrants in Transit		;Migrantes em Trânsito
 Migrants in Transit Explanation		;Número total de migrantes atualmente em trânsito a bordo de todas as naves de passageiros em seu império
-Passengers		;Passageiros
+Passengers		;Passag.
 Sort X		;Ordenar: {0}
 Filter X		;Filtrar: {0}
 
@@ -2273,7 +2273,7 @@ Traveller		;Viajante
 Navigator		;Navegador
 Colonizer		;Colonizador
 Settler		;Colono
-World Founder		;Fundador de Mundo
+World Founder		;Fundador de Mundos
 
 Manually create new Design using this Ship Hull		;Criar novo Projeto manualmente usando este Casco de Nave
 Auto-generate new Design using this Ship Hull		;Gerar novo Projeto automaticamente usando este Casco de Nave
