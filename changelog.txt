@@ -1,5 +1,11 @@
 Português do Brasil (pt-BR) - changelog
 
+0.1.11 (2026-12-10)
+- Where a planet's ruins stand ("the ruins lie in the midst of a vast rocky
+  plain...") is translated, also for ruins in games already saved.
+- The colony ship hull "World Founder" is "Fundador de Mundos".
+- "Passag." for passengers, so the label fits the selected ship's panel.
+
 0.1.10 (2026-12-08)
 - Diplomacy reasons left by game events ("You dismissed our ancient legends
   of unity.") are translated, also in games already saved.
