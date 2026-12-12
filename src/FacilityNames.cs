@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using DistantWorlds.Types;
 
 namespace DW2PtBr;
@@ -14,6 +15,8 @@ internal static class FacilityNames
 {
     private static readonly Dictionary<string, string> forward = new();
     private static readonly Dictionary<string, string> back = new();
+    private static readonly Dictionary<string, string> inMessages = new();
+    private static Regex inMessagesPattern;
 
     public static void Load(string path)
     {
@@ -25,6 +28,14 @@ internal static class FacilityNames
         using var doc = JsonDocument.Parse(File.ReadAllText(path));
         foreach (var p in doc.RootElement.EnumerateObject())
         {
+            if (p.Name == "inMessages" && p.Value.ValueKind == JsonValueKind.Object)
+            {
+                foreach (var m in p.Value.EnumerateObject())
+                {
+                    inMessages[m.Name] = Core.Mark ? "^" + m.Value.GetString() : m.Value.GetString();
+                }
+                continue;
+            }
             if (p.Name.StartsWith('_') || p.Value.ValueKind != JsonValueKind.String)
             {
                 continue;
@@ -33,7 +44,25 @@ internal static class FacilityNames
             forward[p.Name] = pt;
             back[pt] = p.Name;
         }
-        Log.Info($"Facility names: {forward.Count}");
+        if (inMessages.Count > 0)
+        {
+            string names = string.Join("|", inMessages.Keys.OrderByDescending(n => n.Length).Select(Regex.Escape));
+            inMessagesPattern = new Regex($@"(?<![\w'])(?:{names})(?![\w'])", RegexOptions.CultureInvariant);
+        }
+        Log.Info($"Facility names: {forward.Count}, in messages only: {inMessages.Count}");
+    }
+
+    /// <summary>
+    /// The names an event looks up later, translated in a message's text only: the facility itself keeps the
+    /// English, or the event would not find its place. "Descobrimos Buried Ancient Battleship" (Leandro, 2026-12-12).
+    /// </summary>
+    public static string FixInMessage(string text)
+    {
+        if (string.IsNullOrEmpty(text) || inMessagesPattern == null)
+        {
+            return text;
+        }
+        return inMessagesPattern.Replace(text, m => inMessages.TryGetValue(m.Value, out string pt) ? pt : m.Value);
     }
 
     /// <summary>Returns how many names changed. Called under Data's lock.</summary>

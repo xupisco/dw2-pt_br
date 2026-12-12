@@ -97,22 +97,33 @@ internal static class OrbNames
             harmony.Patch(c, postfix: new HarmonyMethod(typeof(OrbNames), nameof(MessagePostfix)));
             ctors++;
         }
-        Log.Info($"Orb type texts: {ctors} message constructors watched");
+        // The ruins message comes by neither constructor: its "(Carbonáceo planeta)" was never fixed (Leandro,
+        // 2026-12-12). Also fixed as a message goes into an empire's list, whichever way it was made.
+        harmony.Patch(AccessTools.Method(typeof(EmpireMessageList), nameof(EmpireMessageList.AddSafely)),
+            prefix: new HarmonyMethod(typeof(OrbNames), nameof(AddPrefix)));
+        harmony.Patch(AccessTools.Method(typeof(Empire), nameof(Empire.SendMessageToEmpire)),
+            prefix: new HarmonyMethod(typeof(OrbNames), nameof(AddPrefix)));
+        Log.Info($"Orb type texts: {ctors} message constructors watched, and the message lists");
     }
 
     private static Regex inText;
     private static int inTextCount = -1;
 
-    private static void MessagePostfix(EmpireMessage __instance)
+    private static void MessagePostfix(EmpireMessage __instance) => FixMessage(__instance);
+
+    private static void AddPrefix(EmpireMessage message) => FixMessage(message);
+
+    /// <summary>The type of planet in the noun's order and the looked-up facility names, in a message's title and text.</summary>
+    private static void FixMessage(EmpireMessage message)
     {
-        if (__instance == null)
+        if (message == null)
         {
             return;
         }
         try
         {
-            __instance.Title = FixInText(__instance.Title);
-            __instance.Text = FixInText(__instance.Text);
+            message.Title = FacilityNames.FixInMessage(FixInText(message.Title));
+            message.Text = FacilityNames.FixInMessage(FixInText(message.Text));
         }
         catch
         {
