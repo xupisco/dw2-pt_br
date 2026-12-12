@@ -1,5 +1,15 @@
 Português do Brasil (pt-BR) - changelog
 
+0.2.0 (2026-12-12)
+- The planet type reads noun first in messages too: "(Planeta Carbonáceo)",
+  not "(Carbonáceo planeta)", in the ruins, new colony, new outpost,
+  independent world and lost colony messages (the fix from 0.1.8 never
+  reached them).
+- Ruins and sites that events look for later by name ("Buried Ancient
+  Battleship") keep the English on the planet, but messages show them
+  translated: "Nave de Batalha Ancestral Enterrada".
+- "Fugir daqui", not "Fugir de aqui", for a ship escaping with no target.
+
 0.1.11 (2026-12-10)
 - Where a planet's ruins stand ("the ruins lie in the midst of a vast rocky
   plain...") is translated, also for ruins in games already saved.
