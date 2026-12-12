@@ -8,6 +8,8 @@ namespace DW2PtBr;
 /// (GameEvent actions AddEmpireIncidentFactorGeneral and ChangeEmpireReputation: "You dismissed our ancient legends
 /// of unity."), already in the save when the event fired in English. Translating the research definitions would reach only new research and would write
 /// Portuguese into the save, so the whole text is swapped as it is drawn (text\Drawn.pt-BR.txt, English;Portuguese).
+/// Also a few texts the game puts together from two keys that read wrong joined: "Fugir de" + "aqui" (the escape
+/// mission with no target) is drawn "Fugir daqui"; "here" alone stays "aqui".
 /// </summary>
 internal static class DrawnTexts
 {

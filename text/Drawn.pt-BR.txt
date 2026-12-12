@@ -37,3 +37,4 @@ You refused our perfectly reasonable bribe.		;Você recusou nosso suborno perfei
 You refused to help us		;Você se recusou a nos ajudar
 You rejected our offer of friendship.		;Vocês rejeitaram nossa oferta de amizade.
 You stole our technology!		;Vocês roubaram nossa tecnologia!
+Fugir de aqui		;Fugir daqui
