@@ -931,7 +931,7 @@ ExtractionRate		;Taxa de Mineração
 ExtractionRangeAsteroid		;Alcance Minerador (Asteroides)
 RemoteFuelTransferRate		;Taxa de Transf. de Combustível
 RemoteFuelTransferRange		;Alcance de Transf. de Combust.
-FighterBayBuildRate		;Taxa de Construção de Caças
+FighterBayBuildRate		;Taxa de Constr. de Caças
 FighterBayCapacity		;Capacidade de Caças
 FighterBayRepairRate		;Taxa de Reparo de Caças
 FuelStorageCapacity		;Capacidade de Combustível
@@ -1286,7 +1286,7 @@ ColonyInfluenceCap		;Limite de Influência
 ColonyInfluenceIncreaseRateModifier		;Redução da Taxa de Influência
 ColonyInfluenceDefendingTroopStrength		;Força das Tropas Defensoras de Influência
 
-FighterBuildRate		;Taxa de Construção de Caças
+FighterBuildRate		;Taxa de Constr. de Caças
 FighterCapacity		;Capacidade de Caças
 FighterRepairRate		;Taxa de Reparo de Caças
 PlanetaryShieldMaximumDamageAbsorbed		;Dano Absorvido pelos Escudos
