@@ -2,6 +2,6 @@ Para ver locais de comércio, você pode usar a tela de Pontos de Negociação. 
 
 Você também pode clicar no botão 'Mover e Atracar' à direita de cada local para enviar imediatamente a nave selecionada para lá. Quando ela chegar, atracará automaticamente e abrirá um painel de menu para você escolher o que quer fazer ali, como comerciar recursos.
 
-Passar o cursor sobre cada local destaca sua posição no mapa da galáxia. Clicar no local o seleciona e também reordena a lista para mostrar os outros locais mais próximos dele (quando Ordenar = 'Distância do Item Selecionado ou Capital').
+Passar o cursor sobre cada local destaca sua posição no mapa da galáxia. Clicar no local o seleciona e também reordena a lista para mostrar os outros locais mais próximos dele (quando Ordenar = 'Distância da Seleção ou Capital').
 
 Filtrar a lista de Pontos de Negociação por um recurso específico mostra as quantidades, os preços e os limites desse recurso para cada local diretamente na lista de Pontos de Negociação.

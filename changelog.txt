@@ -1,6 +1,6 @@
 Português do Brasil (pt-BR) - changelog
 
-Next
+0.3.0 (2026-12-18)
 - DLC content now checked against the installed DLCs: about 1,000 new or
   changed texts translated. Shadow Rising pirate events, artifacts,
   governments, ship hulls, ship equipment, resources and planet types; new
@@ -12,6 +12,12 @@ Next
   Playing as a Lone Pirate. With Shadow Rising installed, the older tours
   are matched line by line, so they stay translated.
 - "Psíquico", not "Psiónico", in the Shakturi virus research.
+- Shorter sort label in Trading Points: "Distância da Seleção ou Capital".
+- Gamepad buttons in the Cockpit Mode controls: LB/RB and LS/RS, like A, B,
+  X, Y (were "Ombro" and "Analógico", the same word as the sticks).
+- Shadowport trading panel: "Comp." and "Vend." column titles, which no
+  longer overlap. Its "buy/sell all" buttons read "Tudo" ("Todos" was cut
+  off); the same word is used wherever the game says just "All".
 
 0.2.0 (2026-12-12)
 - The planet type reads noun first in messages too: "(Planeta Carbonáceo)",

@@ -1765,7 +1765,7 @@ Production		;Produção
 Stockpile		;Reserva
 
 Distance from Spaceport		;Distância do Porto Espacial
-Distance from Selected Item or Capital		;Distância do Item Selecionado ou Capital
+Distance from Selected Item or Capital		;Distância da Seleção ou Capital
 Priority		;Prioridade
 All Resources		;Todos os Recursos
 Production Rate		;Taxa de Produção
@@ -1944,7 +1944,7 @@ New Colonies		;Novas Colônias
 Colony Ships		;Naves Coloniais
 Planetary Facilities		;Instalações Planetárias
 Artifacts		;Artefatos
-All		;Todos
+All		;Tudo
 
 Approval Description Happy		;Felizes
 Approval Description Neutral		;Satisfeitas
@@ -7541,8 +7541,8 @@ Contract Offered to ACTION		;Contrato Oferecido a {0}
 Pirate factions cannot create Alliances		;Facções piratas não podem criar Alianças
 We are hostile with this faction		;Estamos hostis com esta facção
 
-Buy		;Comprar
-Sell		;Vender
+Buy		;Comp.
+Sell		;Vend.
 Buy Price		;Preço de Compra
 Buy Price Explanation		;O preço por unidade pelo qual este local comprará este recurso
 Sell Price		;Preço de Venda
@@ -8267,15 +8267,15 @@ No GamePads found		;(Nenhum controle encontrado)
 GamePad missing		;(Controle selecionado ausente)
 No GamePad selected		;(Nenhum controle selecionado)
 GamePadButton Back		;Back
-GamePadButton LeftShoulder		;Ombro Esquerdo
-GamePadButton LeftThumb		;Analógico Esquerdo
+GamePadButton LeftShoulder		;LB
+GamePadButton LeftThumb		;LS
 GamePadButton None		;(Nenhum)
 GamePadButton PadDown		;Direcional Baixo
 GamePadButton PadLeft		;Direcional Esquerda
 GamePadButton PadRight		;Direcional Direita
 GamePadButton PadUp		;Direcional Cima
-GamePadButton RightShoulder		;Ombro Direito
-GamePadButton RightThumb		;Analógico Direito
+GamePadButton RightShoulder		;RB
+GamePadButton RightThumb		;RS
 GamePadButton Start		;Start
 GamePadAxis None		;(Nenhum)
 GamePadAxis Left		;Analógico Esquerdo
