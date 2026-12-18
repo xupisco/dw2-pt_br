@@ -1,0 +1,52 @@
+Jogar como Pirata é bem diferente de jogar como um império planetário comum. Suas atividades são principalmente espaciais, e não planetárias.
+
+[H3]Construa e controle todas as naves[/H3]
+Você pode controlar todas as suas naves, tanto estatais quanto civis – não existe setor privado para piratas.
+
+Assim, você pode construir cargueiros e outras naves civis diretamente em seus portos espaciais. Também pode atribuir a elas, manualmente, missões para atracar em um local e comprar ou vender recursos.
+
+[H3]Influenciando Colônias[/H3]
+Enquanto os impérios planetários se expandem colonizando novos mundos, os piratas exploram colônias existentes (independentes e de impérios), influenciando-as e desviando para si uma parte da renda delas.
+
+[H3]Receitas e Despesas[/H3]
+Os custos de manutenção das suas naves são bem menores que os dos impérios planetários padrão, mas você também terá mais dificuldade para obter renda. Suas únicas fontes de renda regular são as colônias influenciadas ('Criminalidade nas Colônias') e os acordos de proteção. O restante da sua renda vem de Comércio de Recursos, Contratos, Incursões, Espionagem e Negociações.
+
+[H3]Como Influenciar Colônias[/H3]
+Você ganha influência nas colônias estacionando suas naves em órbita ao redor delas ou fazendo incursões nelas. Você pode acabar disputando com outras facções piratas o controle da mesma colônia.
+
+À medida que ganha influência em uma colônia, você pode construir Bases Piratas Ocultas e Fortalezas para garantir o controle do planeta, impedindo que outros piratas se estabeleçam ali.
+
+Seu nível de influência na colônia determina quanto da renda dela você desvia. Alta influência em uma colônia grande rende mais.
+
+[H3]Expandindo suas Operações de Mineração e Pesquisa[/H3]
+Você deve se expandir construindo novas Estações de Mineração e Estações de Pesquisa em locais adequados.
+
+A pesquisa desbloqueia novas tecnologias para suas naves, permitindo que você ganhe vantagem sobre todos os seus rivais.
+
+A mineração dá acesso a recursos que você mesmo pode usar para construir novas naves e bases. Você também pode ganhar dinheiro vendendo seus recursos excedentes.
+
+[H3]Comércio de Recursos e Contrabando[/H3]
+O comércio de recursos pode ser uma fonte de renda muito lucrativa, especialmente se você mesmo extrair os recursos com naves ou estações de mineração.
+
+A tela de Pontos de Negociação oferece ferramentas poderosas para encontrar locais onde comerciar recursos específicos a um bom preço.
+
+Você também pode contrabandear recursos do Mercado Negro em alguns locais. Esses recursos estão disponíveis a um preço menor, permitindo um lucro maior, mas com o risco adicional de detecção e captura.
+
+[H3]Contratos[/H3]
+Contratos são outra fonte importante de renda.
+
+Contratos são publicados por Portos Sombrios, colônias independentes, impérios planetários e até por outros piratas. Você pode inclusive criar Contratos para que outros os cumpram para você.
+
+Essas missões normalmente envolvem entregar recursos, atacar e destruir alvos específicos ou roubar algo (como um artefato). Geralmente há uma recompensa em dinheiro, mas muitas vezes você também ganha Influência e melhores relações ao concluir um contrato para alguém.
+
+[H3]Portos Sombrios e Pirataria[/H3]
+Portos Sombrios são centros importantes para todos os piratas. Você pode atracar naves nesses Portos Sombrios para usar toda a sua gama de serviços: aprimorar naves com tecnologia avançada, comprar novas naves, comerciar recursos, comprar equipamentos especiais e acessar contratos lucrativos.
+
+Para usar os serviços de um Porto Sombrio, envie uma nave para atracar lá. Selecione a nave depois que ela atracar e aparecerá um painel de menu para você escolher o que quer fazer.
+
+A Pirataria permite que você seja pago para destruir as naves e bases inimigas de uma facção. Você pode iniciar Contratos de Pirataria na tela de negociação da Diplomacia.
+
+[H3]Objetivos Piratas[/H3]
+No fim, você tem dois caminhos como pirata:
+[ULI]crescer o suficiente para se tornar um verdadeiro império planetário, construindo uma instalação Rede Criminal em sua maior colônia e deixando seus hábitos piratas para trás para sempre[/ULI]
+[ULI]OU, em vez disso, avançar até a Maravilha única Anarcópolis, que permitirá alcançar o status de Facção Pirata Lendária e continuar sendo uma facção espacial[/ULI]

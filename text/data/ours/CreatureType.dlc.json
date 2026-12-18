@@ -1,0 +1,20 @@
+{
+  "type": "CreatureType",
+  "idMember": "CreatureTypeId",
+  "items": [
+    {
+      "id": 0,
+      "Name": [
+        "Vordikar",
+        "Vordikar"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Ardilus",
+        "Ardilus"
+      ]
+    }
+  ]
+}

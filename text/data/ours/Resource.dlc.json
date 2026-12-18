@@ -1,0 +1,120 @@
+{
+  "type": "Resource",
+  "idMember": "ResourceId",
+  "items": [
+    {
+      "id": 81,
+      "Name": [
+        "Yuterre Fungal Spores",
+        "Esporos Fúngicos Yuterre"
+      ],
+      "Description": [
+        "The giant Yuterre mushroom is found on Algaic Forest worlds. These mushrooms can grow to heights of 1.5 meters and produce enormous fungal spores. Although these spores have a very unpleasant taste, they provide immense health benefits to most sentient species. They also temporarily increase mental capacity, often enabling amazing insights into advanced mathematics and geometry.",
+        "O cogumelo gigante Yuterre é encontrado em mundos de Floresta Algácea. Esses cogumelos podem atingir 1,5 metro de altura e produzem enormes esporos fúngicos. Embora tenham um sabor muito desagradável, esses esporos trazem imensos benefícios à saúde da maioria das espécies sencientes. Eles também aumentam temporariamente a capacidade mental, muitas vezes proporcionando percepções incríveis sobre matemática e geometria avançadas."
+      ]
+    },
+    {
+      "id": 82,
+      "Name": [
+        "Karakulas Spider Venom",
+        "Veneno de Aranha Karakulas"
+      ],
+      "Description": [
+        "Karakulas spiders are found on Algaic Forest worlds. In addition to their 8 legs, they also have 2 small arms near their head which they can use to manipulate items. They are colored red-brown and can grow to widths of 30cm or more. Karakulas spiders produce a deadly venom that they spray from their mouth to quickly immobilize and kill their prey. When diluted, this venom can also be used as a potent antibiotic, reducing the severity of most plagues and infections.",
+        "As aranhas Karakulas são encontradas em mundos de Floresta Algácea. Além das 8 patas, elas também têm 2 bracinhos perto da cabeça, que usam para manipular objetos. Têm cor marrom-avermelhada e podem atingir 30 cm de largura ou mais. As aranhas Karakulas produzem um veneno mortal que borrifam pela boca para imobilizar e matar rapidamente suas presas. Quando diluído, esse veneno também pode ser usado como um antibiótico potente, reduzindo a gravidade da maioria das pragas e infecções."
+      ]
+    },
+    {
+      "id": 83,
+      "Name": [
+        "Akridos Dragon Skin",
+        "Pele de Dragão Akridos"
+      ],
+      "Description": [
+        "Akridos Dragons are very large flying reptiles found on Rocky Desert Volcanic worlds. Their bat-like wings can reach a span of 15 meters. Despite their great size, they fly nearly silently. They attack at night, swooping on their prey and piercing them with the large talons of their claw-like feet. The leathery skin of the Akridos Dragon's vast wings is very tough but also very light. This leather is prized for its use in clothing of various kinds.",
+        "Os Dragões Akridos são répteis voadores enormes encontrados em mundos de Deserto Rochoso Vulcânico. Suas asas, semelhantes às de morcegos, podem chegar a 15 metros de envergadura. Apesar do grande tamanho, voam quase em silêncio. Atacam à noite, mergulhando sobre suas presas e perfurando-as com as grandes garras de seus pés. A pele coriácea das vastas asas do Dragão Akridos é muito resistente, mas também muito leve. Esse couro é valorizado para a confecção de roupas de vários tipos."
+      ]
+    },
+    {
+      "id": 84,
+      "Name": [
+        "Ash Worm Pearls",
+        "Pérolas de Verme de Cinzas"
+      ],
+      "Description": [
+        "Ash Worms live in the vast ash fields of Rocky Desert Volcanic worlds. They burrow through the volcanic ash, feeding on these rich silica deposits. Ash Worms can grow to lengths of 2 meters and can live for hundreds of years. They also produce beautiful pearls, which are actually shiny concretions of the chemicals from the ash. These pearls are valued for their medicinal properties when dissolved in water. They are reputed to slow aging and extend lifespan.",
+        "Os Vermes de Cinzas vivem nos vastos campos de cinzas dos mundos de Deserto Rochoso Vulcânico. Eles escavam as cinzas vulcânicas, alimentando-se desses ricos depósitos de sílica. Os Vermes de Cinzas podem atingir 2 metros de comprimento e viver centenas de anos. Eles também produzem belas pérolas, que na verdade são concreções brilhantes dos compostos químicos das cinzas. Essas pérolas são valorizadas por suas propriedades medicinais quando dissolvidas em água. Dizem que retardam o envelhecimento e prolongam a vida."
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "Mebnar",
+        "Mebnar"
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Aculon",
+        "Aculon"
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Cuprica",
+        "Cuprica"
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "Caslon",
+        "Caslon"
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Wiconium",
+        "Wiconium"
+      ]
+    },
+    {
+      "id": 23,
+      "Name": [
+        "Vodkol",
+        "Vodkol"
+      ]
+    },
+    {
+      "id": 40,
+      "Name": [
+        "Copandil",
+        "Copandil"
+      ]
+    },
+    {
+      "id": 43,
+      "Name": [
+        "Kasotti",
+        "Kasotti"
+      ]
+    },
+    {
+      "id": 56,
+      "Name": [
+        "Rhylig",
+        "Rhylig"
+      ]
+    },
+    {
+      "id": 59,
+      "Name": [
+        "Xukantar",
+        "Xukantar"
+      ]
+    }
+  ]
+}

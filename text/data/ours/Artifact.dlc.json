@@ -1,0 +1,347 @@
+{
+  "type": "Artifact",
+  "idMember": "ArtifactId",
+  "items": [
+    {
+      "id": 86,
+      "Name": [
+        "The Hive Navigator",
+        "O Navegador da Colmeia"
+      ],
+      "Description": [
+        "Though originally designed to lure Hive ships to their doom, this computer has been repurposed to help ships avoid an enemy's targeting technology. Though this device appears ancient and damaged, it provides potent protection, even in today's dangerous galaxy.",
+        "Embora originalmente projetado para atrair naves da Colmeia para a destruição, este computador foi readaptado para ajudar naves a escapar da tecnologia de mira inimiga. Apesar de parecer antigo e danificado, o dispositivo oferece uma proteção poderosa, mesmo na perigosa galáxia de hoje."
+      ]
+    },
+    {
+      "id": 87,
+      "Name": [
+        "Grudgehold Recordings Box Set",
+        "Coletânea de Gravações do Grudgehold"
+      ],
+      "Description": [
+        "It might be a challenge to find a modern video playback device compatible with these recordings, but it would be well worth the effort. The evidence of pirates forcing politicians, oligarchs, and noblemen to fight to the death represents a powerful reminder of the dangers and possibilities of anarchy. Surely visitors would come from the furthest reaches of the galaxy to watch these recordings.",
+        "Pode ser difícil encontrar um reprodutor de vídeo moderno compatível com estas gravações, mas o esforço valeria muito a pena. Os registros de piratas forçando políticos, oligarcas e nobres a lutar até a morte são um poderoso lembrete dos perigos e das possibilidades da anarquia. Com certeza, visitantes viriam dos confins mais distantes da galáxia para assistir a estas gravações."
+      ]
+    },
+    {
+      "id": 88,
+      "Name": [
+        "Remnant of the Last Remnant",
+        "Resquício do Último Remanescente"
+      ],
+      "Description": [
+        "In the years following the Shakturi War, the Last Remnant continued to fight against the last vestiges of the Shaktur Axis. Ragtag bands of Freedom Alliance survivors would often resort to unspeakable means to harass any enemy. This device allowed them to more easily defeat dangerous (or lucrative) targets.",
+        "Nos anos que se seguiram à Guerra Shakturi, o Último Remanescente continuou a lutar contra os últimos vestígios do Eixo Shaktur. Bandos maltrapilhos de sobreviventes da Aliança da Liberdade muitas vezes recorriam a meios indizíveis para atormentar qualquer inimigo. Este dispositivo permitia que eles derrotassem com mais facilidade alvos perigosos (ou lucrativos)."
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "The Ambushers' Secret",
+        "O Segredo dos Emboscadores"
+      ],
+      "Description": [
+        "This data crystal once belonged to the Ambushers, a pirate clan dedicated to lightning attacks from hidden bases. It remains useful for avoiding detection and will be prized by any ship’s captain who understands the power of stealth.",
+        "Este cristal de dados pertenceu aos Emboscadores, um clã pirata dedicado a ataques relâmpago a partir de bases ocultas. Ele continua útil para evitar a detecção e será valorizado por qualquer capitão de nave que entenda o poder da furtividade."
+      ]
+    },
+    {
+      "id": 95,
+      "Name": [
+        "The Empty Throne",
+        "O Trono Vazio"
+      ],
+      "Description": [
+        "This is the throne of an ancient pirate king. The chair is large and ornately decorated, clearly designed to impart a sense of authority and majesty.",
+        "Este é o trono de um antigo rei pirata. A cadeira é grande e ricamente ornamentada, claramente projetada para transmitir uma sensação de autoridade e majestade."
+      ]
+    },
+    {
+      "id": 96,
+      "Name": [
+        "The Instructor",
+        "O Instrutor"
+      ],
+      "Description": [
+        "This machine, with its complex neural relays that attach directly to the user’s skull, suggests a truly alien aesthetic and may be based on technology that originates in another galaxy. The device’s strange contours and lack of symmetry make some observers feel uncomfortable.",
+        "Esta máquina, com seus complexos relés neurais que se conectam diretamente ao crânio do usuário, sugere uma estética verdadeiramente alienígena e pode se basear em tecnologia originária de outra galáxia. Os contornos estranhos e a falta de simetria do dispositivo deixam alguns observadores desconfortáveis."
+      ]
+    },
+    {
+      "id": 97,
+      "Name": [
+        "Hive-Pattern Tracker",
+        "Rastreador de Padrões da Colmeia"
+      ],
+      "Description": [
+        "This is a portion of a sensor array that was designed to track the movement of Hive ships. Now that the device has been modified and is ready to be integrated into modern sensor systems, where it should improve combat targeting.",
+        "Esta é uma parte de um conjunto de sensores projetado para rastrear o movimento das naves da Colmeia. O dispositivo foi modificado e está pronto para ser integrado aos sistemas de sensores modernos, onde deve melhorar a mira em combate."
+      ]
+    },
+    {
+      "id": 98,
+      "Name": [
+        "Echo of the Builders",
+        "Eco dos Construtores"
+      ],
+      "Description": [
+        "A mainframe containing the databanks of an ancient pirate faction known as the Builders. This is an ordinary looking computing device, but it contains a treasure trove of architectural knowledge.",
+        "Um mainframe que contém os bancos de dados de uma antiga facção pirata conhecida como os Construtores. É um dispositivo de computação de aparência comum, mas guarda um verdadeiro tesouro de conhecimento arquitetônico."
+      ]
+    },
+    {
+      "id": 0,
+      "Name": [
+        "Kaprikur Surefire BX-100",
+        "Kaprikur Surefire BX-100"
+      ],
+      "Description": [
+        "The Surefire system increases the fire rate for all weapons while also extending their range. Just be sure you have emough reactor energy output to run your weapons at a higher rate!",
+        "O sistema Surefire aumenta a taxa de disparo de todas as armas e também amplia o alcance delas. Só garanta que seu reator tenha saída de energia suficiente para operar suas armas em uma taxa mais alta!"
+      ]
+    },
+    {
+      "id": 1,
+      "Name": [
+        "Kaprikur Surefire BX-300",
+        "Kaprikur Surefire BX-300"
+      ],
+      "Description": [
+        "The Surefire system increases the fire rate for all weapons while also extending their range. This BX-300 model also gives a small improvement to targeting. Just be sure you have emough reactor energy output to run your weapons at a higher rate!",
+        "O sistema Surefire aumenta a taxa de disparo de todas as armas e também amplia o alcance delas. Este modelo BX-300 também melhora um pouco a mira. Só garanta que seu reator tenha saída de energia suficiente para operar suas armas em uma taxa mais alta!"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": [
+        "Kaprikur Surefire BX-520",
+        "Kaprikur Surefire BX-520"
+      ],
+      "Description": [
+        "The Surefire system increases the fire rate for all weapons while also extending their range. This BX-520 model also gives a decent improvement to targeting. Another enhancement specific only to the BX-520 is a slight increase to weapon damage. Just be sure you have emough reactor energy output to run your weapons at a higher rate!",
+        "O sistema Surefire aumenta a taxa de disparo de todas as armas e também amplia o alcance delas. Este modelo BX-520 também traz uma boa melhora na mira. Outro aprimoramento exclusivo do BX-520 é um leve aumento no dano das armas. Só garanta que seu reator tenha saída de energia suficiente para operar suas armas em uma taxa mais alta!"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": [
+        "Geminar TK-300 Battletron",
+        "Geminar TK-300 Battletron"
+      ],
+      "Description": [
+        "The TK-300 Battletron improves both targeting and damage for all of your weapons.",
+        "O TK-300 Battletron melhora a mira e o dano de todas as suas armas."
+      ]
+    },
+    {
+      "id": 4,
+      "Name": [
+        "Geminar TK-440 Battletron",
+        "Geminar TK-440 Battletron"
+      ],
+      "Description": [
+        "The TK-440 Battletron improves both targeting and damage for all of your weapons. The TK-440 model also slightly improves weapons range.",
+        "O TK-440 Battletron melhora a mira e o dano de todas as suas armas. O modelo TK-440 também aumenta um pouco o alcance das armas."
+      ]
+    },
+    {
+      "id": 5,
+      "Name": [
+        "Geminar TK-600 Battletron",
+        "Geminar TK-600 Battletron"
+      ],
+      "Description": [
+        "The TK-600 Battletron significantly improves both targeting and damage for all of your weapons. The TK-600 model also improves weapons range.",
+        "O TK-600 Battletron melhora significativamente a mira e o dano de todas as suas armas. O modelo TK-600 também aumenta o alcance das armas."
+      ]
+    },
+    {
+      "id": 6,
+      "Name": [
+        "AkuTech GX-60 Defendor",
+        "AkuTech GX-60 Defendor"
+      ],
+      "Description": [
+        "The GX-60 Defendor system improves shield recharge rate to provide greater battle endurance. It also provides a small Countermeasures bonus.",
+        "O sistema GX-60 Defendor melhora a taxa de recarga dos escudos para dar mais resistência em batalha. Ele também oferece um pequeno bônus de Contramedidas."
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "AkuTech GX-100 Defendor",
+        "AkuTech GX-100 Defendor"
+      ],
+      "Description": [
+        "The GX-100 Defendor system significantly improves shield recharge rate to provide greater battle endurance. It also provides a decent Countermeasures bonus.",
+        "O sistema GX-100 Defendor melhora significativamente a taxa de recarga dos escudos para dar mais resistência em batalha. Ele também oferece um bom bônus de Contramedidas."
+      ]
+    },
+    {
+      "id": 8,
+      "Name": [
+        "BaktoCorp RD-11 RepairBot",
+        "BaktoCorp RD-11 RepairBot"
+      ],
+      "Description": [
+        "The RD-11 RepairBot provides damage control and repair abilities for your ship. This can be a real saving, allowing onboard repairs for non-critical damage instead of expensive visits to Shadowport repair yards.",
+        "O RD-11 RepairBot oferece controle de danos e capacidade de reparo para a sua nave. Isso pode representar uma bela economia, permitindo reparar a bordo os danos não críticos em vez de pagar visitas caras aos estaleiros de reparo dos Portos Sombrios."
+      ]
+    },
+    {
+      "id": 9,
+      "Name": [
+        "BaktoCorp RD-22 RepairBot",
+        "BaktoCorp RD-22 RepairBot"
+      ],
+      "Description": [
+        "The RD-22 RepairBot provides significant damage control and repair abilities for your ship. This can be a real saving, allowing onboard repairs for non-critical damage instead of expensive visits to Shadowport repair yards. The RD-22 model also provides a small built-in shield recharge capability and even a countermeasures bonus.",
+        "O RD-22 RepairBot oferece controle de danos e capacidade de reparo significativos para a sua nave. Isso pode representar uma bela economia, permitindo reparar a bordo os danos não críticos em vez de pagar visitas caras aos estaleiros de reparo dos Portos Sombrios. O modelo RD-22 também tem uma pequena capacidade integrada de recarga de escudos e até um bônus de contramedidas."
+      ]
+    },
+    {
+      "id": 10,
+      "Name": [
+        "Tegra T-200 Supercharger",
+        "Tegra T-200 Supercharger"
+      ],
+      "Description": [
+        "The T-200 Supercharger improves the thrust output of engines, allowing your ship to move faster. It also provides a small improvement to maneuverability.",
+        "O T-200 Supercharger aumenta o impulso dos motores, permitindo que sua nave se mova mais rápido. Ele também melhora um pouco a manobrabilidade."
+      ]
+    },
+    {
+      "id": 11,
+      "Name": [
+        "Tegra T-350 Supercharger",
+        "Tegra T-350 Supercharger"
+      ],
+      "Description": [
+        "The T-350 Supercharger improves the thrust output of engines, allowing your ship to move faster. It also provides a small improvement to maneuverability.",
+        "O T-350 Supercharger aumenta o impulso dos motores, permitindo que sua nave se mova mais rápido. Ele também melhora um pouco a manobrabilidade."
+      ]
+    },
+    {
+      "id": 12,
+      "Name": [
+        "Tegra T-570 Supercharger",
+        "Tegra T-570 Supercharger"
+      ],
+      "Description": [
+        "The T-570 Supercharger significantly improves the thrust output of engines, allowing your ship to move faster. It also provides an improvement to maneuverability.",
+        "O T-570 Supercharger aumenta significativamente o impulso dos motores, permitindo que sua nave se mova mais rápido. Ele também melhora a manobrabilidade."
+      ]
+    },
+    {
+      "id": 13,
+      "Name": [
+        "ZantoCorp KX-12 NaviTech",
+        "ZantoCorp KX-12 NaviTech"
+      ],
+      "Description": [
+        "The KX-12 NaviTech enhances your hyperdrive to provide faster jump initiation, especially useful when you need to make a quick getaway. It also improves hyperjump speed.",
+        "O KX-12 NaviTech aprimora seu hiperpropulsor para iniciar saltos mais rápido, algo especialmente útil quando você precisa fugir às pressas. Ele também aumenta a velocidade de hipersalto."
+      ]
+    },
+    {
+      "id": 14,
+      "Name": [
+        "ZantoCorp KX-16 NaviTech",
+        "ZantoCorp KX-16 NaviTech"
+      ],
+      "Description": [
+        "The KX-16 NaviTech enhances your hyperdrive to provide faster jump initiation, especially useful when you need to make a quick getaway. It also improves hyperjump speed. The KX-16 model adds Hyper Blocking Insulation, increasing your ability to jump even when enemy Hyper Deny is active. This model even improves jump exit accuracy.",
+        "O KX-16 NaviTech aprimora seu hiperpropulsor para iniciar saltos mais rápido, algo especialmente útil quando você precisa fugir às pressas. Ele também aumenta a velocidade de hipersalto. O modelo KX-16 adiciona Isolamento de Bloqueio de Hiperespaço, aumentando sua capacidade de saltar mesmo quando a Negação de Hiperespaço inimiga está ativa. Este modelo melhora até a precisão de saída do salto."
+      ]
+    },
+    {
+      "id": 15,
+      "Name": [
+        "ZantoCorp KX-24 NaviTech",
+        "ZantoCorp KX-24 NaviTech"
+      ],
+      "Description": [
+        "The KX-24 NaviTech significantly enhances your hyperdrive to provide much faster jump initiation, especially useful when you need to make a quick getaway. It also significantly improves hyperjump speed. The KX-24 model also includes Hyper Blocking Insulation, increasing your ability to jump even when enemy Hyper Deny is active. This model also improves jump exit accuracy.",
+        "O KX-24 NaviTech aprimora significativamente seu hiperpropulsor para iniciar saltos muito mais rápido, algo especialmente útil quando você precisa fugir às pressas. Ele também aumenta significativamente a velocidade de hipersalto. O modelo KX-24 também inclui Isolamento de Bloqueio de Hiperespaço, aumentando sua capacidade de saltar mesmo quando a Negação de Hiperespaço inimiga está ativa. Este modelo também melhora a precisão de saída do salto."
+      ]
+    },
+    {
+      "id": 16,
+      "Name": [
+        "DuraTech CamoScan SR-61",
+        "DuraTech CamoScan SR-61"
+      ],
+      "Description": [
+        "The CamoScan SR-61 enables a ship to mask its faction and role, thus improving the ability to hide from adversaries. It also has basic scanner jamming and enhanced scan focussing for a broad range of scanners.",
+        "O CamoScan SR-61 permite que uma nave mascare sua facção e sua função, melhorando a capacidade de se esconder dos adversários. Ele também tem interferência de scanner básica e foco de varredura aprimorado para uma ampla gama de scanners."
+      ]
+    },
+    {
+      "id": 17,
+      "Name": [
+        "DuraTech CamoScan SR-72",
+        "DuraTech CamoScan SR-72"
+      ],
+      "Description": [
+        "The CamoScan SR-72 enables a ship to mask its faction and role, thus improving the ability to hide from adversaries. It also has good scanner jamming and enhanced scan focussing for a broad range of scanners.",
+        "O CamoScan SR-72 permite que uma nave mascare sua facção e sua função, melhorando a capacidade de se esconder dos adversários. Ele também tem boa interferência de scanner e foco de varredura aprimorado para uma ampla gama de scanners."
+      ]
+    },
+    {
+      "id": 18,
+      "Name": [
+        "DuraTech CamoScan SR-84",
+        "DuraTech CamoScan SR-84"
+      ],
+      "Description": [
+        "The CamoScan SR-84 enables a ship to mask its faction and role, thus improving the ability to hide from adversaries. It also has very good scanner jamming and enhanced scan focussing for a broad range of scanners. This SR-84 model even adds small improvements to Targeting and Countermeasures.",
+        "O CamoScan SR-84 permite que uma nave mascare sua facção e sua função, melhorando a capacidade de se esconder dos adversários. Ele também tem interferência de scanner muito boa e foco de varredura aprimorado para uma ampla gama de scanners. Este modelo SR-84 ainda adiciona pequenas melhorias de Mira e Contramedidas."
+      ]
+    },
+    {
+      "id": 19,
+      "Name": [
+        "DuraTech CamoScan SR-98",
+        "DuraTech CamoScan SR-98"
+      ],
+      "Description": [
+        "The CamoScan SR-98 is the premier tech for secrecy and stealthiness. It enables a ship to mask its faction and role, thus improving the ability to hide from adversaries. It also has excellent scanner jamming and enhanced scan focussing for a broad range of scanners. This SR-98 model also includes noticeable improvements to Targeting and Countermeasures. This top-of-the-line model even adds Stealth capabilities.",
+        "O CamoScan SR-98 é a tecnologia de ponta em sigilo e furtividade. Ele permite que uma nave mascare sua facção e sua função, melhorando a capacidade de se esconder dos adversários. Também tem excelente interferência de scanner e foco de varredura aprimorado para uma ampla gama de scanners. Este modelo SR-98 também inclui melhorias notáveis de Mira e Contramedidas. Este modelo topo de linha adiciona até capacidade de Furtividade."
+      ]
+    },
+    {
+      "id": 20,
+      "Name": [
+        "Jaridu RaidTech 3000",
+        "Jaridu RaidTech 3000"
+      ],
+      "Description": [
+        "The RaidTech 3000 provides improvements to boarding and raiding capabilities. It also enhances income gained from raiding targets.",
+        "O RaidTech 3000 melhora as capacidades de abordagem e de incursão. Ele também aumenta a renda obtida em incursões aos alvos."
+      ]
+    },
+    {
+      "id": 21,
+      "Name": [
+        "Jaridu RaidTech 4000",
+        "Jaridu RaidTech 4000"
+      ],
+      "Description": [
+        "The RaidTech 4000 provides improvements to boarding and raiding capabilities. It also enhances income gained from raiding targets. This 4000 model also adds improvements to boarding defense against enemy raids on your own ship.",
+        "O RaidTech 4000 melhora as capacidades de abordagem e de incursão. Ele também aumenta a renda obtida em incursões aos alvos. Este modelo 4000 também melhora a defesa contra abordagem em incursões inimigas à sua própria nave."
+      ]
+    },
+    {
+      "id": 22,
+      "Name": [
+        "Jaridu RaidTech 5600",
+        "Jaridu RaidTech 5600"
+      ],
+      "Description": [
+        "The RaidTech 5600 provides significant improvements to boarding and raiding capabilities. It also greatly enhances income gained from raiding targets. This 5600 model also adds significant improvements to boarding defense against enemy raids on your own ship. It even includes improvements to Targeting and Countermeasures.",
+        "O RaidTech 5600 melhora significativamente as capacidades de abordagem e de incursão. Ele também aumenta muito a renda obtida em incursões aos alvos. Este modelo 5600 também melhora significativamente a defesa contra abordagem em incursões inimigas à sua própria nave. Ele inclui até melhorias de Mira e Contramedidas."
+      ]
+    }
+  ]
+}

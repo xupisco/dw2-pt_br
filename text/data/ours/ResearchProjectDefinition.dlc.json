@@ -1,0 +1,216 @@
+{
+  "type": "ResearchProjectDefinition",
+  "idMember": "ResearchProjectId",
+  "items": [
+    {
+      "id": 1096,
+      "Name": [
+        "Ultimate Pulse Jump Drives",
+        "Motores de Salto por Pulso Supremos"
+      ]
+    },
+    {
+      "id": 1099,
+      "Name": [
+        "Improved Velocity Drive Jump Range",
+        "Alcance de Salto do Motor de Velocidade Aprimorado"
+      ]
+    },
+    {
+      "id": 1100,
+      "Name": [
+        "Improved Velocity Drive Speed",
+        "Velocidade Aprimorada do Motor de Velocidade"
+      ]
+    },
+    {
+      "id": 1101,
+      "Name": [
+        "Improved Velocity Drive Recharge",
+        "Recarga Aprimorada do Motor de Velocidade"
+      ]
+    },
+    {
+      "id": 60,
+      "Name": [
+        "Advanced Hive Bays",
+        "Hangares Colmeia Avançados"
+      ]
+    },
+    {
+      "id": 1122,
+      "Name": [
+        "Superior Hive Fighters",
+        "Caças Colmeia Superiores"
+      ]
+    },
+    {
+      "id": 319,
+      "Name": [
+        "Fusion Projection Beams",
+        "Feixes de Projeção de Fusão"
+      ]
+    },
+    {
+      "id": 774,
+      "Name": [
+        "Improved Fusion Projection",
+        "Projeção de Fusão Aprimorada"
+      ]
+    },
+    {
+      "id": 1039,
+      "Name": [
+        "Enhanced Emitter Focus",
+        "Foco de Emissor Aprimorado"
+      ]
+    },
+    {
+      "id": 1051,
+      "Name": [
+        "Superior Fusion Weapons",
+        "Armas de Fusão Superiores"
+      ]
+    },
+    {
+      "id": 1054,
+      "Name": [
+        "Ultimate Fusion Weapons",
+        "Armas de Fusão Supremas"
+      ]
+    },
+    {
+      "id": 530,
+      "Name": [
+        "Regenerating Fusion Threshold",
+        "Limiar de Fusão Regenerativo"
+      ]
+    },
+    {
+      "id": 1083,
+      "Name": [
+        "Improved Bubble Shield Strength",
+        "Resistência Aprimorada de Escudos de Bolha"
+      ]
+    },
+    {
+      "id": 1084,
+      "Name": [
+        "Improved Bubble Shield Recharge",
+        "Recarga Aprimorada de Escudos de Bolha"
+      ]
+    },
+    {
+      "id": 1087,
+      "Name": [
+        "Improved Novacore Energy Output",
+        "Saída de Energia Aprimorada do Novacore"
+      ]
+    },
+    {
+      "id": 1088,
+      "Name": [
+        "Improved Novacore Storage Capacity",
+        "Capacidade de Armazenamento Aprimorada do Novacore"
+      ]
+    },
+    {
+      "id": 1089,
+      "Name": [
+        "Multidimensional Fusion Reactions",
+        "Reações de Fusão Multidimensionais"
+      ]
+    },
+    {
+      "id": 961,
+      "Name": [
+        "Cure Shakturi Psionic Virus",
+        "Cura do Vírus Psíquico Shakturi"
+      ]
+    },
+    {
+      "id": 962,
+      "Name": [
+        "Cure Enhanced Psionic Virus",
+        "Cura do Vírus Psíquico Aprimorado"
+      ]
+    },
+    {
+      "id": 963,
+      "Name": [
+        "Cure Advanced Psionic Virus",
+        "Cura do Vírus Psíquico Avançado"
+      ]
+    },
+    {
+      "id": 964,
+      "Name": [
+        "Cure Ultimate Psionic Virus",
+        "Cura do Vírus Psíquico Supremo"
+      ]
+    },
+    {
+      "id": 1070,
+      "Name": [
+        "Increased Inferno Range",
+        "Alcance do Inferno Aumentado"
+      ]
+    },
+    {
+      "id": 1072,
+      "Name": [
+        "Improved Inferno Damage",
+        "Dano Aprimorado do Inferno"
+      ]
+    },
+    {
+      "id": 1073,
+      "Name": [
+        "Reduced Inferno Energy Cost",
+        "Custo de Energia Reduzido do Inferno"
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Coherent Wave Forms",
+        "Formas de Onda Coerentes"
+      ]
+    },
+    {
+      "id": 1041,
+      "Name": [
+        "Hardened Wave Edges",
+        "Bordas de Onda Endurecidas"
+      ]
+    },
+    {
+      "id": 1047,
+      "Name": [
+        "Ultimate Wave Weapons",
+        "Armas de Ondas Supremas"
+      ]
+    },
+    {
+      "id": 1094,
+      "Name": [
+        "Ultimate Energy Extraction",
+        "Extração Suprema de Energia"
+      ]
+    },
+    {
+      "id": 1095,
+      "Name": [
+        "Improved Shields",
+        "Escudos Aprimorados"
+      ]
+    },
+    {
+      "id": 247,
+      "Name": [
+        "Super Torpedo",
+        "Super Torpedo"
+      ]
+    }
+  ]
+}

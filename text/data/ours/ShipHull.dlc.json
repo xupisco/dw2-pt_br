@@ -1,0 +1,1399 @@
+{
+  "type": "ShipHull",
+  "idMember": "ShipHullId",
+  "items": [
+    {
+      "id": 733,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 743,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 744,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 247,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 383,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 1321,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 1366,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 665,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 709,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 876,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 920,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 1049,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 1094,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 48,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 291,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 137,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 337,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 791,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 835,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 49,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 314,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 435,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 466,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 497,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 528,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 963,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 1007,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 1135,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 1180,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 68,
+      "Name": [
+        "Wave Bomber v2",
+        "Bombardeiro de Ondas v2"
+      ]
+    },
+    {
+      "id": 69,
+      "Name": [
+        "Wave Bomber v3",
+        "Bombardeiro de Ondas v3"
+      ]
+    },
+    {
+      "id": 89,
+      "Name": [
+        "Wave Bomber v4",
+        "Bombardeiro de Ondas v4"
+      ]
+    },
+    {
+      "id": 92,
+      "Name": [
+        "ZimZip Attack Shuttle v4",
+        "Nave de Ataque ZimZip v4"
+      ]
+    },
+    {
+      "id": 1421,
+      "Name": [
+        "Evasive Escort",
+        "Escolta Evasiva"
+      ]
+    },
+    {
+      "id": 1422,
+      "Name": [
+        "Small Spaceport",
+        "Porto Espacial (P)"
+      ]
+    },
+    {
+      "id": 1425,
+      "Name": [
+        "Evasive Mining Ship",
+        "Nave Mineradora Evasiva"
+      ]
+    },
+    {
+      "id": 1426,
+      "Name": [
+        "Evasive Small Freighter",
+        "Cargueiro Pequeno Evasivo"
+      ]
+    },
+    {
+      "id": 1429,
+      "Name": [
+        "Evasive Escort v2",
+        "Escolta Evasiva v2"
+      ]
+    },
+    {
+      "id": 1430,
+      "Name": [
+        "Evasive Frigate",
+        "Fragata Evasiva"
+      ]
+    },
+    {
+      "id": 1434,
+      "Name": [
+        "Evasive Mining Ship v2",
+        "Nave Mineradora Evasiva v2"
+      ]
+    },
+    {
+      "id": 1435,
+      "Name": [
+        "Evasive Small Freighter v2",
+        "Cargueiro Pequeno Evasivo v2"
+      ]
+    },
+    {
+      "id": 1440,
+      "Name": [
+        "Evasive Frigate v2",
+        "Fragata Evasiva v2"
+      ]
+    },
+    {
+      "id": 1441,
+      "Name": [
+        "Evasive Destroyer",
+        "Destroyer Evasivo"
+      ]
+    },
+    {
+      "id": 1448,
+      "Name": [
+        "Evasive Mining Ship v3",
+        "Nave Mineradora Evasiva v3"
+      ]
+    },
+    {
+      "id": 1449,
+      "Name": [
+        "Evasive Medium Freighter",
+        "Cargueiro Médio Evasivo"
+      ]
+    },
+    {
+      "id": 1451,
+      "Name": [
+        "Evasive Destroyer v2",
+        "Destroyer Evasivo v2"
+      ]
+    },
+    {
+      "id": 1456,
+      "Name": [
+        "Evasive Large Freighter",
+        "Cargueiro Grande Evasivo"
+      ]
+    },
+    {
+      "id": 1458,
+      "Name": [
+        "Evasive Cruiser",
+        "Cruzador Evasivo"
+      ]
+    },
+    {
+      "id": 1462,
+      "Name": [
+        "Evasive Large Freighter v2",
+        "Cargueiro Grande Evasivo v2"
+      ]
+    },
+    {
+      "id": 1466,
+      "Name": [
+        "Evasive Battlecruiser",
+        "Cruzador de Batalha Evasivo"
+      ]
+    },
+    {
+      "id": 1467,
+      "Name": [
+        "Evasive Light Carrier",
+        "Porta-Naves Leve Evasivo"
+      ]
+    },
+    {
+      "id": 1468,
+      "Name": [
+        "Evasive Cruiser v2",
+        "Cruzador Evasivo v2"
+      ]
+    },
+    {
+      "id": 1470,
+      "Name": [
+        "Evasive Battleship v2",
+        "Encouraçado Evasivo v2"
+      ]
+    },
+    {
+      "id": 1471,
+      "Name": [
+        "Evasive Carrier v2",
+        "Porta-Naves Evasivo v2"
+      ]
+    },
+    {
+      "id": 1472,
+      "Name": [
+        "Evasive Cruiser v3",
+        "Cruzador Evasivo v3"
+      ]
+    },
+    {
+      "id": 1476,
+      "Name": [
+        "Evasive Battleship v3",
+        "Encouraçado Evasivo v3"
+      ]
+    },
+    {
+      "id": 1477,
+      "Name": [
+        "Evasive Carrier v3",
+        "Porta-Naves Evasivo v3"
+      ]
+    },
+    {
+      "id": 1480,
+      "Name": [
+        "Evasive Dreadnought v4",
+        "Dreadnought Evasivo v4"
+      ]
+    },
+    {
+      "id": 1481,
+      "Name": [
+        "Evasive Mothership v4",
+        "Nave-Mãe Evasiva v4"
+      ]
+    },
+    {
+      "id": 1485,
+      "Name": [
+        "Skip Fighter v2",
+        "Caça Saltador v2"
+      ]
+    },
+    {
+      "id": 1487,
+      "Name": [
+        "Skip Fighter v3",
+        "Caça Saltador v3"
+      ]
+    },
+    {
+      "id": 1490,
+      "Name": [
+        "Gyrfalcon Interceptor v2",
+        "Interceptador Gerifalte v2"
+      ]
+    },
+    {
+      "id": 1492,
+      "Name": [
+        "Skip Fighter v4",
+        "Caça Saltador v4"
+      ]
+    },
+    {
+      "id": 1494,
+      "Name": [
+        "Gyrfalcon Interceptor v3",
+        "Interceptador Gerifalte v3"
+      ]
+    },
+    {
+      "id": 1495,
+      "Name": [
+        "Gyrfalcon Interceptor v4",
+        "Interceptador Gerifalte v4"
+      ]
+    },
+    {
+      "id": 165,
+      "Name": [
+        "Wave Bomber v2",
+        "Bombardeiro de Ondas v2"
+      ]
+    },
+    {
+      "id": 168,
+      "Name": [
+        "Wave Bomber v3",
+        "Bombardeiro de Ondas v3"
+      ]
+    },
+    {
+      "id": 223,
+      "Name": [
+        "Wave Bomber v4",
+        "Bombardeiro de Ondas v4"
+      ]
+    },
+    {
+      "id": 387,
+      "Name": [
+        "ZimZip Attack Shuttle v4",
+        "Nave de Ataque ZimZip v4"
+      ]
+    },
+    {
+      "id": 1506,
+      "Name": [
+        "Attack Escort",
+        "Escolta de Ataque"
+      ]
+    },
+    {
+      "id": 1507,
+      "Name": [
+        "Small Spaceport",
+        "Porto Espacial (P)"
+      ]
+    },
+    {
+      "id": 1510,
+      "Name": [
+        "Evasive Mining Ship",
+        "Nave Mineradora Evasiva"
+      ]
+    },
+    {
+      "id": 1511,
+      "Name": [
+        "Evasive Small Freighter",
+        "Cargueiro Pequeno Evasivo"
+      ]
+    },
+    {
+      "id": 1514,
+      "Name": [
+        "Attack Escort v2",
+        "Escolta de Ataque v2"
+      ]
+    },
+    {
+      "id": 1515,
+      "Name": [
+        "Attack Frigate",
+        "Fragata de Ataque"
+      ]
+    },
+    {
+      "id": 1519,
+      "Name": [
+        "Evasive Mining Ship v2",
+        "Nave Mineradora Evasiva v2"
+      ]
+    },
+    {
+      "id": 1520,
+      "Name": [
+        "Evasive Small Freighter v2",
+        "Cargueiro Pequeno Evasivo v2"
+      ]
+    },
+    {
+      "id": 1525,
+      "Name": [
+        "Attack Frigate v2",
+        "Fragata de Ataque v2"
+      ]
+    },
+    {
+      "id": 1526,
+      "Name": [
+        "Attack Destroyer",
+        "Destroyer de Ataque"
+      ]
+    },
+    {
+      "id": 1533,
+      "Name": [
+        "Evasive Mining Ship v3",
+        "Nave Mineradora Evasiva v3"
+      ]
+    },
+    {
+      "id": 1534,
+      "Name": [
+        "Evasive Medium Freighter",
+        "Cargueiro Médio Evasivo"
+      ]
+    },
+    {
+      "id": 1536,
+      "Name": [
+        "Attack Destroyer v2",
+        "Destroyer de Ataque v2"
+      ]
+    },
+    {
+      "id": 1541,
+      "Name": [
+        "Evasive Large Freighter",
+        "Cargueiro Grande Evasivo"
+      ]
+    },
+    {
+      "id": 1543,
+      "Name": [
+        "Attack Cruiser",
+        "Cruzador de Ataque"
+      ]
+    },
+    {
+      "id": 1547,
+      "Name": [
+        "Evasive Large Freighter v2",
+        "Cargueiro Grande Evasivo v2"
+      ]
+    },
+    {
+      "id": 1551,
+      "Name": [
+        "Attack Battlecruiser",
+        "Cruzador de Batalha de Ataque"
+      ]
+    },
+    {
+      "id": 1552,
+      "Name": [
+        "Attack Light Carrier",
+        "Porta-Naves Leve de Ataque"
+      ]
+    },
+    {
+      "id": 1553,
+      "Name": [
+        "Attack Cruiser v2",
+        "Cruzador de Ataque v2"
+      ]
+    },
+    {
+      "id": 1555,
+      "Name": [
+        "Attack Battleship v2",
+        "Encouraçado de Ataque v2"
+      ]
+    },
+    {
+      "id": 1556,
+      "Name": [
+        "Attack Carrier v2",
+        "Porta-Naves de Ataque v2"
+      ]
+    },
+    {
+      "id": 1557,
+      "Name": [
+        "Attack Cruiser v3",
+        "Cruzador de Ataque v3"
+      ]
+    },
+    {
+      "id": 1561,
+      "Name": [
+        "Attack Battleship v3",
+        "Encouraçado de Ataque v3"
+      ]
+    },
+    {
+      "id": 1562,
+      "Name": [
+        "Attack Carrier v3",
+        "Porta-Naves de Ataque v3"
+      ]
+    },
+    {
+      "id": 1565,
+      "Name": [
+        "Attack Dreadnought v4",
+        "Dreadnought de Ataque v4"
+      ]
+    },
+    {
+      "id": 1566,
+      "Name": [
+        "Attack Mothership v4",
+        "Nave-Mãe de Ataque v4"
+      ]
+    },
+    {
+      "id": 1570,
+      "Name": [
+        "Skip Fighter v2",
+        "Caça Saltador v2"
+      ]
+    },
+    {
+      "id": 1572,
+      "Name": [
+        "Skip Fighter v3",
+        "Caça Saltador v3"
+      ]
+    },
+    {
+      "id": 1575,
+      "Name": [
+        "Gyrfalcon Interceptor v2",
+        "Interceptador Gerifalte v2"
+      ]
+    },
+    {
+      "id": 1577,
+      "Name": [
+        "Skip Fighter v4",
+        "Caça Saltador v4"
+      ]
+    },
+    {
+      "id": 1579,
+      "Name": [
+        "Gyrfalcon Interceptor v3",
+        "Interceptador Gerifalte v3"
+      ]
+    },
+    {
+      "id": 1580,
+      "Name": [
+        "Gyrfalcon Interceptor v4",
+        "Interceptador Gerifalte v4"
+      ]
+    },
+    {
+      "id": 396,
+      "Name": [
+        "Wave Bomber v2",
+        "Bombardeiro de Ondas v2"
+      ]
+    },
+    {
+      "id": 405,
+      "Name": [
+        "Wave Bomber v3",
+        "Bombardeiro de Ondas v3"
+      ]
+    },
+    {
+      "id": 412,
+      "Name": [
+        "Wave Bomber v4",
+        "Bombardeiro de Ondas v4"
+      ]
+    },
+    {
+      "id": 451,
+      "Name": [
+        "ZimZip Attack Shuttle v4",
+        "Nave de Ataque ZimZip v4"
+      ]
+    },
+    {
+      "id": 1591,
+      "Name": [
+        "Raiding Escort",
+        "Escolta de Incursão"
+      ]
+    },
+    {
+      "id": 1592,
+      "Name": [
+        "Small Spaceport",
+        "Porto Espacial (P)"
+      ]
+    },
+    {
+      "id": 1595,
+      "Name": [
+        "Evasive Mining Ship",
+        "Nave Mineradora Evasiva"
+      ]
+    },
+    {
+      "id": 1596,
+      "Name": [
+        "Evasive Small Freighter",
+        "Cargueiro Pequeno Evasivo"
+      ]
+    },
+    {
+      "id": 1599,
+      "Name": [
+        "Raiding Escort v2",
+        "Escolta de Incursão v2"
+      ]
+    },
+    {
+      "id": 1600,
+      "Name": [
+        "Raiding Frigate",
+        "Fragata de Incursão"
+      ]
+    },
+    {
+      "id": 1604,
+      "Name": [
+        "Evasive Mining Ship v2",
+        "Nave Mineradora Evasiva v2"
+      ]
+    },
+    {
+      "id": 1605,
+      "Name": [
+        "Evasive Small Freighter v2",
+        "Cargueiro Pequeno Evasivo v2"
+      ]
+    },
+    {
+      "id": 1610,
+      "Name": [
+        "Raiding Frigate v2",
+        "Fragata de Incursão v2"
+      ]
+    },
+    {
+      "id": 1611,
+      "Name": [
+        "Raiding Destroyer",
+        "Destroyer de Incursão"
+      ]
+    },
+    {
+      "id": 1618,
+      "Name": [
+        "Evasive Mining Ship v3",
+        "Nave Mineradora Evasiva v3"
+      ]
+    },
+    {
+      "id": 1619,
+      "Name": [
+        "Evasive Medium Freighter",
+        "Cargueiro Médio Evasivo"
+      ]
+    },
+    {
+      "id": 1621,
+      "Name": [
+        "Raiding Destroyer v2",
+        "Destroyer de Incursão v2"
+      ]
+    },
+    {
+      "id": 1626,
+      "Name": [
+        "Evasive Large Freighter",
+        "Cargueiro Grande Evasivo"
+      ]
+    },
+    {
+      "id": 1628,
+      "Name": [
+        "Raiding Cruiser",
+        "Cruzador de Incursão"
+      ]
+    },
+    {
+      "id": 1632,
+      "Name": [
+        "Evasive Large Freighter v2",
+        "Cargueiro Grande Evasivo v2"
+      ]
+    },
+    {
+      "id": 1636,
+      "Name": [
+        "Raiding Battlecruiser",
+        "Cruzador de Batalha de Incursão"
+      ]
+    },
+    {
+      "id": 1637,
+      "Name": [
+        "Raiding Light Carrier",
+        "Porta-Naves Leve de Incursão"
+      ]
+    },
+    {
+      "id": 1638,
+      "Name": [
+        "Raiding Cruiser v2",
+        "Cruzador de Incursão v2"
+      ]
+    },
+    {
+      "id": 1640,
+      "Name": [
+        "Raiding Battleship v2",
+        "Encouraçado de Incursão v2"
+      ]
+    },
+    {
+      "id": 1641,
+      "Name": [
+        "Raiding Carrier v2",
+        "Porta-Naves de Incursão v2"
+      ]
+    },
+    {
+      "id": 1642,
+      "Name": [
+        "Raiding Cruiser v3",
+        "Cruzador de Incursão v3"
+      ]
+    },
+    {
+      "id": 1646,
+      "Name": [
+        "Raiding Battleship v3",
+        "Encouraçado de Incursão v3"
+      ]
+    },
+    {
+      "id": 1647,
+      "Name": [
+        "Raiding Carrier v3",
+        "Porta-Naves de Incursão v3"
+      ]
+    },
+    {
+      "id": 1650,
+      "Name": [
+        "Raiding Dreadnought v4",
+        "Dreadnought de Incursão v4"
+      ]
+    },
+    {
+      "id": 1651,
+      "Name": [
+        "Raiding Mothership v4",
+        "Nave-Mãe de Incursão v4"
+      ]
+    },
+    {
+      "id": 1655,
+      "Name": [
+        "Skip Fighter v2",
+        "Caça Saltador v2"
+      ]
+    },
+    {
+      "id": 1657,
+      "Name": [
+        "Skip Fighter v3",
+        "Caça Saltador v3"
+      ]
+    },
+    {
+      "id": 1660,
+      "Name": [
+        "Gyrfalcon Interceptor v2",
+        "Interceptador Gerifalte v2"
+      ]
+    },
+    {
+      "id": 1662,
+      "Name": [
+        "Skip Fighter v4",
+        "Caça Saltador v4"
+      ]
+    },
+    {
+      "id": 1664,
+      "Name": [
+        "Gyrfalcon Interceptor v3",
+        "Interceptador Gerifalte v3"
+      ]
+    },
+    {
+      "id": 1665,
+      "Name": [
+        "Gyrfalcon Interceptor v4",
+        "Interceptador Gerifalte v4"
+      ]
+    },
+    {
+      "id": 453,
+      "Name": [
+        "Wave Bomber v2",
+        "Bombardeiro de Ondas v2"
+      ]
+    },
+    {
+      "id": 455,
+      "Name": [
+        "Wave Bomber v3",
+        "Bombardeiro de Ondas v3"
+      ]
+    },
+    {
+      "id": 482,
+      "Name": [
+        "Wave Bomber v4",
+        "Bombardeiro de Ondas v4"
+      ]
+    },
+    {
+      "id": 484,
+      "Name": [
+        "ZimZip Attack Shuttle v4",
+        "Nave de Ataque ZimZip v4"
+      ]
+    },
+    {
+      "id": 1676,
+      "Name": [
+        "Fast Escort",
+        "Escolta Rápida"
+      ]
+    },
+    {
+      "id": 1677,
+      "Name": [
+        "Small Spaceport",
+        "Porto Espacial (P)"
+      ]
+    },
+    {
+      "id": 1680,
+      "Name": [
+        "Evasive Mining Ship",
+        "Nave Mineradora Evasiva"
+      ]
+    },
+    {
+      "id": 1681,
+      "Name": [
+        "Evasive Small Freighter",
+        "Cargueiro Pequeno Evasivo"
+      ]
+    },
+    {
+      "id": 1684,
+      "Name": [
+        "Fast Escort v2",
+        "Escolta Rápida v2"
+      ]
+    },
+    {
+      "id": 1689,
+      "Name": [
+        "Evasive Mining Ship v2",
+        "Nave Mineradora Evasiva v2"
+      ]
+    },
+    {
+      "id": 1690,
+      "Name": [
+        "Evasive Small Freighter v2",
+        "Cargueiro Pequeno Evasivo v2"
+      ]
+    },
+    {
+      "id": 1695,
+      "Name": [
+        "Fast Frigate v2",
+        "Fragata Rápida v2"
+      ]
+    },
+    {
+      "id": 1703,
+      "Name": [
+        "Evasive Mining Ship v3",
+        "Nave Mineradora Evasiva v3"
+      ]
+    },
+    {
+      "id": 1704,
+      "Name": [
+        "Evasive Medium Freighter",
+        "Cargueiro Médio Evasivo"
+      ]
+    },
+    {
+      "id": 1706,
+      "Name": [
+        "Fast Destroyer v2",
+        "Destroyer Rápido v2"
+      ]
+    },
+    {
+      "id": 1711,
+      "Name": [
+        "Evasive Large Freighter",
+        "Cargueiro Grande Evasivo"
+      ]
+    },
+    {
+      "id": 1717,
+      "Name": [
+        "Evasive Large Freighter v2",
+        "Cargueiro Grande Evasivo v2"
+      ]
+    },
+    {
+      "id": 1721,
+      "Name": [
+        "Fast Battlecruiser",
+        "Cruzador de Batalha Rápido"
+      ]
+    },
+    {
+      "id": 1722,
+      "Name": [
+        "Fast Light Carrier",
+        "Porta-Naves Leve Rápido"
+      ]
+    },
+    {
+      "id": 1723,
+      "Name": [
+        "Fast Cruiser v2",
+        "Cruzador Rápido v2"
+      ]
+    },
+    {
+      "id": 1725,
+      "Name": [
+        "Fast Battleship v2",
+        "Encouraçado Rápido v2"
+      ]
+    },
+    {
+      "id": 1726,
+      "Name": [
+        "Fast Carrier v2",
+        "Porta-Naves Rápido v2"
+      ]
+    },
+    {
+      "id": 1727,
+      "Name": [
+        "Fast Cruiser v3",
+        "Cruzador Rápido v3"
+      ]
+    },
+    {
+      "id": 1731,
+      "Name": [
+        "Fast Battleship v3",
+        "Encouraçado Rápido v3"
+      ]
+    },
+    {
+      "id": 1732,
+      "Name": [
+        "Fast Carrier v3",
+        "Porta-Naves Rápido v3"
+      ]
+    },
+    {
+      "id": 1735,
+      "Name": [
+        "Fast Dreadnought v4",
+        "Dreadnought Rápido v4"
+      ]
+    },
+    {
+      "id": 1736,
+      "Name": [
+        "Fast Mothership v4",
+        "Nave-Mãe Rápida v4"
+      ]
+    },
+    {
+      "id": 1740,
+      "Name": [
+        "Skip Fighter v2",
+        "Caça Saltador v2"
+      ]
+    },
+    {
+      "id": 1742,
+      "Name": [
+        "Skip Fighter v3",
+        "Caça Saltador v3"
+      ]
+    },
+    {
+      "id": 1745,
+      "Name": [
+        "Gyrfalcon Interceptor v2",
+        "Interceptador Gerifalte v2"
+      ]
+    },
+    {
+      "id": 1747,
+      "Name": [
+        "Skip Fighter v4",
+        "Caça Saltador v4"
+      ]
+    },
+    {
+      "id": 1749,
+      "Name": [
+        "Gyrfalcon Interceptor v3",
+        "Interceptador Gerifalte v3"
+      ]
+    },
+    {
+      "id": 1750,
+      "Name": [
+        "Gyrfalcon Interceptor v4",
+        "Interceptador Gerifalte v4"
+      ]
+    },
+    {
+      "id": 1403,
+      "Name": [
+        "Shadowport",
+        "Porto Sombrio"
+      ]
+    },
+    {
+      "id": 1405,
+      "Name": [
+        "Attack Mining Ship",
+        "Nave Mineradora de Ataque"
+      ]
+    },
+    {
+      "id": 1406,
+      "Name": [
+        "Fast Mining Ship",
+        "Nave Mineradora Rápida"
+      ]
+    },
+    {
+      "id": 1407,
+      "Name": [
+        "Attack Mining Ship v2",
+        "Nave Mineradora de Ataque v2"
+      ]
+    },
+    {
+      "id": 1408,
+      "Name": [
+        "Fast Mining Ship v2",
+        "Nave Mineradora Rápida v2"
+      ]
+    },
+    {
+      "id": 1409,
+      "Name": [
+        "Attack Mining Ship v3",
+        "Nave Mineradora de Ataque v3"
+      ]
+    },
+    {
+      "id": 1410,
+      "Name": [
+        "Fast Mining Ship v3",
+        "Nave Mineradora Rápida v3"
+      ]
+    },
+    {
+      "id": 1411,
+      "Name": [
+        "Attack Small Freighter",
+        "Cargueiro Pequeno de Ataque"
+      ]
+    },
+    {
+      "id": 1412,
+      "Name": [
+        "Fast Small Freighter",
+        "Cargueiro Pequeno Rápido"
+      ]
+    },
+    {
+      "id": 1413,
+      "Name": [
+        "Attack Small Freighter v2",
+        "Cargueiro Pequeno de Ataque v2"
+      ]
+    },
+    {
+      "id": 1414,
+      "Name": [
+        "Fast Small Freighter v2",
+        "Cargueiro Pequeno Rápido v2"
+      ]
+    },
+    {
+      "id": 1415,
+      "Name": [
+        "Attack Medium Freighter",
+        "Cargueiro Médio de Ataque"
+      ]
+    },
+    {
+      "id": 1416,
+      "Name": [
+        "Fast Medium Freighter",
+        "Cargueiro Médio Rápido"
+      ]
+    },
+    {
+      "id": 1417,
+      "Name": [
+        "Attack Large Freighter",
+        "Cargueiro Grande de Ataque"
+      ]
+    },
+    {
+      "id": 1418,
+      "Name": [
+        "Fast Large Freighter",
+        "Cargueiro Grande Rápido"
+      ]
+    },
+    {
+      "id": 1419,
+      "Name": [
+        "Attack Large Freighter v2",
+        "Cargueiro Grande de Ataque v2"
+      ]
+    },
+    {
+      "id": 1420,
+      "Name": [
+        "Fast Large Freighter v2",
+        "Cargueiro Grande Rápido v2"
+      ]
+    },
+    {
+      "id": 1763,
+      "Name": [
+        "Shadowport",
+        "Porto Sombrio"
+      ]
+    },
+    {
+      "id": 1775,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 192,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 360,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 1235,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 1280,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 580,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 624,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 595,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 639,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    },
+    {
+      "id": 680,
+      "Name": [
+        "Destroyer",
+        "Destroyer"
+      ]
+    },
+    {
+      "id": 724,
+      "Name": [
+        "Dreadnought",
+        "Dreadnought"
+      ]
+    }
+  ]
+}

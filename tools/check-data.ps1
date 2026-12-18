@@ -1,8 +1,11 @@
 # Compares the game's data XMLs with text\data (and text\data\ours): per item type, what is translated, what the
 # game changed since (our English no longer matches, so the mod leaves it in English) and what is new (no entry).
 # Run after a game update. Writes reports\data-check.txt.
-# Usage: .\tools\check-data.ps1 [-GameDir ...]
-param([string]$GameDir = 'D:\games\steam\steamapps\common\Distant Worlds 2')
+# With -Export <folder>: also writes the changed and new texts in full, one <Type>.json per type in the format of
+# text\data\ours (Portuguese left empty; changed ones carry the old English and Portuguese in "was"), to translate
+# and then merge with tools\merge-data.ps1.
+# Usage: .\tools\check-data.ps1 [-GameDir ...] [-Export <folder>]
+param([string]$GameDir = 'D:\games\steam\steamapps\common\Distant Worlds 2', [string]$Export)
 $ErrorActionPreference = 'Stop'
 $root = Join-Path $PSScriptRoot '..'
 
@@ -43,6 +46,7 @@ function FieldNodes($item, $type) {
 
 # Ours: type|id|field -> set of English; plus type|*|field for "id": null entries (matched by English alone).
 $ours = @{}
+$oursPt = @{}
 foreach ($file in @(Get-ChildItem (Join-Path $root 'text\data') -Filter *.json) + @(Get-ChildItem (Join-Path $root 'text\data\ours') -Filter *.json)) {
     $j = Get-Content $file.FullName -Raw | ConvertFrom-Json
     foreach ($it in $j.items) {
@@ -52,6 +56,7 @@ foreach ($file in @(Get-ChildItem (Join-Path $root 'text\data') -Filter *.json) 
             $k = "$($j.type)|$id|$($p.Name)"
             if (-not $ours.ContainsKey($k)) { $ours[$k] = [System.Collections.Generic.HashSet[string]]::new() }
             [void]$ours[$k].Add((N $p.Value[0]))
+            $oursPt["$k|$(N $p.Value[0])"] = $p.Value[1]
         }
     }
 }
@@ -60,6 +65,7 @@ $count = [ordered]@{}
 $changed = [System.Collections.Generic.List[string]]::new()
 $new = [System.Collections.Generic.List[string]]::new()
 $seen = [System.Collections.Generic.HashSet[string]]::new()
+$toExport = [ordered]@{}   # type -> id -> ordered fields
 foreach ($file in Get-ChildItem (Join-Path $GameDir 'data') -Filter *.xml | Sort-Object Name) {
     $x = New-Object xml
     try { $x.Load($file.FullName) } catch { continue }
@@ -84,6 +90,13 @@ foreach ($file in Get-ChildItem (Join-Path $GameDir 'data') -Filter *.xml | Sort
                 $was = @($ours[$k])[0]; if ($was.Length -gt 110) { $was = $was.Substring(0, 110) + '...' }
                 $changed.Add("$type $id $f ($($file.Name))`n    now: $short`n    was: $($was.Replace("`n", ' '))")
             } elseif ($state -eq 'new') { $new.Add("$type $id $f ($($file.Name)): $short") }
+            if ($Export -and $state -ne 'ok') {
+                if (-not $toExport.Contains($type)) { $toExport[$type] = [ordered]@{} }
+                $ek = "$($file.Name)|$id"
+                if (-not $toExport[$type].Contains($ek)) { $toExport[$type][$ek] = [ordered]@{ id = $(if ($idOverride.ContainsKey($type)) { $id } else { [int]$id }); file = $file.Name } }
+                $toExport[$type][$ek][$f] = @($e, '')
+                if ($state -eq 'changed') { $was = @($ours[$k])[0]; $toExport[$type][$ek]["was:$f"] = @($was, $oursPt["$k|$was"]) }
+            }
         }
     }
 }
@@ -99,3 +112,13 @@ $report = Join-Path $root 'reports\data-check.txt'
 $out | Set-Content $report -Encoding utf8NoBOM
 $out | Select-Object -First ($count.Count + 4)
 Write-Host "Report: $report"
+if ($Export) {
+    New-Item -ItemType Directory -Force $Export | Out-Null
+    $idMembers = @{}
+    foreach ($file in Get-ChildItem (Join-Path $root 'text\data') -Filter *.json) { $j = Get-Content $file.FullName -Raw | ConvertFrom-Json; $idMembers[$j.type] = $j.idMember }
+    foreach ($t in $toExport.Keys) {
+        $doc = [ordered]@{ type = $t; idMember = $idMembers[$t]; items = @($toExport[$t].Values) }
+        $doc | ConvertTo-Json -Depth 6 | Set-Content (Join-Path $Export "$t.json") -Encoding utf8NoBOM
+        Write-Host "Export: $t $($toExport[$t].Count) items"
+    }
+}

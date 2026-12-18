@@ -1,5 +1,18 @@
 Português do Brasil (pt-BR) - changelog
 
+Next
+- DLC content now checked against the installed DLCs: about 1,000 new or
+  changed texts translated. Shadow Rising pirate events, artifacts,
+  governments, ship hulls, ship equipment, resources and planet types; new
+  race events (Atuuk, Dhayut, Gizurean, Ikkuro, Quameno, Shakturi, Wekkarus);
+  renamed research and components.
+- New Galactopedia articles: Contracts, Playing as a Pirate, Playing as a
+  Lone Pirate, Trading Points.
+- New tours: Contracts, Resource Trading as a Pirate, Playing as a Pirate,
+  Playing as a Lone Pirate. With Shadow Rising installed, the older tours
+  are matched line by line, so they stay translated.
+- "Psíquico", not "Psiónico", in the Shakturi virus research.
+
 0.2.0 (2026-12-12)
 - The planet type reads noun first in messages too: "(Planeta Carbonáceo)",
   not "(Carbonáceo planeta)", in the ruins, new colony, new outpost,

@@ -1,0 +1,35 @@
+{
+  "type": "OrbType",
+  "idMember": "OrbTypeId",
+  "items": [
+    {
+      "id": 40,
+      "Name": [
+        "Algaic Forest",
+        "Floresta Algácea"
+      ],
+      "Description": [
+        "Algaic Forest planets are covered in a dense morass of fungal vegetation. Many of these fungii are red or orange, causing the distinctive red color of these planets.\\n\\nThe shallow oceans are dominated by algae and fungal weed, making them also red.",
+        "Planetas de Floresta Algácea são cobertos por um emaranhado denso de vegetação fúngica. Muitos desses fungos são vermelhos ou alaranjados, o que dá a esses planetas sua característica cor vermelha.\\n\\nOs oceanos rasos são dominados por algas e ervas fúngicas, o que os deixa vermelhos também."
+      ]
+    },
+    {
+      "id": 41,
+      "Name": [
+        "Rocky Desert Volcanic",
+        "Deserto Rochoso Vulcânico"
+      ],
+      "Description": [
+        "Rocky Desert Volcanic planets are covered by vast deserts of dust and ash. Other regions are more active, with erupting volcanoes, lava lakes and deep canyons.\\n\\nUnderground caverns and tunnels are common, often with molten rivers of lava flowing through them.",
+        "Planetas de Deserto Rochoso Vulcânico são cobertos por vastos desertos de poeira e cinzas. Outras regiões são mais ativas, com vulcões em erupção, lagos de lava e cânions profundos.\\n\\nCavernas e túneis subterrâneos são comuns, muitas vezes com rios de lava derretida correndo por eles."
+      ]
+    },
+    {
+      "id": 7,
+      "Name": [
+        "Continental",
+        "Continental"
+      ]
+    }
+  ]
+}

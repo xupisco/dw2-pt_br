@@ -1,0 +1,88 @@
+Como Pirata Solitário, você tem uma única nave, viajando pelas estrelas. Você não tem bases nem outras naves. Você tem liberdade para seguir o caminho que quiser:
+[ULI]Comércio simples de recursos procurados por toda a galáxia[/ULI]
+[ULI]Incursões e combates cheios de ação para saquear e pilhar, ou para adquirir novas naves[/ULI]
+[ULI]Cumprir contratos furtivamente em nome de outros, caçando recompensas, destruindo alvos ou encontrando itens[/ULI]
+...ou seguir qualquer combinação dessas áreas enquanto traça seu próprio caminho.
+
+[H3]Diferenças em relação ao jogo normal[/H3]
+Algo exclusivo do pirata solitário é que você não tem receitas nem despesas regulares. Você simplesmente ganha dinheiro com base no que faz. Para pagar combustível, reparos, aprimoramentos ou até uma nave totalmente nova, você precisa ganhar dinheiro ativamente por meio de várias atividades.
+
+Algumas outras atividades típicas do jogo padrão de Distant Worlds ficam praticamente de fora no modo Pirata Solitário:
+[ULI]Sem pesquisa[/ULI]
+[ULI]Sem projeto ou construção de naves, exceto aprimorar ou comprar novas naves nos Portos Sombrios[/ULI]
+[ULI]Sem mineração de recursos[/ULI]
+
+
+[H3]Interface Simplificada[/H3]
+Piratas solitários usam uma interface reduzida, com menos seções, o que permite que você se concentre mais facilmente nas atividades mais importantes. Isso inclui áreas como exploração, diplomacia, contratos e comércio de recursos.
+
+A barra superior da visão principal também mostra informações importantes para você como Pirata Solitário: um atalho para sua própria nave e atalhos para todos os Portos Sombrios conhecidos.
+
+[H3]Comportamento Implícito[/H3]
+Ao jogar como pirata solitário, com apenas uma nave, alguns botões da interface também podem usar comportamento implícito.
+
+Por exemplo, muitas vezes não é preciso selecionar sua nave para atribuir missões. Basta clicar nos botões de ação abaixo do Item Selecionado para mover, atracar, atacar etc.
+
+Da mesma forma, clicar no botão 'Mover e Atracar' na lista de Pontos de Negociação atribui imediatamente uma missão de Atracar à sua nave, sem precisar selecioná-la antes.
+
+[H3]Contratos[/H3]
+Contratos oferecem várias opções para ganhar dinheiro.
+[ULI][B]Entrega de Recursos:[/B] mais indicados para Contrabandistas, cujas naves normalmente têm mais espaço de carga disponível. Ainda assim, qualquer pirata solitário pode fazer algum comércio de recursos de vez em quando. Contrabandistas também têm Evasão de Varredura muito alta, o que os ajuda a evitar a detecção ao contrabandear recursos do mercado negro, que podem ser comprados mais baratos que o normal.[/ULI]
+[ULI][B]Destruição de Alvos:[/B] mais indicados para piratas solitários com naves militares fortes, capazes de sobreviver ao combate e derrubar ameaças sérias.[/ULI]
+[ULI][B]Obtenção de Itens:[/B] inclui missões de inteligência para capturar ou resgatar personagens. Também inclui roubar artefatos ou encontrar itens perdidos. Qualquer pirata solitário pode realizar esses contratos, mas eles são especialmente adequados a espiões e líderes com fortes habilidades de espionagem e sabotagem.[/ULI]
+
+Escolhendo com cuidado os contratos adequados, você pode ganhar dinheiro e fazer amigos.
+
+[H3]Comércio de Recursos[/H3]
+Comércio de recursos significa comprar e vender recursos por toda a galáxia. Normalmente, você compra recursos pelo menor preço que encontrar e depois procura o destino que pagará mais por eles.
+
+Você também deve considerar a distância entre a origem e o destino. Obviamente, locais mais próximos permitem ganhar dinheiro mais rápido. Além disso, cada local tem um limite de quanto de um recurso está disposto a comprar. Muitas vezes esse limite é zero, ou seja, o local não comprará nada daquele recurso.
+
+[H3]Tela de Pontos de Negociação[/H3]
+Para ver locais de comércio, você pode usar a tela de Pontos de Negociação. Ela mostra uma lista, ordenada por distância, de lugares onde você pode comprar e vender recursos. Para cada local, você pode clicar no botão à direita para mostrar as quantidades e os preços dos recursos, além do limite de compra de cada recurso.
+
+Você também pode clicar no botão 'Mover e Atracar' à direita de cada local para enviar sua nave imediatamente para lá. Quando ela chegar, atracará automaticamente e abrirá um painel de menu para você escolher o que quer fazer ali, como comerciar recursos.
+
+Filtrar a lista de Pontos de Negociação por um recurso específico mostra as quantidades, os preços e os limites diretamente na lista de Pontos de Negociação.
+
+[H3]Contrabando[/H3]
+Piratas também podem optar por contrabandear recursos do Mercado Negro. Colônias influenciadas por facções piratas geram recursos de contrabando que podem ser comprados por um preço muito menor que o normal.
+
+No entanto, contrabandear recursos é arriscado – se você for detectado, será atacado como contrabandista.
+
+Outras facções podem detectar contrabandistas tendo bons Rastreadores em suas naves. Piratas podem evitar a detecção de recursos contrabandeados tendo boa Interferência de Scanner em suas naves e mantendo distância de possíveis scanners (o poder de detecção do Rastreador diminui com a distância).
+
+O contrabando oferece a possibilidade de recompensas maiores, mas também traz algum risco de perder sua nave.
+
+[H3]Portos Sombrios[/H3]
+Portos Sombrios são bases importantes para piratas solitários, pois oferecem serviços essenciais.
+
+Nos Portos Sombrios, você pode reabastecer e reparar sua nave. Também pode aprimorar sua nave com novos componentes ou equipamentos especializados.
+
+Você pode até ver as ofertas e comprar uma nave completamente nova, mais bem equipada para sobreviver à vida perigosa de um pirata solitário.
+
+Portos Sombrios têm estoque de muitos recursos, o que gera oportunidades de comércio.
+
+Eles também têm sua própria rede de comunicação privada, conhecida como ShadowNet, que oferece contratos especiais, não disponíveis de outra forma, oferecidos diretamente aos piratas. Esses contratos costumam envolver encontrar um item perdido ou destruir uma grande ameaça.
+
+Para usar os serviços de um Porto Sombrio, você precisa viajar até ele e atracar lá. Um painel de menu será aberto, permitindo que você escolha o que precisa.
+
+[H3]Modo Cabine[/H3]
+O Modo Cabine coloca você 'no assento do piloto', permitindo controlar sua nave diretamente com um controle ou com o teclado.
+
+Na própria cabine, há um painel no canto inferior direito mostrando o estado atual da sua nave, semelhante ao Painel de Seleção à esquerda. Há também marcadores de mira e seleção com teclas de atalho que permitem alternar rapidamente entre todos os itens e alvos inimigos no local atual.
+
+Você pode entrar e sair do Modo Cabine usando o botão 'Entrar na Cabine' no canto inferior direito da tela.
+
+[H2]Objetivos[/H2]
+No fim, você tem dois caminhos como pirata solitário:
+
+[H3]Torne-se uma Facção Pirata completa[/H3]
+Você pode juntar dinheiro suficiente para se tornar uma Facção Pirata completa. Para isso, encontre um bom local para sua base pirata e pague um Porto Sombrio para construir a base para você. Quando esse Porto Espacial estiver concluído, sua experiência de jogo mudará de Pirata Solitário para Facção Pirata.
+
+[H3]Torne-se um Pirata Solitário Lendário[/H3]
+Se você tiver sucesso suficiente como Pirata Solitário, poderá atrair a hostilidade de outras facções piratas invejosas, que o veem como uma ameaça. Isso pode levá-las a enviar um Caçador de Recompensas atrás de você para destruí-lo.
+
+Se você derrotar o Caçador de Recompensas, conquistará o status de Pirata Solitário Lendário. Isso muda automaticamente seu estilo de governo para Pirata Solitário Lendário, que combina todas as vantagens dos diferentes estilos de pirataria solitária (Piratas, Contrabandistas, Incursores, Mercenários) em uma única forma de governo.
+
+Como Pirata Solitário Lendário, você passará a ter acesso a cascos de Cruzador e de Cargueiro Grande nos Portos Sombrios, podendo aprimorar sua nave ainda mais.

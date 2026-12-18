@@ -1,0 +1,196 @@
+{
+  "type": "Government",
+  "idMember": "GovernmentId",
+  "items": [
+    {
+      "id": 32750,
+      "Description": [
+        "Balanced Pirates are not strongly focussed in any one area. They are versatile and can try a bit of everything, but they are best at espionage, contracts and income gained through influence and corruption.\\n\\nThey attempt to control colonies, gain income from protection arrangements with other empires, and capture enemy ships and bases.\\n\\nBalanced Pirates start with more advanced tech for Crew Quarters and Command Centers.",
+        "Piratas equilibrados não têm forte foco em nenhuma área específica. São versáteis e podem tentar um pouco de tudo, mas se destacam em espionagem, contratos e renda obtida por meio de influência e corrupção.\\n\\nEles tentam controlar colônias, obter renda por meio de acordos de proteção com outros impérios e capturar naves e bases inimigas.\\n\\nPiratas equilibrados começam com tecnologia mais avançada de Alojamentos da Tripulação e Centros de Comando."
+      ],
+      "LeaderTitle": [
+        "Arch Pirate",
+        "Arquipirata"
+      ]
+    },
+    {
+      "id": 32751,
+      "Description": [
+        "Smugglers are focussed on trading resources to other factions.\\n\\nThey typically also build a network of mining stations to supply key resources that they can then sell to others.\\n\\nSmugglers value stability and peaceful coexistence with other factions instead of open conflict. They also make good use of influence from hidden planetary bases to gain economic advantages.\\n\\nSmugglers also enjoy an extra 10% discount on the price of Black Market resources.\\n\\nSmugglers start with more advanced tech for Engines and Cargo Bays.",
+        "Contrabandistas focam no comércio de recursos com outras facções.\\n\\nNormalmente, também constroem uma rede de estações de mineração para suprir recursos-chave que podem vender a outros.\\n\\nContrabandistas valorizam a estabilidade e a coexistência pacífica com outras facções, em vez de conflitos abertos. Eles também fazem bom uso da influência de bases planetárias ocultas para obter vantagens econômicas.\\n\\nContrabandistas também têm um desconto extra de 10% no preço dos recursos do Mercado Negro.\\n\\nContrabandistas começam com tecnologia mais avançada de Motores e Porões de Carga."
+      ]
+    },
+    {
+      "id": 32752,
+      "Description": [
+        "Raiders attempt to control colonies by force, both independent and those owned by standard empires. They grow rich through repeated raids and gaining local influence from raiding which siphons off the wealth from these controlled colonies.\\n\\nTo cement their control they fight off competing rival pirates and often capture their ships and bases.\\n\\nRaiders start with more advanced tech for Assault Pods and Tractor Beams.",
+        "Incursores tentam controlar colônias à força, tanto independentes quanto aquelas pertencentes a impérios padrão. Eles enriquecem com incursões repetidas e com a influência local que elas geram, desviando a riqueza dessas colônias controladas.\\n\\nPara consolidar seu domínio, combatem piratas rivais concorrentes e muitas vezes capturam suas naves e bases.\\n\\nIncursores começam com tecnologia mais avançada de Cápsulas de Assalto e Raios Tratores."
+      ],
+      "LeaderTitle": [
+        "Dread Pirate",
+        "Temível Pirata"
+      ]
+    },
+    {
+      "id": 32753,
+      "Description": [
+        "Mercenaries are the most disciplined and militaristic of the pirates, descended from the surviving fleets of the ancient galaxy.  They are now guns for hire who seek out attack, defense and privateering opportunities offered by others.\\n\\nWhen not carrying out contracts, they build up their fleets and strengthen their bases through trade and research. Mercenaries may also raid colonies and bases for loot.\\n\\nMercenaries start with more advanced tech for Military Ship Hulls and Fighter Bays.",
+        "Mercenários são os mais disciplinados e militaristas dos piratas, descendentes das frotas sobreviventes da galáxia antiga. Hoje são armas de aluguel que buscam contratos de ataque, defesa e pirataria oferecidos por outros.\\n\\nQuando não estão cumprindo contratos, fortalecem suas frotas e suas bases por meio do comércio e da pesquisa. Mercenários também podem fazer incursões em colônias e bases em busca de espólios.\\n\\nMercenários começam com tecnologia mais avançada de Cascos de Naves Militares e Hangares de Caças."
+      ],
+      "LeaderTitle": [
+        "Lord Admiral",
+        "Lorde Almirante"
+      ]
+    },
+    {
+      "id": 32746,
+      "Name": [
+        "Fringe Confederacy",
+        "Confederação Periférica"
+      ],
+      "Description": [
+        "Fringe Confederacy is a transitional government between Balanced Pirates and other standard empire government styles. It combines some of the advantages of piracy with the increased stability and structure of planetary civilization.\\n\\nOnce a pirate faction switches to this form of government other more typical styles of planetary government become available (Democracy, Republic, Monarchy, etc). The faction can then choose to subsequently switch to these other governments.",
+        "A Confederação Periférica é um governo de transição entre os Piratas equilibrados e os demais estilos de governo de impérios padrão. Ela combina algumas das vantagens da pirataria com a maior estabilidade e estrutura da civilização planetária.\\n\\nQuando uma facção pirata adota essa forma de governo, outros estilos mais típicos de governo planetário ficam disponíveis (Democracia, República, Monarquia etc.). A facção pode então optar por mudar para um desses outros governos."
+      ],
+      "LeaderTitle": [
+        "Grand Boss",
+        "Grande Chefão"
+      ]
+    },
+    {
+      "id": 32747,
+      "Name": [
+        "Trade Guild",
+        "Guilda Comercial"
+      ],
+      "Description": [
+        "Trade Guild is a transitional government between Smugglers and other standard empire government styles. It combines some of the advantages of smuggling with the increased stability and structure of planetary civilization.\\n\\nOnce a smuggling faction switches to this form of government other more typical styles of planetary government become available (Democracy, Republic, Monarchy, etc). The faction can then choose to subsequently switch to these other governments.",
+        "A Guilda Comercial é um governo de transição entre os Contrabandistas e os demais estilos de governo de impérios padrão. Ela combina algumas das vantagens do contrabando com a maior estabilidade e estrutura da civilização planetária.\\n\\nQuando uma facção de contrabandistas adota essa forma de governo, outros estilos mais típicos de governo planetário ficam disponíveis (Democracia, República, Monarquia etc.). A facção pode então optar por mudar para um desses outros governos."
+      ],
+      "LeaderTitle": [
+        "Merchant Lord",
+        "Lorde Mercador"
+      ]
+    },
+    {
+      "id": 32748,
+      "Name": [
+        "Banditocracy",
+        "Banditocracia"
+      ],
+      "Description": [
+        "Banditocracy is a transitional government between Raiders and other standard empire government styles. It combines some of the advantages of raiding with the increased stability and structure of planetary civilization.\\n\\nOnce a raiding faction switches to this form of government other more typical styles of planetary government become available (Democracy, Republic, Monarchy, etc). The faction can then choose to subsequently switch to these other governments.",
+        "A Banditocracia é um governo de transição entre os Incursores e os demais estilos de governo de impérios padrão. Ela combina algumas das vantagens das incursões com a maior estabilidade e estrutura da civilização planetária.\\n\\nQuando uma facção de incursores adota essa forma de governo, outros estilos mais típicos de governo planetário ficam disponíveis (Democracia, República, Monarquia etc.). A facção pode então optar por mudar para um desses outros governos."
+      ],
+      "LeaderTitle": [
+        "Gangster King",
+        "Rei Gângster"
+      ]
+    },
+    {
+      "id": 32749,
+      "Name": [
+        "Frontier Authority",
+        "Autoridade da Fronteira"
+      ],
+      "Description": [
+        "Frontier Authority is a transitional government between Mercenaries and other standard empire government styles. It combines some of the advantages of bounty hunting with the increased stability and structure of planetary civilization.\\n\\nOnce a mercenary faction switches to this form of government other more typical styles of planetary government become available (Democracy, Republic, Monarchy, etc). The faction can then choose to subsequently switch to these other governments.",
+        "A Autoridade da Fronteira é um governo de transição entre os Mercenários e os demais estilos de governo de impérios padrão. Ela combina algumas das vantagens da caça a recompensas com a maior estabilidade e estrutura da civilização planetária.\\n\\nQuando uma facção de mercenários adota essa forma de governo, outros estilos mais típicos de governo planetário ficam disponíveis (Democracia, República, Monarquia etc.). A facção pode então optar por mudar para um desses outros governos."
+      ],
+      "LeaderTitle": [
+        "Grand Admiral",
+        "Grande Almirante"
+      ]
+    },
+    {
+      "id": 32730,
+      "Name": [
+        "Free Anarchy",
+        "Anarquia Livre"
+      ],
+      "Description": [
+        "Free Anarchy is the pinnacle of pirate governance. It combines all of the advantages of the different styles of piracy (Pirates, Smugglers, Raiders, Mercenaries) into a single form of government.\\n\\nFree Anarchy is enabled by building the Anarchopolis pirate wonder at a colony. This wonder can only be built by upgrading an existing Criminal Network facility.\\n\\nThe leader of a pirate faction with this government is considered to be the defacto authority for all pirates, and thus gains a permanent diplomatic bonus with all other pirate factions.",
+        "A Anarquia Livre é o auge do governo pirata. Ela combina todas as vantagens dos diferentes estilos de pirataria (Piratas, Contrabandistas, Incursores, Mercenários) em uma única forma de governo.\\n\\nA Anarquia Livre é habilitada ao construir a maravilha pirata Anarcópolis em uma colônia. Essa maravilha só pode ser construída atualizando uma instalação Rede Criminal já existente.\\n\\nO líder de uma facção pirata com esse governo é considerado a autoridade de fato de todos os piratas e, por isso, recebe um bônus diplomático permanente com todas as outras facções piratas."
+      ],
+      "LeaderTitle": [
+        "Pirate King",
+        "Rei Pirata"
+      ]
+    },
+    {
+      "id": 32740,
+      "Name": [
+        "Pirate",
+        "Pirata"
+      ],
+      "Description": [
+        "Lone Pirates are not strongly focussed in any one area. They are versatile and can try a bit of everything.\\n\\nThey can capture enemy ships, raid bases and smuggle resources.\\n\\nThey may also accept a variety of contracts from other factions.\\n\\nYour starting ship is a small military vessel, an [HL]Escort[/HL] equipped with basic tech.",
+        "Piratas Solitários não têm forte foco em nenhuma área específica. São versáteis e podem tentar um pouco de tudo.\\n\\nEles podem capturar naves inimigas, fazer incursões em bases e contrabandear recursos.\\n\\nTambém podem aceitar diversos tipos de contrato de outras facções.\\n\\nSua nave inicial é uma pequena nave militar, uma [HL]Escolta[/HL] equipada com tecnologia básica."
+      ],
+      "LeaderTitle": [
+        "Pirate",
+        "Pirata"
+      ]
+    },
+    {
+      "id": 32741,
+      "Name": [
+        "Smuggler",
+        "Contrabandista"
+      ],
+      "Description": [
+        "Lone Smugglers are focussed on trading resources with factions. They often also fulfill resource contracts.\\n\\nSmugglers value stability and peaceful coexistence with other factions instead of open conflict. They also make good use of spies to influence events in their favor.\\n\\nYour starting ship is a [HL]Small Freighter[/HL] equipped with basic tech.\\n\\nSmugglers also enjoy an extra 10% discount on the price of Black Market resources.",
+        "Contrabandistas Solitários focam no comércio de recursos com outras facções. Muitas vezes também cumprem contratos de recursos.\\n\\nContrabandistas valorizam a estabilidade e a coexistência pacífica com outras facções, em vez de conflitos abertos. Eles também fazem bom uso de espiões para influenciar eventos a seu favor.\\n\\nSua nave inicial é um [HL]Cargueiro Pequeno[/HL] equipado com tecnologia básica.\\n\\nContrabandistas também têm um desconto extra de 10% no preço dos recursos do Mercado Negro."
+      ],
+      "LeaderTitle": [
+        "Smuggler",
+        "Contrabandista"
+      ]
+    },
+    {
+      "id": 32742,
+      "Name": [
+        "Raider",
+        "Incursor"
+      ],
+      "Description": [
+        "Lone Raiders focus on raiding bases to loot money and resources.\\n\\nThey may also salvage debris after destroying their targets, picking up valuable items they find.\\n\\nYour starting ship is a small military vessel, an [HL]Escort[/HL] equipped with basic tech.",
+        "Incursores Solitários se concentram em fazer incursões em bases para saquear dinheiro e recursos.\\n\\nTambém podem recuperar destroços depois de destruir seus alvos, recolhendo os itens valiosos que encontrarem.\\n\\nSua nave inicial é uma pequena nave militar, uma [HL]Escolta[/HL] equipada com tecnologia básica."
+      ],
+      "LeaderTitle": [
+        "Raider",
+        "Incursor"
+      ]
+    },
+    {
+      "id": 32743,
+      "Name": [
+        "Bounty Hunter",
+        "Caçador de Recompensas"
+      ],
+      "Description": [
+        "Bounty Hunters are guns for hire who seek out attack and defense contracts offered by other empires.\\n\\nWhen not carrying out contracts, they can board and capture ships from enemy empires. They also raid colonies and bases for loot.\\n\\nThey may also undertake Privateering agreements for other empires.\\n\\nYour starting ship is a small military vessel, an [HL]Escort[/HL] equipped with basic tech.",
+        "Caçadores de Recompensas são armas de aluguel que buscam contratos de ataque e defesa oferecidos por outros impérios.\\n\\nQuando não estão cumprindo contratos, podem abordar e capturar naves de impérios inimigos. Também fazem incursões em colônias e bases em busca de espólios.\\n\\nEles podem ainda firmar Contratos de Pirataria para outros impérios.\\n\\nSua nave inicial é uma pequena nave militar, uma [HL]Escolta[/HL] equipada com tecnologia básica."
+      ],
+      "LeaderTitle": [
+        "Bounty Hunter",
+        "Caçador de Recompensas"
+      ]
+    },
+    {
+      "id": 32720,
+      "Name": [
+        "Legendary Lone Pirate",
+        "Pirata Solitário Lendário"
+      ],
+      "Description": [
+        "Legendary Lone Pirates are the pinnacle of lone pirate governance.\\n\\nIt combines all of the advantages of the different styles of lone piracy (Pirates, Smugglers, Raiders, Mercenaries) into a single form of government.\\n\\nYou will automatically switch to Legendary Lone Pirate government when you defeat the Bounty Hunter sent after you by other pirates.",
+        "Piratas Solitários Lendários são o auge do governo de piratas solitários.\\n\\nEsse governo combina todas as vantagens dos diferentes estilos de pirataria solitária (Piratas, Contrabandistas, Incursores, Mercenários) em uma única forma de governo.\\n\\nVocê muda automaticamente para o governo Pirata Solitário Lendário ao derrotar o Caçador de Recompensas que outros piratas enviaram atrás de você."
+      ],
+      "LeaderTitle": [
+        "Pirate",
+        "Pirata"
+      ]
+    }
+  ]
+}

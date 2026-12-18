@@ -1,0 +1,34 @@
+{
+  "type": "PlanetaryFacilityDefinition",
+  "idMember": "PlanetaryFacilityDefinitionId",
+  "items": [
+    {
+      "id": 139,
+      "Name": [
+        "Hidden Pirate Base",
+        "Base Pirata Oculta"
+      ]
+    },
+    {
+      "id": 140,
+      "Name": [
+        "Hidden Pirate Fortress",
+        "Fortaleza Pirata Oculta"
+      ]
+    },
+    {
+      "id": 141,
+      "Name": [
+        "Criminal Network",
+        "Rede Criminal"
+      ]
+    },
+    {
+      "id": 142,
+      "Name": [
+        "Anarchopolis",
+        "Anarcópolis"
+      ]
+    }
+  ]
+}

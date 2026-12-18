@@ -232,8 +232,11 @@ internal static class Extras
         }
     }
 
-    private static bool Same(string a, string b) =>
-        a != null && b != null && a.Replace("\r\n", "\n").Trim() == b.Replace("\r\n", "\n").Trim();
+    // Line by line: TourItems_SR.xml (Shadow Rising) indents every line of the same English as TourItems.xml.
+    private static bool Same(string a, string b) => a != null && b != null && Lines(a) == Lines(b);
+
+    private static string Lines(string s) =>
+        string.Join("\n", s.Replace("\r\n", "\n").Split('\n').Select(l => l.Trim())).Trim();
 
     private static Dictionary<string, string> ReadMap(string path)
     {

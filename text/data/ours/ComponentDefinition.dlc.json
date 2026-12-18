@@ -1,0 +1,69 @@
+{
+  "type": "ComponentDefinition",
+  "idMember": "ComponentId",
+  "items": [
+    {
+      "id": 398,
+      "Name": [
+        "Super Laser [X]",
+        "Super Laser [X]"
+      ]
+    },
+    {
+      "id": 406,
+      "Name": [
+        "Robotic Troop Foundry [X]",
+        "Fundição de Tropas Robóticas [X]"
+      ]
+    },
+    {
+      "id": 408,
+      "Name": [
+        "Super HyperDeny GW9600 [X]",
+        "Super HiperNegação GW9600 [X]"
+      ]
+    },
+    {
+      "id": 409,
+      "Name": [
+        "Super Long Range Scanner [X]",
+        "Super Scanner de Longo Alcance [X]"
+      ]
+    },
+    {
+      "id": 410,
+      "Name": [
+        "Zenox Super Stealth [X]",
+        "Super Furtividade Zenox [X]"
+      ]
+    },
+    {
+      "id": 411,
+      "Name": [
+        "Pulse Wave Cannon [Ftr]",
+        "Canhão de Onda de Pulso [Caça]"
+      ]
+    },
+    {
+      "id": 168,
+      "Name": [
+        "HyperDeny GW1000",
+        "HiperNegação GW1000"
+      ]
+    },
+    {
+      "id": 179,
+      "Name": [
+        "HyperDeny GW4000",
+        "HiperNegação GW4000"
+      ]
+    },
+    {
+      "id": 368,
+      "Name": [
+        "Super Laser [X]",
+        "Super Laser [X]"
+      ]
+    }
+  ]
+}

@@ -1031,6 +1031,318 @@
         "The Policy Settings screen allows you to control which parts of your empire are automated, which areas you want advisors to guide you with, and which areas you want to completely control for yourself.\n\nYou can expand or collapse each section by clicking on the header bars. In addition to the high-level automation controls, each area also has many other settings that allow you to adjust things in more detail. Hover over each setting for an explanation.\n\nThe top section 'Advisors and Automation' summarizes all of the automation settings for your empire, providing a single centralized location to change which areas are automated, advisor-controlled or manually controlled. You can even select one of the preset configurations from the dropdown list at the top.",
         "A tela de Configurações de Políticas permite controlar quais partes do seu império são automatizadas, em quais áreas você deseja que os conselheiros o orientem e quais áreas você deseja controlar completamente por conta própria.\n\nVocê pode expandir ou recolher cada seção clicando nas barras de título. Além dos controles de automação de alto nível, cada área também possui muitas outras configurações que permitem ajustar as coisas com mais detalhes. Passe o mouse sobre cada configuração para obter uma explicação.\n\nA seção superior 'Conselheiros e Automação' resume todas as configurações de automação do seu império, fornecendo um único local centralizado para alterar quais áreas são automatizadas, controladas por conselheiros ou controladas manualmente. Você pode até selecionar uma das configurações predefinidas na lista suspensa no topo."
       ]
+    },
+    {
+      "tour": "Contracts",
+      "step": 0,
+      "StepTitle": [
+        "Contracts",
+        "Contratos"
+      ],
+      "MarkupText": [
+        "Contracts are tasks that are assigned by one faction but carried out by another faction for a reward of some kind. The reward is often money, but may also include diplomacy benefits or other items.\n\nThey can include tasks like delivering resources to a location, destroying a specific enemy threat, defending a base from attack for a time period or clearing out space creatures from a location.\n\nContracts have a time limit for completion. If the contract is not completed by the expiry date then it ends without reward payment. Any failure penalties are also applied to the faction who failed to complete it.\n\n[H3]Contract Sources[/H3]\nWhen playing as a standard planetary empire you can be offered contracts by:\n[ULI]independent colonies[/ULI]\n[ULI]pirate factions[/ULI]\n[ULI]internal factions within your own empire, e.g. individual colonies or businesses[/ULI]\n\nWhen playing as a pirate faction you can be offered contracts by:\n[ULI]independent colonies[/ULI]\n[ULI]planetary empires[/ULI]\n[ULI]other pirate factions[/ULI]\n[ULI]Shadowports[/ULI]",
+        "Contratos são tarefas atribuídas por uma facção, mas realizadas por outra, em troca de algum tipo de recompensa. A recompensa costuma ser dinheiro, mas também pode incluir benefícios diplomáticos ou outros itens.\n\nEles podem incluir tarefas como entregar recursos em um local, destruir uma ameaça inimiga específica, defender uma base contra ataques por um período de tempo ou eliminar criaturas espaciais de um local.\n\nContratos têm um prazo para conclusão. Se o contrato não for concluído até a data de expiração, ele termina sem o pagamento da recompensa. Quaisquer penalidades por falha também são aplicadas à facção que não o concluiu.\n\n[H3]Origem dos Contratos[/H3]\nAo jogar como um império planetário padrão, você pode receber ofertas de contratos de:\n[ULI]colônias independentes[/ULI]\n[ULI]facções piratas[/ULI]\n[ULI]facções internas do seu próprio império, por exemplo, colônias ou empresas individuais[/ULI]\n\nAo jogar como uma facção pirata, você pode receber ofertas de contratos de:\n[ULI]colônias independentes[/ULI]\n[ULI]impérios planetários[/ULI]\n[ULI]outras facções piratas[/ULI]\n[ULI]Portos Sombrios[/ULI]"
+      ]
+    },
+    {
+      "tour": "Contracts",
+      "step": 1,
+      "StepTitle": [
+        "Assigning new Contracts",
+        "Atribuindo Novos Contratos"
+      ],
+      "MarkupText": [
+        "You can assign contracts for a location using the 'Create New Contract' action button underneath the Selection Panel.\n\nThis will show the 'Offer Contract' dialog that allows you to specify the type of contract and the monetary reward for completion.\n\nWhen you click the Offer button the new contract will appear in the 'Available Contracts' list for other factions to accept.",
+        "Você pode atribuir contratos para um local usando o botão de ação 'Criar novo Contrato' abaixo do Painel de Seleção.\n\nIsso exibirá a janela 'Oferecer Contrato', que permite especificar o tipo de contrato e a recompensa monetária pela conclusão.\n\nQuando você clicar no botão Oferecer, o novo contrato aparecerá na lista 'Contratos Disponíveis' para que outras facções o aceitem."
+      ]
+    },
+    {
+      "tour": "Contracts",
+      "step": 2,
+      "StepTitle": [
+        "Available Contracts",
+        "Contratos Disponíveis"
+      ],
+      "MarkupText": [
+        "The Available Contracts list shows all of the contracts that you can accept or bid on. It also shows any contracts that you have created for other factions to consider.\n\nHovering each contract in the list will show the details, including the reward, expiry length and any failure penalties. It will also usually ping the galaxy map with the target location for the contract (if known to your faction).\n\nClicking a contract will select the target of the contract (when known).\n\n[H3]Accepting Contracts[/H3]\nTo accept a contract from this list, click the accept or bid button at the right.\n\nNote that some contracts may be difficult or even impossible for your faction to complete, so consider the requirements carefully before accepting a contract.\n\n[H3]Bidding on Contracts[/H3]\nResource Delivery contracts have a fixed reward that is set when they are offered.\n\nOther contract types (Attack, Defend, etc) are bid on by factions who are interested in the contract. Each subsequent bid lowers the reward price.\n\nInterested factions consider whether they are willing to offer a lower price to win the contract. After 30 seconds with no further bids, the current bid is accepted and the contract is assigned to the last bidder.",
+        "A lista Contratos Disponíveis mostra todos os contratos que você pode aceitar ou nos quais pode dar lances. Ela também mostra os contratos que você criou para outras facções avaliarem.\n\nPassar o cursor sobre cada contrato da lista mostrará os detalhes, incluindo a recompensa, o prazo de expiração e quaisquer penalidades por falha. Geralmente também destacará no mapa da galáxia o local-alvo do contrato (se for conhecido pela sua facção).\n\nClicar em um contrato selecionará o alvo do contrato (quando conhecido).\n\n[H3]Aceitando Contratos[/H3]\nPara aceitar um contrato desta lista, clique no botão de aceitar ou de dar lance, à direita.\n\nObserve que alguns contratos podem ser difíceis ou até impossíveis para sua facção concluir, então avalie os requisitos com cuidado antes de aceitar um contrato.\n\n[H3]Dando Lances em Contratos[/H3]\nContratos de Entrega de Recursos têm uma recompensa fixa, definida quando são oferecidos.\n\nOs outros tipos de contrato (Ataque, Defesa etc.) recebem lances das facções interessadas no contrato. Cada novo lance reduz o valor da recompensa.\n\nAs facções interessadas avaliam se estão dispostas a oferecer um preço menor para ganhar o contrato. Após 30 segundos sem novos lances, o lance atual é aceito e o contrato é atribuído ao último licitante."
+      ]
+    },
+    {
+      "tour": "Contracts",
+      "step": 3,
+      "StepTitle": [
+        "Accepted Contracts",
+        "Contratos Aceitos"
+      ],
+      "MarkupText": [
+        "The Accepted Contracts list shows all of the contracts that your faction has accepted. It also shows any contracts that you have assigned that have been accepted by other factions.\n\nHovering each contract in the list will show the details, including the reward, expiry date and any failure penalties. It will also usually ping the galaxy map with the target location for the contract (if known to your faction).\n\nClicking a contract will select the target of the contract (when known).\n\nIf a ship has been assigned to fulfill the contract (e.g. to deliver resources) then it will show up at the right of the contract row.\n\n[H3]Automation Settings[/H3]\nThe Empire Policy screen has automation settings for Contracts in the Diplomacy section: Contract Acceptance, Contract Offering.",
+        "A lista Contratos Aceitos mostra todos os contratos que sua facção aceitou. Ela também mostra os contratos que você atribuiu e que foram aceitos por outras facções.\n\nPassar o cursor sobre cada contrato da lista mostrará os detalhes, incluindo a recompensa, a data de expiração e quaisquer penalidades por falha. Geralmente também destacará no mapa da galáxia o local-alvo do contrato (se for conhecido pela sua facção).\n\nClicar em um contrato selecionará o alvo do contrato (quando conhecido).\n\nSe uma nave tiver sido designada para cumprir o contrato (por exemplo, para entregar recursos), ela aparecerá à direita da linha do contrato.\n\n[H3]Configurações de Automação[/H3]\nA tela de Políticas do Império tem configurações de automação para Contratos na seção Diplomacia: Aceitação de Contratos, Oferta de Contratos."
+      ]
+    },
+    {
+      "tour": "Resource Trading as a Pirate",
+      "step": 0,
+      "StepTitle": [
+        "Overview",
+        "Visão Geral"
+      ],
+      "MarkupText": [
+        "Resource trading can be a very profitable source of income, especially if you mine the resources yourself with mining ships or mining stations.\n\nResource trading means buying and selling resources throughout the galaxy. Typically, you would buy resources at the lowest price you can find and then search for the destination that will pay the most to buy the resource.\n\nYou must also consider distance between the source and destination. Obviously closer locations allow you to earn money more quickly. In addition, each location will have a limit to how much of a resource they are willing to buy. This limit may often be zero, i.e. the location will not buy any of that resource.",
+        "O comércio de recursos pode ser uma fonte de renda muito lucrativa, especialmente se você mesmo minerar os recursos com naves de mineração ou estações de mineração.\n\nComércio de recursos significa comprar e vender recursos por toda a galáxia. Normalmente, você compra recursos pelo menor preço que conseguir encontrar e depois procura o destino que pagará mais para comprar o recurso.\n\nVocê também deve considerar a distância entre a origem e o destino. Obviamente, locais mais próximos permitem ganhar dinheiro mais rapidamente. Além disso, cada local terá um limite de quanto de um recurso está disposto a comprar. Esse limite muitas vezes pode ser zero, ou seja, o local não comprará nada daquele recurso."
+      ]
+    },
+    {
+      "tour": "Resource Trading as a Pirate",
+      "step": 1,
+      "StepTitle": [
+        "Pirate Resource Trading",
+        "Comércio de Recursos Pirata"
+      ],
+      "MarkupText": [
+        "When playing as a pirate (either as a full Pirate Faction or as a Lone Pirate) you can directly control your freighters, giving you a high level of control over resource movement.\n\nPirates can also directly dock at locations and manually buy and sell resources, loading and unloading the cargo from ships.",
+        "Ao jogar como pirata (seja como uma Facção Pirata completa ou como um Pirata Solitário), você pode controlar diretamente seus cargueiros, o que lhe dá um alto nível de controle sobre a movimentação de recursos.\n\nPiratas também podem atracar diretamente em locais e comprar e vender recursos manualmente, carregando e descarregando a carga das naves."
+      ]
+    },
+    {
+      "tour": "Resource Trading as a Pirate",
+      "step": 2,
+      "StepTitle": [
+        "Trading Points screen",
+        "Tela de Pontos de Negociação"
+      ],
+      "MarkupText": [
+        "To view trading locations, you can use the Trading Points screen. This will show you a distance-sorted list of places where you can buy and sell resources. For each location you can click the button at the right to show the resource amounts and prices, as well as the buy limit for the resource.\n\nYou can also click the 'Move and Dock' button at the right of each location to immediately send your selected ship to that location. When it arrives it will automatically dock and open a menu panel for you to select what you want to do there, e.g. trading resources.\n\nHovering over each location will ping its location on the galaxy map. Clicking the location will select it and also reorder the list to show the nearest other locations to the selected one (when Sort = 'Distance from Selected Item').\n\nFiltering the Trading Points list by a specific resource will show the amounts, prices and limits for that resource for each location directly in the Trading Points list.",
+        "Para ver os locais de comércio, você pode usar a tela de Pontos de Negociação. Ela mostra uma lista, ordenada por distância, de lugares onde você pode comprar e vender recursos. Para cada local, você pode clicar no botão à direita para ver as quantidades e os preços dos recursos, além do limite de compra de cada recurso.\n\nVocê também pode clicar no botão 'Mover e Atracar' à direita de cada local para enviar imediatamente a nave selecionada até lá. Quando ela chegar, atracará automaticamente e abrirá um painel de menu para você escolher o que deseja fazer ali, por exemplo, negociar recursos.\n\nPassar o cursor sobre cada local destacará sua posição no mapa da galáxia. Clicar no local o selecionará e também reordenará a lista para mostrar os outros locais mais próximos do selecionado (quando Ordenar = 'Distância do Item Selecionado ou Capital').\n\nFiltrar a lista de Pontos de Negociação por um recurso específico mostrará as quantidades, os preços e os limites desse recurso para cada local diretamente na lista de Pontos de Negociação."
+      ]
+    },
+    {
+      "tour": "Resource Trading as a Pirate",
+      "step": 3,
+      "StepTitle": [
+        "Resource Trading screen",
+        "Tela de Comércio de Recursos"
+      ],
+      "MarkupText": [
+        "When docked at a location, you can open the Resource Trading screen ('Trade Resources' button) that provides a complete list of all resources available for trade there.\n\nYou can use the Buy and Sell buttons to immediately transfer resources between the cargo bay of your ship and the location. You can move resources in units of 10, 100 or All available.\n\nYou earn money for sold resources as you transfer them. Likewise you pay for any bought resources as you transfer them.\n\nYou can earn a tidy profit through selling resources for a higher price than you paid for them. This means buying resources cheaply at one location then travelling to another location where they pay more for that resource.\n\nRemember that each location will have a limit to how much of a resource they are willing to buy. This limit may often be zero, i.e. the location will not buy any of that resource.",
+        "Quando estiver atracado em um local, você pode abrir a tela de Comércio de Recursos (botão 'Negociar Recursos'), que fornece uma lista completa de todos os recursos disponíveis para negociação ali.\n\nVocê pode usar os botões Comprar e Vender para transferir imediatamente recursos entre o compartimento de carga da sua nave e o local. Você pode mover recursos em unidades de 10, 100 ou Tudo o que estiver disponível.\n\nVocê ganha dinheiro pelos recursos vendidos à medida que os transfere. Da mesma forma, você paga pelos recursos comprados à medida que os transfere.\n\nVocê pode obter um belo lucro vendendo recursos por um preço maior do que pagou por eles. Isso significa comprar recursos baratos em um local e depois viajar para outro local que pague mais por esse recurso.\n\nLembre-se de que cada local terá um limite de quanto de um recurso está disposto a comprar. Esse limite muitas vezes pode ser zero, ou seja, o local não comprará nada daquele recurso."
+      ]
+    },
+    {
+      "tour": "Resource Trading as a Pirate",
+      "step": 4,
+      "StepTitle": [
+        "Smuggling",
+        "Contrabando"
+      ],
+      "MarkupText": [
+        "Pirates can also choose to smuggle contraband resources from the Black Market. Colonies that are influenced by pirate factions generate contraband resources that are available to buy at a much lower price than normal.\n\nBlack Market resources show up at the bottom of the list in the Resource Trading screen.\n\n[H3]Smuggling is Risky[/H3]\nHowever, smuggling contraband resources is risky – if you are detected then you will be attacked as a smuggler.\n\nOther factions can detect smugglers by having good Trace Scanners on their ships. Pirates can prevent detection of smuggled resources by having good Scanner Jamming on their ships, and by keeping their distance from potential scanners (Trace Scanner detection power declines with range).\n\nSmuggling offers the possibility for greater rewards but also adds some risk of losing your ship.",
+        "Piratas também podem optar por contrabandear recursos ilegais do Mercado Negro. Colônias influenciadas por facções piratas geram recursos de contrabando que ficam disponíveis para compra por um preço muito mais baixo que o normal.\n\nOs recursos do Mercado Negro aparecem no final da lista na tela de Comércio de Recursos.\n\n[H3]Contrabando é Arriscado[/H3]\nNo entanto, contrabandear recursos ilegais é arriscado – se você for detectado, será atacado como contrabandista.\n\nOutras facções podem detectar contrabandistas tendo bons Rastreadores em suas naves. Piratas podem evitar a detecção de recursos contrabandeados tendo boa Interferência de Scanner em suas naves e mantendo distância de possíveis scanners (o poder de detecção do Rastreador diminui com a distância).\n\nO contrabando oferece a possibilidade de recompensas maiores, mas também acrescenta algum risco de perder sua nave."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 0,
+      "StepTitle": [
+        "Overview",
+        "Visão Geral"
+      ],
+      "MarkupText": [
+        "Playing as a Pirate is quite different from playing as a normal planetary empire. Your activities are mainly space-faring rather than planetary.\n\n[H3]Build and control all ships[/H3]\nYou can control all of your ships, both state and civilian - there is no private sector for pirates.\n\nSo you can directly build freighters and other civilian ships at your spaceports. You can also manually assign them missions to dock at a location and buy or sell resources.\n\n[H3]Influencing Colonies[/H3]\nWhile planetary empires expand by colonizing new worlds, pirates instead exploit existing colonies (independent and empire-owned) by influencing them and siphoning away a portion of their income for themselves.\n\n[H3]Income and Expenses[/H3]\nYour ship maintenance costs are much lower than standard planetary empires, but you will also find it harder to earn income. Your only sources of regular income are influenced colonies ('Colony Crime') and protection agreements. The rest of your income is from Resource Trading, Contracts, Raids, Espionage and Negotiations.",
+        "Jogar como Pirata é bem diferente de jogar como um império planetário normal. Suas atividades são principalmente espaciais, e não planetárias.\n\n[H3]Construa e controle todas as naves[/H3]\nVocê pode controlar todas as suas naves, tanto estatais quanto civis - não existe setor privado para piratas.\n\nAssim, você pode construir diretamente cargueiros e outras naves civis em seus portos espaciais. Também pode designar manualmente missões para que elas atraquem em um local e comprem ou vendam recursos.\n\n[H3]Influenciando Colônias[/H3]\nEnquanto impérios planetários se expandem colonizando novos mundos, os piratas exploram colônias existentes (independentes e pertencentes a impérios), influenciando-as e desviando para si uma parte da renda delas.\n\n[H3]Renda e Despesas[/H3]\nOs custos de manutenção das suas naves são muito menores que os dos impérios planetários padrão, mas você também terá mais dificuldade para obter renda. Suas únicas fontes de renda regular são as colônias influenciadas ('Criminalidade nas Colônias') e os acordos de proteção. O restante da sua renda vem de Comércio de Recursos, Contratos, Incursões, Espionagem e Negociações."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 1,
+      "StepTitle": [
+        "Influencing Colonies",
+        "Influenciando Colônias"
+      ],
+      "MarkupText": [
+        "You gain influence at colonies by parking your ships in orbit around them, or by raiding them. You may find yourself competing with other pirate factions for control of the same colony.\n\nAs you gain influence at a colony, you can build Hidden Pirate Bases and Fortresses to lock down control of the planet, preventing other pirates from gaining a foothold there.\n\nYour level of influence at the colony determines how much of their income you siphon away. High influence at a large colony will earn the most income.",
+        "Você ganha influência em colônias estacionando suas naves em órbita ao redor delas ou fazendo incursões contra elas. Você pode acabar competindo com outras facções piratas pelo controle da mesma colônia.\n\nÀ medida que ganha influência em uma colônia, você pode construir Bases Piratas Ocultas e Fortalezas para consolidar o controle do planeta, impedindo que outros piratas se estabeleçam ali.\n\nSeu nível de influência na colônia determina quanto da renda dela você desvia. Alta influência em uma colônia grande renderá a maior renda."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 2,
+      "StepTitle": [
+        "Expanding your Mining and Research Operations",
+        "Expandindo suas Operações de Mineração e Pesquisa"
+      ],
+      "MarkupText": [
+        "You should expand by building new Mining Stations and Research Stations at suitable locations.\n\nResearch unlocks new technology for your ships, allowing you to get the edge on all of your rivals.\n\nMining provides access to resources that you can use yourself for building new ships and bases. You can also earn money from trading away your excess resources.",
+        "Você deve se expandir construindo novas Estações de Mineração e Estações de Pesquisa em locais adequados.\n\nA pesquisa desbloqueia novas tecnologias para suas naves, permitindo que você fique à frente de todos os seus rivais.\n\nA mineração dá acesso a recursos que você mesmo pode usar para construir novas naves e bases. Você também pode ganhar dinheiro negociando seus recursos excedentes."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 3,
+      "StepTitle": [
+        "Resource Trading and Smuggling",
+        "Comércio de Recursos e Contrabando"
+      ],
+      "MarkupText": [
+        "Resource trading can be a very profitable source of income, especially if you mine the resources yourself with mining ships or mining stations.\n\n[H3]Trading Points screen[/H3]\nThe Trading Points screen provides powerful tools to find locations for trading specific resources at a good price.\n\nYou can also smuggle contraband Black Market resources at some locations. These resources are available at a lower price, allowing a greater profit, but with added risk of detection and capture.",
+        "O comércio de recursos pode ser uma fonte de renda muito lucrativa, especialmente se você mesmo minerar os recursos com naves de mineração ou estações de mineração.\n\n[H3]Tela de Pontos de Negociação[/H3]\nA tela de Pontos de Negociação oferece ferramentas poderosas para encontrar locais onde negociar recursos específicos a um bom preço.\n\nVocê também pode contrabandear recursos ilegais do Mercado Negro em alguns locais. Esses recursos ficam disponíveis por um preço mais baixo, permitindo um lucro maior, mas com o risco adicional de detecção e captura."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 4,
+      "StepTitle": [
+        "Contracts",
+        "Contratos"
+      ],
+      "MarkupText": [
+        "Contracts are another important source of income.\n\nContracts are posted by Shadowports, independent colonies, planetary empires and even other pirates. You can even create Contracts yourself for others to fulfill for you.\n\nThese missions are typically related to delivering resources, attacking and destroying specific targets, or stealing something (like an artifact). There is usually a monetary reward, but you will also often gain Influence and improved relations if you complete a contract for someone.",
+        "Contratos são outra fonte importante de renda.\n\nContratos são publicados por Portos Sombrios, colônias independentes, impérios planetários e até outros piratas. Você pode até criar Contratos para que outros os cumpram para você.\n\nEssas missões normalmente envolvem entregar recursos, atacar e destruir alvos específicos ou roubar algo (como um artefato). Geralmente há uma recompensa monetária, mas muitas vezes você também ganhará Influência e melhores relações se concluir um contrato para alguém."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 5,
+      "StepTitle": [
+        "Shadowports and Privateering",
+        "Portos Sombrios e Pirataria"
+      ],
+      "MarkupText": [
+        "Shadowports are important hubs for all pirates. You can dock ships at these Shadowports to use their full array of services: upgrading ships with advanced technology, buying new ships, trading resources, buying special equipment and accessing lucrative contracts.\n\nTo use the services at a Shadowport, send a ship to dock there. Select the ship once it has docked and a menu panel will appear allowing you to choose what you want to do.\n\nPrivateering allows you to get paid to destroy the enemy ships and bases of a faction. You can initiate privateering agreements in the Diplomacy Trade screen.",
+        "Portos Sombrios são centros importantes para todos os piratas. Você pode atracar naves nesses Portos Sombrios para usar toda a sua gama de serviços: melhorar naves com tecnologia avançada, comprar novas naves, negociar recursos, comprar equipamentos especiais e acessar contratos lucrativos.\n\nPara usar os serviços de um Porto Sombrio, envie uma nave para atracar lá. Selecione a nave depois que ela tiver atracado e um painel de menu aparecerá, permitindo que você escolha o que deseja fazer.\n\nA Pirataria permite que você seja pago para destruir as naves e bases inimigas de uma facção. Você pode propor Contratos de Pirataria na tela de negociação diplomática."
+      ]
+    },
+    {
+      "tour": "Playing as a Pirate",
+      "step": 6,
+      "StepTitle": [
+        "Pirate Goals",
+        "Objetivos Piratas"
+      ],
+      "MarkupText": [
+        "Ultimately you have two paths as a pirate:\n[ULI]grow big enough to become a proper planetary empire by building a Criminal Network facility at your largest colony and leaving your pirate ways behind forever[/ULI]\n[ULI]OR you may instead build up to the unique Anarchopolis Wonder, which will allow you to achieve the status of a Legendary Pirate Faction, and remain a space-faring faction[/ULI]\n\nThe choice is yours!",
+        "No fim, você tem dois caminhos como pirata:\n[ULI]crescer o suficiente para se tornar um verdadeiro império planetário, construindo uma instalação de Rede Criminal em sua maior colônia e deixando seus modos piratas para trás para sempre[/ULI]\n[ULI]OU, em vez disso, avançar até a maravilha única Anarcópolis, que permitirá que você alcance o status de Facção Pirata Lendária e continue sendo uma facção espacial[/ULI]\n\nA escolha é sua!"
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 0,
+      "StepTitle": [
+        "Overview",
+        "Visão Geral"
+      ],
+      "MarkupText": [
+        "As a Lone Pirate you have a single ship, travelling the stars. You have no bases or other ships. You have the freedom to pursue any path you choose:\n[ULI]Simple trading of in-demand resources across the galaxy[/ULI]\n[ULI]Action-packed raiding and combat to loot and pillage, or to acquire new ships[/ULI]\n[ULI]Stealthily perform contracts on behalf of others, hunting bounties, destroying targets or finding items[/ULI]\n...or pursue any combination of the above areas as you forge your own path.",
+        "Como Pirata Solitário, você tem uma única nave, viajando pelas estrelas. Você não tem bases nem outras naves. Você tem a liberdade de seguir o caminho que escolher:\n[ULI]Simples comércio de recursos em demanda por toda a galáxia[/ULI]\n[ULI]Incursões e combates cheios de ação para pilhar e saquear, ou para adquirir novas naves[/ULI]\n[ULI]Realizar contratos furtivamente em nome de outros, caçando recompensas, destruindo alvos ou encontrando itens[/ULI]\n...ou siga qualquer combinação das opções acima enquanto forja seu próprio caminho."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 1,
+      "StepTitle": [
+        "Differences to normal play",
+        "Diferenças em Relação ao Jogo Normal"
+      ],
+      "MarkupText": [
+        "Uniquely as a lone pirate you have no regular income or expenses. You simply earn money based on what you do. To pay for fuel, repairs, upgrades or even an entirely new ship, you must actively make money through various activities.\n\nSome other activities that are typical for standard Distant Worlds gameplay are mostly absent from Lone Pirate gameplay:\n[ULI]No research[/ULI]\n[ULI]No ship design or construction except for upgrading or buying new ships at Shadowports[/ULI]\n[ULI]No resource mining[/ULI]",
+        "Algo exclusivo do pirata solitário: você não tem renda nem despesas regulares. Você simplesmente ganha dinheiro com base no que faz. Para pagar por combustível, reparos, melhorias ou até uma nave totalmente nova, você precisa ganhar dinheiro ativamente por meio de várias atividades.\n\nAlgumas atividades típicas da jogabilidade padrão de Distant Worlds estão praticamente ausentes da jogabilidade de Pirata Solitário:\n[ULI]Sem pesquisa[/ULI]\n[ULI]Sem projeto ou construção de naves, exceto melhorar ou comprar novas naves em Portos Sombrios[/ULI]\n[ULI]Sem mineração de recursos[/ULI]"
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 2,
+      "StepTitle": [
+        "Simplified User Interface",
+        "Interface do Usuário Simplificada"
+      ],
+      "MarkupText": [
+        "Lone pirates use a cut-down user interface with less sections, allowing you to more easily focus on the most important activities. This includes areas like exploration, diplomacy, contracts and resource trading.\n\nThe header bar at the top of the main view also shows important information for you as a Lone Pirate: a quick link to your own ship, and quick links to all known Shadowports.",
+        "Piratas solitários usam uma interface do usuário reduzida, com menos seções, o que permite que você se concentre mais facilmente nas atividades mais importantes. Isso inclui áreas como exploração, diplomacia, contratos e comércio de recursos.\n\nA barra de cabeçalho no topo da visão principal também mostra informações importantes para você como Pirata Solitário: um link rápido para sua própria nave e links rápidos para todos os Portos Sombrios conhecidos."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 3,
+      "StepTitle": [
+        "Implied Behavior",
+        "Comportamento Implícito"
+      ],
+      "MarkupText": [
+        "When playing as a lone pirate, with only one ship, some of the user interface buttons can also use implied behavior.\n\nFor example, there is often no need to select your ship to assign missions. Instead you just click the action buttons under the Selected Item to move, dock, attack, etc.\n\nSimilarly clicking the ‘Move and Dock’ button in the Trading Points list allows you to immediately assign a Dock mission to your ship without needing to first select it.",
+        "Ao jogar como pirata solitário, com apenas uma nave, alguns dos botões da interface do usuário também podem usar comportamento implícito.\n\nPor exemplo, muitas vezes não é preciso selecionar sua nave para designar missões. Em vez disso, basta clicar nos botões de ação abaixo do Item Selecionado para mover, atracar, atacar etc.\n\nDa mesma forma, clicar no botão ‘Mover e Atracar’ na lista de Pontos de Negociação permite designar imediatamente uma missão de Atracar para sua nave, sem precisar selecioná-la primeiro."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 4,
+      "StepTitle": [
+        "Contracts",
+        "Contratos"
+      ],
+      "MarkupText": [
+        "Contracts provide a variety of options for making money.\n[ULI][B]Resource Delivery:[/B] best suited for Smugglers whose ships typically have more cargo space available. However, any lone pirate might do some occasional resource trading. Smugglers also have very high scan evasion, allowing them to better avoid detection when smuggling black market resources that can be bought cheaper than normal.[/ULI]\n[ULI][B]Destroying Targets:[/B] best suited to lone pirates with strong military ships that can survive combat and take down serious threats.[/ULI]\n[ULI][B]Acquiring Items:[/B] this includes intelligence missions to capture or rescue characters. It also includes stealing artifacts or finding lost items. Any lone pirate can undertake these contracts, but they are especially well-suited to spies and leaders with strong espionage and sabotage skills.[/ULI]\n\nBy carefully selecting appropriate contracts you can earn money and make friends.",
+        "Contratos oferecem várias opções para ganhar dinheiro.\n[ULI][B]Entrega de Recursos:[/B] mais adequada para Contrabandistas, cujas naves normalmente têm mais espaço de carga disponível. No entanto, qualquer pirata solitário pode fazer algum comércio de recursos de vez em quando. Contrabandistas também têm Evasão de Varredura muito alta, o que lhes permite evitar melhor a detecção ao contrabandear recursos do mercado negro, que podem ser comprados mais baratos que o normal.[/ULI]\n[ULI][B]Destruição de Alvos:[/B] mais adequada para piratas solitários com naves militares fortes, capazes de sobreviver ao combate e derrubar ameaças sérias.[/ULI]\n[ULI][B]Obtenção de Itens:[/B] inclui missões de inteligência para capturar ou resgatar personagens. Também inclui roubar artefatos ou encontrar itens perdidos. Qualquer pirata solitário pode realizar esses contratos, mas eles são especialmente adequados para espiões e líderes com fortes habilidades de espionagem e sabotagem.[/ULI]\n\nAo escolher com cuidado os contratos adequados, você pode ganhar dinheiro e fazer amigos."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 5,
+      "StepTitle": [
+        "Resource Trading",
+        "Comércio de Recursos"
+      ],
+      "MarkupText": [
+        "Resource trading means buying and selling resources throughout the galaxy. Typically, you would buy resources at the lowest price you can find and then search for the destination that will pay the most to buy the resource.\n\nYou must also consider distance between the source and destination. Obviously closer locations allow you to earn money more quickly. In addition, each location will have a limit to how much of a resource they are willing to buy. This limit may often be zero, i.e. the location will not buy any of that resource.\n\n[H3]Trading Points screen[/H3]\nTo view trading locations, you can use the Trading Points screen. This will show you a distance-sorted list of places where you can buy and sell resources. For each location you can click the button at the right to show the resource amounts and prices, as well as the buy limit for the resource.\n\nYou can also click the 'Move and Dock' button at the right of each location to immediately send your ship to that location. When it arrives it will automatically dock and open a menu panel for you to select what you want to do there, e.g. trading resources.\n\nFiltering the Trading Points list by a specific resource will show the amounts, prices and limits directly in the Trading Points list.",
+        "Comércio de recursos significa comprar e vender recursos por toda a galáxia. Normalmente, você compra recursos pelo menor preço que conseguir encontrar e depois procura o destino que pagará mais para comprar o recurso.\n\nVocê também deve considerar a distância entre a origem e o destino. Obviamente, locais mais próximos permitem ganhar dinheiro mais rapidamente. Além disso, cada local terá um limite de quanto de um recurso está disposto a comprar. Esse limite muitas vezes pode ser zero, ou seja, o local não comprará nada daquele recurso.\n\n[H3]Tela de Pontos de Negociação[/H3]\nPara ver os locais de comércio, você pode usar a tela de Pontos de Negociação. Ela mostra uma lista, ordenada por distância, de lugares onde você pode comprar e vender recursos. Para cada local, você pode clicar no botão à direita para ver as quantidades e os preços dos recursos, além do limite de compra de cada recurso.\n\nVocê também pode clicar no botão 'Mover e Atracar' à direita de cada local para enviar imediatamente sua nave até lá. Quando ela chegar, atracará automaticamente e abrirá um painel de menu para você escolher o que deseja fazer ali, por exemplo, negociar recursos.\n\nFiltrar a lista de Pontos de Negociação por um recurso específico mostrará as quantidades, os preços e os limites diretamente na lista de Pontos de Negociação."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 6,
+      "StepTitle": [
+        "Smuggling",
+        "Contrabando"
+      ],
+      "MarkupText": [
+        "Pirates can also choose to smuggle contraband resources from the Black Market. Colonies that are influenced by pirate factions generate contraband resources that are available to buy at a much lower price than normal.\n\nHowever, smuggling contraband resources is risky – if you are detected then you will be attacked as a smuggler.\n\nOther factions can detect smugglers by having good Trace Scanners on their ships. Pirates can prevent detection of smuggled resources by having good Scanner Jamming on their ships, and by keeping their distance from potential scanners (Trace Scanner detection power declines with range).\n\nSmuggling offers the possibility for greater rewards but also adds some risk of losing your ship.",
+        "Piratas também podem optar por contrabandear recursos ilegais do Mercado Negro. Colônias influenciadas por facções piratas geram recursos de contrabando que ficam disponíveis para compra por um preço muito mais baixo que o normal.\n\nNo entanto, contrabandear recursos ilegais é arriscado – se você for detectado, será atacado como contrabandista.\n\nOutras facções podem detectar contrabandistas tendo bons Rastreadores em suas naves. Piratas podem evitar a detecção de recursos contrabandeados tendo boa Interferência de Scanner em suas naves e mantendo distância de possíveis scanners (o poder de detecção do Rastreador diminui com a distância).\n\nO contrabando oferece a possibilidade de recompensas maiores, mas também acrescenta algum risco de perder sua nave."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 7,
+      "StepTitle": [
+        "Shadowports",
+        "Portos Sombrios"
+      ],
+      "MarkupText": [
+        "Shadowports are important bases for lone pirates that provide critical services.\n\nAt Shadowports you can refuel and repair your ship. You can also upgrade your ship with new components or specialized equipment.\n\nYou can even browse and buy a completely new ship, better equipped to survive the dangerous life of a lone pirate.\n\nShadowports have a supply of many resources, providing opportunities for trade.\n\nThey also have their own private communications network known as the ShadowNet that provides special contracts, not available otherwise, that are directly offered to pirates. These contracts often involve finding a lost item or destroying a great threat.\n\nTo use the services of a Shadowport you must travel to it and dock there. A menu panel will open, allowing you to select what you need.",
+        "Portos Sombrios são bases importantes para piratas solitários, que oferecem serviços essenciais.\n\nNos Portos Sombrios, você pode reabastecer e reparar sua nave. Também pode melhorar sua nave com novos componentes ou equipamentos especializados.\n\nVocê pode até procurar e comprar uma nave completamente nova, mais bem equipada para sobreviver à perigosa vida de um pirata solitário.\n\nPortos Sombrios têm estoque de muitos recursos, oferecendo oportunidades de comércio.\n\nEles também têm sua própria rede de comunicações privada, conhecida como ShadowNet, que oferece contratos especiais, não disponíveis de outra forma, oferecidos diretamente a piratas. Esses contratos geralmente envolvem encontrar um item perdido ou destruir uma grande ameaça.\n\nPara usar os serviços de um Porto Sombrio, você precisa viajar até ele e atracar lá. Um painel de menu será aberto, permitindo que você selecione o que precisa."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 8,
+      "StepTitle": [
+        "Cockpit Mode",
+        "Modo Cabine"
+      ],
+      "MarkupText": [
+        "Cockpit Mode puts you ‘in the driver's seat,’ allowing you to control your ship directly using either a game pad or the keyboard.\n\nIn the cockpit itself there is a panel at the bottom-right showing the current status of your ship, similar to the Selection Panel on the left. There are also targeting and selection brackets with hotkeys that allow you to quickly cycle through all items and enemy targets at the current location.\n\nYou can enter and exit cockpit mode using the 'Enter Cockpit' button at the bottom-right of the screen.",
+        "O Modo Cabine coloca você ‘no banco do piloto’, permitindo que você controle sua nave diretamente usando um controle (gamepad) ou o teclado.\n\nNa própria cabine, há um painel no canto inferior direito mostrando o status atual da sua nave, semelhante ao Painel de Seleção à esquerda. Há também marcadores de mira e seleção com teclas de atalho que permitem percorrer rapidamente todos os itens e alvos inimigos no local atual.\n\nVocê pode entrar e sair do Modo Cabine usando o botão 'Entrar na Cabine' no canto inferior direito da tela."
+      ]
+    },
+    {
+      "tour": "Playing as a Lone Pirate",
+      "step": 9,
+      "StepTitle": [
+        "Goals",
+        "Objetivos"
+      ],
+      "MarkupText": [
+        "Ultimately you have two paths as a lone pirate:\n\n[H3]Become a full Pirate Faction[/H3]\nYou can earn enough money to become a full Pirate Faction. You do this by finding a good location for your pirate base and paying a Shadowport to build the base for you. Once that Spaceport is completed your play experience will then change from Lone Pirate to Pirate Faction.\n\n[H3]Become a Legendary Lone Pirate[/H3]\nIf you are successful enough as a Lone Pirate, you may earn the hostility of other envious pirate factions who see you as a threat. This can lead to them sending a Bounty Hunter after you to destroy you.\n\nIf you defeat the Bounty Hunter you will earn the status of Legendary Lone Pirate. This auto-switches you to the Legendary Lone Pirate government style, which combines all of the advantages of the different styles of lone piracy (Pirates, Smugglers, Raiders, Mercenaries) into a single form of government.\n\nAs a Legendary Lone Pirate, you will then have access to Cruiser and Large Freighter ship hulls at Shadowports, allowing you to upgrade your ship even further.",
+        "No fim, você tem dois caminhos como pirata solitário:\n\n[H3]Torne-se uma Facção Pirata completa[/H3]\nVocê pode ganhar dinheiro suficiente para se tornar uma Facção Pirata completa. Para isso, encontre um bom local para sua base pirata e pague um Porto Sombrio para construí-la para você. Quando esse Porto Espacial estiver concluído, sua experiência de jogo mudará de Pirata Solitário para Facção Pirata.\n\n[H3]Torne-se um Pirata Solitário Lendário[/H3]\nSe você tiver sucesso suficiente como Pirata Solitário, poderá atrair a hostilidade de outras facções piratas invejosas que o veem como uma ameaça. Isso pode levá-las a enviar um Caçador de Recompensas atrás de você para destruí-lo.\n\nSe você derrotar o Caçador de Recompensas, ganhará o status de Pirata Solitário Lendário. Isso muda você automaticamente para o estilo de governo Pirata Solitário Lendário, que combina todas as vantagens dos diferentes estilos de pirata solitário (Piratas, Contrabandistas, Incursores, Mercenários) em uma única forma de governo.\n\nComo Pirata Solitário Lendário, você terá acesso aos cascos de Cruzador e Cargueiro (G) nos Portos Sombrios, o que permite melhorar sua nave ainda mais."
+      ]
     }
   ]
 }

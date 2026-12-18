@@ -118,6 +118,23 @@ com crédito no README e na Workshop.
     gravados no save). A conferir: se bases novas nascem com sufixo em inglês ("Research Center" não está no
     GameText).
 - [x] Tour revisado (74 passos). [ ] Eventos das DLCs: traduzidos, não conferidos jogando (sem as DLCs).
+- [ ] **DLCs instaladas (2026-12-18, instalado, falta conferir no jogo e publicar):** o Leandro comprou as DLCs; com os
+  arquivos delas no `data\` o `check-data.ps1` achou 905 textos novos e 92 mudados (o texto de base já cobria a maior parte).
+  - `check-data.ps1 -Export <pasta>` grava os textos que faltam por tipo (inglês inteiro; nos mudados, o par antigo em `was:`);
+    `tools\merge-data.ps1` junta os traduzidos em `text\data\ours\<Tipo>.dlc.json` (acrescenta, nunca troca: o id que mudou de
+    inglês guarda os dois pares). Depois: 0 novos, 0 mudados (sobra o "027" do Hull Plating, falso positivo antigo).
+  - Traduzidos: eventos do Shadow Rising (395 textos) e das raças das DLCs, artefatos piratas, 23 equipamentos de nave
+    (`EquipmentTemplates.xml`: `Artifact` com ids repetidos dos artefatos; ficam em `Galaxy.EquipmentTemplates`, que o mod já
+    percorre; nomes de marca em inglês), governos piratas (títulos novos: Arquipirata, Temível Pirata, Lorde Almirante), cascos
+    piratas (Evasivo, Rápido, de Ataque, de Incursão; por regra), pesquisas renomeadas, componentes com "[X]", recursos, tipos
+    de planeta 40/41 (também no `OrbTypeDescription.json`), instalações piratas.
+  - Galactopédia: Contracts, Playing as a Pirate, Playing as a Lone Pirate, Trading Points (Pontos de Negociação, como no GameText).
+  - Tours: com o Shadow Rising o jogo lê `TourItems_SR.xml` (17 tours, cada linha recuada); `Extras.Same` compara linha a
+    linha sem o recuo. 4 tours novos (26 passos); chave nova "Resource Trading as a Pirate" (o jogo não tem).
+  - Unificados: Anarcópolis (o GameText tinha as duas grafias), Rede Criminal, Psíquico (era "Psiónico" em 5 pesquisas; regra no
+    gerador), créditos com ponto ("[-50.000cr]").
+  - Falta conferir no jogo: log "Tour [Basic Tour]: N texts translated" com o Shadow Rising; um equipamento e um evento pirata
+    em português; título do tour "Comércio de Recursos como Pirata".
 - [ ] Introdução do jogo novo (2026-12-02): as frases ("Our faction is known as the X. Our government is Y", "Our home
   colony is X, a Y in the Z system", "Our faction has primitive technology"...) estão no código do jogo, não no GameText
   (as chaves "Our faction is known as the X" existem mas o diálogo não as usa); só os valores vêm traduzidos. `Intro.cs`

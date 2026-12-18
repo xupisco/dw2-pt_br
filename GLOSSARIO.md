@@ -88,6 +88,15 @@ Os termos foram levantados no texto de isyuricunha (2026-11-30) e decididos com 
 | Ruins / Artifact / Wonder | Ruínas / Artefato / Maravilha | |
 | Scenery | Paisagem (bônus de paisagem) | Cenário |
 | Undermine (estratégia diplomática) | Enfraquecer | Minar (lê-se como mineração) |
+| Pirate clans (Shadow Rising) | Último Remanescente (Last Remnant), Ceifadores Sombrios (Dark Reavers), Emboscadores (Ambushers), Livro Negro (Black Ledger), Incursores do Arquivo (Archive Raiders), Arquitetos, Novos Dominadores, Queima-Rápido (Fast-Burners), Come-Escudos (Shield-Eaters), Inquietos (Restless), Mãos Quentes (Hot Hands) | |
+| Pirate leader titles | Arquipirata (Arch Pirate), Temível Pirata (Dread Pirate), Lorde Almirante (Lord Admiral) | Chefe Saqueador |
+| Smugglers / Mercenaries / Raiders (tipos de pirata) | Contrabandistas / Mercenários / Incursores | |
+| Anarchopolis | Anarcópolis | Anarchopolis |
+| Criminal Network | Rede Criminal | Rede Criminosa |
+| Trading Points | Pontos de Negociação | Pontos de Comércio |
+| Equipamento de nave (Kaprikur Surefire BX-100...) | nome de marca e modelo em inglês | |
+| Psionic | Psíquico | Psiónico |
+| Créditos | "50.000cr", "[-20.000cr]" (ponto de milhar) | 50,000cr |
 
 Nomes de raça (Human, Teekan…) ficam em inglês: o jogo usa o nome para achar arquivos.
 

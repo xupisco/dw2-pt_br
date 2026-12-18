@@ -1,0 +1,56 @@
+Contratos são tarefas atribuídas por uma facção, mas executadas por outra em troca de algum tipo de recompensa. A recompensa costuma ser dinheiro, mas também pode incluir benefícios diplomáticos ou outros itens.
+
+Eles podem incluir tarefas como entregar recursos em um local, destruir uma ameaça inimiga específica, defender uma base contra ataques por um período ou eliminar criaturas espaciais de um local.
+
+Contratos têm um prazo para serem concluídos. Se o contrato não for concluído até a data de expiração, ele termina sem o pagamento da recompensa. Eventuais penalidades por falha também são aplicadas à facção que não o concluiu.
+
+[H3]Origem dos Contratos[/H3]
+Ao jogar como um império planetário padrão, você pode receber ofertas de contratos de:
+[ULI]colônias independentes[/ULI]
+[ULI]facções piratas[/ULI]
+[ULI]facções internas do seu próprio império, como colônias ou empresas individuais[/ULI]
+
+Ao jogar como uma facção pirata, você pode receber ofertas de contratos de:
+[ULI]colônias independentes[/ULI]
+[ULI]impérios planetários[/ULI]
+[ULI]outras facções piratas[/ULI]
+[ULI]Portos Sombrios[/ULI]
+
+
+[H3]Atribuindo Contratos[/H3]
+Você pode atribuir contratos para um local usando o botão de ação 'Criar novo Contrato' abaixo do Painel de Seleção.
+
+Isso abre a janela 'Oferecer Contrato', que permite definir o tipo de contrato e a recompensa em dinheiro pela conclusão.
+
+Ao clicar no botão Oferecer, o novo contrato aparecerá na lista 'Contratos Disponíveis' para que outras facções o aceitem.
+
+[H3]Contratos Disponíveis[/H3]
+A lista Contratos Disponíveis mostra todos os contratos que você pode aceitar ou nos quais pode dar lances. Ela também mostra os contratos que você criou para outras facções avaliarem.
+
+Passar o cursor sobre cada contrato da lista mostra os detalhes, incluindo a recompensa, o prazo de expiração e eventuais penalidades por falha. Normalmente, isso também destaca no mapa da galáxia o local-alvo do contrato (se sua facção o conhecer).
+
+Clicar em um contrato seleciona o alvo do contrato (quando conhecido).
+
+[H3]Aceitando Contratos[/H3]
+Para aceitar um contrato desta lista, clique no botão de aceitar ou de dar lance, à direita.
+
+Observe que alguns contratos podem ser difíceis ou até impossíveis para sua facção concluir; por isso, avalie os requisitos com cuidado antes de aceitar um contrato.
+
+[H3]Lances em Contratos[/H3]
+Contratos de Entrega de Recursos têm uma recompensa fixa, definida quando são oferecidos.
+
+Os demais tipos de contrato (Ataque, Defesa etc.) recebem lances das facções interessadas. Cada novo lance reduz o valor da recompensa.
+
+As facções interessadas avaliam se estão dispostas a oferecer um preço menor para ganhar o contrato. Após 30 segundos sem novos lances, o lance atual é aceito e o contrato é atribuído ao último licitante.
+
+[H3]Contratos Aceitos[/H3]
+A lista Contratos Aceitos mostra todos os contratos que sua facção aceitou. Ela também mostra os contratos que você atribuiu e que foram aceitos por outras facções.
+
+Passar o cursor sobre cada contrato da lista mostra os detalhes, incluindo a recompensa, a data de expiração e eventuais penalidades por falha. Normalmente, isso também destaca no mapa da galáxia o local-alvo do contrato (se sua facção o conhecer).
+
+Clicar em um contrato seleciona o alvo do contrato (quando conhecido).
+
+Se uma nave tiver sido designada para cumprir o contrato (por exemplo, para entregar recursos), ela aparecerá à direita da linha do contrato.
+
+[H3]Configurações de Automação[/H3]
+A tela de Configurações de Políticas tem opções de automação para Contratos na seção Diplomacia: Aceitação de Contratos, Oferta de Contratos.

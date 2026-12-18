@@ -44,7 +44,9 @@
     "26": "Planeta Rochoso Gélido",
     "27": "Planeta de Manguezais",
     "29": "Planeta Carbonáceo",
-    "30": "Planeta Vulcânico Sulfuroso"
+    "30": "Planeta Vulcânico Sulfuroso",
+    "40": "Planeta de Floresta Algácea",
+    "41": "Planeta de Deserto Rochoso Vulcânico"
   },
   "Moon": {
     "7": "Lua Continental",
@@ -68,6 +70,8 @@
     "26": "Lua Rochosa Gélida",
     "27": "Lua de Manguezais",
     "29": "Lua Carbonácea",
-    "30": "Lua Vulcânica Sulfurosa"
+    "30": "Lua Vulcânica Sulfurosa",
+    "40": "Lua de Floresta Algácea",
+    "41": "Lua de Deserto Rochoso Vulcânico"
   }
 }

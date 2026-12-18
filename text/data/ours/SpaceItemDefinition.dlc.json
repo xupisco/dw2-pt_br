@@ -1,0 +1,13 @@
+{
+  "type": "SpaceItemDefinition",
+  "idMember": "SpaceItemDefinitionId",
+  "items": [
+    {
+      "id": 27,
+      "Name": [
+        "Hull Plating",
+        "Blindagem de Casco"
+      ]
+    }
+  ]
+}
