@@ -1,5 +1,22 @@
 Português do Brasil (pt-BR) - changelog
 
+0.4.0 (2026-12-21)
+- The DW2 Mod Launcher in Brazilian Portuguese: its window (pick
+  "Português (Brasil)" in its language picker) and its text inside the
+  game (the mod status line and the Mods menu).
+- Settings Keeper and Music Box in Brazilian Portuguese: their text in the
+  game (such as the corruption breakdown tooltip) and their settings in the
+  launcher.
+- The mod now tells the launcher the game is in pt-BR, so other code mods
+  that have a Portuguese translation use it.
+- Resources are sorted ignoring accents: "Âmbar Akrasan" and "Ônix
+  Yotapiano" no longer come after "Xukantar".
+- Atuuk Great Directions are translated in saved games too.
+- Planet types read noun first in messages sent straight to an empire as
+  well (part of the 0.2.0 fix was never installed).
+- Shorter fighter build rate label, "Taxa de Constr. de Caças", so it fits
+  the design screen.
+
 0.3.0 (2026-12-18)
 - DLC content now checked against the installed DLCs: about 1,000 new or
   changed texts translated. Shadow Rising pirate events, artifacts,
