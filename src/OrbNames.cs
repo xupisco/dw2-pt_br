@@ -101,7 +101,8 @@ internal static class OrbNames
         // 2026-12-12). Also fixed as a message goes into an empire's list, whichever way it was made.
         harmony.Patch(AccessTools.Method(typeof(EmpireMessageList), nameof(EmpireMessageList.AddSafely)),
             prefix: new HarmonyMethod(typeof(OrbNames), nameof(AddPrefix)));
-        harmony.Patch(AccessTools.Method(typeof(Empire), nameof(Empire.SendMessageToEmpire)),
+        // SendMessageToEmpire has nine overloads; this is the one handed a finished message.
+        harmony.Patch(AccessTools.Method(typeof(Empire), nameof(Empire.SendMessageToEmpire), new[] { typeof(Empire), typeof(EmpireMessage) }),
             prefix: new HarmonyMethod(typeof(OrbNames), nameof(AddPrefix)));
         Log.Info($"Orb type texts: {ctors} message constructors watched, and the message lists");
     }
