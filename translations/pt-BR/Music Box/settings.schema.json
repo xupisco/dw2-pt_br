@@ -1,0 +1,100 @@
+{
+  "groups": {
+    "Music": {
+      "heading": "Música"
+    },
+    "Output": {
+      "heading": "Saída"
+    }
+  },
+  "fields": {
+    "MusicBufferMilliseconds": {
+      "label": "Buffer de música (ms)",
+      "description": "Quanto de música o jogo deixa na fila adiantado. O jogo usa 100, e com isso qualquer travadinha curta da thread de áudio (coleta de lixo numa partida longa, uma leitura de disco) vira um engasgo. Um buffer maior aguenta essas travadas; ao pausar, a música para com esse mesmo atraso (uma mudança de volume é ouvida na hora). 100 = o comportamento do jogo."
+    },
+    "MoodCrossfadeSeconds": {
+      "label": "Transição ao mudar de clima (segundos)",
+      "description": "Quanto tempo a música leva para trocar quando o clima da tela muda. O jogo usa 10, o que pode levar vários segundos até a nova faixa ser ouvida. Voltar ao clima anterior antes de a troca terminar não é mais ignorado. Faixas que terminam sozinhas entram gradualmente, como o jogo faz."
+    },
+    "MusicPlayer": {
+      "label": "Player de música",
+      "description": "Mostra os botões de faixa anterior, tocar/pausar e próxima faixa no centro da parte de baixo da tela, na altura da linha de status do mod."
+    },
+    "MusicFolder": {
+      "label": "Minha pasta de música",
+      "description": "Sua própria música (mp3, wav, wma, aac, m4a, flac), organizada como a pasta de música do jogo: music/<clima>/<low, medium ou high>/ para um clima e uma intensidade (climas: action, exploration, industry, peaceful, discovery, research, shipdesign, credits), faixas direto na pasta de um clima para aquele clima em qualquer intensidade, e faixas soltas no topo como música de fundo para momentos sem clima. Em branco: nenhuma."
+    },
+    "UseUncategorizedIntensities": {
+      "label": "Usar intensidades sem categoria",
+      "description": "O jogo pega a faixa de um clima e intensidade da pasta daquela intensidade, e só usa a pasta do clima quando a pasta da intensidade está vazia em todos os mods. Os mods de música são organizados de formas diferentes, então alguns nunca são ouvidos. Ligado: low, medium e high sorteiam cada uma entre as próprias faixas mais as faixas sem intensidade do clima, de todos os mods de música e do jogo base. Desligado: o comportamento do jogo."
+    },
+    "UseGameMusic": {
+      "label": "Usar a música do jogo",
+      "description": "Mantém as faixas do próprio jogo base na escolha. Desligado: só tocam os mods de música e a sua pasta. (A opção 'desativar música padrão' do próprio jogo continua valendo.)"
+    },
+    "UseModMusic": {
+      "label": "Usar música de mods",
+      "description": "Mantém as faixas dos mods de música ativos na escolha. Desligado: só tocam o jogo base e a sua pasta."
+    },
+    "UseMyMusic": {
+      "label": "Usar minha música",
+      "description": "Desligado: nenhuma música da sua pasta toca, não importa o que digam as configurações abaixo, e a música do jogo (e de qualquer mod de música) toca como se você não tivesse pasta."
+    },
+    "IgnoreMoods": {
+      "label": "Usar só minha música",
+      "description": "Ligado: só a sua música toca. Tudo na sua pasta de música vira uma única playlist, seja qual for o clima ou a intensidade da tela em que você está, e as faixas do próprio jogo ficam de fora. Trocar de tela não troca mais a faixa. Não faz nada enquanto a sua pasta estiver vazia ou Usar minha música estiver desligado."
+    },
+    "MyMusicInMainMenu": {
+      "label": "Minha música no menu principal",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem no menu principal. Faixas que você organizou numa pasta de clima nunca tocam ali. Desligado: o menu principal toca a música do próprio jogo."
+    },
+    "MyMusicInPeaceful": {
+      "label": "Minha música no clima de paz",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de paz (peaceful), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInAction": {
+      "label": "Minha música no clima de ação",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de ação (action), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInExploration": {
+      "label": "Minha música no clima de exploração",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de exploração (exploration), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInIndustry": {
+      "label": "Minha música no clima de indústria",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de indústria (industry), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInDiscovery": {
+      "label": "Minha música no clima de descoberta",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de descoberta (discovery), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInResearch": {
+      "label": "Minha música no clima de pesquisa",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de pesquisa (research), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInShipdesign": {
+      "label": "Minha música no clima de projeto de naves",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima de projeto de naves (shipdesign), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MyMusicInCredits": {
+      "label": "Minha música no clima dos créditos",
+      "description": "Deixa as faixas da sua pasta de música que não estão numa pasta de clima (soltas no topo, ou em qualquer outra pasta, como Artista/Álbum) tocarem quando o jogo está no clima dos créditos (credits), em qualquer intensidade. Faixas que você organizou numa pasta de clima sempre tocam naquele clima."
+    },
+    "MusicFolderRescanMinutes": {
+      "label": "Verificar minha pasta de música a cada (minutos)",
+      "description": "Quando o jogo inicia, a sua pasta de música é verificada em segundo plano em busca de música adicionada ou removida, e o que foi encontrado da última vez é usado de imediato. 0: só ao iniciar. Senão, ela é verificada de novo com essa frequência enquanto você joga. A verificação olha as pastas, não os arquivos, então é rápida mesmo com uma coleção grande."
+    },
+    "MusicIndexFolder": {
+      "label": "Pasta do índice de música",
+      "description": "Onde a lista das faixas da sua pasta de música fica guardada entre as sessões (music-index.json). Por padrão, uma pasta Music Box dentro de DW2 na sua pasta Documentos, ao lado da do Settings Keeper. Apague o arquivo para a pasta ser examinada do zero. Deixar em branco tem o mesmo efeito."
+    },
+    "LogToSessionFolder": {
+      "label": "Log na pasta de sessão",
+      "description": "Só para desenvolvedores: grava cada execução numa pasta de sessão própria com data e hora (as cinco mais recentes são mantidas), com todas as linhas de detalhe, sem limite. Desligado: um pequeno arquivo de log é gravado direto na pasta de saída, só com as linhas de inicialização e os erros."
+    },
+    "OutputDirectory": {
+      "label": "Pasta de saída",
+      "description": "Onde music-box.log é gravado. Em branco: a pasta data/Logs do jogo."
+    }
+  }
+}

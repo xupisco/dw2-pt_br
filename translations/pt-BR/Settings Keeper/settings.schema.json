@@ -1,0 +1,496 @@
+{
+  "groups": {
+    "Keep": {
+      "heading": "Manter",
+      "description": "Quais configurações salvas do jogo ficam guardadas em arquivos de texto próprios, e onde esses arquivos ficam."
+    },
+    "Menus & Messages": {
+      "heading": "Menus e mensagens",
+      "description": "O menu do jogo, as notificações, os esquemas de cores e as mensagens do jogo que não dizem nada."
+    },
+    "Clicks & Keys": {
+      "heading": "Cliques e teclas",
+      "description": "O que os cliques, o Escape e algumas teclas fazem nas janelas do jogo."
+    },
+    "Colony & Planet Panels": {
+      "heading": "Painéis de colônia e planeta",
+      "description": "Os detalhes da colônia, o resumo do planeta e o painel de frota: o tamanho, com que frequência os botões são atualizados e quais janelas de colônia ficam abertas."
+    },
+    "Colony Taxes": {
+      "heading": "Impostos das colônias",
+      "description": "Como o jogo define os impostos das colônias com impostos automatizados."
+    },
+    "Designs & Research": {
+      "heading": "Projetos e pesquisa",
+      "description": "A janela Projetos, o topo do Projeto de Naves, a tela de pesquisa e a tela de políticas."
+    },
+    "Galaxy Map": {
+      "heading": "Mapa da galáxia",
+      "description": "Cores dos impérios tiradas das bandeiras, as bandeiras de território no mapa da galáxia afastado, símbolos de frota que ficam em pé e os ícones de combustível."
+    },
+    "Fleet Overlay Hotkey": {
+      "heading": "Atalho da sobreposição de frotas",
+      "description": "Uma tecla que passa o botão Áreas de Engajamento de Frotas e Rotas de Ataque do mapa da galáxia pelas opções que você marcar e depois volta à primeira."
+    },
+    "Ship Lists": {
+      "heading": "Listas de naves",
+      "description": "Como as listas de naves e o painel de frota mostram naves em construção ou com pouco combustível."
+    },
+    "Performance Monitoring": {
+      "heading": "Monitoramento de desempenho",
+      "description": "Indicadores de quanto as IAs dos impérios estão atrasadas em relação ao tempo do jogo e da velocidade com que a tela é desenhada."
+    },
+    "Bug Fixes": {
+      "heading": "Correções de bugs"
+    },
+    "Crash Guards": {
+      "heading": "Proteções contra travamentos",
+      "description": "Armadilhas e filtros para travamentos do jogo e bugs internos"
+    },
+    "Output": {
+      "heading": "Saída"
+    }
+  },
+  "fields": {
+    "KeepGameSettings": {
+      "label": "Manter configurações do jogo",
+      "description": "Opções, atalhos de teclado e a política padrão. Restauradas na inicialização e atualizadas sempre que o jogo salva suas configurações."
+    },
+    "KeepModChoices": {
+      "label": "Manter configurações de mods",
+      "description": "Opções que outros mods adicionam, como Within range e Eventually profitable na lista Novas Colônias. Lembradas quando você as muda e restauradas na próxima vez que o jogo iniciar."
+    },
+    "KeepNewGameSetup": {
+      "label": "Manter configuração de novo jogo",
+      "description": "As escolhas da tela de configuração de novo jogo. Restauradas na inicialização e atualizadas sempre que o jogo as salva."
+    },
+    "KeepListChoices": {
+      "label": "Manter escolhas do Projeto de Naves e da janela Projetos",
+      "description": "Os filtros, as ordenações e a opção de visão limpa do Projeto de Naves e da janela Projetos. Lembrados quando você os escolhe e restaurados na próxima vez que o jogo iniciar, em vez de começar sempre em Todos os Componentes, Nome e nos filtros padrão."
+    },
+    "KeepGameSpeed": {
+      "label": "Manter velocidade do jogo",
+      "description": "A última velocidade escolhida com os botões de mais lento e mais rápido abaixo da data. Lembrada quando você a muda e restaurada sempre que uma partida começa, nova ou carregada, em vez de começar sempre na velocidade normal. Com o Positronic Matrix, cada partida guarda a própria velocidade e um novo jogo começa com a sua última escolha."
+    },
+    "KeepNewGameChoices": {
+      "label": "Manter bandeira por raça e local de início",
+      "description": "Na tela de novo jogo, a última bandeira escolhida para cada raça e o último local de início (núcleo, borda, regiões distantes) escolhido para cada formato de galáxia. Lembrados quando você sai dessas páginas e restaurados quando você escolhe a mesma raça, ou abre a tela, de novo."
+    },
+    "StorageFolder": {
+      "label": "Pasta de configurações",
+      "description": "Onde game-settings.json e new-game-settings.json ficam guardados, com as dez últimas versões substituídas numa pasta de histórico. Por padrão, uma pasta Settings Keeper dentro de DW2 na sua pasta Documentos, que uma atualização do jogo ou uma troca de branch na Steam não toca. Deixar em branco tem o mesmo efeito."
+    },
+    "GameMenuCentered": {
+      "label": "Menu do jogo no meio",
+      "description": "O menu que o Escape abre aparece no meio da tela, como antigamente, em vez de na borda direita, abaixo do botão Menu do Jogo."
+    },
+    "ZeroWidthGlyphs": {
+      "label": "Sem caixas para caracteres invisíveis",
+      "description": "Texto em japonês leva um espaço de largura zero entre os caracteres para que as linhas possam quebrar ali. Uma fonte sem glifo para ele desenha uma caixa depois de cada caractere. Isto esvazia o glifo de um caractere de largura zero em qualquer fonte que desenhe um, e não mexe nas fontes que não desenham. Tem efeito ao iniciar o jogo."
+    },
+    "MiscGlyphs": {
+      "label": "Símbolos que faltam na fonte",
+      "description": "As fontes do jogo não têm glifo para símbolos como o sinal de infinito, então eles aparecem como uma caixa. Isto adiciona os símbolos que faltam a todas as fontes em uso, inclusive uma fonte de tradução, e não mexe em nenhum símbolo que a fonte já tenha. Vale para todos os impérios. Tem efeito ao iniciar o jogo."
+    },
+    "LegibleToggleButtons": {
+      "label": "Botões de alternância legíveis",
+      "description": "Um botão ligado (como Within range na lista Novas Colônias) mostra o texto em negrito, e os esquemas de cores laranja (Eclipse, Auxílio para Daltônicos) o preenchem com um laranja mais escuro. O jogo mantém ali um texto cinza-claro fino, difícil de ler no laranja vivo."
+    },
+    "ResourceRowFit": {
+      "label": "Abundância de recursos cabe no cartão",
+      "description": "A linha de ícones e abundâncias de recursos no cartão Atribuir Missão de uma estação de mineração é desenhada menor quando passaria da borda do cartão. O jogo dispõe os ícones num tamanho fixo e ignora a largura do cartão, então cinco recursos transbordam. Vale para todos os impérios."
+    },
+    "MessageListFit": {
+      "label": "Notificações ficam acima dos botões",
+      "description": "A lista de notificações na borda direita mostra só as linhas que cabem acima dos botões de zoom e de sobreposição do mapa; as demais esperam a vez e aparecem conforme abre espaço. O jogo deixa as linhas extras descerem por baixo desses botões."
+    },
+    "EliminationShowMe": {
+      "label": "Mostrar-me nos avisos de eliminação",
+      "description": "O aviso de que um pirata ou um império foi eliminado ganha um botão Mostrar-me que leva ao lugar onde ele estava, quando você já explorou aquele sistema. O jogo não dá nada para mostrar nesses avisos, já que o império não existe mais."
+    },
+    "IndependentColonyShowMe": {
+      "label": "Ir para colônias independentes",
+      "description": "Mostrar-me no aviso de que você encontrou uma colônia independente vai para o planeta dela no mapa; o jogo abre a tela de diplomacia daquela raça em vez disso. Um clique duplo na colônia no painel de diplomacia, ou na entrada dela na lista, também vai direto ao planeta, centralizado, em vez do movimento lento e fora do alvo do jogo."
+    },
+    "CameraPanSpeed": {
+      "label": "Câmera vai direto ao alvo",
+      "description": "Quando a câmera se move até um lugar por você (a tela de diplomacia abrindo numa potência, a lista de impérios), ela vai na hora. O jogo se aproxima devagar e demora para se assentar."
+    },
+    "GalactopediaKeepsScroll": {
+      "label": "Galactopédia mantém a rolagem",
+      "description": "Abrir ou fechar uma categoria na lista de tópicos da Galactopédia deixa a lista rolada exatamente onde estava. O jogo a volta para o topo toda vez. Vale para todos os impérios."
+    },
+    "HideAllyIntel": {
+      "label": "Ocultar mensagens de inteligência de aliados",
+      "description": "Oculta as mensagens \"Aliado Compartilha Informações de Inteligência\" que o jogo envia quando os espiões de um aliado concluem uma missão. Elas não levam a lugar nenhum e não dizem o que foi compartilhado. A informação continua sendo compartilhada."
+    },
+    "SuppressAutomationSummary": {
+      "label": "Sem a mensagem Revisar Configurações de Automação",
+      "description": "O jogo abre uma mensagem Revisar Configurações de Automação no início de cada novo jogo. Isto impede que ela seja enviada. Suas configurações de automação não mudam e continuam na tela de políticas (tecla P)."
+    },
+    "LiveColorScheme": {
+      "label": "Esquema de cores aplicado ao escolher",
+      "description": "Escolher um esquema de cores em Configurações do Jogo muda as cores na hora e mantém a escolha mesmo se você cancelar a tela. O jogo só as muda quando você aperta OK, o que também reinicia o modo gráfico."
+    },
+    "ExtraColorSchemes": {
+      "label": "Esquemas de cores extras",
+      "description": "Adiciona Violeta, Ardósia, Bronze, Grafite, Selva, Palmeira, Musgo, Azul-petróleo e Real às opções de Esquema de Cores em Configurações do Jogo. Desligado: nenhum deles é oferecido, e um jogo salvo com um deles mostra as cores do esquema anterior. Tem efeito ao iniciar o jogo."
+    },
+    "ColorSchemePerGame": {
+      "label": "Esquema de cores por partida",
+      "description": "Cada partida lembra o último esquema de cores com que foi jogada, e carregar ou começar um novo jogo o aplica, para você escolher um que combine com a raça que está jogando. Uma partida sem esquema lembrado mantém o que está em uso. Precisa do Positronic Matrix, que o guarda no jogo salvo."
+    },
+    "ScreenClock": {
+      "label": "Relógio no canto inferior direito",
+      "description": "Um pequeno relógio no canto inferior direito da tela, tão afastado do canto quanto a linha de status do mod no canto inferior esquerdo. Mostra a hora real no formato que o Windows usa (24 ou 12 horas, conforme suas configurações de Região), sem segundos."
+    },
+    "VictoryScreenBars": {
+      "label": "Barras da tela de vitória à sua escolha",
+      "description": "A janela Progresso das Condições de Vitória ganha uma caixa de seleção para cada barra (economia, população, território, militar, ciência, a história própria da raça e o bônus) na linha que diz quando as condições de vitória começam, que passa para a direita. Uma barra marcada é desenhada e uma desmarcada não; a classificação, os totais e o vencedor são os do próprio jogo. Adiciona uma barra militar carmesim (a força de frota do império contra a da galáxia) e uma barra de ciência roxa (a pesquisa dele contra a da galáxia), e desenha a barra de economia a partir de toda a economia do império, não só da receita das colônias. Uma partida começa só com as barras que a configuração dela escolheu, e o que for marcado depois fica guardado para aquela partida. Vale para todos os impérios. Nada muda enquanto a guerra do Eixo contra os Aliados escurece a janela, ou quando o jogador é um pirata."
+    },
+    "VictoryRowClick": {
+      "label": "Clique duplo numa linha de vitória abre a diplomacia",
+      "description": "O jogo não oferece um jeito de chegar a um império pela janela Progresso das Condições de Vitória. Ligado: um clique duplo em qualquer ponto da linha de um império fecha a janela e abre a tela de diplomacia naquele império (com um império que você ainda não conheceu, nada acontece); a sua própria linha abre a sua tela de população. Precisa das barras da tela de vitória ativadas. Desligado: o comportamento do jogo. Vale para todos os impérios."
+    },
+    "DropDownArrowInset": {
+      "label": "Seta da lista suspensa na face do botão",
+      "description": "A seta de um botão de lista suspensa é desenhada alguns pixels para dentro da borda direita, na face do botão. O jogo a desenha encostada na borda, por cima do contorno do botão, o que quebra o efeito de relevo. Tem efeito ao iniciar o jogo."
+    },
+    "ApplyKeepsVideo": {
+      "label": "Aplicar não mexe no vídeo",
+      "description": "Apertar Aplicar em Configurações do Jogo só reaplica o modo de vídeo quando você mudou uma opção de vídeo (modo de tela, resolução, monitor, VSync). O jogo o reaplica toda vez, o que faz a tela piscar e pode travar. Precisa reiniciar o jogo para ter efeito."
+    },
+    "DropDownToggle": {
+      "label": "Clicar no botão da lista suspensa a fecha",
+      "description": "Clicar no botão de uma lista suspensa aberta fecha a lista. O jogo a fecha e abre de novo, então ela parece piscar e continuar aberta."
+    },
+    "EscapeClosesDropDown": {
+      "label": "Escape fecha primeiro a lista suspensa aberta",
+      "description": "Apertar Escape com uma lista suspensa aberta (como Construir em, na janela Modelos de Frota) fecha só a lista; o Escape seguinte fecha a janela. O jogo fecha a janela e deixa a lista aberta."
+    },
+    "EscapeClearsSelection": {
+      "label": "Escape limpa a seleção",
+      "description": "Apertar Escape com uma colônia, nave ou frota selecionada limpa a seleção e fecha os detalhes dela; o Escape seguinte abre o menu do jogo. O jogo abriria o menu direto."
+    },
+    "HotkeyDoubleTap": {
+      "label": "Teclas numéricas só movem a visão com toque duplo",
+      "description": "Uma tecla numérica move a visão para a frota, nave ou planeta dela só quando apertada duas vezes dentro do tempo abaixo. O jogo move a visão a cada toque seguinte enquanto o item está selecionado."
+    },
+    "HotkeyDoubleTapSeconds": {
+      "label": "Segundos entre os dois toques",
+      "description": "Quanto tempo depois do primeiro toque numa tecla numérica o segundo ainda move a visão."
+    },
+    "MenuSettingsHotkey": {
+      "label": "Atalho de configurações funciona no menu principal",
+      "description": "Seu atalho de Configurações do Jogo (a tecla barra, a menos que você o tenha mudado) também abre a tela de configurações a partir do menu principal. O jogo só lê os atalhos dentro de uma partida."
+    },
+    "DiplomacyDealReset": {
+      "label": "Nova negociação começa do zero",
+      "description": "Escolher Negociar um acordo depois de desistir de um acordo oferecido (a oferta de um aviso ou uma sugestão sua) começa uma negociação nova. O jogo continua avaliando e descrevendo o acordo que você deixou, então ainda diz que eles estão oferecendo um acordo e responde pela avaliação daquele acordo."
+    },
+    "DiplomacyTaller": {
+      "label": "Janela de diplomacia mais alta",
+      "description": "A janela de diplomacia fica um quarto mais alta, com o espaço extra para as opções de conversa, para que mais delas apareçam sem rolar. Tem efeito na próxima vez que a janela abrir."
+    },
+    "ScreenHotkeyToggle": {
+      "label": "Atalhos fecham a tela de pesquisa e o editor",
+      "description": "Apertar o atalho da tela de pesquisa ou do editor de jogo enquanto ele está aberto o fecha, como o próprio botão de fechar. O atalho do jogo só os abre. Abrir a lista Projetos ou a janela Modelos de Frota também fecha a outra, em vez de empilhar as duas, e o Escape fecha uma janela de Carregar ou Salvar antes da janela que está por baixo."
+    },
+    "EditorEscape": {
+      "label": "Escape fecha o editor de jogo",
+      "description": "Apertar Escape com o editor de jogo aberto o fecha (antes, uma janela de item aberta, se houver). O jogo abriria o menu do jogo."
+    },
+    "EditorSelectMode": {
+      "label": "Editor de jogo começa sem ferramenta",
+      "description": "O editor de jogo abre sem nenhuma ferramenta escolhida. O jogo mantém a ferramenta com que ele foi fechado, então um clique perdido no mapa podia adicionar ou excluir um sistema, uma colônia ou um império."
+    },
+    "HiddenShipsUnclickable": {
+      "label": "Naves ocultas não podem ser clicadas",
+      "description": "Uma nave que o mapa não desenha, como um cargueiro com Mostrar Naves Civis desligado, não pode mais ser selecionada nem destacada pelo ponteiro no mapa, então arrastar o mapa não pega uma por acidente. Com zoom até a nave virar um modelo 3D, ela pode ser clicada normalmente. O jogo desenha essas naves com a visibilidade da visão galáctica em qualquer altura, mas deixa os cliques passarem abaixo de uma certa altura da câmera."
+    },
+    "DebrisUnclickable": {
+      "label": "Destroços nunca bloqueiam cliques",
+      "description": "Numa batalha ou em qualquer visão de perto, um clique seleciona o planeta, a nave ou a estação sob o cursor, e destroços, contêineres de carga e cápsulas de fuga só onde não há mais nada. O jogo deixa qualquer objeto pequeno na linha do clique roubá-lo do planeta ou da nave atrás, então os destroços de uma grande batalha os tornavam impossíveis de selecionar. Vale para todos os impérios."
+    },
+    "TaxRateClicks": {
+      "label": "Botões de imposto deixam a taxa manual",
+      "description": "Clicar no botão de aumentar ou diminuir o imposto de uma colônia (ou nas teclas [ e ]) passa a taxa de impostos dessa colônia para manual, então a mudança fica; o jogo a deixa automática e logo move a taxa de volta. Shift ou Ctrl com o botão de aumentar sobe a taxa direto para 100%, e com o de diminuir baixa para 0%."
+    },
+    "CashClickTabs": {
+      "label": "Cliques no dinheiro e na população alternam abas",
+      "description": "Um clique esquerdo no dinheiro ou no fluxo de caixa da barra superior vai uma aba para a esquerda entre Economia, Níveis de Financiamento e Manutenção, e um clique direito uma para a direita, dando a volta; o primeiro clique, com qualquer botão, abre Níveis de Financiamento. O mesmo vale para um clique na população: ele alterna as abas da seção de colônias. O jogo abre a aba Economia ou Colônias com qualquer botão."
+    },
+    "CycleColoniesFromCapital": {
+      "label": "C segue a colônia selecionada",
+      "description": "C vai para a colônia seguinte à que você selecionou e Shift+C para a anterior, não importa como você a selecionou (um clique no mapa, uma lista). O jogo mantém a própria posição, que um clique não move. O primeiro toque numa partida sem colônia selecionada vai para a sua capital, que o jogo pularia."
+    },
+    "FleetTemplatesHotkey": {
+      "label": "Atalho de Modelos de Frota",
+      "description": "Uma tecla que abre a janela Modelos de Frota (a lista com Construir em e Formar em) e a fecha no toque seguinte. Digite os modificadores e o nome de uma tecla com um mais, um menos ou um espaço entre eles: Ctrl+F, Ctrl F, Shift+F5, Ctrl+Alt+F9, F9. Em branco para nenhuma. A tela de atalhos de teclado do próprio jogo não oferece isto, então ele é definido aqui."
+    },
+    "VictoryClickSound": {
+      "label": "Som de clique na janela de vitória",
+      "description": "Apertar V, ou clicar na entrada de vitória da barra superior, toca o som de clique do jogo na hora. O jogo não faz som para nenhum dos dois e a janela demora um pouco a aparecer, então parece que o comando não foi recebido. O botão da barra de ferramentas já faz o clique. Vale só para o jogador."
+    },
+    "ColonyWindowsExclusive": {
+      "label": "Janelas de colônia fecham umas às outras",
+      "description": "Abrir o relatório de tropas, o estoque de recursos, a população, a política populacional, os contratos ou a janela de detalhes da colônia fecha as outras, e clicar de novo na linha ou no botão de uma janela aberta a fecha. O jogo deixa os detalhes da colônia abertos ao lado delas e não tem como fechar uma janela clicando de novo."
+    },
+    "ColonyPanelRows": {
+      "label": "Seções do painel de colônia mais altas",
+      "description": "O painel de colônia dá mais linhas às seções de tropas e de instalações, usando o espaço vazio na parte de baixo do painel numa tela alta. O jogo mostra 3 linhas de tropas e 1 de instalações. Tem efeito ao iniciar o jogo."
+    },
+    "FacilityUpgradeArrow": {
+      "label": "Sem seta de atualização para instalação melhor",
+      "description": "Uma instalação que a colônia já tem num nível acima do que você pesquisou, como uma numa colônia conquistada, não mostra mais seta nem botão de atualização. O jogo oferece o seu modelo de nível mais baixo como atualização."
+    },
+    "FacilityChevron": {
+      "label": "Seta verde pequena para atualização de instalação",
+      "description": "Uma instalação para a qual você tem um modelo melhor é marcada com uma pequena seta verde no canto do ícone, em vez da seta amarela grande do jogo. A seta que marca uma tropa esperando embarque continua como está."
+    },
+    "ColonyTroopRows": {
+      "label": "Linhas de tropas",
+      "description": "Quantas linhas de ícones de tropas a seção de tropas e personagens do painel de colônia mostra (o jogo: 3)."
+    },
+    "ColonyFacilityRows": {
+      "label": "Linhas de instalações",
+      "description": "Quantas linhas de ícones de instalações a seção de instalações do painel de colônia mostra (o jogo: 1, com o resto em rolagem)."
+    },
+    "PanelRefreshSeconds": {
+      "label": "Atualizar painéis de planeta, detalhes e frota (segundos)",
+      "description": "Os botões de ação do resumo do planeta, dos detalhes da colônia e do painel de frota são lidos de novo com esta frequência, em segundos reais, para que o que pode ser construído e quanto custa não fique como estava quando o painel foi aberto. 0 nunca os atualiza, como faz o jogo."
+    },
+    "ColonyTaxCeiling": {
+      "label": "Impostos automáticos seguem a meta da política",
+      "description": "Os impostos automatizados das colônias sobem até a aprovação da colônia atingir a meta da política, por mais alta que seja a taxa. O jogo os para em 70% mesmo quando a população toleraria mais, e prende a capital a uma meta de 5."
+    },
+    "DesignsListColumns": {
+      "label": "Largura e arraste das colunas da lista Projetos",
+      "description": "Na janela Projetos, uma coluna fica com a maior largura pedida por qualquer mod (para caber uma missão na coluna Função), a janela cresce para caber, e você pode arrastar a borda direita do título de uma coluna para redimensioná-la; um clique duplo numa borda restaura as duas colunas. Sai de cena quando o Advanced Construction Mod está carregado."
+    },
+    "DesignsRangeColumn": {
+      "label": "Coluna Alcance na lista Projetos",
+      "description": "Adiciona uma coluna Alcance à janela Projetos, entre Missão e Custo, com o mesmo valor de Autonomia de Combustível das estatísticas da tela de projeto, e permite ordenar por ela. A lista do jogo não tem alcance. Precisa do layout de colunas acima. Vale para todos os impérios."
+    },
+    "AddNewDesignHull": {
+      "label": "Adicionar Novo começa no casco selecionado",
+      "description": "Na janela Projetos, Adicionar Novo abre o seletor de cascos com o casco do projeto selecionado já escolhido. Sem projeto selecionado, abre como antes, sem nada escolhido. Quando você volta do Projeto de Naves, a lista seleciona o projeto que você acabou de criar, ou o que estava selecionado se você não criou nenhum."
+    },
+    "TidyHullPicker": {
+      "label": "Seletor de cascos de novo projeto mais limpo",
+      "description": "O seletor de cascos aberto por Adicionar Novo ganha dois filtros: Como o Filtro de Projetos (os cascos que os próprios filtros da janela Projetos indicam, tenham projeto ou não) e Projetos Ativos (só cascos dos quais você tem um projeto atual). Ele abre no primeiro até você escolher outro filtro, e depois lembra a sua escolha. O painel de prévia e o texto explicativo somem, ficando a lista e os dois botões."
+    },
+    "DesignsForeignFilter": {
+      "label": "Filtro Projetos Alienígenas",
+      "description": "Adiciona uma entrada Projetos Alienígenas ao primeiro filtro da janela Projetos, depois de Todos os Projetos: todo projeto feito sobre um casco de outra raça que não a sua (projetos capturados ou trocados, por exemplo), ativo ou não. O filtro de tipo continua valendo por cima. Tem efeito ao iniciar o jogo."
+    },
+    "DesignerClickClear": {
+      "label": "Clicar no vazio desfaz a seleção",
+      "description": "No Projeto de Naves, um clique esquerdo no fundo vazio limpa o componente selecionado e o seletor de componentes, como faz um clique direito. Arrastar para girar a nave continua funcionando. Tem efeito ao iniciar o jogo."
+    },
+    "DesignerHeadline": {
+      "label": "Função e espaço no topo",
+      "description": "O topo central do Projeto de Naves sempre mostra a função sendo projetada (no texto maior) e, abaixo dela, o espaço usado do total que o casco permite. Os números ficam verdes enquanto há espaço, amarelos quando está quase cheio e vermelhos quando o projeto passa do que o casco permite."
+    },
+    "DesignerBlueprint": {
+      "label": "Fundo de planta técnica",
+      "description": "O Projeto de Naves é desenhado sobre uma planta técnica: papel azul-escuro com uma grade pautada suave, no lugar do campo estelar."
+    },
+    "DesignNameRoll": {
+      "label": "Botão de sortear nome do projeto",
+      "description": "Adiciona um botão Sortear na borda direita da caixa de nome do projeto no Projeto de Naves. Ele dá ao projeto um nome novo, feito do jeito que o jogo nomeia o primeiro projeto de um casco: um nome novo para o casco, ou uma nova palavra de função para cargueiros e afins, com o número do modelo recomeçando. Você ainda pode digitar qualquer nome."
+    },
+    "ResearchScreenTweaks": {
+      "label": "Layout da tela de pesquisa",
+      "description": "Na tela de pesquisa: o detalhe de um projeto da árvore ao passar o mouse abre à direita da caixa dele em vez de cobrir as linhas abaixo, as linhas de pré-requisito do projeto sob o mouse são desenhadas em branco vivo e mais grossas, o título Projetos na Fila é desenhado um pouco mais alto para não encostar na faixa atrás dos projetos em pesquisa, e a janela de pagamento de um projeto com custos antecipados abre ao lado do botão ou da entrada da lista em que você clicou, não ao lado de um projeto que pode estar a uma tela de distância."
+    },
+    "PolicyPanels": {
+      "label": "Desenhar painéis de política de outros mods",
+      "description": "Outros mods adicionam opções próprias à tela de políticas, como quando as naves coloniais recuam, e este mod as desenha e guarda suas escolhas no jogo salvo (o Positronic Matrix as guarda). Desligado: esses mods ficam sem painel de política e valem os padrões deles. Tem efeito ao iniciar o jogo."
+    },
+    "HideAutomationPanel": {
+      "label": "Ocultar a seção Automação",
+      "description": "A tela de políticas (tecla P) começa com uma seção Conselheiros e Automação, uma lista longa que repete configurações que estão em outros lugares. Ligado: ela não é mostrada. Desligado: aparece como o jogo a desenha. Tem efeito ao iniciar o jogo."
+    },
+    "SuggestionMemoryMonths": {
+      "label": "Meses até uma sugestão poder se repetir",
+      "description": "Depois que o jogo mostra uma sugestão (aceita, recusada ou ignorada), ele não faz nenhuma equivalente por este número de meses do jogo. O padrão do jogo é 6 meses, que em velocidade alta passam rápido. Isto vale para todas as sugestões que o jogo faz, inclusive as de outros mods, não só as de naves. A repetição de uma sugestão aceita também espera."
+    },
+    "SystemSummaryCallout": {
+      "label": "Linha do painel de sistema termina no item",
+      "description": "A linha que vai do painel de sistema, na parte de baixo da tela, ao planeta ou à nave sob o ponteiro termina naquele item no mapa. O jogo a desenha como se a câmera estivesse dentro do sistema, então no mapa da galáxia ela termina longe do item. Vale para todos os impérios."
+    },
+    "DistanceRulerMapOnly": {
+      "label": "Régua de distância só no mapa",
+      "description": "Segurar Alt mostra a régua de distância só enquanto você está olhando o mapa. O jogo também a mostra na tela de pesquisa, no Projeto de Naves, no Menu do Jogo e por cima de qualquer painel ou janela."
+    },
+    "FlagColors": {
+      "label": "Cor do império a partir da bandeira inteira",
+      "description": "O jogo tira a cor de um império de um único pixel da bandeira, que muitas vezes é o canto mais escuro do fundo ou parte de um emblema. Ligado: a cor é a cor dominante da bandeira, então o império fica com a cara da bandeira. Os impérios de um jogo salvo pegam as cores das bandeiras ao carregar. Isto substitui o ajuste de matizes distintas do jogo e qualquer cor escolhida à mão; impérios com bandeira tingida mantêm a deles. Tem efeito ao iniciar o jogo."
+    },
+    "TerritoryFlags": {
+      "label": "Mesclar bandeiras de território",
+      "description": "A bandeira desenhada em cada território com o mapa afastado é pintada sobre o território com um fundo próprio, que aparece como um remendo com borda. Ligado: o shader de território do jogo é substituído por um que desenha só o emblema da bandeira sobre o território. Tem efeito ao iniciar o jogo."
+    },
+    "TerritoryFill": {
+      "label": "Mudar preenchimento do território",
+      "description": "Permite definir a opacidade do preenchimento colorido do território no mapa da galáxia afastado. Desligado: o preenchimento do próprio jogo, que mal se vê. Tem efeito ao iniciar o jogo."
+    },
+    "TerritoryOpacity": {
+      "label": "Opacidade do preenchimento do território",
+      "description": "Quão opaco é o preenchimento colorido do território no mapa da galáxia afastado. O jogo usa 0.045, então a cor de um império mal se vê; cores mais claras ficam ainda mais fracas. A configuração de opacidade do mapa ainda se aplica por cima. Tem efeito ao iniciar o jogo."
+    },
+    "FlagContrast": {
+      "label": "Contraste da bandeira de território",
+      "description": "Quão claro o emblema de uma bandeira precisa ser no mapa afastado (0 a 0.6). Um emblema mais escuro é clareado, mantendo as cores, até chegar a isso. 0: o emblema como é. Precisa de Mesclar bandeiras de território. Tem efeito ao iniciar o jogo."
+    },
+    "FlagStrength": {
+      "label": "Opacidade da bandeira de território",
+      "description": "Quão opaco é o emblema de uma bandeira sobre o território no mapa afastado (0.01 a 1). Valores menores o misturam com o que está atrás. A configuração de opacidade do mapa se aplica por cima. Precisa de Mesclar bandeiras de território. Tem efeito ao iniciar o jogo."
+    },
+    "FlagColorTolerance": {
+      "label": "Tolerância de cor da bandeira",
+      "description": "Quanto a cor de um pixel pode se afastar da cor principal da bandeira e ainda contar como parte dela (0 a 441). Valores maiores incluem na média mais da vinheta e dos degradês."
+    },
+    "UprightSymbols": {
+      "label": "Símbolos do mapa em pé",
+      "description": "O jogo desenha os símbolos de frota e de nave no mapa da galáxia fixos ao mapa, então eles ficam de cabeça para baixo na visão padrão e giram com o mapa quando você o gira. Ligado: eles ficam em pé na tela, como texto. Tem efeito ao iniciar o jogo."
+    },
+    "RefuelIconsMajorOnly": {
+      "label": "Ícone de combustível só nas fontes grandes",
+      "description": "Um lugar no mapa só mostra o ícone de combustível onde um dos seus pontos de reabastecimento tem a quantidade de combustível definida abaixo, ou onde uma estação de mineração extrai um combustível (seja qual for o estoque). O jogo o mostra em todo porto espacial, estação de mineração, estação de pesquisa e colônia que você tem, ou seja, em quase tudo."
+    },
+    "RefuelIconMinimumFuel": {
+      "label": "Combustível necessário para o ícone",
+      "description": "Unidades de um combustível de reator (como Caslon) que um ponto de reabastecimento precisa ter para o lugar dele mostrar o ícone de combustível. O tanque de uma nave tem de 300 a 400, então o padrão equivale ao de uma frota grande. Zero mostra todos os lugares que o jogo lista."
+    },
+    "FleetOverlayHotkeyEnabled": {
+      "label": "Ativar",
+      "description": "Uma tecla que passa o botão Áreas de Engajamento de Frotas e Rotas de Ataque do mapa da galáxia pelas opções marcadas abaixo e depois volta à primeira. A tela de atalhos de teclado do próprio jogo não aceita Ctrl, então a tecla é definida aqui."
+    },
+    "FleetOverlayHotkey": {
+      "label": "Atalho",
+      "description": "Digite os modificadores e o nome de uma tecla com um mais, um menos ou um espaço entre eles: Ctrl+R, Shift+F5, F9. Em branco para nenhuma."
+    },
+    "FleetOverlayCycleOff": {
+      "label": "Alternar entre: Desligado",
+      "description": "Inclui Desligado (sobreposição oculta) quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "FleetOverlayCycleSelected": {
+      "label": "Alternar entre: Frota Selecionada",
+      "description": "Inclui Frota Selecionada quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "FleetOverlayCycleAll": {
+      "label": "Alternar entre: Todas as Frotas",
+      "description": "Inclui Todas as Frotas quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "FleetOverlayCycleDefense": {
+      "label": "Alternar entre: Frotas de Defesa",
+      "description": "Inclui Frotas de Defesa quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "FleetOverlayCycleAttack": {
+      "label": "Alternar entre: Frotas de Ataque",
+      "description": "Inclui Frotas de Ataque quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "FleetOverlayCycleRaid": {
+      "label": "Alternar entre: Frotas de Incursão",
+      "description": "Inclui Frotas de Incursão quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "FleetOverlayCycleInvasion": {
+      "label": "Alternar entre: Frotas de Invasão",
+      "description": "Inclui Frotas de Invasão quando o atalho alterna a sobreposição de frotas. Se nenhuma opção estiver marcada, o atalho não faz nada."
+    },
+    "ListUnderConstruction": {
+      "label": "Em construção nas listas",
+      "description": "Uma nave num estaleiro mostra \"Em construção\" ou \"Em reparo\" com a porcentagem na lista de naves da colônia e nas outras listas de naves, em vez de \"Atracado em\" o estaleiro, e a imagem dela fica com um tom vermelho até sair. Vale só para o jogador. O jogo também escreve Em Construção e Desativado todo em maiúsculas nos painéis de nave e nas dicas; com isto ligado, eles são escritos como palavras comuns."
+    },
+    "FleetFuelBar": {
+      "label": "Barra de combustível da frota",
+      "description": "A barra fina de combustível à direita da imagem de cada nave no painel de frota e no painel de naves selecionadas é colorida conforme o tanque está cheio: vermelha, laranja ou amarela abaixo dos níveis definidos aqui, e na cor do próprio jogo acima deles."
+    },
+    "ShipTooltipClickHint": {
+      "label": "Dicas de nave sem a instrução de clique",
+      "description": "O jogo termina a dica da imagem de cada nave no painel de frota e no painel de naves selecionadas com \"(Clique para selecionar)\". A do mod deixa essa instrução de fora. Vale para todos os impérios."
+    },
+    "TankerCargoTip": {
+      "label": "Dica da nave de reabastecimento: combustível transportado",
+      "description": "A dica de uma nave de reabastecimento no painel de frota mostra \"Combust. 196/210\", que é só o tanque dela para voar. A do mod adiciona uma linha com o combustível que ela leva a bordo para outras naves, sobre a capacidade de carga dela. Vale para todos os impérios."
+    },
+    "ShipSummaryPanel": {
+      "label": "Resumo da nave: combustível e missão",
+      "description": "O painel que abre quando você para o ponteiro sobre uma nave na lista de naves militares mostra o combustível da nave sobre o que os tanques comportam (299/305 (98%)), em vermelho, laranja, amarelo ou verde pelos níveis definidos abaixo para a barra de combustível da frota. Com o Coherent R&D, uma linha Missão abaixo de Função diz para que o projeto da nave foi feito, e fica de fora quando o projeto não tem missão. O jogo mostra o combustível como um número solto e não tem missão."
+    },
+    "CorruptionBreakdown": {
+      "label": "Dica de corrupção lista as causas",
+      "description": "A dica da corrupção de uma colônia (no painel de colônia e na linha Corrupção do resumo da colônia) é a lista pronta e única do jogo com as causas possíveis. A do mod lista do que é feita a corrupção desta colônia, e quanto cada causa acrescenta. Vale para as colônias de qualquer império que você olhar."
+    },
+    "ColonyApprovalTip": {
+      "label": "Lista de aprovação da colônia mais larga",
+      "description": "A lista do que agrada e irrita uma colônia, mostrada quando o ponteiro para sobre a aprovação dela no painel de colônia, quebra as linhas mais longas na largura padrão das dicas do jogo. A do mod mede a linha mais longa e fica exatamente com essa largura. Vale para todos os impérios."
+    },
+    "ColonySummaryPanel": {
+      "label": "Resumo da colônia: dica de corrupção",
+      "description": "No painel de resumo da colônia (ao selecionar a colônia e ao passar o mouse sobre ela), a célula Corrupção mostra só o valor perdido, e a parte da receita perdida para a corrupção fica numa dica na linha, porque o jogo escreve os dois na célula e eles transbordam. Receita Base e Impostos Brutos ganham uma dica dizendo o que é o valor. Vale só para o jogador."
+    },
+    "FleetFuelBarLow": {
+      "label": "Vermelha abaixo de",
+      "description": "Fração do tanque abaixo da qual a barra fica vermelha (0.3 = trinta por cento)."
+    },
+    "FleetFuelBarMid": {
+      "label": "Laranja abaixo de",
+      "description": "Fração do tanque abaixo da qual a barra fica laranja."
+    },
+    "FleetFuelBarHigh": {
+      "label": "Amarela abaixo de",
+      "description": "Fração do tanque abaixo da qual a barra fica amarela; daí para cima, ela mantém a cor do jogo."
+    },
+    "AiLagMeter": {
+      "label": "Medidor de atraso da IA",
+      "description": "Uma linha no canto superior direito da tela com quanto as IAs dos impérios estão atrasadas em relação ao tempo do jogo, como AI lag 1.8x (Mortalen 41d): verde até 1.0x, amarela até 2.0x, vermelha acima disso. Fica oculta até você apertar Ctrl+Backspace, que a mostra ou oculta junto com o medidor de taxa de quadros. Tem efeito ao iniciar o jogo."
+    },
+    "FrameRateMeter": {
+      "label": "Medidor de taxa de quadros",
+      "description": "Uma linha no canto superior esquerdo da tela com os quadros por segundo, como 144 FPS. Verde quando o jogo acompanha o limite de quadros (ou chega a 60 quando não há limite), amarela até a metade disso, vermelha abaixo da metade. Ctrl+Backspace a mostra ou oculta junto com o medidor de atraso da IA. Tem efeito ao iniciar o jogo."
+    },
+    "MaximumPerformance": {
+      "label": "Desempenho máximo",
+      "description": "Deixa o jogo usar a máquina inteira. Normalmente o jogo segura o trabalho paralelo quando o computador parece ocupado, seguindo o uso de CPU desejado nas opções dele; isto ignora tanto essa opção quanto a carga do computador. Tem efeito ao iniciar o jogo."
+    },
+    "ResearchAllOnce": {
+      "label": "Bônus de pesquisa contado uma vez",
+      "description": "No jogo, o bônus de Pesquisa Geral de um império (das instalações, dos planetas e do governo dele) multiplica a pesquisa que a população das colônias produz, uma vez dentro de cada colônia e de novo sobre o total do império. O mod o soma uma vez só, sobre o total, a toda a pesquisa. Um bônus de Pesquisa Geral local a uma colônia (de um governador, de um evento) passa então a ser contado por Bônus de pesquisa local a uma colônia, ou não é contado se essa opção estiver desligada. Vale para todos os impérios."
+    },
+    "ResearchAllLocal": {
+      "label": "Bônus de pesquisa local a uma colônia",
+      "description": "Um bônus de Pesquisa Geral com escopo Item (características de um governador ou cientista, um evento da colônia, os recursos e artefatos do planeta, o bônus local de uma raça) vale só para aquela colônia. O jogo o conta só dentro da pesquisa da população da colônia, que Bônus de pesquisa contado uma vez remove. O mod o devolve à pesquisa base daquela colônia, e a Pesquisa Geral do império inteiro é somada depois sobre o total. Só funciona enquanto Bônus de pesquisa contado uma vez estiver ligado. Vale para todos os impérios."
+    },
+    "DeadShipLoadFix": {
+      "label": "Jogo salvo com nave sendo destruída carrega",
+      "description": "Um jogo salvo enquanto uma nave está sendo destruída pode não carregar (\"Failed to finish loading game\"), porque o projeto ou o casco da nave não é encontrado. Com isto ligado, a nave recebe um resumo vazio e é removida quando o carregamento termina, e o log diz qual é. Um jogo salvo saudável nunca é alterado."
+    },
+    "BrokenColonyLoadFix": {
+      "label": "Jogo salvo com números de colônia corrompidos carrega",
+      "description": "Um jogo salvo pode conter uma colônia com números corrompidos (população abaixo de zero, nível de desenvolvimento, influência ou corrupção que não é um número, um tesouro que não é um número), o que faz a renda de um império e as barras de Condições de Vitória mostrarem \"NaN\". Com isto ligado, cada número corrompido de um jogo carregado volta a um valor com que o jogo consegue trabalhar, e uma colônia sem ninguém é desfeita do jeito que o jogo faz. Um jogo salvo saudável nunca é alterado."
+    },
+    "FacilityHandoverFix": {
+      "label": "Instalações sem dono vão para o novo dono",
+      "description": "Um mundo sem dono pode ter instalações (uma maravilha, um prédio meio destruído) também sem dono; o jogo não as entrega ao império que toma o mundo, então elas contam no limite de construção e custam manutenção, mas as listas de instalações dele não as mostram. Com isto ligado, elas passam ao império que toma o mundo (exceto ruínas), e um jogo salvo carregado é varrido uma vez do mesmo jeito."
+    },
+    "InputLanguageSwitchFix": {
+      "label": "Trocar o layout do teclado não trava o jogo",
+      "description": "O jogo mostra a janela de travamento quando o sistema pede para mudar o layout do teclado (Ctrl+Shift ou Alt+Shift com mais de um layout instalado, ou uma tecla ou método de entrada que o jogo não entende), porque ele não consegue identificar o idioma do layout. Com isto ligado, o pedido é descartado, então o layout não muda enquanto o jogo está em foco."
+    },
+    "NanWatch": {
+      "label": "Vigiar números inválidos (NaN)",
+      "description": "Vigia os métodos do jogo que gravam o dinheiro de um império ou o nível de desenvolvimento, a corrupção e a influência de uma colônia, e registra no log a pilha de chamadas na primeira vez que entra um NaN ou infinito. Isso acrescenta um pequeno custo a cada uma dessas gravações. Desligue para descartá-lo como causa ao investigar uma lentidão. Tem efeito na próxima vez que o jogo iniciar."
+    },
+    "LogToSessionFolder": {
+      "label": "Log na pasta de sessão",
+      "description": "Só para desenvolvedores: grava cada execução numa pasta de sessão própria com data e hora (as cinco mais recentes são mantidas), com todas as linhas de detalhe, sem limite. Desligado: um pequeno arquivo de log é gravado direto na pasta de saída, só com as linhas de inicialização e os erros."
+    },
+    "OutputDirectory": {
+      "label": "Pasta de saída",
+      "description": "Onde settings-keeper.log é gravado. Por padrão, a pasta data/Logs do jogo. Deixar em branco tem o mesmo efeito."
+    }
+  }
+}

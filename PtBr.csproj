@@ -34,6 +34,8 @@
     <!-- What the launcher publishes to the Workshop with the mod. -->
     <None Include="description.bbcode;preview.jpg;changelog.txt;dw2modlauncher.json;dw2modlauncher.hooks.json;LICENSE" CopyToOutputDirectory="PreserveNewest" />
     <None Include="text\**" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Launcher translation packs: translations/pt-BR/launcher.json (the launcher itself) and one folder per mod we translate. -->
+    <None Include="translations\**" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>
