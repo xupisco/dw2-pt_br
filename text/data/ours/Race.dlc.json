@@ -1,0 +1,324 @@
+{
+  "type": "Race",
+  "idMember": "RaceId",
+  "items": [
+    {
+      "id": 5,
+      "FeatureExplanations#0": [
+        "[HL]Consensus Diplomacy:[/HL] +5 threshold to sign new treaties, +2 Long Term Trust gain (both empires) for all treaties with Ikkuro",
+        "[HL]Diplomacia por Consenso:[/HL] +5 no limiar para assinar novos tratados, +2 de Confiança de Longo Prazo (para os dois impérios) em todos os tratados com os Ikkuro"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Respect for Life:[/HL] -10 Happiness if Bombard or Destroy a world, or choose Extermination as population policy for a colony",
+        "[HL]Respeito à Vida:[/HL] -10 de Felicidade ao Bombardear ou Destruir um mundo, ou ao escolher Exterminar como política populacional de uma colônia"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Secrets of Life:[/HL] +10 Happiness and +10% population growth rate to all colonies for one year when first Colonize a new type of world. Also enables new research projects to further improve suitability for the new world type",
+        "[HL]Segredos da Vida:[/HL] +10 de Felicidade e +10% na taxa de crescimento populacional em todas as colônias por um ano ao Colonizar pela primeira vez um novo tipo de mundo. Também libera novos projetos de pesquisa que melhoram ainda mais a adequação ao novo tipo de mundo"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Protection of Life:[/HL] +5 Happiness to all colonies for one year when sign a new Non-Aggression or Defensive Treaty with another faction",
+        "[HL]Proteção à Vida:[/HL] +5 de Felicidade em todas as colônias por um ano ao assinar um novo Tratado de Não Agressão ou Pacto de Defesa com outra facção"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Disharmony:[/HL] -10 Happiness for one year when War breaks out between Ikkuro and another faction",
+        "[HL]Desarmonia:[/HL] -10 de Felicidade por um ano quando estoura uma Guerra entre os Ikkuro e outra facção"
+      ]
+    },
+    {
+      "id": 8,
+      "FeatureExplanations#0": [
+        "[HL]Flashes of the Past:[/HL] whenever a scientist achieves a critical research success, select between a choice of two new research skills for them. Scientist must have less than 4 existing skills",
+        "[HL]Vislumbres do Passado:[/HL] sempre que um cientista alcança um sucesso crítico em pesquisa, escolha entre duas novas habilidades de pesquisa para ele. O cientista precisa ter menos de 4 habilidades"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Deep Labyrinth:[/HL] whenever a foreign spy is detected operating against us, 50% chance of intercepting them and then selecting whether to imprison or execute them",
+        "[HL]Labirinto Profundo:[/HL] sempre que um espião estrangeiro é detectado agindo contra nós, há 50% de chance de interceptá-lo e então escolher entre prendê-lo ou executá-lo"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Riches from the Deep:[/HL] periodically discover a new resource at any of our Deep Ocean colonies",
+        "[HL]Riquezas das Profundezas:[/HL] de tempos em tempos, descobrimos um novo recurso em uma das nossas colônias de Oceano Profundo"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Ancestors Among Us:[/HL] during times of intense stress a strong connection with ancestral psychic memories may be triggered, causing these memories to manifest at the location. This can occur in the following situations:[ULI]whenever a ship is involved in space combat a temporary [HL]ghost ship[/HL] may appear to assist in battle. The ship cannot be controlled and will disappear after a while[/ULI][ULI]whenever ground combat occurs at a colony (either invading or defending) temporary [HL]ghost troop units[/HL] may appear to assist in battle. The troops cannot be controlled and will disappear after a while[/ULI][ULI]whenever a scientist experiences a critical research success or failure, a temporary [CHARACTER]ghost Scientist[/CHARACTER] may appear to assist with further research. The scientist cannot change location and will disappear after a while[/ULI][ULI]whenever you sign a Free Trade Agreement, Research Agreement or Defense Pact, there is a small chance that you get an additional +20 boost to relations with the faction due to the intervention of an [CHARACTER]ancient Ambassador[/CHARACTER][/ULI][ULI]whenever one of your Spy missions is detected and the spy is about to be captured, there is a 25% chance that the spy instead avoids capture due to the intervention of an [CHARACTER]ancient Spy[/CHARACTER][/ULI][ULI]whenever a fleet is involved in space combat a temporary [CHARACTER]ghost Admiral[/CHARACTER] may appear to assist in battle. The admiral cannot change location and will disappear after a while[/ULI][ULI]whenever ground combat occurs at a colony (either invading or defending) a temporary [CHARACTER]ghost General[/CHARACTER] may appear to assist in battle. The general cannot change location and will disappear after a while[/ULI]\\nAdditionally the following Wekkarus artifacts increase the frequency of the Ancestors Among Us events. These artifacts must be discovered through exploration to obtain their benefits:[ULI][ARTIFACT]Cenotaph of the First Generation[/ARTIFACT]: doubles frequency of intervention from ghost characters (Admirals, Generals, Scientists and Spies). Increases Psychic Resistance by +7%[/ULI][ULI][ARTIFACT]Airship of the Ancestors[/ARTIFACT]: doubles frequency of ghost ship generation. Increases Psychic Resistance by +7%[/ULI][ULI][ARTIFACT]Orb of Ancestral Strength[/ARTIFACT]: doubles frequency of ghost troop generation. Increases Psychic Resistance by +7%[/ULI]",
+        "[HL]Ancestrais Entre Nós:[/HL] em momentos de estresse intenso, pode surgir uma forte ligação com memórias psíquicas ancestrais, que se manifestam no local. Isso pode ocorrer nas seguintes situações:[ULI]Sempre que uma nave entra em combate espacial, uma [HL]nave fantasma[/HL] temporária pode aparecer para ajudar na batalha. A nave não pode ser controlada e desaparece depois de um tempo[/ULI][ULI]Sempre que há combate terrestre numa colônia (invadindo ou defendendo), [HL]tropas fantasmas[/HL] temporárias podem aparecer para ajudar na batalha. As tropas não podem ser controladas e desaparecem depois de um tempo[/ULI][ULI]Sempre que um cientista tem um sucesso ou falha crítica em pesquisa, um [CHARACTER]Cientista fantasma[/CHARACTER] temporário pode aparecer para ajudar nas pesquisas seguintes. O cientista não pode mudar de local e desaparece depois de um tempo[/ULI][ULI]Sempre que você assina um Acordo de Livre Comércio, Acordo de Pesquisa ou Pacto de Defesa, há uma pequena chance de ganhar mais +20 nas relações com a facção, graças à intervenção de um [CHARACTER]Embaixador ancestral[/CHARACTER][/ULI][ULI]Sempre que uma das suas missões de Espião é detectada e o espião está prestes a ser capturado, há 25% de chance de o espião escapar, graças à intervenção de um [CHARACTER]Espião ancestral[/CHARACTER][/ULI][ULI]Sempre que uma frota entra em combate espacial, um [CHARACTER]Almirante fantasma[/CHARACTER] temporário pode aparecer para ajudar na batalha. O almirante não pode mudar de local e desaparece depois de um tempo[/ULI][ULI]Sempre que há combate terrestre numa colônia (invadindo ou defendendo), um [CHARACTER]General fantasma[/CHARACTER] temporário pode aparecer para ajudar na batalha. O general não pode mudar de local e desaparece depois de um tempo[/ULI]\\nAlém disso, os seguintes artefatos Wekkarus aumentam a frequência dos eventos Ancestrais Entre Nós. Esses artefatos precisam ser descobertos pela exploração para dar seus benefícios:[ULI][ARTIFACT]Cenotáfio da Primeira Geração[/ARTIFACT]: dobra a frequência da intervenção de personagens fantasmas (Almirantes, Generais, Cientistas e Espiões). Aumenta a Resistência Psíquica em +7%[/ULI][ULI][ARTIFACT]Dirigível dos Ancestrais[/ARTIFACT]: dobra a frequência do surgimento de naves fantasmas. Aumenta a Resistência Psíquica em +7%[/ULI][ULI][ARTIFACT]Orbe da Força Ancestral[/ARTIFACT]: dobra a frequência do surgimento de tropas fantasmas. Aumenta a Resistência Psíquica em +7%[/ULI]"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Unique Spy trait - Inscrutable:[/HL] +10% Counter Espionage",
+        "[HL]Traço Único de Espião - Inescrutável:[/HL] +10% Contraespionagem"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Unique Spy trait - Piercing Gaze:[/HL] +10% Psy Ops",
+        "[HL]Traço Único de Espião - Olhar Penetrante:[/HL] +10% PsyOps"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Unique Scientist trait - Otherworldly Intellect:[/HL] +5% All Research, +5% Counter Espionage",
+        "[HL]Traço Único de Cientista - Intelecto Sobrenatural:[/HL] +5% Pesquisa Geral, +5% Contraespionagem"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Unique Scientist trait - Ancestral Memory:[/HL] increased chance of Critical Research Success",
+        "[HL]Traço Único de Cientista - Memória Ancestral:[/HL] mais chance de Sucesso Crítico em Pesquisa"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Ancestral Memory:[/HL] Admirals and Generals have 2 additional positive traits",
+        "[HL]Memória Ancestral:[/HL] Almirantes e Generais têm 2 traços positivos a mais"
+      ]
+    },
+    {
+      "id": 9,
+      "FeatureExplanations#0": [
+        "[HL]Leader Changes:[/HL] note that [B]Atuuks do not follow the normal leader change mechanisms of their chosen government[/B]. Instead they select new leaders using the [B]Great Direction[/B] and [B]Great One[/B] features outlined below. Thus Atuuk factions cannot manually dismiss their Leader",
+        "[HL]Mudanças de Líder:[/HL] observe que [B]os Atuuks não seguem os mecanismos normais de troca de líder do governo escolhido[/B]. Em vez disso, escolhem novos líderes pelos recursos [B]Grande Direção[/B] e [B]O Grande Líder[/B], descritos abaixo. Por isso, facções Atuuk não podem destituir o Líder manualmente"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]The Great Direction:[/HL] every 5 years select from a choice of three Great Directions with associated bonuses which apply for 5 years. There are seven Great Directions in all, each with a unique victory objective",
+        "[HL]A Grande Direção:[/HL] a cada 5 anos, escolha entre três Grandes Direções, com bônus que valem por 5 anos. São sete Grandes Direções ao todo, cada uma com um objetivo de vitória próprio"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Who is Great?:[/HL] periodically presented with a choice of two characters to be designated Great Atuuks of the future. Whichever one is chosen gains the [B]Great Potential[/B] trait, making them eligible for future leadership",
+        "[HL]Quem É Grande?:[/HL] de tempos em tempos, você escolhe entre dois personagens para serem designados Grandes Atuuks do futuro. O escolhido ganha o traço [B]Grande Potencial[/B], que o torna elegível para liderar no futuro"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]The Great One:[/HL] whenever the Great Direction changes, there is a 25% chance that a new Faction Leader must then be chosen from two randomly-selected characters with the [B]Great Potential[/B] trait. The new leader may turn out to have the right qualities to be [B]The Great One[/B]. Alternatively, the new leader may turn out to be a disappointment ([B]Not The Great One[/B]), leading to a reselection one year later",
+        "[HL]O Grande Líder:[/HL] sempre que a Grande Direção muda, há 25% de chance de que um novo Líder da Facção precise ser escolhido entre dois personagens sorteados com o traço [B]Grande Potencial[/B]. O novo líder pode se revelar com as qualidades certas para ser [B]O Grande[/B]. Ou então, pode se revelar uma decepção ([B]Não é o Grande[/B]), e uma nova escolha é feita um ano depois"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Direction Doubt:[/HL] whenever the Great Direction changes, there is a 20% chance that some Atuuk have doubts about the change. If so, then for two years the Atuuk suffer -10% Happiness as they adjust to the new direction",
+        "[HL]Dúvida na Direção:[/HL] sempre que a Grande Direção muda, há 20% de chance de que alguns Atuuks duvidem da mudança. Se isso acontecer, os Atuuks sofrem -10% de Felicidade por dois anos, enquanto se adaptam à nova direção"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Rapid Unscheduled Disassembly:[/HL] occasionally an Atuuk state ship will suffer a major failure due to poor engineering. The ship will likely experience major damage, or it may even be completely destroyed. More likely to happen to ships in hyperspace.",
+        "[HL]Desmontagem Não Programada Rápida:[/HL] de vez em quando, uma nave estatal Atuuk sofre uma falha grave por causa da engenharia ruim. A nave provavelmente sofrerá danos graves, ou pode até ser destruída por completo. É mais provável com naves no hiperespaço."
+      ],
+      "FeatureExplanations#6": [
+        "[HL]What Does This Button Do?:[/HL] whenever a Critical Research Success occurs there is a choice to Push the Button or Don't Push the Button, leading to various positive or negative events",
+        "[HL]O Que Este Botão Faz?:[/HL] sempre que ocorre um Sucesso Crítico em Pesquisa, há a escolha entre Apertar o Botão ou Não Apertar o Botão, o que leva a vários eventos positivos ou negativos"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Deadly... in Numbers:[/HL] +25% ground combat bonus when Atuuk troop units outnumber their enemy during a colony battle",
+        "[HL]Mortal... em Números:[/HL] +25% de bônus em combate terrestre quando as tropas Atuuk estão em maior número que o inimigo numa batalha pela colônia"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]We Are Great!:[/HL] +5% Happiness and +10% Corruption Reduction for one year whenever sign a Free Trade Agreement, Research Treaty or Defense Treaty",
+        "[HL]Nós Somos Grandiosos!:[/HL] +5% de Felicidade e +10% de Redução da Corrupção por um ano sempre que assinar um Acordo de Livre Comércio, Acordo de Pesquisa ou Pacto de Defesa"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Leader trait - Prosperous:[/HL] +5% Colony Income, +5% Trade Income",
+        "[HL]Traço Único de Líder - Próspero:[/HL] +5% Renda das Colônias, +5% Renda com Comércio"
+      ],
+      "FeatureExplanations#10": [
+        "[HL]Unique Leader trait - First of Many:[/HL] +5% Colony Population Growth",
+        "[HL]Traço Único de Líder - O Primeiro de Muitos:[/HL] +5% Crescimento Populacional das Colônias"
+      ],
+      "FeatureExplanations#11": [
+        "[HL]Unique Leader trait - The Great One:[/HL] +10% Empire Happiness",
+        "[HL]Traço Único de Líder - O Grande:[/HL] +10% Felicidade do Império"
+      ],
+      "FeatureExplanations#12": [
+        "[HL]Unique Leader trait - Not The Great One:[/HL] -20% Empire Happiness",
+        "[HL]Traço Único de Líder - Não é o Grande:[/HL] -20% Felicidade do Império"
+      ],
+      "FeatureExplanations#13": [
+        "[HL]Unique Ambassador trait - Endearing:[/HL] +5% Diplomacy, +10% PsyOps",
+        "[HL]Traço Único de Embaixador - Cativante:[/HL] +5% Diplomacia, +10% PsyOps"
+      ],
+      "FeatureExplanations#14": [
+        "[HL]Unique Ambassador trait - Gullible:[/HL] -5% Diplomacy, -10% Trade Income",
+        "[HL]Traço Único de Embaixador - Ingênuo:[/HL] -5% Diplomacia, -10% Renda com Comércio"
+      ],
+      "FeatureExplanations#15": [
+        "[HL]Unique General trait - Honored Hunter:[/HL] +10% Troop Attack Strength",
+        "[HL]Traço Único de General - Caçador Honrado:[/HL] +10% Força de Ataque das Tropas"
+      ],
+      "FeatureExplanations#16": [
+        "[HL]Unique Admiral trait - Speed Maniac:[/HL] +20% Ship Speed, +20% Ship Maneuvering, -10% Ship Maintenance Savings",
+        "[HL]Traço Único de Almirante - Maníaco por Velocidade:[/HL] +20% Velocidade das Naves, +20% Manobrabilidade das Naves, -10% Economia na Manutenção das Naves"
+      ],
+      "FeatureExplanations#17": [
+        "[HL]Unique Scientist trait - Intuitive:[/HL] +10% Construction Research",
+        "[HL]Traço Único de Cientista - Intuitivo:[/HL] +10% Pesquisa de Construção"
+      ],
+      "FeatureExplanations#18": [
+        "[HL]Unique Spy trait - Cute But Deadly:[/HL] +10% Espionage, +10% Assassination",
+        "[HL]Traço Único de Espião - Fofo, mas Mortal:[/HL] +10% Espionagem, +10% Assassinato"
+      ],
+      "EmpireDirections#0.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+30% All Research[/ULI][ULI]+30% Plague Curing[/ULI][ULI]+30% Plague Containment[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+30% Pesquisa Geral[/ULI][ULI]+30% Cura de Praga[/ULI][ULI]+30% Contenção de Praga[/ULI]"
+      ],
+      "EmpireDirections#0.DescriptionObjective": [
+        "[HL]Victory Objective:[/HL] Complete research in a project of tech level 6 or higher",
+        "[HL]Objetivo de Vitória:[/HL] Concluir a pesquisa de um projeto de nível tecnológico 6 ou superior"
+      ],
+      "EmpireDirections#1.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+40% Diplomacy[/ULI][ULI]+40% Psy Ops[/ULI][ULI]+10% Colony Happiness[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+40% Diplomacia[/ULI][ULI]+40% PsyOps[/ULI][ULI]+10% Felicidade nas Colônias[/ULI]"
+      ],
+      "EmpireDirections#1.DescriptionObjective": [
+        "[HL]Objective:[/HL] Sign a new Defense treaty",
+        "[HL]Objetivo:[/HL] Assinar um novo Pacto de Defesa"
+      ],
+      "EmpireDirections#2.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+40% War Weariness Reduction[/ULI][ULI]+20% Ground Attack Strength[/ULI][ULI]+40% Troop Recovery Rate[/ULI][ULI]+20% Weapons Damage[/ULI][ULI]+40% Ship Construction Speed[/ULI][ULI]+40% Ship Repair Rate[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+40% Redução da Fadiga de Guerra[/ULI][ULI]+20% Força de Ataque Terrestre[/ULI][ULI]+40% Taxa de Recuperação das Tropas[/ULI][ULI]+20% Dano das Armas[/ULI][ULI]+40% Velocidade de Construção de Naves[/ULI][ULI]+40% Taxa de Reparo das Naves[/ULI]"
+      ],
+      "EmpireDirections#2.DescriptionObjective": [
+        "[HL]Victory Objective:[/HL] Destroy an enemy Battleship or Carrier",
+        "[HL]Objetivo de Vitória:[/HL] Destruir um Encouraçado ou Porta-Naves inimigo"
+      ],
+      "EmpireDirections#3.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+10% Colony Income[/ULI][ULI]+5% Colony Corruption Reduction[/ULI][ULI]+25% Trade Income[/ULI][ULI]+25% Tourism Income[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+10% Renda das Colônias[/ULI][ULI]+5% Redução da Corrupção nas Colônias[/ULI][ULI]+25% Renda com Comércio[/ULI][ULI]+25% Renda com Turismo[/ULI]"
+      ],
+      "EmpireDirections#3.DescriptionObjective": [
+        "[HL]Victory Objective:[/HL] Achieve empire cashflow of +50K or greater",
+        "[HL]Objetivo de Vitória:[/HL] Alcançar um fluxo de caixa do império de +50K ou mais"
+      ],
+      "EmpireDirections#4.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+40% Engine Research[/ULI][ULI]+40% Hyperdrive Research[/ULI][ULI]+25% Hyperjump Speed[/ULI][ULI]+25% Ship Speed[/ULI][ULI]+25% Ship Maneuvering[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+40% Pesquisa de Motores[/ULI][ULI]+40% Pesquisa de Hiperpropulsão[/ULI][ULI]+25% Velocidade de Hipersalto[/ULI][ULI]+25% Velocidade das Naves[/ULI][ULI]+25% Manobrabilidade das Naves[/ULI]"
+      ],
+      "EmpireDirections#4.DescriptionObjective": [
+        "[HL]Victory Objective:[/HL] Complete research in the Advanced Engines project",
+        "[HL]Objetivo de Vitória:[/HL] Concluir a pesquisa do projeto Motores Avançados"
+      ],
+      "EmpireDirections#5.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+40% Espionage[/ULI][ULI]+40% Counter Espionage[/ULI][ULI]+40% Sabotage[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+40% Espionagem[/ULI][ULI]+40% Contraespionagem[/ULI][ULI]+40% Sabotagem[/ULI]"
+      ],
+      "EmpireDirections#5.DescriptionObjective": [
+        "[HL]Victory Objective:[/HL] Steal a research project of tech level 6 or higher",
+        "[HL]Objetivo de Vitória:[/HL] Roubar um projeto de pesquisa de nível tecnológico 6 ou superior"
+      ],
+      "EmpireDirections#6.DescriptionBonuses": [
+        "[HL]Bonuses:[/HL]\\n[ULI]+25% Population Growth Rate[/ULI]",
+        "[HL]Bônus:[/HL]\\n[ULI]+25% Taxa de Crescimento Populacional[/ULI]"
+      ],
+      "EmpireDirections#6.DescriptionObjective": [
+        "[HL]Victory Objective:[/HL] Achieve empire population of 100 billion",
+        "[HL]Objetivo de Vitória:[/HL] Alcançar uma população de 100 bilhões no império"
+      ]
+    },
+    {
+      "id": 10,
+      "FeatureExplanations#0": [
+        "[HL]Disinformation:[/HL] Deep Cover mission success against another faction also provides the ability to create disinformation at all levels, making the target faction view the Dhayut more positively",
+        "[HL]Desinformação:[/HL] o sucesso de uma missão de Infiltrado contra outra facção também permite criar desinformação em todos os níveis, fazendo a facção-alvo ver os Dhayut de forma mais positiva"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Inspired Conniving:[/HL] whenever a difficult intelligence mission succeeds, provides a boost to All espionage missions against that faction for the next year",
+        "[HL]Astúcia Inspiradora:[/HL] sempre que uma missão de inteligência difícil tem sucesso, dá um aumento em todas as missões de espionagem contra aquela facção pelo próximo ano"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Unique Leader trait - Slaver:[/HL] +10% income from Slavery policy",
+        "[HL]Traço Único de Líder - Escravizador:[/HL] +10% de renda com a política populacional Escravizar"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Unique Leader trait - Divide and Rule:[/HL] +5% Happiness",
+        "[HL]Traço Único de Líder - Dividir para Governar:[/HL] +5% Felicidade"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Unique Spy trait - Careful Weaver:[/HL] +10% Counter-espionage",
+        "[HL]Traço Único de Espião - Tecelão Cauteloso:[/HL] +10% Contraespionagem"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Unique Spy trait - Strikes from Shadow:[/HL] +10% Assassination",
+        "[HL]Traço Único de Espião - Ataques das Sombras:[/HL] +10% Assassinato"
+      ]
+    },
+    {
+      "id": 11,
+      "FeatureExplanations#0": [
+        "[HL]Waste Nothing:[/HL] 25% increased chance of tech boosts when salvaging or retiring a ship with advanced tech. Additional tech boost when completely retire an advanced ship",
+        "[HL]Nada É Desperdiçado:[/HL] 25% mais chance de impulsos tecnológicos ao recuperar ou desmontar uma nave com tecnologia avançada. Impulso tecnológico adicional ao desmontar por completo uma nave avançada"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]The Scouring:[/HL] choice to 'scour' a newly conquered enemy colony. Scouring resets colony development, consumes 10% of the population, adds a temporary happiness penalty and damages reputation. But it provides an additional conquest tech breakthrough, a large resource cache and temporarily boosts population growth for Gizureans throughout your empire",
+        "[HL]A Devastação:[/HL] opção de 'devastar' uma colônia inimiga recém-conquistada. A devastação zera o desenvolvimento da colônia, consome 10% da população, aplica uma penalidade temporária de felicidade e prejudica a reputação. Mas dá um avanço tecnológico extra pela conquista, um grande estoque de recursos e aumenta por um tempo o crescimento populacional dos Gizureanos em todo o seu império"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]Rivalries:[/HL] must select between 2 characters in a power struggle, killing one of them, but boosting the other with new skills and traits",
+        "[HL]Rivalidades:[/HL] é preciso escolher entre 2 personagens numa disputa de poder, matando um deles, mas fortalecendo o outro com novas habilidades e traços"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]Breeding World:[/HL] provides a bonus to Gizurean population growth rate throughout your empire whenever you use Exterminate population policy against a non-Gizurean race at one of your colonies. Additional Breeding Worlds provide cumulative bonuses",
+        "[HL]Mundo de Reprodução:[/HL] dá um bônus à taxa de crescimento populacional dos Gizureanos em todo o seu império sempre que você usa a política populacional Exterminar contra uma raça não Gizureana em uma das suas colônias. Mundos de Reprodução adicionais dão bônus cumulativos"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Tribal Conflict:[/HL] short-term empire-wide boost to Gizurean population growth rate, but with an accompanying happiness penalty",
+        "[HL]Conflito Tribal:[/HL] aumento de curto prazo na taxa de crescimento populacional dos Gizureanos em todo o império, mas com uma penalidade de felicidade"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]Swarm Command:[/HL] special targeting computer for ships that allows increased targeting accuracy based on the total number of ships in a fleet",
+        "[HL]Comando do Enxame:[/HL] computador de mira especial para naves, que aumenta a precisão da mira conforme o número total de naves na frota"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Unique Leader trait - Gifted Conduit:[/HL] +10% Colony Happiness",
+        "[HL]Traço Único de Líder - Condutor Talentoso:[/HL] +10% Felicidade nas Colônias"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Unique Leader trait - Controlling Mind:[/HL] +10% Corruption Reduction",
+        "[HL]Traço Único de Líder - Mente Controladora:[/HL] +10% Redução da Corrupção"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique General trait - Swarm Lord:[/HL] +10% Troop Recruitment Rate, +10% Troop Maintenance Savings",
+        "[HL]Traço Único de General - Senhor do Enxame:[/HL] +10% Taxa de Recrutamento de Tropas, +10% Economia na Manutenção das Tropas"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique General trait - Larva Overseer:[/HL] +10% Troop Recovery Rate",
+        "[HL]Traço Único de General - Supervisor de Larvas:[/HL] +10% Taxa de Recuperação das Tropas"
+      ]
+    },
+    {
+      "id": 15,
+      "FeatureExplanations#0": [
+        "[HL]Alien Distractions:[/HL] +1 Happiness and -20% All Research for 2 years when sign a treaty with another faction",
+        "[HL]Distrações Alienígenas:[/HL] +1 de Felicidade e -20% de Pesquisa Geral por 2 anos ao assinar um tratado com outra facção"
+      ],
+      "FeatureExplanations#1": [
+        "[HL]Integration Studies:[/HL] reduced Happiness and Research output whenever you have unassimilated alien populations at your colonies. The reduction amount relates to the proportion of unassimilated population in your empire",
+        "[HL]Estudos de Integração:[/HL] Felicidade e produção de Pesquisa reduzidas sempre que houver populações alienígenas não assimiladas nas suas colônias. A redução depende da proporção de população não assimilada no seu império"
+      ],
+      "FeatureExplanations#2": [
+        "[HL]The Answer:[/HL] +10% Happiness for 5 years and a random tech boost when you build the Transcendence Hub planetary facility",
+        "[HL]A Resposta:[/HL] +10% de Felicidade por 5 anos e um impulso tecnológico aleatório ao construir a instalação planetária Núcleo da Transcendência"
+      ],
+      "FeatureExplanations#3": [
+        "[HL]A Puzzle Solved:[/HL] When complete an advanced research project (tech level 5 or greater) small chance of the following benefits: +10% Happiness and +10% All Research for 2 years, plus a bonus positive trait on your Leader and a Scientist. Higher level projects have an increased chance for this event to occur",
+        "[HL]Um Enigma Resolvido:[/HL] ao concluir um projeto de pesquisa avançado (nível tecnológico 5 ou superior), pequena chance dos seguintes benefícios: +10% de Felicidade e +10% de Pesquisa Geral por 2 anos, além de um traço positivo extra para o seu Líder e para um Cientista. Projetos de nível mais alto têm mais chance de causar este evento"
+      ],
+      "FeatureExplanations#4": [
+        "[HL]Building the Future:[/HL] +5 Happiness for 6 months whenever you build a new Research Station",
+        "[HL]Construindo o Futuro:[/HL] +5 de Felicidade por 6 meses sempre que você constrói uma nova Estação de Pesquisa"
+      ],
+      "FeatureExplanations#5": [
+        "[HL]A Piece of the Puzzle:[/HL] 50% chance of both a 25% research boost in a related tech and a +10% empire-wide population growth bonus for one year whenever discover a new research location",
+        "[HL]Uma Peça do Quebra-Cabeça:[/HL] 50% de chance de ganhar um impulso de 25% na pesquisa de uma tecnologia relacionada e um bônus de +10% no crescimento populacional em todo o império por um ano, sempre que descobrir um novo local de pesquisa"
+      ],
+      "FeatureExplanations#6": [
+        "[HL]Unique Leader trait - Puzzle Solver:[/HL] +5% All Research, -5% Colony Income",
+        "[HL]Traço Único de Líder - Solucionador de Enigmas:[/HL] +5% Pesquisa Geral, -5% Renda das Colônias"
+      ],
+      "FeatureExplanations#7": [
+        "[HL]Unique Leader trait - Introverted:[/HL] -10% Diplomacy",
+        "[HL]Traço Único de Líder - Introvertido:[/HL] -10% Diplomacia"
+      ],
+      "FeatureExplanations#8": [
+        "[HL]Unique Scientist trait - Driven:[/HL] +5% All Research, but increased chance of a critical research failure",
+        "[HL]Traço Único de Cientista - Determinado:[/HL] +5% Pesquisa Geral, mas mais chance de uma falha crítica em pesquisa"
+      ],
+      "FeatureExplanations#9": [
+        "[HL]Unique Scientist trait - Efficiency Specialist:[/HL] 20% discount on the cost of crash research",
+        "[HL]Traço Único de Cientista - Especialista em Eficiência:[/HL] 20% de desconto no custo da Pesquisa Acelerada"
+      ],
+      "FeatureExplanations#10": [
+        "[HL]Ambassador Starting Trait:[/HL] All ambassadors start with Linguist trait (+5% Diplomacy, +5% Tourism Income)",
+        "[HL]Traço Inicial dos Embaixadores:[/HL] todos os embaixadores começam com o traço Linguista (+5% Diplomacia, +5% Renda com Turismo)"
+      ],
+      "FeatureExplanations#11": [
+        "[HL]Concurrent Research disabled:[/HL] can only research a single project at a time",
+        "[HL]Pesquisa Simultânea desativada:[/HL] só é possível pesquisar um projeto por vez"
+      ]
+    }
+  ]
+}

@@ -236,10 +236,48 @@ internal static class Data
                         Log.Info($"Placed events beyond planets and facilities: {string.Join(", ", where)}");
                     }
                 }
+                // Atuuk empires keep their own copy of the race's Great Directions (Empire.Directions), saved with the
+                // game: matched by English text against the race's "EmpireDirections#N.<field>" entries.
+                int directions = 0;
+                if (galaxy != null && kinds.TryGetValue(nameof(Race), out var races))
+                {
+                    var map = forward ? races.Forward : races.Back;
+                    string Swap(string text, string member)
+                    {
+                        string current = Normalize(text);
+                        if (current == null)
+                        {
+                            return text;
+                        }
+                        foreach (var fields in map.Values)
+                        {
+                            foreach (var (name, values) in fields)
+                            {
+                                if (name.StartsWith("EmpireDirections#") && name.EndsWith(member) && values.TryGetValue(current, out string replacement))
+                                {
+                                    directions++;
+                                    return replacement;
+                                }
+                            }
+                        }
+                        return text;
+                    }
+                    foreach (var empire in galaxy.Empires?.ToArray() ?? Array.Empty<Empire>())
+                    {
+                        foreach (var direction in empire?.Directions?.ToArray() ?? Array.Empty<EmpireDirection>())
+                        {
+                            if (direction != null)
+                            {
+                                direction.DescriptionBonuses = Swap(direction.DescriptionBonuses, ".DescriptionBonuses");
+                                direction.DescriptionObjective = Swap(direction.DescriptionObjective, ".DescriptionObjective");
+                            }
+                        }
+                    }
+                }
                 int bonuses = PlanetBonuses.Apply(galaxy, forward);
                 int facilities = FacilityNames.Apply(galaxy, forward);
                 int ruins = RuinLocations.Apply(galaxy, forward);
-                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events; {bonuses} planet bonus names; {facilities} facility names; {ruins} ruin locations");
+                Log.Info($"Data {(forward ? "translated" : "English restored")} {when}: {changed} changed, {already} already done, {other} with other text; {placed} placed events; {directions} empire directions; {bonuses} planet bonus names; {facilities} facility names; {ruins} ruin locations");
             }
             catch (Exception e)
             {

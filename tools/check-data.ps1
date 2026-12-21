@@ -20,7 +20,12 @@ $fields = @{
     GameEvent = @('Title', 'Description')
 }
 $idOverride = @{ GameEvent = 'Name' }
-$nested = @{ GameEvent = @{ TriggerActions = @('MessageTitle', 'Description', 'ChoiceButtonText'); PlacementActions = @('MessageTitle', 'Description', 'ChoiceButtonText') } }
+$nested = @{
+    GameEvent = @{ TriggerActions = @('MessageTitle', 'Description', 'ChoiceButtonText'); PlacementActions = @('MessageTitle', 'Description', 'ChoiceButtonText') }
+    Race = @{ EmpireDirections = @('DescriptionBonuses', 'DescriptionObjective') }
+}
+# Lists of strings, one key per string ("FeatureExplanations#2"): the special features on the race and government screens.
+$lists = @{ Race = @('FeatureExplanations'); Government = @('FeatureExplanations') }
 
 function Children($node) { @($node.ChildNodes | Where-Object NodeType -eq 'Element') }
 function Child($node, $name) { Children $node | Where-Object { $_.get_LocalName() -eq $name } | Select-Object -First 1 }
@@ -33,6 +38,9 @@ function IdOf($item, $type) {
 function FieldNodes($item, $type) {
     $r = [ordered]@{}
     foreach ($f in $fields[$type]) { $n = Child $item $f; if ($n) { $r[$f] = $n } }
+    if ($lists.ContainsKey($type)) {
+        foreach ($list in $lists[$type]) { $ln = Child $item $list; if ($ln) { $subs = @(Children $ln); for ($j = 0; $j -lt $subs.Count; $j++) { $r["$list#$j"] = $subs[$j] } } }
+    }
     if ($nested.ContainsKey($type)) {
         foreach ($list in $nested[$type].Keys) {
             $ln = Child $item $list

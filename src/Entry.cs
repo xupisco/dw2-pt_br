@@ -93,7 +93,8 @@ internal static class Core
             Tours.Install(new Harmony("dw2ptbr.tours"));
             ShortLabels.Install(new Harmony("dw2ptbr.shortlabels"));
             Intro.Install(new Harmony("dw2ptbr.intro"));
-            Log.Info("Installed: ordinals, unknowns, tours, short labels, intro");
+            Sorting.Install(new Harmony("dw2ptbr.sorting"));
+            Log.Info("Installed: ordinals, unknowns, tours, short labels, intro, sorting");
         }
         catch (Exception e)
         {
