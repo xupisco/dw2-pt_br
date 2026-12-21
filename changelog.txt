@@ -1,5 +1,10 @@
 Português do Brasil (pt-BR) - changelog
 
+Next
+- Started from the DW2 Mod Launcher, the mod no longer makes the game mount
+  Workshop mods twice ("already exists" in SessionLog.txt), which made some
+  of their bundles (textures, sounds) go missing at random.
+
 0.4.0 (2026-12-21)
 - The DW2 Mod Launcher in Brazilian Portuguese: its window (pick
   "Português (Brasil)" in its language picker) and its text inside the

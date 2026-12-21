@@ -69,7 +69,6 @@ internal static class Core
             Extras.Load(Path.Combine(ModDir, "text"));
             Extras.Install(new Harmony("dw2ptbr.extras"));
             Log.Info("Installed: hints, dialog, Galactopedia, tours");
-            Extras.TranslateHints();
         }
         catch (Exception e)
         {
@@ -108,7 +107,8 @@ internal static class Core
             RuinLocations.Load(Path.Combine(ModDir, "text", "RuinLocations.json"));
             Data.Install(new Harmony("dw2ptbr.data"));
             Log.Info("Installed: data");
-            Data.ApplyNow();
+            // Hints and data already loaded are translated at the game's first update, not here: see Late.
+            Late.Install(new Harmony("dw2ptbr.late"));
         }
         catch (Exception e)
         {
