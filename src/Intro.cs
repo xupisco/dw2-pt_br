@@ -80,6 +80,23 @@ internal static class Intro
         (R(@"Also nearby is the ([^\n]+?)\.(?=\s|$)"), m => $"Também por perto fica {Orb(m.Groups[1].Value, definite: true)}."),
         (R(@"Our faction has ([a-z]+) technology\.(?=\s|$)"), m => $"Nossa facção tem tecnologia {Tech(m.Groups[1].Value)}."),
         (R(@"We are just beginning to take our first steps into space\."), m => "Estamos apenas começando a dar nossos primeiros passos no espaço."),
+        // The other technology levels are whole sentences of their own.
+        (R(@"Our faction has basic space-faring technology and we are exploring our home system\."),
+            m => "Nossa facção tem tecnologia espacial básica e estamos explorando nosso sistema natal."),
+        (R(@"Our level of technology is expanding, allowing us to explore beyond our home system\."),
+            m => "Nosso nível de tecnologia está crescendo, o que nos permite explorar além do nosso sistema natal."),
+        (R(@"We have much advanced technology and continue to research further\."),
+            m => "Temos muita tecnologia avançada e continuamos pesquisando."),
+        (R(@"We have high levels of scientific knowledge, providing our faction with advanced technology\."),
+            m => "Temos alto nível de conhecimento científico, o que dá à nossa facção tecnologia avançada."),
+        // Written from the pieces in the game's code, not yet seen in the game.
+        (R(@"We also have ([^\n]+?) amongst our population\.(?=\s|$)"), m => $"Também temos {Races(m.Groups[1].Value)} em nossa população."),
+        (R(@"We also have another colony: ([^\n]+?)\.(?=\s|$)"), m => $"Também temos outra colônia: {m.Groups[1].Value}."),
+        (R(@"We also have (\S+) other colonies: ([^\n]+?)\.(?=\s|$)"), m => $"Também temos outras {m.Groups[1].Value} colônias: {And(m.Groups[2].Value)}."),
+        (R(@"We also have (\S+) other colonies\.(?=\s|$)"), m => $"Também temos outras {m.Groups[1].Value} colônias."),
+        (R(@"Also nearby are ([^\n]+?)\.(?=\s|$)"), m => $"Também por perto ficam {Orbs(m.Groups[1].Value)}."),
+        (R(@"Nearby are ([^\n]+?)\.(?=\s|$)"), m => $"Aqui perto ficam {Orbs(m.Groups[1].Value)}."),
+        (R(@"We are at war with ([^\n]+?)\.(?=\s|$)"), m => $"Estamos em guerra com {Contacts(m.Groups[1].Value)}."),
         (R(@"We are in contact with ([^\n]+?)\.(?=\s*(\n|$))"), m => $"Estamos em contato com {Contacts(m.Groups[1].Value)}."),
         (R(@"Explore, Expand and Conquer!"), m => "Explore, Expanda e Conquiste!"),
     };
@@ -117,8 +134,22 @@ internal static class Intro
         _ => level,
     };
 
-    private static string Contacts(string list) =>
-        And(list.Replace("an independent colony of ", "uma colônia independente de "));
+    private static string Contacts(string list)
+    {
+        list = list.Replace("an independent colony of ", "uma colônia independente de ");
+        list = R(@"\(an? ([^()\n]+?) pirate faction\)").Replace(list, m => $"(uma facção pirata {Adjective(m.Groups[1].Value)})");
+        list = R(@"\(an? ([^()\n]+?) faction\)").Replace(list, m => $"(uma facção {Adjective(m.Groups[1].Value)})");
+        return And(list);
+    }
+
+    private static string Adjective(string race) => race is "Human" or "Humans" ? "humana" : race;
+
+    private static string Races(string list) => And(R(@"\bHumans\b").Replace(list, m => "Humanos"));
+
+    /// <summary>"the continental planeta X, the rochoso lua Y and the ..." -> each one with its article and agreement.</summary>
+    private static string Orbs(string list) =>
+        R(@"(^|, | and )the (.+?)(?=, the | and the |$)").Replace(list,
+            m => (m.Groups[1].Value == " and " ? " e " : m.Groups[1].Value) + Orb(m.Groups[2].Value, definite: true));
 
     /// <summary>
     /// "continental planeta" (translated type, lowercase, then the noun) -> "um planeta continental";

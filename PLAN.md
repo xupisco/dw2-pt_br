@@ -142,6 +142,9 @@ com crédito no README e na Workshop.
   imagem, texto e botão "Let's get started"; qual dos dois recebe o texto, a conferir) e registra no log o antes e o
   depois ("Intro:"). Variantes não vistas (outros níveis de tecnologia, sem contato, base natal de pirata) ficam em
   inglês até aparecerem no log. Falta testar no jogo e decidir se precisa de claim no `dw2modlauncher.hooks.json`.
+- [ ] Introdução, frases que faltavam (2026-12-21): os outros quatro níveis de tecnologia ("We have much advanced technology...", visto pelo Leandro na
+  Frota de Refugiados), população mista, outras colônias, "Nearby are", guerra e facções no contato. As de tecnologia são frases fixas
+  no código; as outras foram montadas pelos pedaços da DLL e testadas fora do jogo. Instalado; falta ver no jogo (só ao começar uma partida).
 - [ ] Textos que não cabem (2026-12-02): estouram em tabelas (colunas de largura fixa), não em texto corrido.
   `tools\check-length.ps1` lista por grupo do GameText (690 com folga 2: radar, não lista de tarefas). Decidido
   com o Leandro: nada de abreviar em massa; marcar jogando. `Picker.cs` (só com `install.ps1 -Pick`, `"pick": true`):
