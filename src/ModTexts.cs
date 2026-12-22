@@ -10,8 +10,9 @@ namespace DW2PtBr;
 /// the numbers and names the mod puts between them stay, and it measures the Portuguese text. A literal or method a
 /// new version no longer has is logged and stays in English. Nothing happens without the mod.
 ///
-/// Refreshed Galaxy and Overlays (DW2R-Galaxy-View, Workshop 3840104109, read from 1.0.25 on 2026-12-21): the builds
-/// that do not fit a panel's row ("+42 more", with the list as its tooltip) and a station's queue.
+/// Refreshed Galaxy and Overlays (DW2R-Galaxy-View, Workshop 3840104109, read from 1.0.27 on 2026-12-22): the builds
+/// that do not fit a panel's row ("+42 more", with the list as its tooltip), a station's queue, the map's labels and the
+/// Map display and Choose symbols windows (their words are in GalaxyTexts).
 ///
 /// Refreshed Comms (DW2R-Comms, Workshop 3860066890, read from 0.6.2 on 2026-12-22): its window and tooltips. The
 /// ship kinds in a tooltip are made elsewhere and the mod also uses them to choose lines, so they are translated as
@@ -21,13 +22,16 @@ internal static class ModTexts
 {
     /// <param name="Texts">English literal -> Portuguese; "literal#2" is only its second place in the method.</param>
     /// <param name="Read">A field or method of the mod that gives a string -> what the string goes through right after.</param>
-    private sealed record Entry(string Type, string Method, Dictionary<string, string> Texts, Dictionary<string, Func<string, string>> Read = null);
+    /// <param name="Args">A parameter of the method -> what it goes through before the method starts.</param>
+    private sealed record Entry(string Type, string Method, Dictionary<string, string> Texts,
+        Dictionary<string, Func<string, string>> Read = null, Dictionary<string, Delegate> Args = null);
 
     private const string GalaxyView = "DW2R-Galaxy-View";
     private const string Comms = "DW2R-Comms";
     private const string CommsHud = "DW2R_Comms.UI.CommsHud";
     private const string CommsPanel = "DW2R_Comms.UI.CommsPanel";
-    private const string BuildScreen = "DW2R_Galaxy_View.Stars.BuildScreenSymbolsFeature";
+    private const string GalaxyStars = "DW2R_Galaxy_View.Stars.";
+    private const string BuildScreen = GalaxyStars + "BuildScreenSymbolsFeature";
 
     private static readonly Dictionary<string, Entry[]> mods = new()
     {
@@ -46,10 +50,47 @@ internal static class ModTexts
             {
                 ["Click to open the construction yards"] = "Clique para abrir os estaleiros",
             }),
-            new("DW2R_Galaxy_View.Stars.SystemBadgesFeature", "AddBuildLines", new()
+            new(GalaxyStars + "SystemBadgesFeature", "AddBuildLines", new()
             {
                 [" more in the queue"] = " na fila",
             }),
+            new(GalaxyStars + "SystemBadgesFeature", "FuelRowDetail", new()
+            {
+                ["· Colonies "] = "· Colônias ",
+                [" · Stations "] = " · Estações ",
+            }),
+            new(GalaxyStars + "SystemBadgesFeature", "RefreshFuel", new() { ["fuel"] = "combustível" }),
+            new(GalaxyStars + "SystemBadgesFeature", "TimeLeft", new()
+            {
+                [" years left"] = " anos restantes",
+                [" months left"] = " meses restantes",
+            }),
+            new(GalaxyStars + "SystemBadgesFeature", "DrawOrbHover", new(), new() { ["Item3"] = GalaxyTexts.Word }),
+            new(GalaxyStars + "RangeRingsFeature+DrawShipFuelRange", "Postfix", new() { ["Fuel "] = "Combustível " }),
+            new(GalaxyStars + "RangeRingsFeature+DrawFleetFuelRange", "Postfix", new()
+            {
+                ["Fuel "] = "Combustível ",
+                ["% (lowest)"] = "% (menor)",
+            }),
+            new(GalaxyStars + "RangeRingsFeature", "Draw", new() { ["Jump"] = "Salto" }),
+            new(GalaxyStars + "ColonyRangeFeature", "DrawAll", new() { ["Colony range "] = "Alcance de colonização " }),
+            new(GalaxyStars + "NebulaBoundariesFeature", "Label", new(), Args: new() { ["text"] = GalaxyTexts.Nebula }),
+            new(GalaxyStars + "TacticalOverlayFeature", "DrawNote", new()
+            {
+                ["Tactical overlay on  (Shift + ,)"] = "Visão tática ligada  (Shift + ,)",
+                ["Tactical overlay off  (Shift + ,)"] = "Visão tática desligada  (Shift + ,)",
+            }),
+            new(GalaxyStars + "OverlayButtonsFeature", "Tick", new()
+            {
+                ["Map display\n\n"] = "Exibição do mapa\n\n",
+                ["\n\nClick to change what the map shows."] = "\n\nClique para mudar o que o mapa mostra.",
+            }, new() { ["Summary"] = GalaxyTexts.Summary }),
+            new(GalaxyStars + "MapWindow", "Button", new(), Args: new() { ["text"] = GalaxyTexts.Word }),
+            new(GalaxyStars + "MapWindow", "Refresh", new(), new() { ["Invoke"] = GalaxyTexts.Word }),
+            new(GalaxyStars + "SymbolWindow", "Label", new(), Args: new() { ["text"] = GalaxyTexts.Word }),
+            new(GalaxyStars + "SymbolWindow", "Choice", new(), Args: new() { ["labels"] = GalaxyTexts.Choices }),
+            new(GalaxyStars + "SymbolWindow", "Build", new() { ["Reset to default"] = "Restaurar padrão" }),
+            new(GalaxyStars + "SymbolWindow", "Refresh", new() { ["Custom"] = "Personalizado" }),
         },
         [Comms] = new Entry[]
         {
@@ -150,10 +191,23 @@ internal static class ModTexts
 
     private static IEnumerable<CodeInstruction> Swap(IEnumerable<CodeInstruction> instructions, MethodBase original)
     {
-        var (_, _, texts, read) = swaps[original];
+        var (_, _, texts, read, args) = swaps[original];
         var missing = new HashSet<string>(texts.Keys);
         var reads = new HashSet<string>(read?.Keys ?? Enumerable.Empty<string>());
         var places = new Dictionary<string, int>();
+        foreach (var (name, change) in args ?? new())
+        {
+            var parameter = original.GetParameters().FirstOrDefault(p => p.Name == name && p.ParameterType == change.Method.ReturnType);
+            if (parameter == null)
+            {
+                missing.Add(name);
+                continue;
+            }
+            int at = parameter.Position + (original.IsStatic ? 0 : 1);
+            yield return new CodeInstruction(OpCodes.Ldarg, (short)at);
+            yield return new CodeInstruction(OpCodes.Call, change.Method);
+            yield return new CodeInstruction(OpCodes.Starg, (short)at);
+        }
         foreach (var c in instructions)
         {
             if (c.opcode == OpCodes.Ldstr && c.operand is string english && texts.TryGetValue(english, out var pt))

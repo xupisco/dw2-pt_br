@@ -251,7 +251,7 @@
     },
     "ShipLabels": {
       "label": "Etiquetas de estado das naves",
-      "description": "De perto, uma linha embaixo do retículo da nave selecionada ou sob o mouse (e de todas as naves na visão Tactical): o símbolo da função na cor do dono, a bandeira do dono quando a nave não é sua, três pequenos medidores de escudos (azul), blindagem (âmbar) e casco (cinza) quando você consegue ver a condição dela, e o nome na cor do que ela é para você: suas belonaves em cinza-azulado, suas naves civis em verde, quem está em guerra com você em vermelho, os outros em cinza. É a mesma etiqueta que o Refreshed Comms mostra embaixo da nave que fala. Desligado: o símbolo da função fica no canto do retículo. Imagem: a etiqueta de um cruzador inimigo. Requer reiniciar o jogo."
+      "description": "De perto, uma linha embaixo do retículo da nave selecionada ou sob o mouse (e de todas as naves na visão Tática): o símbolo da função na cor do dono, a bandeira do dono quando a nave não é sua, três pequenos medidores de escudos (azul), blindagem (âmbar) e casco (cinza) quando você consegue ver a condição dela, e o nome na cor do que ela é para você: suas belonaves em cinza-azulado, suas naves civis em verde, quem está em guerra com você em vermelho, os outros em cinza. É a mesma etiqueta que o Refreshed Comms mostra embaixo da nave que fala. Desligado: o símbolo da função fica no canto do retículo. Imagem: a etiqueta de um cruzador inimigo. Requer reiniciar o jogo."
     },
     "ShipsOverDebris": {
       "label": "Naves por cima dos destroços de batalha",
@@ -340,7 +340,7 @@
     },
     "OverlayButtons": {
       "label": "Botão de exibição do mapa",
-      "description": "Um botão ao lado dos de zoom, que abre uma janela com o que o mapa mostra: etiquetas (Calm, Full), marcas de combustível, território (Full, Borders only, Off), naves de perto (Normal, Tactical, Clean) e símbolos de naves. Desligado esconde o botão; o que você escolheu na janela continua valendo. Requer reiniciar o jogo."
+      "description": "Um botão ao lado dos de zoom, que abre uma janela com o que o mapa mostra: etiquetas (Discretas, Completas), marcas de combustível, território (Completo, Só fronteiras, Desligado), naves de perto (Normal, Tática, Limpa) e símbolos de naves. Desligado esconde o botão; o que você escolheu na janela continua valendo. Requer reiniciar o jogo."
     },
     "ClearerSystemNames": {
       "label": "Nomes dos sistemas mais claros",

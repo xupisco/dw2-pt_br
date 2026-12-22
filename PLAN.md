@@ -220,9 +220,11 @@ com crédito no README e na Workshop.
 - [ ] **Para a próxima versão (2026-12-22, instalado, falta conferir no jogo e no launcher):** janela do Refreshed Comms
   (`src/ModTexts.cs`) e telas de opções do Refreshed Comms e de mais oito mods Refreshed (`translations/pt-BR/<mod>/`).
   `tools/check-packs.mjs` recebe o `en.json` do launcher e a pasta da Workshop, e acha cada mod pelo `displayName`.
-  Falta: changelog, README, descrição e `hooks.json`.
+  Também os textos do Refreshed Galaxy and Overlays no jogo (`src/GalaxyTexts.cs`): janelas de exibição do mapa e de
+  símbolos, combustível, alcances, tempestades. Falta: changelog, README, descrição e `hooks.json`.
 - [ ] **Falas do Refreshed Comms (protótipo local):** `src/CommsLines.cs` e `src/CommsFill.cs` só agem se houver arquivos em
-  `data\Logs\DW2PtBr\comms`. As falas traduzidas (generic e human) ficam em `comms\`, fora do git e do mod publicado, até o
+  `data\Logs\DW2PtBr\comms`. As falas traduzidas (generic, human, os seis comandantes
+  humanos, os quatro pacotes de piratas e a democracia) ficam em `comms\`, fora do git e do mod publicado, até o
   autor responder: https://github.com/salemonz/DW2-Refreshed/issues/3
 - [ ] **Painel do planeta selecionado (2026-12-05, instalado, falta conferir no jogo):** a linha do tipo saía "Floresta
   Lua" (Ehewosser). O `SelectionPanel.RenderOrb` não usa o `ResolveOrbTypeDescription` nem desenha pelo
