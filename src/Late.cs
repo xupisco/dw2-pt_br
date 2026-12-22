@@ -22,6 +22,14 @@ internal static class Late
 
     private static void AfterUpdate()
     {
+        try
+        {
+            ModTexts.Check();
+        }
+        catch (Exception e)
+        {
+            Log.Error("Texts of other mods failed: " + e);
+        }
         if (done)
         {
             return;

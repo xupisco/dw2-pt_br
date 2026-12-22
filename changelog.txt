@@ -1,5 +1,9 @@
 Português do Brasil (pt-BR) - changelog
 
+Next
+- Refreshed Galaxy and Overlays: the builds that do not fit a panel's row
+  ("+42 more") with their tooltip, and a station's build queue.
+
 0.4.1 (2026-12-21)
 - Started from the DW2 Mod Launcher, the mod no longer makes the game mount
   Workshop mods twice ("already exists" in SessionLog.txt), which made some
