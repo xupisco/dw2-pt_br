@@ -11,12 +11,12 @@ internal static class GalaxyTexts
     private static readonly Dictionary<string, Dictionary<string, string>> choices = new()
     {
         ["Labels"] = new() { ["Calm"] = "Discretas", ["Full"] = "Completas" },
-        ["Fuel marks"] = new() { ["On"] = "Ligadas", ["Off"] = "Desligadas" },
+        ["Fuel marks"] = new() { ["On"] = "Ligado", ["Off"] = "Desligado" },
         ["Territory"] = new() { ["Full"] = "Completo", ["Borders only"] = "Só fronteiras", ["Off"] = "Desligado" },
         ["Ships close in"] = new() { ["Normal"] = "Normal", ["Tactical"] = "Tática", ["Clean"] = "Limpa" },
         ["Ship symbols"] = new()
         {
-            ["Everything"] = "Tudo", ["Private faded"] = "Privadas apagadas", ["Private hidden"] = "Privadas ocultas",
+            ["Everything"] = "Tudo", ["Private faded"] = "Privadas apag.", ["Private hidden"] = "Privadas ocultas",
             ["Military focus"] = "Foco militar", ["Custom"] = "Personalizado",
         },
         // Choose symbols: each symbol, and the sets.
@@ -35,7 +35,7 @@ internal static class GalaxyTexts
         ["Labels"] = "Etiquetas",
         ["Fuel marks"] = "Combustível",
         ["Territory"] = "Território",
-        ["Ships close in"] = "Naves de perto",
+        ["Ships close in"] = "Naves (zoom)",
         ["Ship symbols"] = "Símbolos",
         ["Choose symbols..."] = "Escolher símbolos...",
         ["Reset to default"] = "Restaurar padrão",

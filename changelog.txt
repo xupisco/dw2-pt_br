@@ -1,5 +1,18 @@
 Português do Brasil (pt-BR) - changelog
 
+0.6.0 (2026-12-22)
+- Refreshed Comms: its chat window (tabs, tips and the ship tip). What the
+  ships say stays in English for now.
+- Refreshed Galaxy and Overlays: the Map display and Ship and station
+  symbols windows, and its fuel, range and storm texts on the map.
+- The settings screens of nine Refreshed mods in the launcher: Comms,
+  Flags v2, Galaxy and Overlays, Ground Units v2, Lighting, Orbital
+  Traffic, Planets and Stars, Shipset Color Framework, Visual Effects.
+- The game's opening text no longer leaves a sentence in English, at any
+  starting technology level.
+- Better wording in the free trade and pirate protection offers and in
+  seven Shakturi missions.
+
 0.5.0 (2026-12-21)
 - Refreshed Galaxy and Overlays: the builds that do not fit a panel's row
   ("+42 more") with their tooltip, and a station's build queue.

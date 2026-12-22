@@ -14,6 +14,9 @@ and one version covers the base game and every DLC: entries for a DLC you don't 
   `text\data\*.json`): applied by type + id, only when the game's current English matches the entry, both in the
   loaded data and in the galaxy's copy. The English goes back before a save and the translation returns right
   after, so saves never carry the translation.
+- **Other mods**: `translations\pt-BR\<mod>` holds what the launcher reads (its own window, and the settings and text
+  of Settings Keeper, Music Box and the Refreshed mods); `src\ModTexts.cs` swaps the texts that Refreshed Comms and
+  Refreshed Galaxy and Overlays keep in their code.
 - `tools\build-data.ps1` builds `text\data\*.json` from the upstream translation's XML files, taking only text fields.
 
 Text created before the mod was enabled (messages, faction requests, trade offers already in a save) stays in English;
