@@ -155,7 +155,7 @@ internal static class Intro
     /// "continental planeta" (translated type, lowercase, then the noun) -> "um planeta continental";
     /// "rochoso silicoso lua Ehihoa" -> "a lua rochosa silicosa Ehihoa", with the agreement from OrbTypeDescription.json.
     /// </summary>
-    private static string Orb(string phrase, bool definite)
+    internal static string Orb(string phrase, bool definite)
     {
         string planet = TextResolver.GetText("Planet")?.ToLowerInvariant();
         string moon = TextResolver.GetText("Moon")?.ToLowerInvariant();

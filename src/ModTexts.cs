@@ -12,12 +12,21 @@ namespace DW2PtBr;
 ///
 /// Refreshed Galaxy and Overlays (DW2R-Galaxy-View, Workshop 3840104109, read from 1.0.25 on 2026-12-21): the builds
 /// that do not fit a panel's row ("+42 more", with the list as its tooltip) and a station's queue.
+///
+/// Refreshed Comms (DW2R-Comms, Workshop 3860066890, read from 0.6.2 on 2026-12-22): its window and tooltips. The
+/// ship kinds in a tooltip are made elsewhere and the mod also uses them to choose lines, so they are translated as
+/// the tooltip reads them (Read). What the ships say is CommsLines, not this.
 /// </summary>
 internal static class ModTexts
 {
-    private sealed record Entry(string Type, string Method, Dictionary<string, string> Texts);
+    /// <param name="Texts">English literal -> Portuguese; "literal#2" is only its second place in the method.</param>
+    /// <param name="Read">A field or method of the mod that gives a string -> what the string goes through right after.</param>
+    private sealed record Entry(string Type, string Method, Dictionary<string, string> Texts, Dictionary<string, Func<string, string>> Read = null);
 
     private const string GalaxyView = "DW2R-Galaxy-View";
+    private const string Comms = "DW2R-Comms";
+    private const string CommsHud = "DW2R_Comms.UI.CommsHud";
+    private const string CommsPanel = "DW2R_Comms.UI.CommsPanel";
     private const string BuildScreen = "DW2R_Galaxy_View.Stars.BuildScreenSymbolsFeature";
 
     private static readonly Dictionary<string, Entry[]> mods = new()
@@ -42,9 +51,47 @@ internal static class ModTexts
                 [" more in the queue"] = " na fila",
             }),
         },
+        [Comms] = new Entry[]
+        {
+            new(CommsHud, "Draw", new()
+            {
+                ["Fighting in "] = "Combate em ",
+                [": "] = " (novas: ",
+                [" new"] = ")",
+                [". Click to listen."] = ". Clique para ouvir.",
+                ["No traffic on this channel yet."] = "Nada neste canal ainda.",
+                ["Zoom in to a system to hear its local comms."] = "Aproxime-se de um sistema para ouvir as conversas.",
+                ["Quiet here."] = "Tudo quieto por aqui.",
+                ["Zoom in close to hear your ships here."] = "Aproxime-se mais para ouvir suas naves.",
+                ["Idle chatter is off. Battles show here when you look at one."] = "Conversas de rotina desligadas. Aqui só aparecem combates.",
+            }, new() { ["Number"] = CommsFill.CountWord }),
+            new(CommsHud, "DrawModeSwitch", new()
+            {
+                ["On screen and in the chat box"] = "Na tela e na janela",
+                ["Chat box only"] = "Só na janela",
+                ["Click to keep messages in the chat box only."] = "Clique para deixar as mensagens só na janela.",
+                ["Click to also show each under the ship saying it."] = "Clique para mostrar também embaixo da nave que fala.",
+            }),
+            new(CommsHud, "DrawTip", new()
+            {
+                ["Shields"] = "Escudos",
+                ["Shields#2"] = "Blindagem",   // Only measured, for the column's width: the longest of the three.
+                ["Armor"] = "Blindagem",
+                ["Hull"] = "Casco",
+                [", Admiral "] = ", almirante ",
+                [" commander"] = "",           // In CommsFill.Commander.
+                [", hailing us"] = ", nos chamando",
+                ["Average of its ships"] = "Média das naves da frota",
+                ["Click to view the colony"] = "Clique para ver a colônia",
+                ["Click to view the fleet"] = "Clique para ver a frota",
+                ["Click to view the ship"] = "Clique para ver a nave",
+            }, new() { ["TypeLabel"] = CommsFill.Label, ["Persona"] = CommsFill.Commander }),
+            new(CommsPanel, "Tabs", new() { [" (over)"] = " (fim)" }),
+            new(CommsPanel, "Tick", new() { ["Show or hide your ships' chatter."] = "Mostra ou esconde as conversas das suas naves." }),
+        },
     };
 
-    private static readonly Dictionary<MethodBase, Dictionary<string, string>> swaps = new();
+    private static readonly Dictionary<MethodBase, Entry> swaps = new();
     private static readonly HashSet<string> done = new();
     private static volatile bool look;
 
@@ -88,8 +135,9 @@ internal static class ModTexts
             {
                 var type = assembly.GetType(entry.Type) ?? throw new TypeLoadException(entry.Type);
                 var method = AccessTools.DeclaredMethod(type, entry.Method) ?? throw new MissingMethodException(entry.Type, entry.Method);
-                swaps[method] = entry.Texts;
-                harmony.Patch(method, transpiler: new HarmonyMethod(typeof(ModTexts), nameof(Swap)));
+                swaps[method] = entry;
+                // Last: another mod may find its place in the method by the English text (UI Themes does, in Comms' DrawTip).
+                harmony.Patch(method, transpiler: new HarmonyMethod(typeof(ModTexts), nameof(Swap)) { priority = Priority.Last });
                 count++;
             }
             catch (Exception e)
@@ -102,17 +150,29 @@ internal static class ModTexts
 
     private static IEnumerable<CodeInstruction> Swap(IEnumerable<CodeInstruction> instructions, MethodBase original)
     {
-        var texts = swaps[original];
+        var (_, _, texts, read) = swaps[original];
         var missing = new HashSet<string>(texts.Keys);
+        var reads = new HashSet<string>(read?.Keys ?? Enumerable.Empty<string>());
+        var places = new Dictionary<string, int>();
         foreach (var c in instructions)
         {
             if (c.opcode == OpCodes.Ldstr && c.operand is string english && texts.TryGetValue(english, out var pt))
             {
-                c.operand = pt;
+                places[english] = places.GetValueOrDefault(english) + 1;
+                string place = $"{english}#{places[english]}";
+                c.operand = texts.TryGetValue(place, out var here) ? here : pt;
                 missing.Remove(english);
+                missing.Remove(place);
             }
             yield return c;
+            if (read != null && c.operand is MemberInfo member && read.TryGetValue(member.Name, out var change)
+                && (c.opcode == OpCodes.Ldfld && ((FieldInfo)member).FieldType == typeof(string) || c.operand is MethodInfo { ReturnType: var type } && type == typeof(string)))
+            {
+                reads.Remove(member.Name);
+                yield return new CodeInstruction(OpCodes.Call, change.Method);
+            }
         }
+        missing.UnionWith(reads);
         foreach (var english in missing)
         {
             Log.Warn($"{original.DeclaringType?.Name}.{original.Name}: \"{english.Trim()}\" not found.");

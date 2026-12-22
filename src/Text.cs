@@ -21,6 +21,9 @@ internal static class Text
     /// <summary>The game text keys whose Portuguese is this text (the way back to the English name).</summary>
     internal static IEnumerable<string> KeysOf(string pt) => pt == null ? Enumerable.Empty<string>()
         : translation.Where(kv => kv.Value == pt).Select(kv => kv.Key);
+
+    /// <summary>Our Portuguese for every key that starts with this.</summary>
+    internal static IEnumerable<string> PtOf(string keyStart) => translation.Where(kv => kv.Key.StartsWith(keyStart, StringComparison.Ordinal)).Select(kv => kv.Value);
     private static HashSet<string> ownTexts = new();
     private static readonly ConcurrentDictionary<string, byte> missing = new();
 

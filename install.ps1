@@ -54,6 +54,16 @@ if ($settings.Count -gt 0) {
     Write-Host "ptbr.json removed"
 }
 
+# Prototype: translated Refreshed Comms lines (comms\*.txt, not in the repository). They go next to the log, never in
+# the mod folder, which is published whole.
+$comms = Get-ChildItem (Join-Path $projDir "comms\*.txt") -ErrorAction SilentlyContinue
+if ($comms) {
+    $commsDir = Join-Path $configDir "comms"
+    New-Item -ItemType Directory -Force $commsDir | Out-Null
+    $comms | Copy-Item -Destination $commsDir -Force
+    Write-Host "Comms lines (local only): $($comms.Name -join ", ")"
+}
+
 if ($NoRegister) { return }
 
 # The game loads the mods listed in mods.json; the launcher keeps a copy per profile (mods.<profile>.json).

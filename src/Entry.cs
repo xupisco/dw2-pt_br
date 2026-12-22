@@ -110,6 +110,7 @@ internal static class Core
             // Hints and data already loaded are translated at the game's first update, not here: see Late.
             Late.Install(new Harmony("dw2ptbr.late"));
             ModTexts.Install();
+            CommsLines.Install();
         }
         catch (Exception e)
         {

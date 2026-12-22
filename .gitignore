@@ -3,3 +3,5 @@ obj/
 *.user
 .vs/
 reports/
+# Translated Refreshed Comms lines: local only until its author allows a translation.
+comms/

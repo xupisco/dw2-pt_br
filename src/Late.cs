@@ -30,6 +30,14 @@ internal static class Late
         {
             Log.Error("Texts of other mods failed: " + e);
         }
+        try
+        {
+            CommsLines.Check();
+        }
+        catch (Exception e)
+        {
+            Log.Error("Comms lines stay in English: " + e);
+        }
         if (done)
         {
             return;
