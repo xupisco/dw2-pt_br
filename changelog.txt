@@ -1,6 +1,6 @@
 Português do Brasil (pt-BR) - changelog
 
-Next
+0.5.0 (2026-12-21)
 - Refreshed Galaxy and Overlays: the builds that do not fit a panel's row
   ("+42 more") with their tooltip, and a station's build queue.
 
