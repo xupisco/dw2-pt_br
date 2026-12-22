@@ -1,0 +1,86 @@
+{
+  "groups": {
+    "Lighting": {
+      "heading": "Iluminação"
+    },
+    "Fine-tuning": {
+      "heading": "Ajuste fino",
+      "description": "Só vale com \"Ajustar manualmente\" ligado."
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "LightingStyle": {
+      "label": "Estilo de iluminação",
+      "description": "O quanto a luz da estrela é dura e as sombras são escuras. Suave: luz mais do alto e sombras mais claras, o mais próximo do visual do jogo. Equilibrado: luz baixa da estrela, vinda do lado, com sombras escuras (o visual do mod). Dramático: luz mais dura e mais baixa, sombras quase pretas e cores de estrela mais fortes. As imagens mostram a mesma nave iluminada de lado: repare no flanco mais próximo, na sombra.",
+      "options": {
+        "Soft": "Suave",
+        "Balanced": "Equilibrado",
+        "Dramatic": "Dramático"
+      }
+    },
+    "Occlusion": {
+      "label": "Oclusão de ambiente",
+      "description": "Escurece vincos, emendas e a base das superestruturas; aparece mais de perto. As imagens comparam com Desligada no close de uma superestrutura. Escolha Desligada se o jogo estiver travando ou se a placa de vídeo for lenta.",
+      "options": {
+        "Off": "Desligada",
+        "Subtle": "Sutil",
+        "Strong": "Forte"
+      }
+    },
+    "FilmicToneMap": {
+      "label": "Mapa de tons cinematográfico",
+      "description": "Resposta de cores parecida com a de filme: metal brilhante sem estourar no branco, áreas escuras que continuam escuras. Desligado usa o mapa de tons do jogo. A imagem mostra a mesma nave com ele desligado (esquerda) e ligado (direita). Requer reiniciar o jogo."
+    },
+    "FineTune": {
+      "label": "Ajustar manualmente",
+      "description": "Usa os controles abaixo no lugar das escolhas de estilo de iluminação e oclusão de ambiente. Eles partem de Equilibrado."
+    },
+    "KeyElevation": {
+      "label": "Ângulo da luz da estrela",
+      "description": "De quantos graus de altura vem a luz da estrela, a partir do lado. Valores baixos dão às naves um lado iluminado e um escuro; no jogo original ela vem bem do alto e varia de sistema para sistema."
+    },
+    "KeyStrength": {
+      "label": "Força da luz da estrela",
+      "description": "Multiplicador da luz da estrela."
+    },
+    "AmbientStrength": {
+      "label": "Luz de preenchimento",
+      "description": "Multiplicador da luz de preenchimento uniforme. Quanto menor, mais escuras as sombras; 1 é o do jogo original."
+    },
+    "FillLight": {
+      "label": "Luz do lado da sombra",
+      "description": "Uma luz fria e fraca vinda do lado da câmera, para os cascos na sombra continuarem visíveis. 0 desliga."
+    },
+    "StarTint": {
+      "label": "Força da cor da estrela",
+      "description": "O quanto a cor da estrela tinge as naves. 1 é a cor do jogo; acima disso, as estrelas vermelhas ficam mais vermelhas e as azuis mais azuis, com o mesmo brilho."
+    },
+    "AmbientOcclusion": {
+      "label": "Força da oclusão de ambiente",
+      "description": "Escurece vincos, emendas e a base das superestruturas. 0 desliga; Sutil é 0,5 e Forte é 1,5."
+    },
+    "Exposure": {
+      "label": "Exposição",
+      "description": "Com o mapa de tons cinematográfico. Em pontos: +1 dobra o brilho."
+    },
+    "Brightness": {
+      "label": "Brilho",
+      "description": "Com o mapa de tons cinematográfico. Aumentar clareia as sombras."
+    },
+    "Contrast": {
+      "label": "Contraste",
+      "description": "Com o mapa de tons cinematográfico."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

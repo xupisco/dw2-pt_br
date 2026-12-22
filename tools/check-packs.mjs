@@ -1,13 +1,14 @@
 // Checks the launcher translation packs in translations/pt-BR against the English they translate.
-//   node tools/check-packs.mjs <launcher en.json> <Settings Keeper folder> <Music Box folder>
+//   node tools/check-packs.mjs <launcher en.json> <Workshop folder (...\workshop\content\1531540)>
+// Each folder of the pack is matched to the installed mod with that displayName.
 // launcher.json: same keys as the launcher's en.json (a missing key shows as its raw name in the launcher).
 // status.json: keys that exist in the mod's status.en.json. settings.schema.json: groups and fields that exist in the schema.
 // Every text keeps the English placeholders ({Count}, {Share:0.0%}) and line breaks.
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [launcherEn, keeperDir, musicDir] = process.argv.slice(2);
-if (!musicDir) { console.error('usage: node tools/check-packs.mjs <launcher en.json> <Settings Keeper folder> <Music Box folder>'); process.exit(2); }
+const [launcherEn, workshop] = process.argv.slice(2);
+if (!workshop) { console.error('usage: node tools/check-packs.mjs <launcher en.json> <Workshop folder>'); process.exit(2); }
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'translations', 'pt-BR');
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
@@ -55,14 +56,24 @@ function checkSchema(file, schema) {
     const t = typeof v === 'string' ? { label: v } : v;
     if (t.label) compareText(file, `${k}.label`, f.label ?? '', t.label);
     if (t.description) compareText(file, `${k}.description`, f.description ?? '', t.description);
+    for (const o of Object.keys(t.options || {})) if (!(f.options || []).some(x => String(typeof x === 'object' ? x.value : x).toLowerCase() === o.toLowerCase())) bad(file, `${k}: option "${o}" not in the schema`);
   }
+  for (const g of en.groups) if (!Object.keys(pt.groups || {}).some(x => x.toLowerCase() === g.toLowerCase())) bad(file, `group "${g}": untranslated`);
   for (const [k, f] of Object.entries(en.fields)) if (f.label && !Object.keys(pt.fields || {}).some(x => x.toLowerCase() === k)) bad(file, `field ${f.key}: untranslated`);
 }
 
 const n = checkFlat('launcher.json', read(launcherEn), { all: true });
-checkFlat('Settings Keeper/status.json', read(path.join(keeperDir, 'status.en.json')), { all: true });
-checkFlat('Music Box/status.json', read(path.join(musicDir, 'status.en.json')), { all: true });
-checkSchema('Settings Keeper/settings.schema.json', read(path.join(keeperDir, 'settings.schema.json')));
-checkSchema('Music Box/settings.schema.json', read(path.join(musicDir, 'settings.schema.json')));
-console.log(problems ? `${problems} problem(s)` : `ok (launcher: ${n - 1} keys)`);
+const mods = {};
+for (const id of fs.readdirSync(workshop)) {
+  const file = path.join(workshop, id, 'mod.json');
+  if (fs.existsSync(file)) mods[read(file).displayName] = path.join(workshop, id);
+}
+const packs = fs.readdirSync(root, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name);
+for (const name of packs) {
+  const dir = mods[name];
+  if (!dir) { bad(name, 'no installed mod has this displayName'); continue; }
+  if (fs.existsSync(path.join(root, name, 'status.json'))) checkFlat(`${name}/status.json`, read(path.join(dir, 'status.en.json')), { all: true });
+  checkSchema(`${name}/settings.schema.json`, read(path.join(dir, 'settings.schema.json')));
+}
+console.log(problems ? `${problems} problem(s)` : `ok (launcher: ${n - 1} keys, ${packs.length} mods)`);
 process.exit(problems ? 1 : 0);

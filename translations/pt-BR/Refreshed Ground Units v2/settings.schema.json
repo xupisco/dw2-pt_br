@@ -1,0 +1,92 @@
+{
+  "groups": {
+    "Troop art": {
+      "heading": "Arte das tropas"
+    },
+    "Ground combat screen": {
+      "heading": "Tela de combate terrestre"
+    },
+    "Colony summary panel": {
+      "heading": "Painel de resumo da colônia",
+      "description": "O Troop Logistics também tem estas opções. Cada mod só desenha o recurso enquanto a opção dele estiver ligada, então dá para misturar: as linhas de um com os ícones do outro, por exemplo."
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "PerRaceImages": {
+      "label": "Imagens de tropas por raça",
+      "description": "Mostra a arte das unidades terrestres de cada raça. Também funciona em partidas salvas."
+    },
+    "UntintedArt": {
+      "label": "Arte das tropas sem tingimento",
+      "description": "Mostra a arte de tropas deste mod nas cores próprias, em vez de tingida com a cor do império. Ícones de tropas totalmente brancos (os do jogo ou os de outro mod) mantêm a cor do império, clareada para continuarem legíveis."
+    },
+    "EmpireTab": {
+      "label": "Aba no canto com a cor do império",
+      "description": "Marca cada ícone de tropa com uma aba no canto, na cor do império."
+    },
+    "EmpireOutlines": {
+      "label": "Contornos na cor do império",
+      "description": "Desenha o contorno da unidade na cor do império, nas unidades cuja arte tem contorno."
+    },
+    "BrightEmpireColors": {
+      "label": "Clarear as cores dos impérios",
+      "description": "Leva as cores escuras de império ao brilho máximo na aba do canto e nos contornos, mantendo o tom."
+    },
+    "FlipDefenders": {
+      "label": "Defensores de frente para os atacantes",
+      "description": "Na tela de combate terrestre, espelha as imagens das tropas defensoras para que os dois lados se encarem."
+    },
+    "BattleCard": {
+      "label": "Cartão de batalha",
+      "description": "Na tela de combate terrestre, mostra embaixo da imagem de cada unidade o símbolo do tipo, na cor do império, e uma barra de prontidão maior, no lugar da barra fina em cima."
+    },
+    "BattleCardGroups": {
+      "label": "Cartão de batalha: agrupar colunas cheias",
+      "description": "Quando uma coluna da tela de combate terrestre está cheia demais para um cartão por unidade, as unidades iguais dividem um cartão, com a quantidade e uma barra para cada. Desligado: cada unidade é desenhada menor, com a própria barra."
+    },
+    "SummaryTroopRows": {
+      "label": "Painel de resumo: linhas de tropas",
+      "description": "Linhas TROPAS, GARRISON (guarnição) e INVADERS (invasores) no resumo da colônia: um ícone por tipo de unidade com a quantidade, com as tropas guarnecidas do dono e os invasores em linhas próprias, que só aparecem quando há algum. O Refreshed Ground Units e o Troop Logistics fazem isso. Desligue aqui para deixar com o outro mod. Se os dois estiverem ligados, vale o que vem depois na ordem de carregamento."
+    },
+    "SummaryExtrasRow": {
+      "label": "Painel de resumo: linha de personagens e artefatos",
+      "description": "Uma linha EXTRAS no resumo da colônia para os personagens e artefatos do planeta, em vez da linha TROPAS. Só aparece quando há algum. O Refreshed Ground Units e o Troop Logistics fazem isso. Desligue aqui para deixar com o outro mod. Se os dois estiverem ligados, vale o que vem depois na ordem de carregamento."
+    },
+    "TroopIcons": {
+      "label": "Arte e cores dos ícones de tropas",
+      "description": "As linhas de tropas do resumo da colônia mostram o símbolo do tipo de cada unidade na cor do império, clareada, porque ali a arte das unidades é pequena demais para distinguir. O Refreshed Ground Units e o Troop Logistics fazem isso. Desligue aqui para deixar com o outro mod. Se os dois estiverem ligados, vale o que vem depois na ordem de carregamento."
+    },
+    "TroopIconStyle": {
+      "label": "Ícones de tropas no painel de resumo",
+      "description": "O que as linhas de tropas do resumo da colônia mostram para cada tipo de unidade, quando é este mod que desenha os ícones (Arte e cores dos ícones de tropas). Símbolos do jogo: os símbolos de tipo do jogo. Símbolos alternativos: um segundo conjunto, que também distingue milícias, blindados avançados, robôs de batalha e incursores. Arte da unidade: a imagem colorida da unidade de cada raça (pequena neste tamanho). Quando o Troop Logistics desenha as linhas do resumo, isto só vale enquanto a opção dele \"Full color icons in the summary panel\" estiver desligada.",
+      "options": {
+        "Vanilla symbols": "Símbolos do jogo",
+        "Alternate symbols": "Símbolos alternativos",
+        "Unit art": "Arte da unidade"
+      }
+    },
+    "SummaryStackClick": {
+      "label": "Painel de resumo: clicar em um grupo para ver detalhes",
+      "description": "Clicar em um grupo das suas tropas no resumo da colônia abre os detalhes da colônia com uma das unidades selecionada: uma livre para partir, se houver, ou uma guarnecida. Funciona nas linhas de tropas deste mod; as do Troop Logistics têm a própria versão."
+    },
+    "SummaryPickupMarks": {
+      "label": "Painel de resumo: marcar tropas à espera de transporte",
+      "description": "Na linha TROPAS do resumo da colônia, um grupo com tropas que um transporte está vindo buscar ganha uma pequena seta para cima, e a dica diz quantas são. Funciona nas linhas de tropas deste mod; as do Troop Logistics têm a própria versão."
+    },
+    "HideTroopMoveButtons": {
+      "label": "Esconder os botões de mover tropas",
+      "description": "Tira os botões de mover para o topo, para cima e para baixo que o jogo mostra em uma tropa selecionada; eles não têm utilidade para tropas. O Troop Logistics faz o mesmo enquanto a ordenação de tropas dele está ligada; com qualquer um dos dois, o resultado é igual."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "groups": {
+    "Comms": {
+      "heading": "Comms"
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "OpenAtStart": {
+      "label": "Abrir o Comms ao iniciar uma partida",
+      "description": "Mostra a janela do Comms (as conversas acima do painel de seleção) assim que uma partida começa ou é carregada. Desligado: só o botão do Comms aparece, até você clicar nele. Fechado, o Comms fica quieto: sem contagem, sem som. Aberto, a aba de cada combate conta as mensagens que você ainda não viu."
+    },
+    "View": {
+      "label": "Exibição do Comms",
+      "description": "Como as mensagens aparecem quando uma partida começa. Completa: cada mensagem nova flutua por um instante no espaço, logo abaixo da nave, frota ou colônia que fala, e a janela acima do painel de seleção guarda todas as linhas, para você reler o que já sumiu. Só na janela: apenas a janela. O pequeno botão à esquerda da aba Local muda isso durante o jogo; o botão do Comms desliga tudo.",
+      "options": {
+        "Full": "Completa",
+        "Chat box only": "Só na janela"
+      }
+    },
+    "FollowBattles": {
+      "label": "Acompanhar a câmera nos combates",
+      "description": "Quando você olha para um sistema em combate, o Comms passa sozinho da aba Local para a aba daquele combate, e volta para Local quando você olha para outro lugar. Desligado: a aba Local avisa do combate e a aba dele pisca; você clica para ouvir."
+    },
+    "IdleChatter": {
+      "label": "Conversas de rotina na aba Local",
+      "description": "Em tempos de paz, com a câmera perto de um sistema, a aba Local traz as conversas de rotina das suas naves e estações: cargueiros e controle portuário, mineradoras, descobertas dos exploradores, avisos das estações. Desligado: a aba Local só avisa dos combates."
+    },
+    "EnemyTaunts": {
+      "label": "Provocações do inimigo",
+      "description": "De vez em quando, uma belonave inimiga em combate chama as suas, no jeito de falar do povo dela: uma ameaça no começo da luta, deboche quando você perde uma nave, desafio quando eles perdem uma. Os nomes delas aparecem em vermelho. Desligado: só as suas naves e colônias falam."
+    },
+    "Chatter": {
+      "label": "Quantidade de conversas",
+      "description": "Quanto as suas naves falam. Normal: um fluxo constante em combate e, na aba Local, as conversas de rotina de portos, cargueiros, mineradoras e exploradores. Menos conversas: metade das conversas de rotina, sem as mensagens menos importantes dos combates e com menos provocações do inimigo. Mínimo de conversas: os combates só trazem o que importa (contato, ataque recebido, perdas, danos graves, retiradas, abordagens, colônias), e a aba Local só avisa de piratas e criaturas e informa descobertas raras. Perdas e naves caindo sempre aparecem.",
+      "options": {
+        "Normal": "Normal",
+        "Less chatter": "Menos conversas",
+        "Minimal chatter": "Mínimo de conversas"
+      }
+    },
+    "MessageSound": {
+      "label": "Som das mensagens",
+      "description": "Um bipe crescente e um chiado de rádio nas mensagens mais importantes: perdas, naves caindo ou capturadas, uma colônia perdida. As outras mensagens não têm som. Só toca com o Comms aberto e enquanto você está vendo aquele canal. O volume acompanha o dos efeitos sonoros do jogo.",
+      "options": {
+        "Off": "Desligado",
+        "Quiet": "Baixo",
+        "Normal": "Normal",
+        "Loud": "Alto"
+      }
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

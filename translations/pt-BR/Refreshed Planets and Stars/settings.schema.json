@@ -1,0 +1,219 @@
+{
+  "groups": {
+    "Stars and skies": {
+      "heading": "Estrelas e céus"
+    },
+    "Planets": {
+      "heading": "Planetas"
+    },
+    "Planet art": {
+      "heading": "Arte dos planetas"
+    },
+    "Main menu": {
+      "heading": "Menu principal"
+    },
+    "Fine-tuning": {
+      "heading": "Ajuste fino",
+      "description": "Valores exatos, que só valem com \"Ajustar manualmente\" ligado."
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "StarsUpClose": {
+      "label": "Estrelas de perto",
+      "description": "Novo visual para as estrelas nas visões de Sistema e de Local: um disco ofuscante, quase branco, com bordas mais escuras, superfície agitada e uma coroa na cor da estrela. Desligado: estrelas do jogo original. Requer reiniciar o jogo."
+    },
+    "StarColorsByType": {
+      "label": "Cores das estrelas por tipo",
+      "description": "Dá às estrelas, nas visões de Sistema e de Local, cores mais fiéis ao tipo: anãs vermelho-escuras, gigantes laranja, sequência principal em branco amarelado e quente, anãs brancas azuladas e gigantes azuis. Desligado: cores do jogo original. As cores das estrelas no mapa da galáxia ficam no Refreshed Galaxy and Overlays. Requer reiniciar o jogo."
+    },
+    "BlackHoles": {
+      "label": "Buracos negros realistas",
+      "description": "Buracos negros com uma sombra preta de verdade, um anel de fótons fino e brilhante e um disco de acreção quente, com o lado de trás curvado por cima do buraco pela gravidade, branco de tão quente na borda interna e mais brilhante no lado que gira na sua direção. Desligado: buracos negros do jogo original. Requer reiniciar o jogo."
+    },
+    "SystemSkies": {
+      "label": "Céus realistas nos sistemas",
+      "description": "O céu atrás dos planetas e das naves: nebulosas tênues com faixas de poeira, em cores que dependem da posição do sistema na galáxia (quentes perto do núcleo, branco-azuladas nos braços, o brilho das nebulosas próximas), e estrelas nítidas como pontos. Desligado: céus do jogo original. Requer reiniciar o jogo."
+    },
+    "SkyNebulaLevel": {
+      "label": "Nebulosas no céu",
+      "description": "O brilho das nuvens de nebulosa no céu atrás dos planetas e das naves. Nenhuma: céu preto. Requer reiniciar o jogo.",
+      "options": {
+        "None": "Nenhuma",
+        "Normal": "Normal",
+        "Bright": "Brilhantes"
+      }
+    },
+    "SkyStarsLevel": {
+      "label": "Estrelas de fundo",
+      "description": "As estrelas no céu atrás dos planetas e das naves. Densas: o dobro de estrelas. Brilhantes: as mesmas estrelas, com mais brilho. A opção de campo estelar do próprio jogo também conta. Requer reiniciar o jogo.",
+      "options": {
+        "None": "Nenhuma",
+        "Normal": "Normal",
+        "Dense": "Densas",
+        "Bright": "Brilhantes"
+      }
+    },
+    "NebulaHazeLevel": {
+      "label": "Névoa das nebulosas nos sistemas",
+      "description": "A névoa que o jogo desenha na frente dos planetas e das naves nos sistemas dentro de uma nebulosa. Leve: uma névoa fina, para planetas, estações e naves continuarem fáceis de ver. Desligada: sem névoa. A do jogo: a névoa densa do jogo. Com Leve ou Desligada, as nuvens do céu ao fundo pegam a cor da nebulosa, então ainda dá para notar que você está dentro de uma. As nuvens de tempestade são desenhadas como no jogo. Requer reiniciar o jogo.",
+      "options": {
+        "Off": "Desligada",
+        "Light": "Leve",
+        "Game's own": "A do jogo"
+      }
+    },
+    "PlanetSurfaces": {
+      "label": "Superfícies de planetas realistas",
+      "description": "Mundos rochosos com biomas misturados (desertos, florestas, tundra, rocha nua e neve em meio à paisagem de cada mundo), gelo polar que varia por planeta, águas rasas e reflexo do sol nos oceanos, rios que seguem o declive, relevo, mundos de lava com regiões incandescentes sobre rocha escura, mundos de enxofre como Io, mundos sem ar cheios de crateras e cicatrizes onde os planetas foram bombardeados. Desligado: superfícies do jogo original. Requer reiniciar o jogo."
+    },
+    "PlanetCityLights": {
+      "label": "Luzes das cidades conforme a população",
+      "description": "Luzes das cidades no lado da noite: pontinhos que viram cidades brilhantes, crescendo a partir da região da capital quando a população do planeta aumenta e diminuindo quando ela cai. Cada povo tem as próprias cores de luz e o próprio jeito de construir, e cada planeta tem um traçado próprio, que segue costas e rios e evita lagos, montanhas, gelo, desertos e lava. Precisa das superfícies de planetas realistas. Desligado: luzes de cidades do jogo original. Requer reiniciar o jogo."
+    },
+    "MixedPopulations": {
+      "label": "Populações mistas",
+      "description": "Cada povo que vive em um mundo ilumina as próprias cidades, conforme a população dele e com as próprias cores, jeito de construir e clima preferido: uma minoria de poucos milhões mostra algumas luzes, e uma grande tem cidades próprias ao lado das da maioria. Os povos da água vivem cada um na sua profundidade: os Wekkarus no fundo do mar aberto, os Ackdarian nas plataformas e costas, os Quameno ao longo de costas e rios. Desligado: o povo do império dono ilumina o mundo inteiro. Requer reiniciar o jogo."
+    },
+    "PlanetAtmospheres": {
+      "label": "Atmosferas de planetas realistas",
+      "description": "Uma atmosfera fina que vai sumindo como ar de verdade: borda brilhante no lado do dia, uma faixa quente de crepúsculo e nada no lado da noite. Desligado: a faixa de atmosfera do jogo original. Requer reiniciar o jogo."
+    },
+    "PlanetAuroras": {
+      "label": "Auroras",
+      "description": "Cortinas de aurora brilhantes em volta dos polos no lado da noite, com cores que dependem do ar de cada mundo e mais fortes perto de estrelas ativas. Precisa das atmosferas realistas. Requer reiniciar o jogo."
+    },
+    "AuroraFrequency": {
+      "label": "Frequência das auroras",
+      "description": "Com que frequência as auroras aparecem. Alguns mundos têm campo magnético e outros não; as tempestades na estrela iluminam os que têm, crescendo e depois sumindo em alguns minutos de jogo. Estrelas ativas, como as anãs vermelhas, têm tempestades com mais frequência. Sempre: todos os mundos cujo ar pode brilhar, o tempo todo. Requer reiniciar o jogo.",
+      "options": {
+        "Rare": "Raras",
+        "Occasional": "Ocasionais",
+        "Frequent": "Frequentes",
+        "Always": "Sempre"
+      }
+    },
+    "AuroraReach": {
+      "label": "Alcance das auroras",
+      "description": "Até onde os anéis de aurora chegam a partir dos polos. Normal é cerca de 70 graus de latitude; Amplo chega bem perto do equador. Requer reiniciar o jogo.",
+      "options": {
+        "Polar": "Polar",
+        "Normal": "Normal",
+        "Wide": "Amplo"
+      }
+    },
+    "PlanetClouds": {
+      "label": "Nuvens de planetas realistas",
+      "description": "Nuvens próximas do solo, com sistemas de tempestade, trovoadas com raios (mais comuns em mundos oceânicos), colunas de cinza vulcânica nos mundos de lava, movimento lento e sombras que acompanham as nuvens. Desligado: nuvens do jogo original. Requer reiniciar o jogo."
+    },
+    "CloudLevel": {
+      "label": "Cobertura de nuvens",
+      "description": "O quanto os planetas são nublados. Nenhuma: nuvem nenhuma (e sem raios). Requer reiniciar o jogo.",
+      "options": {
+        "None": "Nenhuma",
+        "Clearer": "Mais limpa",
+        "Normal": "Normal",
+        "Heavy": "Densa"
+      }
+    },
+    "WeatherLevel": {
+      "label": "Clima",
+      "description": "O quanto os planetas são tempestuosos. Clima completo: sistemas de tempestade com raios, trovoadas que formam as próprias torres de nuvens e mais nuvens nos mundos úmidos, deixando algumas luzes de cidades visíveis sob elas no lado da noite. Algumas tempestades: as mesmas tempestades e raios, com céus mais limpos entre elas. Calmo: céu limpo, poucas tempestades e só raios ocasionais. Requer reiniciar o jogo.",
+      "options": {
+        "Calm": "Calmo",
+        "Some Storms": "Algumas tempestades",
+        "Full Weather": "Clima completo"
+      }
+    },
+    "GasGiants": {
+      "label": "Gigantes gasosos realistas",
+      "description": "Gigantes gasosos com muitas faixas e zonas, correntes que torcem as bordas das faixas em espirais e polos suaves e manchados; gigantes de gelo como uma névoa lisa azul-esverdeada; anãs marrons brilhando através das nuvens. Cada planeta mantém as próprias cores. Desligado: gigantes gasosos do jogo original. Requer reiniciar o jogo."
+    },
+    "PlanetRings": {
+      "label": "Anéis de planetas realistas",
+      "description": "Anéis feitos como os de verdade: brilhantes como os de Saturno, com falhas e anéis finos; estreitos e empoeirados como os de Júpiter; ou só alguns anéis escuros como os de Urano; iluminados pelo sol e com a sombra do planeta. Desligado: anéis do jogo original. Requer reiniciar o jogo."
+    },
+    "PlanetArt": {
+      "label": "Arte renovada dos planetas",
+      "description": "Novas imagens de planetas, luas e estrelas nas telas do jogo: cenas da superfície, cenas de postos avançados, mapas de combate terrestre e ícones (a arte do antigo mod Refreshed Planets, que agora faz parte deste). Naves e estações em órbita mantêm a vista orbital do jogo. Desligado: imagens do jogo original. Requer reiniciar o jogo."
+    },
+    "PlanetArtIcons": {
+      "label": "Ícones de planetas e estrelas",
+      "description": "As imagens pequenas de planetas, luas e estrelas nas listas e nos resumos. Requer reiniciar o jogo."
+    },
+    "PlanetArtSummary": {
+      "label": "Fundos da seleção",
+      "description": "Uma cena da superfície atrás do planeta ou da lua que você seleciona. Naves e estações selecionadas mantêm a vista orbital do jogo. Requer reiniciar o jogo."
+    },
+    "PlanetArtLandscapes": {
+      "label": "Paisagens das colônias",
+      "description": "Cenas da superfície nas telas de colônia, e a versão enevoada delas para mundos que você conhece pouco. Requer reiniciar o jogo."
+    },
+    "PlanetArtOutposts": {
+      "label": "Cenas de postos avançados",
+      "description": "Cenas de postos avançados em cada tipo de mundo. Requer reiniciar o jogo."
+    },
+    "PlanetArtGround": {
+      "label": "Mapas de combate terrestre",
+      "description": "Mapas táticos do terreno atrás das tropas no relatório de tropas, por tipo de mundo. Requer reiniciar o jogo."
+    },
+    "MenuVistas": {
+      "label": "Paisagens no menu principal",
+      "description": "O menu principal mostra um mundo diferente a cada vez que o jogo abre (de qualquer tipo, menos gigantes gasosos e luas, alguns com as luzes das cidades de um povo ao acaso), visto de uma boa distância e com a câmera girando devagar, em vez de um planeta e uma estação ao acaso bem na frente da câmera. Desligado: cena do menu do jogo original. Requer reiniciar o jogo."
+    },
+    "FineTune": {
+      "label": "Ajustar manualmente",
+      "description": "Usa os controles abaixo no lugar das escolhas de Nebulosas no céu, Estrelas de fundo, Cobertura de nuvens e Alcance das auroras. Eles partem de Normal (1 = como projetado). Requer reiniciar o jogo."
+    },
+    "SkyNebula": {
+      "label": "Brilho das nebulosas no céu",
+      "description": "O brilho das nuvens de nebulosa no céu atrás dos planetas e das naves. 1 é como projetado; 0 é céu preto. Precisa dos céus realistas nos sistemas. Requer reiniciar o jogo."
+    },
+    "SkyStarBrightness": {
+      "label": "Brilho das estrelas do céu",
+      "description": "O brilho das estrelas de fundo nas visões de Sistema e de Local. 1 é como projetado; 0 é sem estrelas. Precisa dos céus realistas nos sistemas. Requer reiniciar o jogo."
+    },
+    "SkyStarCount": {
+      "label": "Quantidade de estrelas do céu",
+      "description": "Quantas estrelas de fundo aparecem nas visões de Sistema e de Local. 1 é como projetado; 0 é nenhuma. A opção de campo estelar do próprio jogo também conta. Precisa dos céus realistas nos sistemas. Requer reiniciar o jogo."
+    },
+    "CloudCover": {
+      "label": "Quantidade de nuvens",
+      "description": "O quanto os planetas são nublados. 1 é como projetado; 0,5 é bem mais limpo; 0 é nuvem nenhuma (e sem raios). Precisa das nuvens de planetas realistas. Requer reiniciar o jogo."
+    },
+    "LightningBrightness": {
+      "label": "Brilho dos raios",
+      "description": "O brilho dos raios de trovoadas e de cinza vulcânica no lado da noite. 1 é como projetado; 0 é sem raios. Precisa das nuvens de planetas realistas. Requer reiniciar o jogo."
+    },
+    "AuroraBrightness": {
+      "label": "Brilho das auroras",
+      "description": "O brilho das auroras. 1 é como projetado; 0 é nenhuma. Requer reiniciar o jogo."
+    },
+    "AuroraShare": {
+      "label": "Planetas com auroras",
+      "description": "Parcela dos planetas escolhidos por \"Frequência das auroras\" que mantém as auroras: 1 são todos, 0,5 é cerca de metade. São sempre os mesmos planetas que mantêm as suas. Requer reiniciar o jogo."
+    },
+    "AuroraStarActivity": {
+      "label": "Atividade da estrela",
+      "description": "O quanto a estrela influencia: estrelas ativas (anãs vermelhas, estrelas de nêutrons, gigantes azuis) geram auroras mais fortes e frequentes, e as anãs brancas, calmas, auroras mais fracas e raras. 1 é como projetado; 0 deixa todas as estrelas iguais; 2 dobra a diferença. Requer reiniciar o jogo."
+    },
+    "AuroraOvalSize": {
+      "label": "Tamanho dos anéis de aurora",
+      "description": "Até onde os anéis de aurora chegam a partir dos polos. 1 é como projetado (cerca de 70 graus de latitude); valores maiores chegam mais perto do equador. Requer reiniciar o jogo."
+    },
+    "AuroraHeight": {
+      "label": "Altura das cortinas de aurora",
+      "description": "A altura das cortinas de aurora acima do solo. 1 é como projetado. Requer reiniciar o jogo."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

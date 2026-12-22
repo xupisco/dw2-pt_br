@@ -1,0 +1,32 @@
+{
+  "groups": {
+    "Ship colors": {
+      "heading": "Cores das naves"
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "AIShipColors": {
+      "label": "Impérios da IA escolhem cores de nave com nome",
+      "description": "Desligado: as naves de cada império mostram a cor do próprio império. Ligado: em uma partida nova, os impérios da IA de raças que têm cores com nome escolhem uma ao acaso (ou mantêm a cor do império). As cores com nome vêm do Refreshed Vanilla Texture Color Schemes; sem ele, isto não faz nada. Partidas já iniciadas mantêm as cores."
+    },
+    "AIShipSchemes": {
+      "label": "Impérios da IA escolhem conjuntos de cores do Ship Painter",
+      "description": "Ligado: em uma partida nova, os impérios da IA de raças que o Ship Painter consegue pintar (com um pacote Refreshed Ship Textures carregado) mantêm a cor do império ou, em cerca de metade das vezes, usam um conjunto de cores ao acaso: um dos que já vêm no mod ou um que você salvou. Dá para mudar o conjunto de qualquer império no Editor de Jogo. Partidas já iniciadas mantêm as cores."
+    },
+    "HullEmblems": {
+      "label": "Emblema do império nos brasões do casco",
+      "description": "Ligado: onde uma retextura de nave pinta um brasão no casco (belonaves do Refreshed Ship Textures: Mortalen), aparece o emblema da bandeira do império, que acompanha as mudanças de bandeira. Desligado: o brasão pintado."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

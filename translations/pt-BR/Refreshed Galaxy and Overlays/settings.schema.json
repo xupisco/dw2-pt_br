@@ -1,0 +1,362 @@
+{
+  "groups": {
+    "Galaxy map look": {
+      "heading": "Visual do mapa da galáxia"
+    },
+    "Galaxy Map Preset": {
+      "heading": "Predefinição do mapa da galáxia"
+    },
+    "Adjust the preset": {
+      "heading": "Ajustar a predefinição",
+      "description": "Cada opção começa no valor da própria Predefinição do mapa da galáxia: 1 ou \"Escolha da predefinição\" deixa como está nela, então você pode usar Galáxia vibrante ou Galáxia escura e mudar só o que quiser."
+    },
+    "Stars": {
+      "heading": "Estrelas"
+    },
+    "Ship symbols and markers": {
+      "heading": "Símbolos e marcadores de naves",
+      "description": "A primeira opção desliga o grupo todo: voltam os símbolos e o anel de seleção do jogo."
+    },
+    "Panels": {
+      "heading": "Painéis",
+      "description": "A primeira opção desliga o grupo todo: voltam todos os painéis do jogo."
+    },
+    "Map overlays": {
+      "heading": "Sobreposições do mapa",
+      "description": "A primeira opção desliga o grupo todo: voltam as sobreposições do jogo."
+    },
+    "Build screens": {
+      "heading": "Telas de construção"
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "OverlaySize": {
+      "label": "Tamanho geral das sobreposições",
+      "description": "Tamanho de tudo o que este mod desenha: símbolos, etiquetas, painéis, anéis e avisos. Normal serve para a maioria das telas; em 1080p, fica do tamanho dos painéis do jogo. O \"Tamanho da Interface\" do jogo ainda muda o tamanho depois disto. Imagem: a etiqueta e os anéis de Nurolak em cada tamanho. Requer reiniciar o jogo.",
+      "options": {
+        "Smaller": "Menor",
+        "Normal": "Normal",
+        "Larger": "Maior"
+      }
+    },
+    "BorderWidth": {
+      "label": "Largura das fronteiras",
+      "description": "Espessura das fronteiras dos impérios com uma das predefinições (vibrante ou escura). Imagem: o canto onde as fronteiras de dois impérios se encontram. Requer reiniciar o jogo.",
+      "options": {
+        "Thin": "Fina",
+        "Normal": "Normal",
+        "Thick": "Grossa",
+        "Thickest": "Muito grossa"
+      }
+    },
+    "BorderOpacity": {
+      "label": "Opacidade das fronteiras",
+      "description": "1 é como projetado. Valores acima de 1 dão cores e brilho de preenchimento mais fortes (acima do padrão da predefinição). Valores abaixo de 1, mais fracos (abaixo do padrão da predefinição). Imagem: baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "NebulaTerritory": {
+      "label": "Território contínuo nas nebulosas",
+      "description": "Ligado: uma nebulosa alcançada pelas colônias de um império não abre mais um buraco no território dele no mapa, então o território em volta de nebulosas fica inteiro. Nebulosas em espaço aberto continuam limitando o território, como no jogo. Só o desenho muda: quem é dono de quê fica igual. Desligado: as formas de território do jogo. Imagem: Uguth Teer Domain em volta de uma nebulosa, a forma do jogo à esquerda, a deste mod à direita. Requer reiniciar o jogo."
+    },
+    "NebulaCloudOpacity": {
+      "label": "Opacidade das nuvens de nebulosa",
+      "description": "A força das nuvens de nebulosa no mapa da galáxia, em relação à predefinição. 0 as esconde. Imagem: as nuvens de tempestade de Abset, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "NebulaFillOpacity": {
+      "label": "Preenchimento dos círculos de nebulosa no mapa",
+      "description": "O quanto a sobreposição Limites da Nebulosa preenche as tempestades e as nebulosas inexploradas. 0 deixa só os contornos. Imagem: três tempestades sobrepostas, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "Preset": {
+      "label": "Predefinição do mapa da galáxia",
+      "description": "Galáxia vibrante (padrão): o mapa mostra a galáxia com brilho de fundo, braços e nebulosas, mais luminoso. Galáxia escura: espaço preto, nebulosas discretas e preenchimentos escuros com fronteiras nítidas, mais sutil. As opções em Ajustar a predefinição partem da escolhida aqui. Requer reiniciar o jogo.",
+      "options": {
+        "Bold Galaxy": "Galáxia vibrante",
+        "Dark Galaxy": "Galáxia escura"
+      }
+    },
+    "LookBackground": {
+      "label": "Fundo da galáxia",
+      "description": "O que o mapa mostra atrás das estrelas: a escolha da predefinição, um fundo feito a partir das estrelas da sua galáxia, preto com estrelas distantes e fracas, preto puro ou a espiral do jogo original. Imagem: o núcleo da galáxia com cada fundo. Requer reiniciar o jogo.",
+      "options": {
+        "Preset's choice": "Escolha da predefinição",
+        "From the stars": "A partir das estrelas",
+        "Black with distant stars": "Preto com estrelas distantes",
+        "Black": "Preto",
+        "Game's swirl": "Espiral do jogo"
+      }
+    },
+    "LookGlow": {
+      "label": "Brilho da galáxia",
+      "description": "O brilho do núcleo e dos braços da galáxia, em relação à predefinição. Precisa do fundo a partir das estrelas. Imagem: o núcleo da galáxia, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookCoreGlow": {
+      "label": "Brilho do núcleo da galáxia",
+      "description": "A força do brilho quente no centro da galáxia, além do Brilho da galáxia; os braços ficam como estão. Cerca de 0,5 mantém a forma do núcleo sem ofuscar as estrelas dali. Precisa do fundo a partir das estrelas. Imagem: o núcleo da galáxia, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookDust": {
+      "label": "Poeira da galáxia",
+      "description": "O quanto as faixas e nuvens de poeira são escuras, em relação à predefinição. 0 as remove. Imagem: faixas de poeira sobre o núcleo, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookNebulaGlow": {
+      "label": "Nebulosas brilhantes",
+      "description": "O brilho das nebulosas coloridas, em relação à predefinição (na Galáxia escura ele é um quarto do da Galáxia vibrante, então 4 nela equivale à vibrante). Imagem: uma nebulosa brilhante, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookFarSky": {
+      "label": "Estrelas e galáxias distantes",
+      "description": "O brilho das estrelas e galáxias fracas além da sua, em relação à predefinição. 0 é espaço preto. Imagem (clareada para aparecer neste tamanho): espaço vazio depois da borda da galáxia, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookPlainNebulae": {
+      "label": "Nebulosas comuns",
+      "description": "A aparência das nebulosas sem tempestade no mapa da galáxia. Escolha da predefinição: uma névoa azul suave na Galáxia vibrante, uma névoa acinzentada fraca na Galáxia escura. Névoa quente: poeira marrom que pega a luz. Poeira escura: nuvens pretas, visíveis só contra o brilho da galáxia. Névoa do jogo: a do jogo original. As nebulosas com tempestade mantêm as cores. Imagem: as mesmas nebulosas de cada jeito. Requer reiniciar o jogo.",
+      "options": {
+        "Preset's choice": "Escolha da predefinição",
+        "Soft blue haze": "Névoa azul suave",
+        "Warm haze": "Névoa quente",
+        "Dark dust": "Poeira escura",
+        "Game's haze": "Névoa do jogo"
+      }
+    },
+    "LookNebulaDust": {
+      "label": "Nebulosas como poeira escura (antes da 1.0.23)",
+      "description": "A opção antiga, mantida para continuar valendo enquanto Nebulosas comuns estiver em \"Escolha da predefinição\".",
+      "options": {
+        "Preset's choice": "Escolha da predefinição",
+        "On": "Ligado",
+        "Off": "Desligado"
+      }
+    },
+    "LookTerritoryStyle": {
+      "label": "Estilo do território",
+      "description": "Como o território dos impérios é desenhado. Escolha da predefinição: Vibrante com a Galáxia vibrante, Escuro com a Galáxia escura. O do jogo: o território do jogo. Imagem: o território de Thacwaa em cada estilo. Requer reiniciar o jogo.",
+      "options": {
+        "Preset's choice": "Escolha da predefinição",
+        "Bold": "Vibrante",
+        "Dark": "Escuro",
+        "Game's own": "O do jogo"
+      }
+    },
+    "LookFillOpacity": {
+      "label": "Opacidade do preenchimento do território",
+      "description": "O quanto o interior de cada território é sólido, em relação à predefinição. Ele fica mais leve conforme você aproxima o zoom. Imagem: o território de Thacwaa, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookLabelOpacity": {
+      "label": "Opacidade do emblema e do nome",
+      "description": "O quanto o emblema e o nome de cada império aparecem no território, em relação à predefinição. 0 os esconde. Imagem: o emblema e o nome de Thacwaa, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "LookPirateOpacity": {
+      "label": "Opacidade das zonas de piratas",
+      "description": "A força das listras sobre as zonas de piratas, em relação à predefinição. 0 as esconde. Imagem: a zona dos piratas Woccar, baixo à esquerda, alto à direita. Requer reiniciar o jogo."
+    },
+    "CustomLook": {
+      "label": "Usar meu visual personalizado de antes",
+      "description": "Só para quem usava \"Use custom look\" antes da versão 1.0.1: ligado, as escolhas daquela época são a base, no lugar da Predefinição do mapa da galáxia, e as opções acima as ajustam. Desligue para partir da predefinição; as escolhas antigas não aparecem aqui, então a única forma de voltar a elas é ligar isto de novo. Requer reiniciar o jogo."
+    },
+    "GalaxyBackground": {
+      "label": "Fundo da galáxia (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\".",
+      "options": {
+        "From the stars": "A partir das estrelas",
+        "Black with distant stars": "Preto com estrelas distantes",
+        "Black": "Preto",
+        "Game's swirl": "Espiral do jogo"
+      }
+    },
+    "GalaxyGlow": {
+      "label": "Brilho da galáxia (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "GalaxyDust": {
+      "label": "Poeira da galáxia (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "GalaxyNebulaGlow": {
+      "label": "Nebulosas brilhantes (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "GalaxyFarSky": {
+      "label": "Estrelas e galáxias distantes (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "NebulaDust": {
+      "label": "Nebulosas como poeira escura (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "TerritoryStyle": {
+      "label": "Estilo do território (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\".",
+      "options": {
+        "Bold": "Vibrante",
+        "Dark": "Escuro",
+        "Game's own": "O do jogo"
+      }
+    },
+    "TerritoryFillOpacity": {
+      "label": "Opacidade do preenchimento do território (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "TerritoryLabelOpacity": {
+      "label": "Opacidade do emblema e do nome (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "PirateOpacity": {
+      "label": "Opacidade das zonas de piratas (antes da 1.0.1)",
+      "description": "O valor absoluto antigo, mantido para \"Usar meu visual personalizado de antes\"."
+    },
+    "GalaxyStarLook": {
+      "label": "Visual das estrelas no mapa",
+      "description": "Estrelas como um disco brilhante, com borda nítida e um contorno colorido fino, no lugar dos pontos difusos do jogo. Requer reiniciar o jogo."
+    },
+    "StarSizeByType": {
+      "label": "Tamanho das estrelas por tipo",
+      "description": "Gigantes claramente maiores, anãs e estrelas de nêutrons claramente menores, para distinguir com facilidade os tipos de estrela. Imagem: as mesmas estrelas, o jogo original à esquerda, o mod à direita. Requer reiniciar o jogo."
+    },
+    "StarSize": {
+      "label": "Tamanho das estrelas no mapa",
+      "description": "Tamanho de todas as estrelas no mapa da galáxia. Imagem: as mesmas estrelas em cada tamanho. Requer reiniciar o jogo.",
+      "options": {
+        "Small": "Pequeno",
+        "Normal": "Normal",
+        "Large": "Grande"
+      }
+    },
+    "StarColorsByType": {
+      "label": "Cores das estrelas por tipo",
+      "description": "Cores mais fiéis a cada tipo: anãs vermelho-escuras, gigantes laranja, sóis branco-amarelados, gigantes azuis. Requer reiniciar o jogo."
+    },
+    "GalaxyStarSize": {
+      "label": "Tamanho das estrelas no mapa (antes da 0.9.0)",
+      "description": "O controle antigo de tamanho, mantido para que um valor alterado antes da 0.9.0 continue valendo enquanto Tamanho das estrelas no mapa estiver em Normal."
+    },
+    "RefreshedSymbols": {
+      "label": "Usar os símbolos de naves deste mod (desligado: os do jogo)",
+      "description": "Desligado, voltam os símbolos de naves e o anel de seleção do jogo, seja qual for o valor das opções abaixo. Ligado: os símbolos deste mod, sempre com uma pequena sombra e contorno, tão brilhantes quanto a fronteira do império e nítidos mesmo pequenos. Imagem: naves perto de Nurolak, o jogo original à esquerda, o mod à direita. Requer reiniciar o jogo."
+    },
+    "RoleSymbols": {
+      "label": "Um símbolo para cada função de nave",
+      "description": "Cada tipo de nave, estação e frota tem o próprio símbolo: belonaves pontudas, naves civis arredondadas, estações hexagonais. Imagem: os pontos do jogo à esquerda, os símbolos por função à direita. Requer reiniciar o jogo."
+    },
+    "FixedSymbolSize": {
+      "label": "Símbolos de naves com tamanho fixo",
+      "description": "Os símbolos ficam do mesmo tamanho na tela em qualquer zoom, em vez de crescer até lotar o mapa. Imagem: Ilruud com o zoom afastado, o tamanho do jogo à esquerda. Requer reiniciar o jogo."
+    },
+    "UprightSymbols": {
+      "label": "Símbolos de naves sempre em pé",
+      "description": "Os símbolos ficam em pé em qualquer rotação do mapa (na visão padrão, o jogo os desenha de cabeça para baixo). Requer reiniciar o jogo."
+    },
+    "ShipFrames": {
+      "label": "Símbolos de perto e retículo de seleção",
+      "description": "De perto, os símbolos dão lugar às naves, e o que está selecionado ou sob o mouse recebe um retículo quadrado, no lugar do anel grosso do jogo. Shift + vírgula enquadra todas as naves. Imagem: um cruzador selecionado, o jogo original à esquerda, o mod à direita. Requer reiniciar o jogo."
+    },
+    "ShipLabels": {
+      "label": "Etiquetas de estado das naves",
+      "description": "De perto, uma linha embaixo do retículo da nave selecionada ou sob o mouse (e de todas as naves na visão Tactical): o símbolo da função na cor do dono, a bandeira do dono quando a nave não é sua, três pequenos medidores de escudos (azul), blindagem (âmbar) e casco (cinza) quando você consegue ver a condição dela, e o nome na cor do que ela é para você: suas belonaves em cinza-azulado, suas naves civis em verde, quem está em guerra com você em vermelho, os outros em cinza. É a mesma etiqueta que o Refreshed Comms mostra embaixo da nave que fala. Desligado: o símbolo da função fica no canto do retículo. Imagem: a etiqueta de um cruzador inimigo. Requer reiniciar o jogo."
+    },
+    "ShipsOverDebris": {
+      "label": "Naves por cima dos destroços de batalha",
+      "description": "Nas visões de sistema e de local, o mouse pega a nave embaixo dele em vez dos destroços de batalha que estão por cima dela (o jogo escolhe a menor coisa sob o mouse, então os destroços ganhavam). Os destroços continuam clicáveis onde não há nave sob o mouse. Requer reiniciar o jogo."
+    },
+    "UnpickableDebris": {
+      "label": "Destroços de batalha não são clicáveis",
+      "description": "Nas visões de sistema e de local, os destroços de naves destruídas não abrem painel ao passar o mouse e não podem ser selecionados: o mouse pega a nave, o planeta ou outra coisa atrás deles, ou nada. Não dá mais para clicar com o botão direito nos destroços e mandar uma nave recuperá-los; a recuperação automática continua como antes. Contêineres de carga, cápsulas de fuga e outros itens continuam clicáveis. Requer reiniciar o jogo."
+    },
+    "SystemBadges": {
+      "label": "Usar os painéis deste mod (desligado: os do jogo)",
+      "description": "Desligado, voltam todos os painéis do jogo, seja qual for o valor das opções abaixo. Imagem: a etiqueta de Nurolak, o jogo original à esquerda, o mod à direita. Requer reiniciar o jogo."
+    },
+    "HoverPanels": {
+      "label": "Painéis ao passar o mouse",
+      "description": "O painel do mod ao passar o mouse sobre nave, frota, planeta, estrela, criatura ou item no espaço: cores e bandeira do dono, símbolo da função, estado. Desligado: a caixa simples do jogo. Imagem: o painel deste mod para um cruzador de Tangrini. Requer reiniciar o jogo."
+    },
+    "PlanetPanels": {
+      "label": "Painéis dos planetas",
+      "description": "Painéis discretos para os planetas na visão do sistema: as colônias mostram população, humor e bases; os outros planetas, um nome apagado. Desligado: os painéis do jogo, com os ícones de todos os recursos e instalações. Imagem: os painéis deste mod em Nurolak. Requer reiniciar o jogo."
+    },
+    "BadgeAlerts": {
+      "label": "Ícones de alerta",
+      "description": "Discos de alerta nas etiquetas e nos painéis dos planetas para perigo, frotas inimigas, invasão, abordagem, praga e desastre, com borda colorida. Imagem: a etiqueta de Nurolak, desligado à esquerda, ligado à direita. Requer reiniciar o jogo."
+    },
+    "FuelStores": {
+      "label": "Seus estoques de combustível",
+      "description": "Quanto combustível (Caslon) suas colônias, portos espaciais e estações têm. Nas etiquetas da galáxia, a gota de combustível fica âmbar quando o sistema está com pouco e vira um contorno vermelho quando não tem nenhum; passar o mouse na etiqueta mostra a quantidade e onde ela está; os painéis dos planetas mostram ao lado do planeta. Só os seus estoques. Imagem: Afuvimam abastecido, Qoehakya com pouco, Yroilyyyu vazio. Requer reiniciar o jogo."
+    },
+    "FacilityMarks": {
+      "label": "Centros de construção, QG de tropas e zonas de reunião",
+      "description": "Com o Freighter Logistics ou o Troop Logistics, do Mordachai: uma pilha de caixotes para os seus centros de construção, um estandarte para o seu QG de tropas e um ponto de encontro para as suas zonas de reunião, depois do nome nas etiquetas da galáxia e nos painéis dos planetas, ao lado do anel da colônia onde a etiqueta não aparece (zoom muito afastado, etiquetas desligadas), e uma linha para cada no painel do planeta ao passar o mouse. Só nas suas colônias. Sem esses mods, nada é desenhado. Imagem: Nurolak com um estandarte, uma pilha de caixotes e um ponto de encontro depois do nome. Requer reiniciar o jogo."
+    },
+    "BadgeOpacity": {
+      "label": "Opacidade das etiquetas",
+      "description": "O quanto as etiquetas e os nomes aparecem em repouso. As etiquetas da sua capital, as selecionadas, as sob o mouse e as com alerta aparecem sempre por completo. Imagem: o nome de Kuwok em cada nível. Requer reiniciar o jogo.",
+      "options": {
+        "Subtle": "Sutil",
+        "Normal": "Normal",
+        "Strong": "Forte"
+      }
+    },
+    "RefreshedOverlays": {
+      "label": "Usar as sobreposições deste mod (desligado: as do jogo)",
+      "description": "Desligado, voltam as sobreposições do jogo, seja qual for o valor das opções abaixo. Imagem: Nurolak em zoom médio, o jogo original à esquerda, o mod à direita. Requer reiniciar o jogo."
+    },
+    "CapitalLinks": {
+      "label": "Ligações com a capital em linhas finas",
+      "description": "As ligações com a capital como linhas finas: contínuas a partir dos portos espaciais, pontilhadas a partir das colônias, na cor do império. Imagem: uma ligação de Thacwaa, os traços grossos do jogo à esquerda. Requer reiniciar o jogo."
+    },
+    "HideCapitalLinks": {
+      "label": "Esconder as ligações com a capital",
+      "description": "Ligado: nenhuma linha entre os sistemas, nem as deste mod nem os traços do jogo. Os anéis das colônias e os hexágonos dos portos espaciais continuam. Imagem: uma ligação de Thacwaa, desligado à esquerda, ligado à direita. Requer reiniciar o jogo."
+    },
+    "ColonyRings": {
+      "label": "Anéis das colônias e hexágonos dos portos espaciais",
+      "description": "Um anel duplo marca uma colônia, um anel simples e fraco os postos avançados, e um hexágono o porto espacial de um império (a etiqueta lista todas as estações). Imagem: Ikoriun, o disco liso do jogo à esquerda. Requer reiniciar o jogo."
+    },
+    "RangeRings": {
+      "label": "Alcance de combustível e de salto mais claros",
+      "description": "O alcance de combustível da nave selecionada como um anel tracejado com etiqueta, vermelho quando está baixo, e o alcance de salto como um anel violeta fraco, no mapa da galáxia (os dois somem quando você aproxima o zoom de um sistema). Imagem: um explorador com pouco combustível, os círculos do jogo à esquerda. Requer reiniciar o jogo."
+    },
+    "NebulaBoundaries": {
+      "label": "Limites de áreas mais claros",
+      "description": "Nebulosas, tempestades e cobertura dos scanners como contornos onde encontram o mapa, no lugar de bolhas enevoadas. Imagem: três tempestades em Abset com a sobreposição ligada, o jogo original à esquerda, o mod à direita. Requer reiniciar o jogo."
+    },
+    "FaintNebulaOutlines": {
+      "label": "Contornos fracos das nebulosas",
+      "description": "Ligado: o contorno de todas as nebulosas fica no mapa da galáxia como uma linha fraca, para você ver onde elas estão sem usar o botão Limites da Nebulosa do jogo. O botão ainda mostra a sobreposição completa. Precisa de Limites de áreas mais claros. Imagem: o mapa com o botão desligado, a opção desligada à esquerda, ligada à direita. Requer reiniciar o jogo."
+    },
+    "ColonyRange": {
+      "label": "Contorno do alcance de colonização",
+      "description": "Até onde o seu império pode fundar colônias e postos avançados, como um contorno verde-limão em volta de cada colônia e posto avançado, com os seus alvos de colonização marcados como dentro ou fora do alcance. Aparece no mapa da galáxia enquanto o painel Colônias está aberto ou uma nave colonial está selecionada. Nada é desenhado quando o jogo está sem limite de alcance de colonização. Imagem: um alcance de 300M com os alvos marcados. Requer reiniciar o jogo."
+    },
+    "MapPings": {
+      "label": "Avisos no mapa mais claros",
+      "description": "Os avisos no mapa como marcadores de tamanho fixo, sempre legíveis, com uma seta na borda quando estão fora da tela. Imagem: um lugar à espera de ser visto. Requer reiniciar o jogo."
+    },
+    "DirectionLines": {
+      "label": "Linhas de cometa para viagens e ataques",
+      "description": "Para onde as naves vão, quem ataca o quê e os fluxos de recursos como linhas finas percorridas por pulsos, no lugar das setas largas do jogo. Imagem: uma nave de mineração a caminho de Nurolak. Requer reiniciar o jogo."
+    },
+    "OverlayShadows": {
+      "label": "Sombras nas sobreposições",
+      "description": "Uma pequena sombra embaixo das sobreposições que o próprio jogo ainda desenha. Requer reiniciar o jogo."
+    },
+    "OverlayButtons": {
+      "label": "Botão de exibição do mapa",
+      "description": "Um botão ao lado dos de zoom, que abre uma janela com o que o mapa mostra: etiquetas (Calm, Full), marcas de combustível, território (Full, Borders only, Off), naves de perto (Normal, Tactical, Clean) e símbolos de naves. Desligado esconde o botão; o que você escolheu na janela continua valendo. Requer reiniciar o jogo."
+    },
+    "ClearerSystemNames": {
+      "label": "Nomes dos sistemas mais claros",
+      "description": "Nomes dos sistemas mais brilhantes, com contorno escuro. Requer reiniciar o jogo."
+    },
+    "BuildButtonSymbols": {
+      "label": "Símbolos nos botões de construção e atalhos",
+      "description": "Símbolos por função nos botões de construção e nos atalhos da barra superior, no lugar das imagens minúsculas de naves. Imagem: a barra de construção, o jogo original em cima, o mod embaixo. Requer reiniciar o jogo."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

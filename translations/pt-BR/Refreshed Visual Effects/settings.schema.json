@@ -1,0 +1,89 @@
+{
+  "groups": {
+    "Weapons": {
+      "heading": "Armas"
+    },
+    "Hits": {
+      "heading": "Impactos"
+    },
+    "Ships": {
+      "heading": "Naves"
+    },
+    "Planets": {
+      "heading": "Planetas"
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "Beams": {
+      "label": "Feixes",
+      "description": "Feixes finos que atingem e somem, cada família de armas com a própria cor e o próprio jeito de disparar (pulsando, em ondas, tremulando), um pequeno brilho onde o feixe encontra um escudo, disparos rápidos na defesa de ponto e feixes que erram terminando logo depois do alvo. Desligado: feixes do jogo original. Requer reiniciar o jogo."
+    },
+    "Bolts": {
+      "label": "Projéteis de energia e cinéticos",
+      "description": "Projéteis de energia em seis estilos, conforme o nível tecnológico, projéteis cinéticos como traçantes finos com clarão no cano, rajadas de metralhadora em algumas armas e reflexos nos escudos. Desligado: projéteis e clarões do jogo original. Requer reiniciar o jogo."
+    },
+    "Missiles": {
+      "label": "Mísseis",
+      "description": "Mísseis pequenos, com um escape curto e quente e uma fumaça fina pelo caminho, uma explosão nos escudos, uma cratera na blindagem e uma pequena explosão quando abatidos. Desligado: mísseis, fumaça e impactos do jogo original. Requer reiniciar o jogo."
+    },
+    "Torpedoes": {
+      "label": "Torpedos de energia",
+      "description": "Torpedos de energia como cargas instáveis em cinco visuais, na cor da arma, que se desfazem em faíscas quando abatidos. Desligado: torpedos do jogo original. Requer reiniciar o jogo."
+    },
+    "AreaBursts": {
+      "label": "Explosões de armas de área",
+      "description": "As armas de área explodem em uma nuvem rasgada de energia, na cor da arma, que preenche a área que elas danificam, e só onde o disparo cai. As explosões iônicas estalam com raios; as gravitacionais puxam a luz para um núcleo escuro. Desligado: as explosões do jogo. Requer reiniciar o jogo."
+    },
+    "Shields": {
+      "label": "Brilho dos escudos",
+      "description": "Um escudo quase invisível logo em volta do casco, que só se acende onde é atingido, com visual e cor próprios para cada família de escudos, e que se desfaz quando os escudos caem. Desligado: o brilho de escudo do jogo. Nos dois casos, os disparos param no escudo. Requer reiniciar o jogo."
+    },
+    "ArmorHits": {
+      "label": "Impactos na blindagem",
+      "description": "Os impactos na blindagem aquecem um trecho do casco, que esfria do laranja ao vermelho, no lugar das faíscas do jogo e das bolas de fogo que as armas deixam nas naves. Desligado: impactos e bolas de fogo do jogo original. Requer reiniciar o jogo."
+    },
+    "Explosions": {
+      "label": "Destruição de naves",
+      "description": "As naves são destruídas em uma sequência de explosões no ritmo do tamanho delas, na cor do reator, com cascos que se partem nos pontos estreitos em pedaços queimados à deriva, um clarão no fim, naves que desviam dos destroços e criaturas que morrem como seres vivos. Desligado: as explosões do jogo. Requer reiniciar o jogo."
+    },
+    "HullDamage": {
+      "label": "Danos no casco e construção",
+      "description": "Cascos danificados mostram fuligem e buracos queimados com bordas incandescentes, cascos muito avariados soltam atmosfera e pegam fogo, e naves em construção são montadas peça por peça. Desligado: o visual de danos e construção do jogo. Requer reiniciar o jogo."
+    },
+    "EnginePlumes": {
+      "label": "Jatos dos motores",
+      "description": "Jatos curtos e brilhantes, brancos de tão quentes no bocal e com a forma de cada motor, que crescem e esfriam com a potência. Desligado: chamas de motor do jogo original. Requer reiniciar o jogo."
+    },
+    "CraftTrails": {
+      "label": "Rastros dos caças e bombardeiros",
+      "description": "Caças e bombardeiros deixam uma faixa que vai sumindo, na cor do motor, com um clarão em cada bocal, para você conseguir segui-los em uma batalha. Desligado: sem rastros. Requer reiniciar o jogo."
+    },
+    "Warp": {
+      "label": "Hipersalto",
+      "description": "Ao saltar, a nave se estica na direção do rumo até virar um clarão, e faz o contrário na chegada, na cor do hiperpropulsor. Desligado: os efeitos de salto do jogo. Requer reiniciar o jogo."
+    },
+    "RunningLights": {
+      "label": "Luzes de posição",
+      "description": "Luzes pequenas e suaves que piscam em um padrão para cada raça, luzes de navegação em todas as naves e luzes nas estações que não têm nenhuma. Desligado: as luzes de posição do jogo. Requer reiniciar o jogo."
+    },
+    "DockingLanes": {
+      "label": "Corredores de atracação",
+      "description": "Luzes fracas no espaço marcam a aproximação de cada doca das estações, com uma sequência que corre para dentro ou para fora enquanto uma nave atraca ou parte, no estilo de cada raça. Desligado: sem corredores. Requer reiniciar o jogo."
+    },
+    "PlanetShields": {
+      "label": "Escudos planetários",
+      "description": "Uma casca discreta de hexágonos em volta dos planetas com escudo, que mostra o que fez com cada bomba, pequenas marcas onde as bombas caem e um desmonte lento quando o escudo cai. Desligado: o escudo planetário e os impactos do jogo. Requer reiniciar o jogo."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "groups": {
+    "Flags": {
+      "heading": "Bandeiras"
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "AIUsesExtraFlags": {
+      "label": "Impérios da IA usam todas as bandeiras",
+      "description": "Os impérios da IA escolhem ao acaso uma bandeira livre entre todas as da raça, inclusive os desenhos extras. Desligado: usam só as seis bandeiras padrão, como no jogo original. Vale para os impérios criados daí em diante (partidas novas e impérios que surgem depois); os que já existem mantêm a bandeira."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}

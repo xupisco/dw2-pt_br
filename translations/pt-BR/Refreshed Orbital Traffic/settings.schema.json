@@ -1,0 +1,38 @@
+{
+  "groups": {
+    "Orbital traffic": {
+      "heading": "Tráfego orbital",
+      "description": "Pequenas naves civis e estações de tráfego em órbita baixa das colônias desenvolvidas. É só visual: nada aqui interfere no jogo."
+    },
+    "Developer": {
+      "heading": "Desenvolvimento"
+    }
+  },
+  "fields": {
+    "Enabled": {
+      "label": "Tráfego orbital",
+      "description": "Mostra o tráfego civil em volta de colônias e postos avançados na visão do planeta, com centros de tráfego a partir de um bilhão de habitantes: 3 centros com 1 bilhão, até 6 com 8 bilhões. Desligado: nada é desenhado."
+    },
+    "Density": {
+      "label": "Densidade do tráfego",
+      "description": "Quantas naves voam entre os centros e até o planeta. Leve: metade do Normal. Intenso: cerca de uma vez e meia. O tráfego também cresce com a população da colônia.",
+      "options": {
+        "Light": "Leve",
+        "Normal": "Normal",
+        "Busy": "Intenso"
+      }
+    },
+    "MaxHubs": {
+      "label": "Máximo de centros de tráfego",
+      "description": "O máximo de centros de tráfego que uma colônia recebe. Cada centro manda naves para todos os outros, então mais centros significam mais rotas."
+    },
+    "DetailLog": {
+      "label": "Log detalhado",
+      "description": "Uma linha por evento no log do mod. Para desenvolvimento."
+    },
+    "LogFolder": {
+      "label": "Pasta do log",
+      "description": "Em branco: a pasta data\\Logs do jogo."
+    }
+  }
+}
