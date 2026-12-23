@@ -224,6 +224,8 @@ com crédito no README e na Workshop.
   Também os textos do Refreshed Galaxy and Overlays no jogo (`src/GalaxyTexts.cs`): janelas de exibição do mapa e de
   símbolos, combustível, alcances, tempestades. "Instamos" virou
   "insistimos" ou "pedimos" (ofertas de comércio e dos piratas, sete missões dos Shakturi).
+- [x] **0.7.0 publicada** (2026-12-22, assinada, junto com o UI Themes 0.14.0 e a Cinematic Cam 0.1.0; manifestos instalados iguais aos do
+  repositório): opções da UI Themes, do Empire Overview e da Cinematic Cam no launcher, posição do Comms, rótulos curtos.
 - [ ] **Falas do Refreshed Comms (protótipo local):** `src/CommsLines.cs` e `src/CommsFill.cs` só agem se houver arquivos em
   `data\Logs\DW2PtBr\comms`. As falas traduzidas (generic, human, os seis comandantes
   humanos, os quatro pacotes de piratas e a democracia) ficam em `comms\`, fora do git e do mod publicado, até o
