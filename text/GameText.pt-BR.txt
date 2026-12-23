@@ -2024,7 +2024,7 @@ Fleets without a Mission		;Frotas sem Missão
 Damaged		;Danificadas
 Ungarrisoned		;Sem Guarnição
 Scan Range		;Alcance de Varredura
-Maintenance Cost		;Custo de Manutenção
+Maintenance Cost		;Custo de Manut.
 Military Ship Strength		;Força de Naves Militares
 Military Ship Strength Explanation		;Força total de naves militares, incluindo todos os caças. Observe que isso não inclui bases.
 Fleets Explanation		;Número de frotas em seu império
@@ -2067,8 +2067,8 @@ State Ships Under Construction		;Naves Estatais em Construção
 Civilian Ships Under Construction		;Naves Civis em Construção
 Spaceports		;Portos Espaciais
 Wait Time		;Tempo de Espera
-Build Speed		;Velocidade de Construção
-Repair Speed		;Velocidade de Reparo
+Build Speed		;Veloc. de Construção
+Repair Speed		;Veloc. de Reparo
 Bases		;Bases
 Target already part of our empire		;Alvo já faz parte do nosso império
 Target destroyed		;Alvo destruído

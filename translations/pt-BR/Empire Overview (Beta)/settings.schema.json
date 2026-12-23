@@ -1,0 +1,13 @@
+{
+  "groups": {
+    "Server": {
+      "heading": "Servidor"
+    }
+  },
+  "fields": {
+    "Port": {
+      "label": "Porta da página",
+      "description": "A página abre em http://localhost:<porta> (4722 por padrão). Mude só se outro programa já usa essa porta; um número inteiro de 1024 a 65535. Vale a partir da próxima vez que o jogo abrir."
+    }
+  }
+}

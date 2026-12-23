@@ -1,5 +1,11 @@
 Português do Brasil (pt-BR) - changelog
 
+0.7.0 (2026-12-22)
+- The settings screens of UI Themes, Empire Overview and Cinematic Cam in
+  the launcher, and the new Comms position of Refreshed Comms.
+- Shorter labels for construction speed, repair speed and maintenance cost,
+  which ran over their values in a spaceport's panel.
+
 0.6.0 (2026-12-22)
 - Refreshed Comms: its chat window (tabs, tips and the ship tip). What the
   ships say stays in English for now.

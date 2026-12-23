@@ -1,0 +1,76 @@
+{
+  "groups": {
+    "Scenes": {
+      "heading": "Cenas"
+    },
+    "Camera": {
+      "heading": "Câmera"
+    },
+    "Places": {
+      "heading": "Lugares"
+    }
+  },
+  "fields": {
+    "StartAutomatic": {
+      "label": "Começar no automático",
+      "description": "A câmera troca de cena sozinha assim que começa. No jogo, a seta para baixo liga ou desliga."
+    },
+    "SceneLength": {
+      "label": "Duração da cena",
+      "description": "Segundos de cada tomada no automático, mais ou menos. Lugares movimentados ganham até quatro seguidas; vazios, uma mais curta."
+    },
+    "BattlesInterrupt": {
+      "label": "Batalhas interrompem",
+      "description": "Uma batalha nova corta a cena atual. Desligado: espera a cena acabar."
+    },
+    "ShowNames": {
+      "label": "Mostrar nomes",
+      "description": "O nome do lugar na tela por um momento, a cada troca."
+    },
+    "Movement": {
+      "label": "Velocidade do movimento",
+      "description": "A velocidade da câmera nas órbitas e nas cenas paradas.",
+      "options": {
+        "Calm": "Calma",
+        "Normal": "Normal",
+        "Fast": "Rápida"
+      }
+    },
+    "Orbit": {
+      "label": "Órbita",
+      "description": "Giros lentos em volta do objeto."
+    },
+    "Still": {
+      "label": "Câmera parada",
+      "description": "Como num tripé, quase sem se mover."
+    },
+    "FlyBy": {
+      "label": "Passagem",
+      "description": "Espera à frente de uma nave em movimento e a vê passar."
+    },
+    "Battles": {
+      "label": "Batalhas e invasões",
+      "description": "Suas naves em batalha e suas colônias sob invasão."
+    },
+    "Messages": {
+      "label": "Últimas mensagens",
+      "description": "O assunto das suas últimas mensagens."
+    },
+    "Fleets": {
+      "label": "Frotas",
+      "description": "A nave líder de cada uma das suas frotas."
+    },
+    "WorkingShips": {
+      "label": "Naves de trabalho",
+      "description": "Naves de exploração e de construção em missão."
+    },
+    "Colonies": {
+      "label": "Colônias",
+      "description": "Sua capital e suas principais colônias."
+    },
+    "Spaceports": {
+      "label": "Portos espaciais",
+      "description": "Seus portos espaciais, os mais movimentados primeiro."
+    }
+  }
+}

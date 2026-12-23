@@ -1,5 +1,5 @@
 // Checks the launcher translation packs in translations/pt-BR against the English they translate.
-//   node tools/check-packs.mjs <launcher en.json> <Workshop folder (...\workshop\content\1531540)>
+//   node tools/check-packs.mjs <launcher en.json> <Workshop folder (...\workshop\content\1531540)> [more mod folders, as <game>\mods]
 // Each folder of the pack is matched to the installed mod with that displayName.
 // launcher.json: same keys as the launcher's en.json (a missing key shows as its raw name in the launcher).
 // status.json: keys that exist in the mod's status.en.json. settings.schema.json: groups and fields that exist in the schema.
@@ -7,8 +7,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [launcherEn, workshop] = process.argv.slice(2);
-if (!workshop) { console.error('usage: node tools/check-packs.mjs <launcher en.json> <Workshop folder>'); process.exit(2); }
+const [launcherEn, ...folders] = process.argv.slice(2);
+if (!folders.length) { console.error('usage: node tools/check-packs.mjs <launcher en.json> <Workshop folder> [more mod folders]'); process.exit(2); }
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'translations', 'pt-BR');
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
@@ -58,15 +58,17 @@ function checkSchema(file, schema) {
     if (t.description) compareText(file, `${k}.description`, f.description ?? '', t.description);
     for (const o of Object.keys(t.options || {})) if (!(f.options || []).some(x => String(typeof x === 'object' ? x.value : x).toLowerCase() === o.toLowerCase())) bad(file, `${k}: option "${o}" not in the schema`);
   }
-  for (const g of en.groups) if (!Object.keys(pt.groups || {}).some(x => x.toLowerCase() === g.toLowerCase())) bad(file, `group "${g}": untranslated`);
-  for (const [k, f] of Object.entries(en.fields)) if (f.label && !Object.keys(pt.fields || {}).some(x => x.toLowerCase() === k)) bad(file, `field ${f.key}: untranslated`);
+  // Hidden fields, and groups with nothing else, never show in the launcher.
+  const shows = g => ![].concat(schema[g]).every(f => f?.hidden);
+  for (const g of en.groups) if (shows(g) && !Object.keys(pt.groups || {}).some(x => x.toLowerCase() === g.toLowerCase())) bad(file, `group "${g}": untranslated`);
+  for (const [k, f] of Object.entries(en.fields)) if (f.label && !f.hidden && !Object.keys(pt.fields || {}).some(x => x.toLowerCase() === k)) bad(file, `field ${f.key}: untranslated`);
 }
 
 const n = checkFlat('launcher.json', read(launcherEn), { all: true });
 const mods = {};
-for (const id of fs.readdirSync(workshop)) {
-  const file = path.join(workshop, id, 'mod.json');
-  if (fs.existsSync(file)) mods[read(file).displayName] = path.join(workshop, id);
+for (const folder of folders) for (const id of fs.readdirSync(folder)) {
+  const file = path.join(folder, id, 'mod.json');
+  if (fs.existsSync(file)) mods[read(file).displayName] = path.join(folder, id);
 }
 const packs = fs.readdirSync(root, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name);
 for (const name of packs) {

@@ -1,0 +1,108 @@
+{
+  "groups": {
+    "Theme": {
+      "heading": "Tema"
+    },
+    "Window": {
+      "heading": "Janela"
+    },
+    "Map": {
+      "heading": "Mapa"
+    },
+    "Other mods": {
+      "heading": "Outros mods"
+    }
+  },
+  "fields": {
+    "Theme": {
+      "label": "Tema da interface",
+      "description": "Cores para a interface do jogo, aplicadas por cima do esquema de cores escolhido nas opções do jogo (o Auxílio para Daltônicos mantém as próprias cores de status). Desligado: o esquema do jogo como é. Personalizado: o seu próprio tema, com o nome informado abaixo. No jogo, Ctrl+Alt+Mais e Ctrl+Alt+Menos trocam de tema até fechar o jogo.",
+      "options": {
+        "Off": "Desligado",
+        "Custom": "Personalizado"
+      }
+    },
+    "CustomTheme": {
+      "label": "Tema personalizado",
+      "description": "Com o tema em Personalizado: o nome do seu tema (o \"name\" dele ou o nome do arquivo), salvo como arquivo .json em data\\Themes\\DW2UIThemes na pasta do jogo. Um tema ali com o nome de um dos incluídos fica no lugar dele."
+    },
+    "PanelOpacity": {
+      "label": "Opacidade dos painéis",
+      "description": "O quanto os painéis são sólidos sobre o mapa, de 0 (o visual do jogo: alguns painéis somem aos poucos na parte de baixo, e janelas de prévia, como os detalhes de um império, ficam em 80%) a 1 (sólidos). No meio, cada parte transparente anda essa fração até ficar sólida: em 0.5, um ponto que o jogo deixou totalmente transparente fica meio opaco. Funciona também com o tema desligado."
+    },
+    "DisableFades": {
+      "label": "Desligar animações de fade",
+      "description": "Painéis e janelas abrem e fecham na hora, em vez de aparecer e sumir aos poucos. A espera antes de um painel abrir ao passar o mouse continua a mesma. Funciona também com o tema desligado."
+    },
+    "Font": {
+      "label": "Fonte",
+      "description": "A fonte do texto da interface, em normal e negrito, em todos os tamanhos que o jogo usa. Jogo: a do próprio jogo. Arquivo próprio: os arquivos .ttf informados abaixo. As outras são fontes livres (SIL Open Font License) que vêm com o mod. Fontes mais largas podem apertar colunas estreitas. Requer reiniciar o jogo.",
+      "options": {
+        "Game": "Jogo",
+        "Custom file": "Arquivo próprio"
+      }
+    },
+    "FontRegular": {
+      "label": "Arquivo da fonte",
+      "description": "Com a fonte em Arquivo próprio: um .ttf para o texto da interface, como caminho completo ou nome de arquivo na pasta de fontes do Windows (segoeui.ttf)."
+    },
+    "FontBold": {
+      "label": "Arquivo da fonte em negrito",
+      "description": "Com a fonte em Arquivo próprio: o .ttf do texto em negrito (segoeuib.ttf). Em branco: o arquivo da fonte normal."
+    },
+    "WindowTitle": {
+      "label": "Barra de título",
+      "description": "A barra de título do jogo no modo janela. Desligada: como o Windows desenha (branca, no caso do jogo). Escura: a barra dos aplicativos de tema escuro. Tema: as cores do cabeçalho do tema (Windows 11; escura no Windows 10 e com o tema desligado).",
+      "options": {
+        "Off": "Desligada",
+        "Dark": "Escura",
+        "Theme": "Tema"
+      }
+    },
+    "MuteWhenUnfocused": {
+      "label": "Sem som fora do foco",
+      "description": "Tira o som do jogo enquanto outra janela está em uso, e devolve quando você volta. No jogo, Ctrl+Alt+S liga ou desliga até fechar o jogo."
+    },
+    "KeepSelectionOnPan": {
+      "label": "Manter a seleção ao arrastar",
+      "description": "Arrastar o mapa com o botão esquerdo não tira mais a seleção; um clique no espaço vazio continua tirando."
+    },
+    "SmoothWheelZoom": {
+      "label": "Zoom suave na roda do mouse",
+      "description": "A roda do mouse dá zoom no mapa com suavidade, na direção do cursor, como Page Up e Page Down, em vez de um salto por giro. No jogo, Ctrl+Alt+W liga ou desliga até fechar o jogo."
+    },
+    "UnlockViewOnPan": {
+      "label": "Soltar a visão ao arrastar",
+      "description": "Com a visão presa a um item (Fixar Visão no Selecionado), arrastar o mapa com o botão esquerdo ou usar as teclas que movem a visão (WASD por padrão) a solta. Girar com o botão do meio e dar zoom mantêm a visão presa."
+    },
+    "ZoomToSelectedReturns": {
+      "label": "Zoom para o selecionado volta",
+      "description": "Apertar de novo a tecla de Zoom para o Item Selecionado (Backspace por padrão) leva a câmera de volta para onde estava, mesmo depois de ajustar o zoom. De um objeto para outro, volta ao primeiro. Se a nave saiu da tela, vai até ela de novo. Sem nada selecionado, volta também. Afastar mais da metade do caminho recomeça."
+    },
+    "ShipHoverArea": {
+      "label": "Área das naves no mouse",
+      "description": "Quanto do espaço em volta de uma nave ou base responde ao mouse, para a dica e para os cliques. Jogo: a caixa inteira em volta do modelo 3D, com o espaço vazio. Uma porcentagem: só o meio dessa caixa; fora dele, o mouse alcança o que está atrás. Naves pequenas e distantes mantêm um tamanho mínimo.",
+      "options": {
+        "Game": "Jogo"
+      }
+    },
+    "MovableCommsWindow": {
+      "label": "Janela do Comms móvel",
+      "description": "Com o Refreshed Comms: arraste o botão dele para mover a janela de conversa, e a borda de cima ou do lado da janela para mudar o tamanho. Um clique direito no botão a devolve ao lugar. Fora do lugar original, a janela só se esconde atrás de uma lista do menu do império quando ficaria por cima dela. A conversa também passa para trás das outras janelas do jogo. Sem o Refreshed Comms, não faz nada."
+    },
+    "CommsTextSize": {
+      "label": "Tamanho do texto do Comms",
+      "description": "Com o Refreshed Comms: o tamanho do texto na janela de conversa. Jogo: como o Refreshed Comms desenha. O resto da interface mantém o tamanho.",
+      "options": {
+        "Game": "Jogo",
+        "Medium": "Médio",
+        "Large": "Grande",
+        "Extra large": "Muito grande"
+      }
+    },
+    "OverlayPanelSize": {
+      "label": "Tamanho dos painéis de sobreposição",
+      "description": "Com o Refreshed Galaxy and Overlays: um tamanho fixo para as etiquetas de sistema e os painéis dele, qualquer que seja o Tamanho da Interface do jogo. 0: o tamanho dele. 1.25: o Normal dele antes da versão 1.0.26. Valores entre 0 e 0.5 contam como 0.5. Os símbolos, anéis e avisos continuam seguindo o Tamanho geral das sobreposições. Requer reiniciar o jogo."
+    }
+  }
+}

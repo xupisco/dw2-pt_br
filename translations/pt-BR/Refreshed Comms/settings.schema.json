@@ -20,6 +20,14 @@
         "Chat box only": "Só na janela"
       }
     },
+    "Position": {
+      "label": "Posição do Comms",
+      "description": "Onde ficam o botão e a janela do Comms. Esquerda: acima do painel de seleção, embaixo à esquerda. Eles saem do caminho enquanto uma das listas do império, no alto à esquerda, está aberta. Direita: acima das fileiras de botões, embaixo à direita. Os avisos de mensagem do jogo param acima da janela, então menos deles cabem na tela ao mesmo tempo.",
+      "options": {
+        "Left": "Esquerda",
+        "Right": "Direita"
+      }
+    },
     "FollowBattles": {
       "label": "Acompanhar a câmera nos combates",
       "description": "Quando você olha para um sistema em combate, o Comms passa sozinho da aba Local para a aba daquele combate, e volta para Local quando você olha para outro lugar. Desligado: a aba Local avisa do combate e a aba dele pisca; você clica para ouvir."
